@@ -58,8 +58,8 @@ window.MG_SEED = {
      "Al-Hakim Mosque"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 30.04545,
+   "lng": 31.26239,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Al-Azhar Mosque Egypt",
    "featured": false,
@@ -98,7 +98,10 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Architectural_views_and_courtyard_details_of_the_Al-Azhar_Mosque_in_Cairo_01.jpg/1280px-Architectural_views_and_courtyard_details_of_the_Al-Azhar_Mosque_in_Cairo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Architectural_views_and_courtyard_details_of_the_Al-Azhar_Mosque_in_Cairo_01.jpg/1280px-Architectural_views_and_courtyard_details_of_the_Al-Azhar_Mosque_in_Cairo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 85 — Name matches (El Azhra = Al-Azhar); coords match known mosque location",
+   "address": "El Azhra Mosque, Mohamed Abdo Street, Cairo, Egypt"
   },
   {
    "id": "mohamed-ali-mosque",
@@ -154,8 +157,8 @@ window.MG_SEED = {
      "Al-Rifa'i Mosque"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 30.02888,
+   "lng": 31.25992,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Muhammad Ali Mosque Egypt",
    "featured": false,
@@ -191,7 +194,10 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Mosque_of_Muhammad_Ali%2C_Cairo2026_19.jpg/1280px-Mosque_of_Muhammad_Ali%2C_Cairo2026_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Mosque_of_Muhammad_Ali%2C_Cairo2026_19.jpg/1280px-Mosque_of_Muhammad_Ali%2C_Cairo2026_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 73 — Retry: exact name at Citadel (El Khalefa district); ~150m from known mosque point",
+   "address": "Mosque Mohamad Ali-Cairo Egypt, Salah El Din Passage, Cairo, Egypt"
   },
   {
    "id": "hanging-church",
@@ -247,8 +253,8 @@ window.MG_SEED = {
      "Babylon Fortress"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 30.00501,
+   "lng": 31.22988,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "The Hanging Church Egypt",
    "featured": false,
@@ -287,7 +293,10 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/By_ovedc_-_Hanging_Church_%28Cairo%29_-_01.jpg/1280px-By_ovedc_-_Hanging_Church_%28Cairo%29_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/By_ovedc_-_Hanging_Church_%28Cairo%29_-_01.jpg/1280px-By_ovedc_-_Hanging_Church_%28Cairo%29_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 74 — Exact name + Coptic Cairo street; coords match known location",
+   "address": "The Hanging Church, Qasr El Shamea Street, Cairo, Egypt"
   },
   {
    "id": "st-catherine",
@@ -343,8 +352,8 @@ window.MG_SEED = {
      "Saint Catherine Protectorate"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 28.56135,
+   "lng": 33.94909,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Saint Catherine's Monastery Egypt",
    "featured": false,
@@ -383,7 +392,10 @@ window.MG_SEED = {
      "score": 5
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Saint_Catherine%27s_Monastery_in_Sinai_surrounded_by_mountains_mentioned_in_the_Bible_when_the_People_of_Israel_left_Egypt_%28FL45952482%29.jpg/1280px-Saint_Catherine%27s_Monastery_in_Sinai_surrounded_by_mountains_mentioned_in_the_Bible_when_the_People_of_Israel_left_Egypt_%28FL45952482%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Saint_Catherine%27s_Monastery_in_Sinai_surrounded_by_mountains_mentioned_in_the_Bible_when_the_People_of_Israel_left_Egypt_%28FL45952482%29.jpg/1280px-Saint_Catherine%27s_Monastery_in_Sinai_surrounded_by_mountains_mentioned_in_the_Bible_when_the_People_of_Israel_left_Egypt_%28FL45952482%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: CITY rel 56 — Retry still town-level only; geocoder has no monastery POI. Town coords stored as approximate pin (~2.5km from monastery); directions use search link.",
+   "address": "Saint Catherine, Egypt"
   },
   {
    "id": "giza-pyramids",
@@ -440,8 +452,8 @@ window.MG_SEED = {
      "Pyramids plateau restaurants"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 29.97946,
+   "lng": 31.13447,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Giza Pyramids & the Sphinx Egypt",
    "photos": [
@@ -466,7 +478,10 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/The_Great_Sphinx%2C_Pyramids_of_Gizeh-1839%29_by_David_Roberts%2C_RA.jpg/1280px-The_Great_Sphinx%2C_Pyramids_of_Gizeh-1839%29_by_David_Roberts%2C_RA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/The_Great_Sphinx%2C_Pyramids_of_Gizeh-1839%29_by_David_Roberts%2C_RA.jpg/1280px-The_Great_Sphinx%2C_Pyramids_of_Gizeh-1839%29_by_David_Roberts%2C_RA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 58 — Retry: exact name; coords match Great Pyramid",
+   "address": "Great Pyramids Of Giza, Al Ahram Street, El Haram, Giza, Egypt"
   },
   {
    "id": "egyptian-museum",
@@ -522,8 +537,8 @@ window.MG_SEED = {
      "Abdeen Palace"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 30.0478,
+   "lng": 31.23363,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Egyptian Museum, Tahrir Egypt",
    "featured": false,
@@ -539,7 +554,10 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Statues_and_Amulets_of_Ancient_Egyptian_Gods_at_Egyptian_Museum_Cairo.jpg/1280px-Statues_and_Amulets_of_Ancient_Egyptian_Gods_at_Egyptian_Museum_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Statues_and_Amulets_of_Ancient_Egyptian_Gods_at_Egyptian_Museum_Cairo.jpg/1280px-Statues_and_Amulets_of_Ancient_Egyptian_Gods_at_Egyptian_Museum_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 63 — Exact name; coords match known museum location (Tahrir)",
+   "address": "Egyptian Museum, Wasim Hassan Street, Cairo, Egypt"
   },
   {
    "id": "gem",
@@ -596,8 +614,8 @@ window.MG_SEED = {
      "Fayoum Road restaurants"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 29.98908,
+   "lng": 31.11831,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Grand Egyptian Museum (GEM) Egypt",
    "photos": [
@@ -622,7 +640,10 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Grand_Egyptian_Museum_%28GEM%29_2025_273.jpg/1280px-Grand_Egyptian_Museum_%28GEM%29_2025_273.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Grand_Egyptian_Museum_%28GEM%29_2025_273.jpg/1280px-Grand_Egyptian_Museum_%28GEM%29_2025_273.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 71 — Exact name; coords match GEM location west of Giza plateau",
+   "address": "Grand Egypt Museum, El Remaia Street, El Haram, Giza, Egypt"
   },
   {
    "id": "karnak",
@@ -679,8 +700,8 @@ window.MG_SEED = {
      "Luxor Museum"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 25.71855,
+   "lng": 32.65193,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Karnak Temple Egypt",
    "photos": [
@@ -705,7 +726,10 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://live.staticflickr.com/4396/36399263671_9f390aac68_b.jpg"
+   "img": "https://live.staticflickr.com/4396/36399263671_9f390aac68_b.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 100 — Retry: exact name, relevance 100; point inside temple complex",
+   "address": "Karnak Temple Complex, Luxor, Egypt"
   },
   {
    "id": "valley-kings",
@@ -798,7 +822,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/-Valley_of_the_Kings%2C_Thebes-_MET_DP116369.jpg/1280px--Valley_of_the_Kings%2C_Thebes-_MET_DP116369.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/-Valley_of_the_Kings%2C_Thebes-_MET_DP116369.jpg/1280px--Valley_of_the_Kings%2C_Thebes-_MET_DP116369.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Retry returned the same wrong Luxor-city street point ~6km SE of the valley. Geocoder has no valley POI. No coords stored; directions use name+city search link."
   },
   {
    "id": "abu-simbel",
@@ -854,8 +880,8 @@ window.MG_SEED = {
      "High Dam"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 22.38569,
+   "lng": 31.59318,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Abu Simbel Temples Egypt",
    "featured": false,
@@ -871,7 +897,10 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://live.staticflickr.com/3784/9794521783_881d45a57f_b.jpg"
+   "img": "https://live.staticflickr.com/3784/9794521783_881d45a57f_b.jpg",
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: DISTRICT rel 74 — Retry: district-level town point ~6km N of the temples. Stored as approximate pin; directions use search link.",
+   "address": "Abu Simbel, Markaz Abu Simbel, Egypt"
   },
   {
    "id": "saladin-citadel",
@@ -927,8 +956,8 @@ window.MG_SEED = {
      "Al-Khalifa district"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 30.02901,
+   "lng": 31.2599,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Saladin Citadel Egypt",
    "featured": false,
@@ -964,7 +993,10 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/One_of_the_Cairo_Citadel_gates_under_restoration_near_Saladin_Square.jpg/1280px-One_of_the_Cairo_Citadel_gates_under_restoration_near_Saladin_Square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/One_of_the_Cairo_Citadel_gates_under_restoration_near_Saladin_Square.jpg/1280px-One_of_the_Cairo_Citadel_gates_under_restoration_near_Saladin_Square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 78 — Exact name; coords match Citadel",
+   "address": "Cairo Citadel, Salah El Din Passage, Cairo, Egypt"
   },
   {
    "id": "qaitbay",
@@ -1020,8 +1052,8 @@ window.MG_SEED = {
      "Anfushi fish restaurants"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 31.21318,
+   "lng": 29.88551,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Qaitbay Citadel Egypt",
    "featured": false,
@@ -1057,7 +1089,10 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/EWUG_visit_to_the_Citadel_of_Qaitbay_-_by_Sohila_01.jpg/1280px-EWUG_visit_to_the_Citadel_of_Qaitbay_-_by_Sohila_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/EWUG_visit_to_the_Citadel_of_Qaitbay_-_by_Sohila_01.jpg/1280px-EWUG_visit_to_the_Citadel_of_Qaitbay_-_by_Sohila_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 89 — Exact name; coords match Qaitbay Citadel",
+   "address": "Citadel Of Qaitbay, Alexandria, Alexandria, Egypt"
   },
   {
    "id": "sharm",
@@ -1114,8 +1149,8 @@ window.MG_SEED = {
      "Old Market"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 27.86957,
+   "lng": 34.30423,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Sharm El Sheikh — Naama Bay Egypt",
    "photos": [
@@ -1153,7 +1188,10 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sharm_el-Sheikh_-_Naama_bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sharm_el-Sheikh_-_Naama_bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: DISTRICT rel 70 — District-level (town centre); Naama Bay is an area, not a single POI. Town coords as approximate pin; directions use search link.",
+   "address": "Sharm El Sheikh, Egypt"
   },
   {
    "id": "hurghada",
@@ -1209,8 +1247,8 @@ window.MG_SEED = {
      "El Gouna"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 27.19416,
+   "lng": 33.82992,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Hurghada — Red Sea Beaches Egypt",
    "featured": false,
@@ -1249,7 +1287,10 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hurghada%2C_Qesm_Hurghada%2C_Red_Sea_Governorate%2C_Egypt_-_panoramio_%28161%29.jpg/1280px-Hurghada%2C_Qesm_Hurghada%2C_Red_Sea_Governorate%2C_Egypt_-_panoramio_%28161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hurghada%2C_Qesm_Hurghada%2C_Red_Sea_Governorate%2C_Egypt_-_panoramio_%28161%29.jpg/1280px-Hurghada%2C_Qesm_Hurghada%2C_Red_Sea_Governorate%2C_Egypt_-_panoramio_%28161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 84 — Area-type place (Red Sea beaches); returned point is a generic Hurghada-area point, not a specific beach POI. Stored as approximate.",
+   "address": "Hurghada Redsea, Hurghada, El Bahr El Ahmar, Egypt"
   },
   {
    "id": "dahab",
@@ -1305,8 +1346,8 @@ window.MG_SEED = {
      "Coloured Canyon"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 28.51448,
+   "lng": 34.51263,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Dahab — Blue Hole & Laguna Egypt",
    "featured": false,
@@ -1345,7 +1386,10 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Blue_Whole%2C_Dahab.jpg/1280px-Blue_Whole%2C_Dahab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Blue_Whole%2C_Dahab.jpg/1280px-Blue_Whole%2C_Dahab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: DISTRICT rel 83 — District-level town point; place is an area (Blue Hole & Laguna), not a single POI.",
+   "address": "Dahab, Egypt"
   },
   {
    "id": "dream-park",
@@ -1401,8 +1445,8 @@ window.MG_SEED = {
      "Smart Village"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 29.95754,
+   "lng": 31.06052,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Dream Park Egypt",
    "featured": false,
@@ -1441,7 +1485,10 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Carousel%2C_6th_of_October_City%2C_Egypt.JPG/1280px-Carousel%2C_6th_of_October_City%2C_Egypt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Carousel%2C_6th_of_October_City%2C_Egypt.JPG/1280px-Carousel%2C_6th_of_October_City%2C_Egypt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 71 — Exact name; coords match Dream Park location",
+   "address": "Dream Park, Wahat Road, Sixth of October, Giza, Egypt"
   },
   {
    "id": "azhar-park",
@@ -1497,8 +1544,8 @@ window.MG_SEED = {
      "Old Cairo Walls"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 30.04074,
+   "lng": 31.26475,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Al-Azhar Park Egypt",
    "featured": false,
@@ -1537,7 +1584,10 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Al-Azhar_Park_Cairo_01-2006.jpg/1280px-Al-Azhar_Park_Cairo_01-2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Al-Azhar_Park_Cairo_01-2006.jpg/1280px-Al-Azhar_Park_Cairo_01-2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 67 — Retry: exact name; coords match the park",
+   "address": "Al-Azhar Park, El Azhar Garden Passage, Cairo, Egypt"
   },
   {
    "id": "ain-sokhna",
@@ -1593,8 +1643,8 @@ window.MG_SEED = {
      "Wadi El Natrun monasteries"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 29.67491,
+   "lng": 32.33721,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Ain Sokhna Egypt",
    "featured": false,
@@ -1610,7 +1660,10 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ain_Sokhna%2C_Egypt_%28Unsplash%29.jpg/1280px-Ain_Sokhna%2C_Egypt_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ain_Sokhna%2C_Egypt_%28Unsplash%29.jpg/1280px-Ain_Sokhna%2C_Egypt_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: DISTRICT rel 52 — District-level, low relevance; resort strip area, not a single POI.",
+   "address": "El Ain El Sokhna, Ataqa, Egypt"
   },
   {
    "id": "siwa",
@@ -1667,8 +1720,8 @@ window.MG_SEED = {
      "Siwa Salt Lake"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 29.20283,
+   "lng": 25.51974,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Siwa Oasis — Sulphur Springs Egypt",
    "photos": [
@@ -1706,7 +1759,10 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Siwa_Oasis%2C_Cleopatra%27s_Bath%2C_Egypt.jpg/1280px-Siwa_Oasis%2C_Cleopatra%27s_Bath%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Siwa_Oasis%2C_Cleopatra%27s_Bath%2C_Egypt.jpg/1280px-Siwa_Oasis%2C_Cleopatra%27s_Bath%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: DISTRICT rel 73 — District-level town point; place is an oasis area (sulphur springs), not a single POI.",
+   "address": "Siwa, Egypt"
   },
   {
    "id": "safaga",
@@ -1762,8 +1818,8 @@ window.MG_SEED = {
      "Safaga coral reefs"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 26.74685,
+   "lng": 33.94031,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Safaga — Psoriasis Treatment Egypt",
    "featured": false,
@@ -1802,7 +1858,10 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Safaga_Red_Sea.jpg/1280px-Safaga_Red_Sea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Safaga_Red_Sea.jpg/1280px-Safaga_Red_Sea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 95 — Town point, relevance 95, but place is an area (psoriasis treatment) not a single facility. Stored as approximate.",
+   "address": "Safaga City / Red Sea / Egypt, Safaga, El Bahr El Ahmar, Egypt"
   },
   {
    "id": "bahariya",
@@ -1858,8 +1917,8 @@ window.MG_SEED = {
      "Golden Mummies Museum"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 28.34604,
+   "lng": 28.86341,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Bahariya Oasis — Hot Springs Egypt",
    "featured": false,
@@ -1898,7 +1957,10 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/BawitiIntlHotSpringBungalows.jpg/1280px-BawitiIntlHotSpringBungalows.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/BawitiIntlHotSpringBungalows.jpg/1280px-BawitiIntlHotSpringBungalows.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 62 — Safari-company point in Bawiti town; place is an oasis area (hot springs). Stored as approximate.",
+   "address": "Bahariya Oasis Safari, El Wahat, Giza, Egypt"
   },
   {
    "id": "dakhla",
@@ -1994,7 +2056,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Dakhla_Oasis_view_%28May_2007%29.jpg/1280px-Dakhla_Oasis_view_%28May_2007%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Dakhla_Oasis_view_%28May_2007%29.jpg/1280px-Dakhla_Oasis_view_%28May_2007%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: NONE rel 0 — Empty result on both queries. Geocoder has no Dakhla Oasis entry. No coords stored; search link."
   },
   {
    "id": "ras-mohamed-diving",
@@ -2050,8 +2114,8 @@ window.MG_SEED = {
      "Sharm El Maya beach"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 27.79385,
+   "lng": 34.17806,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Diving in Ras Mohamed Egypt",
    "featured": false,
@@ -2068,7 +2132,10 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Morena_pimienta_%28Gymnothorax_griseus%29%2C_parque_nacional_Ras_Muhammad%2C_Egipto%2C_2022-03-27%2C_DD_185.jpg/1280px-Morena_pimienta_%28Gymnothorax_griseus%29%2C_parque_nacional_Ras_Muhammad%2C_Egipto%2C_2022-03-27%2C_DD_185.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Morena_pimienta_%28Gymnothorax_griseus%29%2C_parque_nacional_Ras_Muhammad%2C_Egipto%2C_2022-03-27%2C_DD_185.jpg/1280px-Morena_pimienta_%28Gymnothorax_griseus%29%2C_parque_nacional_Ras_Muhammad%2C_Egipto%2C_2022-03-27%2C_DD_185.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 69 — Exact name; point inside the reserve",
+   "address": "Ras Mohamed Nature Reserve, Sharm El Sheikh, South Sinai, Egypt"
   },
   {
    "id": "gouna-kite",
@@ -2124,8 +2191,8 @@ window.MG_SEED = {
      "Hurghada"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 27.39722,
+   "lng": 33.67469,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "El Gouna — Kitesurfing Egypt",
    "featured": false,
@@ -2153,7 +2220,10 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/El_Gouna_R11.jpg/1280px-El_Gouna_R11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/El_Gouna_R11.jpg/1280px-El_Gouna_R11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 79 — Town point; place is a resort activity, not a specific kite-beach POI. Stored as approximate.",
+   "address": "El Gouna, Enas El Deghidy Street, Hurghada, Egypt"
   },
   {
    "id": "blue-hole-diving",
@@ -2209,8 +2279,8 @@ window.MG_SEED = {
      "Dahab promenade"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 28.48699,
+   "lng": 34.51153,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Blue Hole Diving — Dahab Egypt",
    "featured": false,
@@ -2236,7 +2306,10 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Blue_Hole_2005.JPG/1280px-Blue_Hole_2005.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Blue_Hole_2005.JPG/1280px-Blue_Hole_2005.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 80 — Town plaza named after the Blue Hole, ~2.5km SW of the actual dive site. Stored as approximate; search link for directions.",
+   "address": "Blue Hole Plaza, Dahab, South Sinai, Egypt"
   },
   {
    "id": "fayoum-sandboard",
@@ -2292,8 +2365,8 @@ window.MG_SEED = {
      "Wadi El Hitan"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 29.23256,
+   "lng": 30.40952,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Sandboarding — Wadi El Rayan Egypt",
    "featured": false,
@@ -2332,7 +2405,10 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Sandboarding_Di_Gumuk_Pasir.jpg/1280px-Sandboarding_Di_Gumuk_Pasir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Sandboarding_Di_Gumuk_Pasir.jpg/1280px-Sandboarding_Di_Gumuk_Pasir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 83 — Exact name; coords in Wadi El Rayan",
+   "address": "Wadi El Rayan, Markaz El Fayoum, El Fayoum, Egypt"
   },
   {
    "id": "white-desert",
@@ -2388,8 +2464,8 @@ window.MG_SEED = {
      "Bahariya Oasis"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 27.05842,
+   "lng": 27.9696,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "White Desert Egypt",
    "featured": false,
@@ -2428,7 +2504,10 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/White_Desert%2C_Camels%2C_Egypt.jpg/1280px-White_Desert%2C_Camels%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/White_Desert%2C_Camels%2C_Egypt.jpg/1280px-White_Desert%2C_Camels%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: DISTRICT rel 52 — District-level Farafra TOWN point; the White Desert itself is ~45km north and the geocoder has no POI for it. Stored as approximate (town), search link for directions.",
+   "address": "El Farafra, Markaz El Farafra, Egypt"
   },
   {
    "id": "wadi-hitan",
@@ -2524,7 +2603,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Dorudon_atrox_fossil_at_Wadi_El-Hitan%2C_Egypt%2C_March_2008.jpg/1280px-Dorudon_atrox_fossil_at_Wadi_El-Hitan%2C_Egypt%2C_March_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Dorudon_atrox_fossil_at_Wadi_El-Hitan%2C_Egypt%2C_March_2008.jpg/1280px-Dorudon_atrox_fossil_at_Wadi_El-Hitan%2C_Egypt%2C_March_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: CITY rel 50 — Only match was Fayoum CITY, ~150km from Wadi El Hitan. Storing it would be actively misleading, so no coords stored; search link."
   },
   {
    "id": "sinai-climb",
@@ -2580,8 +2661,8 @@ window.MG_SEED = {
      "Mount Catherine"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 28.56135,
+   "lng": 33.94909,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Mount Sinai Climb Egypt",
    "featured": false,
@@ -2609,7 +2690,10 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Ascent_of_the_lower_ranges_of_Mount_Sinai._Coloured_lithogra_Wellcome_V0049447.jpg/1280px-Ascent_of_the_lower_ranges_of_Mount_Sinai._Coloured_lithogra_Wellcome_V0049447.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Ascent_of_the_lower_ranges_of_Mount_Sinai._Coloured_lithogra_Wellcome_V0049447.jpg/1280px-Ascent_of_the_lower_ranges_of_Mount_Sinai._Coloured_lithogra_Wellcome_V0049447.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: CITY rel 71 — Town point ~3km west of Mount Sinai (~28.539,33.975). Stored as approximate; search link for directions.",
+   "address": "Saint Catherine, Egypt"
   },
   {
    "id": "great-sand-sea",
@@ -2665,8 +2749,8 @@ window.MG_SEED = {
      "Shali Fortress"
     ]
    },
-   "lat": null,
-   "lng": null,
+   "lat": 29.20155,
+   "lng": 25.51957,
    "source": "MasrGuide v1 — seed data",
    "photoQuery": "Great Sand Sea Safari — Siwa Egypt",
    "featured": false,
@@ -2702,7 +2786,10 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Great_Sand_Sea_-_Siwa_%2810259%29.jpg/1280px-Great_Sand_Sea_-_Siwa_%2810259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Great_Sand_Sea_-_Siwa_%2810259%29.jpg/1280px-Great_Sand_Sea_-_Siwa_%2810259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 81 — Tour-company point in Siwa town; the Great Sand Sea has no single location. Stored as approximate.",
+   "address": "Great Sand Sea Tour, Siwa, Marsa Matrouh, Egypt"
   },
   {
    "cat": "cultural",
@@ -25959,7 +26046,12 @@ window.MG_SEED = {
    "name": {
     "ar": "مطعم أبو طارق — كشري",
     "en": "Abu Tarek — Koshary"
-   }
+   },
+   "lat": 30.15803,
+   "lng": 31.35196,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 66 — Real Abu Tarek branch (El Marg) but data specifies no branch; chain branch in right city.",
+   "address": "Abu Tarek, Soliman Ghazl Street, Cairo, Egypt"
   },
   {
    "id": "s2",
@@ -25974,7 +26066,9 @@ window.MG_SEED = {
    "name": {
     "ar": "مطعم صبحي كابر — مشويات",
     "en": "Sobhy Kaber — Grills"
-   }
+   },
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: CITY rel 42 — No POI found for Sobhy Kaber; city-centre coords would be misleading. Search link."
   },
   {
    "id": "s3",
@@ -25989,7 +26083,12 @@ window.MG_SEED = {
    "name": {
     "ar": "كارفور — وسط البلد",
     "en": "Carrefour — Downtown"
-   }
+   },
+   "lat": 30.1026,
+   "lng": 31.3863,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 65 — Real Carrefour but El Nozha branch, not the Downtown branch in the data. Chain branch in right city.",
+   "address": "Carrefour, Nasr Road, Cairo, Egypt"
   },
   {
    "id": "s4",
@@ -26004,7 +26103,12 @@ window.MG_SEED = {
    "name": {
     "ar": "صيدلية العزبي",
     "en": "El Ezaby Pharmacy"
-   }
+   },
+   "lat": 29.98539,
+   "lng": 31.22995,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 86 — Real El Ezaby branch (Old Cairo); data specifies no branch. Chain branch in right city.",
+   "address": "El Ezaby Pharmacy, Cairo, Egypt"
   },
   {
    "id": "s5",
@@ -26019,7 +26123,9 @@ window.MG_SEED = {
    "name": {
     "ar": "مطعم 9 Pyramids Lounge",
     "en": "9 Pyramids Lounge"
-   }
+   },
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: NONE rel 0 — Empty result for 9 Pyramids Lounge. Search link."
   },
   {
    "id": "s6",
@@ -26034,7 +26140,12 @@ window.MG_SEED = {
    "name": {
     "ar": "سبينس — الهرم",
     "en": "Spinneys — Haram"
-   }
+   },
+   "lat": 29.98925,
+   "lng": 31.14729,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 64 — Spinneys branch on Al Ahram St, Haram — matches the area in the data; cannot confirm it is THE branch (chain).",
+   "address": "Spinneys, Al Ahram Street, El Haram, Giza, Egypt"
   },
   {
    "id": "s7",
@@ -26049,7 +26160,12 @@ window.MG_SEED = {
    "name": {
     "ar": "صيدلية سيف — الهرم",
     "en": "Seif Pharmacy — Haram"
-   }
+   },
+   "lat": 30.01543,
+   "lng": 31.21318,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 67 — Generic pharmacy POI on Al Ahram St, not named Seif. Approximate point only.",
+   "address": "Pharmacies, Al Ahram Street, Giza, Egypt"
   },
   {
    "id": "s8",
@@ -26064,7 +26180,12 @@ window.MG_SEED = {
    "name": {
     "ar": "مطعم الكبابجي — الأقصر",
     "en": "Al Kababgy — Luxor"
-   }
+   },
+   "lat": 25.6967,
+   "lng": 32.63627,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 57 — Exact name on Luxor Nile Corniche.",
+   "address": "El-Kababgy Luxor, Cornish El Nile Street, Luxor, Egypt"
   },
   {
    "id": "s9",
@@ -26079,7 +26200,12 @@ window.MG_SEED = {
    "name": {
     "ar": "سوبر ماركت أولاد رجب — الأقصر",
     "en": "Awlad Ragab — Luxor"
-   }
+   },
+   "lat": 25.69777,
+   "lng": 32.64311,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 63 — Generic supermarket POI, not named Awlad Ragab. Approximate point only.",
+   "address": "Supermarket, Saad Zaghloul Street, Luxor, Egypt"
   },
   {
    "id": "s10",
@@ -26094,7 +26220,12 @@ window.MG_SEED = {
    "name": {
     "ar": "صيدلية النهدي — الأقصر",
     "en": "Nahdi Pharmacy — Luxor"
-   }
+   },
+   "lat": 25.70035,
+   "lng": 32.6409,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Generic pharmacy POI, not named Nahdi. Approximate point only.",
+   "address": "Pharmacy, Maabad Luxor Street, Luxor, Egypt"
   },
   {
    "id": "s11",
@@ -26109,7 +26240,9 @@ window.MG_SEED = {
    "name": {
     "ar": "مطعم مكة — أسماك نيلية",
     "en": "Makkah — Nile Fish"
-   }
+   },
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 64 — Returned a guesthouse, not the Makkah fish restaurant. No usable match; search link."
   },
   {
    "id": "s12",
@@ -26124,7 +26257,9 @@ window.MG_SEED = {
    "name": {
     "ar": "صيدلية د. أحمد — أسوان",
     "en": "Dr. Ahmed Pharmacy — Aswan"
-   }
+   },
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 68 — Different pharmacist (Rasha Ahmed) near Edfu, ~85km from Aswan city. No usable match; search link."
   },
   {
    "id": "s13",
@@ -26139,7 +26274,9 @@ window.MG_SEED = {
    "name": {
     "ar": "مطعم قدورة — أسماك",
     "en": "Kadoura — Seafood"
-   }
+   },
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 58 — Generic seafood POI in El Montaza, far from Kadoura in Anfushi. No usable match; search link."
   },
   {
    "id": "s14",
@@ -26154,7 +26291,12 @@ window.MG_SEED = {
    "name": {
     "ar": "فتح الله ماركت — سموحة",
     "en": "Fathalla Market — Smouha"
-   }
+   },
+   "lat": 31.17014,
+   "lng": 29.93828,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 78 — Real Fathalla branch (Moharam Bek), not the Smouha branch in the data. Chain branch in right city.",
+   "address": "Fathalla Market, Alexandria, Egypt"
   },
   {
    "id": "s15",
@@ -26169,7 +26311,12 @@ window.MG_SEED = {
    "name": {
     "ar": "صيدلية العزبي — الإسكندرية",
     "en": "El Ezaby Pharmacy — Alexandria"
-   }
+   },
+   "lat": 31.19245,
+   "lng": 29.90569,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 89 — Real El Ezaby branch (El Attareen); data specifies no branch. Chain branch in right city.",
+   "address": "El Ezaby Pharmacy, Alexandria, Egypt"
   },
   {
    "id": "s16",
@@ -26184,7 +26331,12 @@ window.MG_SEED = {
    "name": {
     "ar": "مطعم فارس — أسماك",
     "en": "Fares — Seafood"
-   }
+   },
+   "lat": 27.86658,
+   "lng": 34.29353,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 91 — Exact name, relevance 91; famous Fares restaurant in Sharm.",
+   "address": "Fares Seafood Restaurant, Malek El Bahrin Street, Sharm El Sheikh, Egypt"
   },
   {
    "id": "s17",
@@ -26199,7 +26351,9 @@ window.MG_SEED = {
    "name": {
     "ar": "سوبر ماركت رجب — نعمة",
     "en": "Ragab Supermarket — Naama"
-   }
+   },
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: DISTRICT rel 52 — Only town-level match, and the point is Old Sharm area ~5km from Naama Bay. Would mislead; search link."
   },
   {
    "id": "s18",
@@ -26214,7 +26368,9 @@ window.MG_SEED = {
    "name": {
     "ar": "صيدلية سيف — شرم الشيخ",
     "en": "Seif Pharmacy — Sharm"
-   }
+   },
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 81 — Returned a different pharmacy chain (Mady), not Seif. No usable match; search link."
   },
   {
    "id": "s19",
@@ -26229,7 +26385,9 @@ window.MG_SEED = {
    "name": {
     "ar": "مطعم الحلقة — أسماك",
     "en": "El Halaka — Seafood"
-   }
+   },
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Returned a different restaurant. No usable match for El Halaka; search link."
   },
   {
    "id": "s20",
@@ -26244,7 +26402,12 @@ window.MG_SEED = {
    "name": {
     "ar": "سوبر ماركت أبو عشرة — الغردقة",
     "en": "Abu Ashra Supermarket — Hurghada"
-   }
+   },
+   "lat": 27.24212,
+   "lng": 33.84321,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 67 — Generic supermarket POI on Hurghada Corniche, not named Abu Ashra. Approximate point only.",
+   "address": "Supermarket, El Cornish Street, Hurghada, Egypt"
   },
   {
    "id": "s21",
@@ -26259,7 +26422,12 @@ window.MG_SEED = {
    "name": {
     "ar": "مطعم بلو هاوس — دهب",
     "en": "Blue House — Dahab"
-   }
+   },
+   "lat": 28.4978,
+   "lng": 34.51735,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 86 — Exact name in Dahab.",
+   "address": "Blue House Restaurant & Cafe, Dahab, South Sinai, Egypt"
   },
   {
    "id": "s22",
@@ -26274,7 +26442,9 @@ window.MG_SEED = {
    "name": {
     "ar": "صيدلية دهب المركزية",
     "en": "Dahab Central Pharmacy"
-   }
+   },
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: STREET rel 50 — Only a street match, no pharmacy POI. Search link."
   },
   {
    "id": "s23",
@@ -26289,7 +26459,12 @@ window.MG_SEED = {
    "name": {
     "ar": "مطعم أدرير أميلال — سيوة",
     "en": "Adrère Amellal — Siwa"
-   }
+   },
+   "lat": 29.20319,
+   "lng": 25.5196,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 84 — Exact name; famous Siwa eco-lodge.",
+   "address": "Adrere Amellal, Siwa, Marsa Matrouh, Egypt"
   },
   {
    "id": "s24",
@@ -26304,7 +26479,9 @@ window.MG_SEED = {
    "name": {
     "ar": "سوق سيوة — تمور وزيتون",
     "en": "Siwa Market — Dates & Olives"
-   }
+   },
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: DISTRICT rel 46 — Town-level only at low relevance. Search link."
   },
   {
    "id": "s25",
@@ -26319,7 +26496,12 @@ window.MG_SEED = {
    "name": {
     "ar": "مطعم تونس فيليدج — الفيوم",
     "en": "Tunis Village — Fayoum"
-   }
+   },
+   "lat": 29.40403,
+   "lng": 30.48302,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 80 — Exact name; coords match Tunis Village.",
+   "address": "Tunis Village Fayoum, Markaz Youssef El Sedeeq, El Fayoum, Egypt"
   },
   {
    "id": "s26",
@@ -26334,7 +26516,9 @@ window.MG_SEED = {
    "name": {
     "ar": "صيدلية الفيوم الحديثة",
     "en": "Modern Fayoum Pharmacy"
-   }
+   },
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: STREET rel 52 — Only a road match, no pharmacy POI. Search link."
   },
   {
    "id": "s27",
@@ -26349,7 +26533,9 @@ window.MG_SEED = {
    "name": {
     "ar": "هايبر وان — 6 أكتوبر",
     "en": "Hyper One — 6th of October"
-   }
+   },
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: STREET rel 60 — Only a street match, no Hyper One POI. Search link."
   },
   {
    "id": "s28",
@@ -26364,7 +26550,12 @@ window.MG_SEED = {
    "name": {
     "ar": "صيدلية العزبي — أكتوبر",
     "en": "El Ezaby Pharmacy — October"
-   }
+   },
+   "lat": 29.97837,
+   "lng": 30.94648,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 74 — Real El Ezaby branch in 6th of October; data specifies no branch. Chain branch in right city.",
+   "address": "El Ezaby Pharmacy, Saad Ibn Aubada Street, Sixth of October, Giza, Egypt"
   },
   {
    "city": "القاهرة",
@@ -26379,7 +26570,9 @@ window.MG_SEED = {
     "en": "Felfela Restaurant"
    },
    "rating": 4.3,
-   "type": "restaurant"
+   "type": "restaurant",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: CITY rel 41 — No POI for Felfela. Search link."
   },
   {
    "city": "القاهرة",
@@ -26394,7 +26587,12 @@ window.MG_SEED = {
     "en": "Abou El Sid"
    },
    "rating": 4.5,
-   "type": "restaurant"
+   "type": "restaurant",
+   "lat": 30.10273,
+   "lng": 31.38666,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 87 — Abou El Sid branch in El Nozha (transliteration variant Abu Seed); the famous flagship is Zamalek but data specifies no branch. Chain branch in right city.",
+   "address": "Abu Seed Restaurant, Cairo, Cairo, Egypt"
   },
   {
    "city": "القاهرة",
@@ -26409,7 +26607,9 @@ window.MG_SEED = {
     "en": "Naguib Mahfouz Café"
    },
    "rating": 4.4,
-   "type": "restaurant"
+   "type": "restaurant",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: STREET rel 73 — Only a street named after Naguib Mahfouz, not the cafe (Khan El-Khalili). Search link."
   },
   {
    "city": "الجيزة",
@@ -26424,7 +26624,12 @@ window.MG_SEED = {
     "en": "El Dahan"
    },
    "rating": 4.4,
-   "type": "restaurant"
+   "type": "restaurant",
+   "lat": 30.05545,
+   "lng": 31.20442,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 69 — Exact name on Gameat El-Dowal St, Agouza.",
+   "address": "El Dahan, 38 Gameiat El Dewal El Arabia Street, El Agouza, Giza, Egypt"
   },
   {
    "city": "القاهرة",
@@ -26439,7 +26644,12 @@ window.MG_SEED = {
     "en": "Saudi Market"
    },
    "rating": 4.3,
-   "type": "market"
+   "type": "market",
+   "lat": 29.98722,
+   "lng": 31.33651,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 84 — Real Saudi Market branch; data specifies no branch. Chain branch in right city.",
+   "address": "Saudi Market, Abu Bakr El Seddiq Street, Cairo, Egypt"
   },
   {
    "city": "الجيزة",
@@ -26454,7 +26664,12 @@ window.MG_SEED = {
     "en": "Kheir Zaman"
    },
    "rating": 4.2,
-   "type": "market"
+   "type": "market",
+   "lat": 29.9908,
+   "lng": 31.20542,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 62 — Generic supermarket POI, not named Kheir Zaman. Approximate point only.",
+   "address": "Supermarket, Omar Bin El Khattab Street, Giza, Egypt"
   },
   {
    "city": "القاهرة",
@@ -26469,7 +26684,12 @@ window.MG_SEED = {
     "en": "19011 Pharmacies"
    },
    "rating": 4.4,
-   "type": "pharmacy"
+   "type": "pharmacy",
+   "lat": 30.05332,
+   "lng": 31.33093,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 71 — Generic pharmacies POI in Nasr City, not named 19011. Approximate point only.",
+   "address": "Pharmacies, Ali Amin Street, Cairo, Egypt"
   },
   {
    "city": "الجيزة",
@@ -26484,7 +26704,12 @@ window.MG_SEED = {
     "en": "Ali & Ali Pharmacy"
    },
    "rating": 4.3,
-   "type": "pharmacy"
+   "type": "pharmacy",
+   "lat": 30.00396,
+   "lng": 31.18798,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 69 — Real Ali & Ali branch (Omraniya); data specifies no branch. Chain branch in right city.",
+   "address": "Ali and Ali Pharmacy, Masaken Abu El Fotouh Street, El Omraniya, Giza, Egypt"
   },
   {
    "city": "القاهرة",
@@ -26499,7 +26724,12 @@ window.MG_SEED = {
     "en": "Four Seasons Hotel Cairo at Nile Plaza"
    },
    "rating": 4.8,
-   "type": "hotel"
+   "type": "hotel",
+   "lat": 30.0361,
+   "lng": 31.22946,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 89 — Exact name + street address.",
+   "address": "Four Seasons Hotel Cairo At Nile Plaza, 1089 Cornish El Nile Street, Cairo, Egypt"
   },
   {
    "city": "القاهرة",
@@ -26514,7 +26744,12 @@ window.MG_SEED = {
     "en": "Sofitel Cairo Nile El Gezirah"
    },
    "rating": 4.7,
-   "type": "hotel"
+   "type": "hotel",
+   "lat": 30.03868,
+   "lng": 31.22444,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 88 — Exact name; Gezira, Zamalek.",
+   "address": "SOFITEL Cairo Nile El Gezirah In Cairo, Montaza El Giza Street, Cairo, Egypt"
   },
   {
    "id": "svc-luxor-winter-palace",
@@ -26529,7 +26764,12 @@ window.MG_SEED = {
    "name": {
     "ar": "فندق سوفيتيل وينتر بالاس الأقصر",
     "en": "Sofitel Winter Palace Luxor"
-   }
+   },
+   "lat": 25.6967,
+   "lng": 32.63708,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 86 — Exact name + street address.",
+   "address": "SOFITEL Winter Palace Luxor In Luxor, 17 Cornish El Nile Street, Luxor, Egypt"
   },
   {
    "id": "svc-luxor-steigenberger",
@@ -26544,7 +26784,12 @@ window.MG_SEED = {
    "name": {
     "ar": "فندق شتيجنبرجر نايل بالاس",
     "en": "Steigenberger Nile Palace"
-   }
+   },
+   "lat": 25.68787,
+   "lng": 32.63116,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 88 — Exact name on Luxor corniche.",
+   "address": "Steigenberger-Nile Palace, Luxor, Luxor, Egypt"
   },
   {
    "id": "svc-luxor-sofra",
@@ -26559,7 +26804,12 @@ window.MG_SEED = {
    "name": {
     "ar": "مطعم صفرة — الأقصر",
     "en": "Sofra Restaurant — Luxor"
-   }
+   },
+   "lat": 25.69438,
+   "lng": 32.6436,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 84 — Exact name + street address.",
+   "address": "Sofra Restaurant & Café, 90 Mohamed Farid 2 Street, Luxor, Egypt"
   },
   {
    "id": "svc-luxor-ezaby",
@@ -26574,7 +26824,12 @@ window.MG_SEED = {
    "name": {
     "ar": "صيدلية العزبي — الأقصر",
     "en": "El Ezaby Pharmacy — Luxor"
-   }
+   },
+   "lat": 25.69117,
+   "lng": 32.64077,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 86 — Real El Ezaby branch (TV St); data specifies no branch. Chain branch in right city.",
+   "address": "El Ezaby Pharmacy, TV Street, Luxor, Egypt"
   },
   {
    "id": "svc-aswan-old-cataract",
@@ -26589,7 +26844,12 @@ window.MG_SEED = {
    "name": {
     "ar": "فندق سوفيتيل ليجند أولد كتراكت أسوان",
     "en": "Sofitel Legend Old Cataract Aswan"
-   }
+   },
+   "lat": 24.08198,
+   "lng": 32.88849,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 89 — Exact name + street address.",
+   "address": "SOFITEL Legend Old Cataract Aswan, Abdel Fattah Mousa St, Aswan, Egypt"
   },
   {
    "id": "svc-aswan-movenpick",
@@ -26604,7 +26864,9 @@ window.MG_SEED = {
    "name": {
     "ar": "منتجع موفنبيك أسوان",
     "en": "Mövenpick Resort Aswan"
-   }
+   },
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: CITY rel 43 — No POI for Mövenpick Resort Aswan (Elephantine Island). Search link."
   },
   {
    "id": "svc-aswan-almasry",
@@ -26619,7 +26881,12 @@ window.MG_SEED = {
    "name": {
     "ar": "مطعم المصري — أسوان",
     "en": "Al-Masry Restaurant — Aswan"
-   }
+   },
+   "lat": 24.08275,
+   "lng": 32.88459,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 58 — Name matches Al-Masry restaurant, Aswan (moderate relevance 58, but name+city match).",
+   "address": "Al Masry, Airport Road, Aswan, Egypt"
   },
   {
    "id": "svc-aswan-bazaar",
@@ -26634,7 +26901,9 @@ window.MG_SEED = {
    "name": {
     "ar": "سوق أسوان السياحي",
     "en": "Aswan Tourist Bazaar"
-   }
+   },
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: SUB_DISTRICT rel 32 — Geocoder matched a generic tourist market in India. No Aswan bazaar POI. Search link."
   },
   {
    "id": "svc-aswan-ezaby",
@@ -26649,7 +26918,12 @@ window.MG_SEED = {
    "name": {
     "ar": "صيدلية العزبي — أسوان",
     "en": "El Ezaby Pharmacy — Aswan"
-   }
+   },
+   "lat": 24.08872,
+   "lng": 32.89414,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 66 — Real El Ezaby branch on Aswan corniche; data specifies no branch. Chain branch in right city.",
+   "address": "El Ezaby Pharmacy, Cornish El Nile Street, Markaz Aswan, Egypt"
   },
   {
    "id": "svc-qena-basma",
@@ -26664,7 +26938,12 @@ window.MG_SEED = {
    "name": {
     "ar": "فندق بسمة — قنا",
     "en": "Basma Hotel — Qena"
-   }
+   },
+   "lat": 26.14752,
+   "lng": 32.71174,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 82 — Exact name in Qena.",
+   "address": "Basma Hotel, Qena, Qena, Egypt"
   },
   {
    "city": "الإسكندرية",
@@ -26679,7 +26958,9 @@ window.MG_SEED = {
     "en": "Fish Market Restaurant"
    },
    "rating": 4.6,
-   "type": "restaurant"
+   "type": "restaurant",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Returned a generic fish market in far-west Alexandria, not the Fish Market restaurant (Anfushi). No usable match; search link."
   },
   {
    "city": "الإسكندرية",
@@ -26694,7 +26975,12 @@ window.MG_SEED = {
     "en": "Abdel Wahab Village Restaurant"
    },
    "rating": 4.7,
-   "type": "restaurant"
+   "type": "restaurant",
+   "lat": 31.24087,
+   "lng": 29.98577,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 74 — Exact name (transliteration variant).",
+   "address": "Abd El Wahab Village, Gamila Bohrid Street, Alexandria, Egypt"
   },
   {
    "city": "الإسكندرية",
@@ -26709,7 +26995,12 @@ window.MG_SEED = {
     "en": "El Falah — Liver"
    },
    "rating": 4.5,
-   "type": "restaurant"
+   "type": "restaurant",
+   "lat": 31.26967,
+   "lng": 29.99241,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 77 — Exact name but a chain (El Montaza branch); data specifies no branch. Chain branch in right city.",
+   "address": "El Fallah Restaurant, El Geish Road, Alexandria, Egypt"
   },
   {
    "city": "الإسكندرية",
@@ -26724,7 +27015,12 @@ window.MG_SEED = {
     "en": "Sheraton Montazah Hotel"
    },
    "rating": 4.6,
-   "type": "hotel"
+   "type": "hotel",
+   "lat": 31.28145,
+   "lng": 30.01129,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 90 — Exact name.",
+   "address": "Sheraton-Montazah Hotel, Alexandria, Egypt"
   },
   {
    "city": "الإسكندرية",
@@ -26739,7 +27035,12 @@ window.MG_SEED = {
     "en": "Hilton Alexandria Green Plaza"
    },
    "rating": 4.5,
-   "type": "hotel"
+   "type": "hotel",
+   "lat": 31.20645,
+   "lng": 29.96545,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 89 — Exact name.",
+   "address": "Hilton-Alexandria Green Plaza, Alexandria, Egypt"
   },
   {
    "city": "الإسكندرية",
@@ -26754,7 +27055,12 @@ window.MG_SEED = {
     "en": "Palestine Hotel — Montaza"
    },
    "rating": 4.7,
-   "type": "hotel"
+   "type": "hotel",
+   "lat": 31.28788,
+   "lng": 30.01785,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 89 — Exact name (Palestine Helnan = Montaza Palestine Hotel).",
+   "address": "Palestine Helnan Hotel, Alexandria, Egypt"
   },
   {
    "city": "الإسكندرية",
@@ -26769,7 +27075,12 @@ window.MG_SEED = {
     "en": "Fathalla Market — Gleem"
    },
    "rating": 4.4,
-   "type": "market"
+   "type": "market",
+   "lat": 31.17014,
+   "lng": 29.93828,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 80 — Real Fathalla branch (Moharam Bek), not the Gleem branch in the data. Chain branch in right city.",
+   "address": "Fathalla Market, Alexandria, Egypt"
   },
   {
    "city": "الإسكندرية",
@@ -26784,7 +27095,12 @@ window.MG_SEED = {
     "en": "Khalil Pharmacy"
    },
    "rating": 4.6,
-   "type": "pharmacy"
+   "type": "pharmacy",
+   "lat": 31.28069,
+   "lng": 30.01449,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 89 — Exact name but a chain; data specifies no branch. Chain branch in right city.",
+   "address": "Khalil Pharmacy, Masged El Raqip Street, Alexandria, Egypt"
   },
   {
    "city": "مرسى مطروح",
@@ -26799,7 +27115,12 @@ window.MG_SEED = {
     "en": "Carols Beau Rivage Hotel"
    },
    "rating": 4.5,
-   "type": "hotel"
+   "type": "hotel",
+   "lat": 31.393,
+   "lng": 27.06437,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 91 — Exact name.",
+   "address": "Carols Beau Rivage Matrouh, Marsa Matrouh, Egypt"
   },
   {
    "city": "مرسى مطروح",
@@ -26814,7 +27135,9 @@ window.MG_SEED = {
     "en": "El Ezaby Pharmacy — Marsa Matrouh"
    },
    "rating": 4.5,
-   "type": "pharmacy"
+   "type": "pharmacy",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 68 — Returned branch is in Marina El Alamein, ~100km east of Marsa Matrouh city. Would mislead; search link."
   },
   {
    "dist": "300 م",
@@ -26829,7 +27152,9 @@ window.MG_SEED = {
    },
    "rating": 4.6,
    "type": "restaurant",
-   "city": "الغردقة"
+   "city": "الغردقة",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Returned As Sammak (The Fisherman), not Samakmak. No usable match; search link."
   },
   {
    "dist": "500 م",
@@ -26844,7 +27169,12 @@ window.MG_SEED = {
    },
    "rating": 4.5,
    "type": "restaurant",
-   "city": "الغردقة"
+   "city": "الغردقة",
+   "lat": 27.22595,
+   "lng": 33.83773,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 86 — Exact name on Sheraton St, Hurghada.",
+   "address": "Starfish Seafood Restaurant, Sheraton Street, Hurghada, Egypt"
   },
   {
    "dist": "200 م",
@@ -26859,7 +27189,9 @@ window.MG_SEED = {
    },
    "rating": 4.7,
    "type": "restaurant",
-   "city": "الجونة"
+   "city": "الجونة",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 58 — No Pier 88 POI; returned the town point. Search link."
   },
   {
    "dist": "1 كم",
@@ -26874,7 +27206,12 @@ window.MG_SEED = {
    },
    "rating": 4.7,
    "type": "hotel",
-   "city": "الغردقة"
+   "city": "الغردقة",
+   "lat": 27.16402,
+   "lng": 33.82435,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 76 — Exact name.",
+   "address": "Steigenberger-Aldau Beach Hotel, Hurghada, Egypt"
   },
   {
    "dist": "500 م",
@@ -26889,7 +27226,9 @@ window.MG_SEED = {
    },
    "rating": 4.7,
    "type": "hotel",
-   "city": "خليج مكادي"
+   "city": "خليج مكادي",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: NONE rel 0 — Empty result for Sunrise Royal Makadi Resort. Search link."
   },
   {
    "dist": "400 م",
@@ -26904,7 +27243,12 @@ window.MG_SEED = {
    },
    "rating": 4.8,
    "type": "hotel",
-   "city": "شرم الشيخ"
+   "city": "شرم الشيخ",
+   "lat": 27.96132,
+   "lng": 34.39499,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 88 — Exact name.",
+   "address": "Savoy Sharm El Sheikh, Sharm El Sheikh, Egypt"
   },
   {
    "dist": "800 م",
@@ -26919,7 +27263,12 @@ window.MG_SEED = {
    },
    "rating": 4.6,
    "type": "hotel",
-   "city": "مرسى علم"
+   "city": "مرسى علم",
+   "lat": 25.34588,
+   "lng": 34.73473,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 87 — Exact name.",
+   "address": "Hilton-Marsa Alam Nubian Resort, Marsa Alem, Egypt"
   },
   {
    "dist": "250 م",
@@ -26934,7 +27283,12 @@ window.MG_SEED = {
    },
    "rating": 4.4,
    "type": "market",
-   "city": "الغردقة"
+   "city": "الغردقة",
+   "lat": 27.19494,
+   "lng": 33.82695,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 65 — Metro supermarket in Hurghada; chain branch, specific branch not specified.",
+   "address": "Metro, Mohamed Saeid Street, Hurghada, Egypt"
   },
   {
    "dist": "150 م",
@@ -26949,7 +27303,12 @@ window.MG_SEED = {
    },
    "rating": 4.7,
    "type": "pharmacy",
-   "city": "الغردقة"
+   "city": "الغردقة",
+   "lat": 27.1889,
+   "lng": 33.8055,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 83 — Real El Ezaby branch (airport road); data specifies no branch. Chain branch in right city.",
+   "address": "El Ezaby Pharmacy, Rardaka Airport Passage, Hurghada, Egypt"
   },
   {
    "dist": "300 م",
@@ -26964,7 +27323,9 @@ window.MG_SEED = {
    },
    "rating": 4.5,
    "type": "hotel",
-   "city": "دهب"
+   "city": "دهب",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 80 — Returned a different resort (Tirana), not Dahab Lagoon Club. No usable match; search link."
   },
   {
    "city": "الفيوم",
@@ -26979,7 +27340,9 @@ window.MG_SEED = {
     "en": "Helnan Auberge Fayoum"
    },
    "rating": null,
-   "type": "hotel"
+   "type": "hotel",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: CITY rel 47 — No POI for Helnan Auberge Fayoum (Lake Qarun). Search link."
   },
   {
    "city": "الفيوم",
@@ -26994,7 +27357,12 @@ window.MG_SEED = {
     "en": "Lazib Inn"
    },
    "rating": null,
-   "type": "hotel"
+   "type": "hotel",
+   "lat": 29.40129,
+   "lng": 30.4867,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 77 — Exact name; Tunis Village area.",
+   "address": "Lazib Inn-El Fayoum, Markaz Youssef El Sedeeq, Egypt"
   },
   {
    "city": "الفيوم",
@@ -27009,7 +27377,12 @@ window.MG_SEED = {
     "en": "El Ezaby Pharmacy — Fayoum"
    },
    "rating": null,
-   "type": "pharmacy"
+   "type": "pharmacy",
+   "lat": 29.32178,
+   "lng": 30.83923,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 85 — Real El Ezaby branch (Bilal St); data specifies no branch. Chain branch in right city.",
+   "address": "El Ezaby Pharmacy, Bilal Street, El Fayoum, Egypt"
   },
   {
    "city": "الباويطي",
@@ -27024,7 +27397,9 @@ window.MG_SEED = {
     "en": "Desert Rose Eco-Lodge"
    },
    "rating": null,
-   "type": "hotel"
+   "type": "hotel",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: NONE rel 0 — Empty result for Desert Rose Eco-Lodge. Search link."
   },
   {
    "city": "الباويطي",
@@ -27039,7 +27414,12 @@ window.MG_SEED = {
     "en": "Qasr El Bawity Hotel"
    },
    "rating": null,
-   "type": "hotel"
+   "type": "hotel",
+   "lat": 28.34862,
+   "lng": 28.88108,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 67 — Exact name; unique hotel in Bawiti.",
+   "address": "Qasr El Bawity Hotel, Wahat Road, El Wahat, Giza, Egypt"
   },
   {
    "city": "المنيا",
@@ -27054,7 +27434,12 @@ window.MG_SEED = {
     "en": "Lotus Hotel Minya"
    },
    "rating": null,
-   "type": "hotel"
+   "type": "hotel",
+   "lat": 28.10158,
+   "lng": 30.75234,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 76 — Exact name in Minya.",
+   "address": "LOTUS Hotel, El Menia, Egypt"
   },
   {
    "city": "المنيا",
@@ -27069,7 +27454,12 @@ window.MG_SEED = {
     "en": "Cook Door — Minya"
    },
    "rating": null,
-   "type": "restaurant"
+   "type": "restaurant",
+   "lat": 28.11421,
+   "lng": 30.74655,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 80 — Exact name but a chain; data specifies no branch. Chain branch in right city.",
+   "address": "Cook Door, Adnan El Malaky Street, El Menia, Egypt"
   },
   {
    "city": "المنيا",
@@ -27084,7 +27474,12 @@ window.MG_SEED = {
     "en": "Seif Pharmacy — Minya"
    },
    "rating": null,
-   "type": "pharmacy"
+   "type": "pharmacy",
+   "lat": 28.08801,
+   "lng": 30.75394,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Generic pharmacy POI, not named Seif. Approximate point only.",
+   "address": "Pharmacy, Teraat El Doset Street, El Menia, Egypt"
   },
   {
    "city": "أسيوط",
@@ -27099,7 +27494,9 @@ window.MG_SEED = {
     "en": "National Hotel — Asyut"
    },
    "rating": null,
-   "type": "hotel"
+   "type": "hotel",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: CITY rel 45 — No POI for National Hotel Asyut. Search link."
   },
   {
    "city": "بني سويف",
@@ -27114,7 +27511,12 @@ window.MG_SEED = {
     "en": "Awlad Ragab Supermarket — Beni Suef"
    },
    "rating": null,
-   "type": "market"
+   "type": "market",
+   "lat": 29.0796,
+   "lng": 31.09978,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 57 — Exact name but a chain; data specifies no branch. Chain branch in right city.",
+   "address": "Awlad Ragab, Bani Sueif, Egypt"
   },
   {
    "city": "المنصورة",
@@ -27129,7 +27531,9 @@ window.MG_SEED = {
     "en": "Abu Shakra — Mansoura"
    },
    "rating": null,
-   "type": "restaurant"
+   "type": "restaurant",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 60 — Returned Abo Shama, not Abu Shakra. No usable match; search link."
   },
   {
    "city": "المنصورة",
@@ -27144,7 +27548,12 @@ window.MG_SEED = {
     "en": "Carrefour — Mansoura"
    },
    "rating": null,
-   "type": "market"
+   "type": "market",
+   "lat": 31.04874,
+   "lng": 31.39772,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 63 — Real Carrefour branch in Mansoura; data specifies no branch. Chain branch in right city.",
+   "address": "Carrefour, El Ashraf Street, Mansoura, Egypt"
   },
   {
    "city": "المنصورة",
@@ -27159,7 +27568,12 @@ window.MG_SEED = {
     "en": "El Ezaby Pharmacy — Mansoura"
    },
    "rating": null,
-   "type": "pharmacy"
+   "type": "pharmacy",
+   "lat": 31.04618,
+   "lng": 31.385,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 68 — Real El Ezaby branch (Bank Misr St); data specifies no branch. Chain branch in right city.",
+   "address": "El Ezaby Pharmacy, 17 Bank Misr Street, Mansoura, Egypt"
   },
   {
    "city": "طنطا",
@@ -27174,7 +27588,9 @@ window.MG_SEED = {
     "en": "Abu Shakra — Tanta"
    },
    "rating": null,
-   "type": "restaurant"
+   "type": "restaurant",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 56 — Returned Abou Omar, not Abu Shakra. No usable match; search link."
   },
   {
    "city": "رأس البر",
@@ -27189,7 +27605,12 @@ window.MG_SEED = {
     "en": "Steigenberger Ras El-Bar"
    },
    "rating": null,
-   "type": "hotel"
+   "type": "hotel",
+   "lat": 31.52452,
+   "lng": 31.8425,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 77 — Exact property (Steigenberger El Lessan = the Ras El-Bar Steigenberger, at the Nile-sea tip).",
+   "address": "Steigenberger-Hotel El Lessan, Number 60 Street, Qesm Ras El Bar, Egypt"
   },
   {
    "city": "دمياط",
@@ -27204,7 +27625,9 @@ window.MG_SEED = {
     "en": "KFC — Damietta"
    },
    "rating": null,
-   "type": "restaurant"
+   "type": "restaurant",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: NONE rel 0 — Empty result for KFC Damietta. Search link."
   },
   {
    "city": "دمياط",
@@ -27219,7 +27642,9 @@ window.MG_SEED = {
     "en": "El Ezaby Pharmacy — Damietta"
    },
    "rating": null,
-   "type": "pharmacy"
+   "type": "pharmacy",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: NONE rel 0 — Empty result for El Ezaby Pharmacy Damietta. Search link."
   },
   {
    "city": "المنصورة",
@@ -27234,7 +27659,9 @@ window.MG_SEED = {
     "en": "Marshal El Gezirah Hotel — Mansoura"
    },
    "rating": null,
-   "type": "hotel"
+   "type": "hotel",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 62 — Returned Marshal El Mahata, not the Marshal El Gezirah Hotel. No usable match; search link."
   },
   {
    "city": "طنطا",
@@ -27249,7 +27676,12 @@ window.MG_SEED = {
     "en": "Spinneys — Tanta"
    },
    "rating": null,
-   "type": "market"
+   "type": "market",
+   "lat": 30.80135,
+   "lng": 30.98966,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 64 — Real Spinneys branch in Tanta; data specifies no branch. Chain branch in right city.",
+   "address": "Spinneys, Musbah Street, Tanta, Egypt"
   },
   {
    "city": "الزقازيق",
@@ -27264,7 +27696,12 @@ window.MG_SEED = {
     "en": "El Ezaby Pharmacy — Zagazig"
    },
    "rating": null,
-   "type": "pharmacy"
+   "type": "pharmacy",
+   "lat": 30.58532,
+   "lng": 31.49605,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 69 — Real El Ezaby branch (El Modir St); data specifies no branch. Chain branch in right city.",
+   "address": "El Ezaby Pharmacy, El Modir Street, Zaqazeq, Egypt"
   },
   {
    "city": "بورسعيد",
@@ -27279,7 +27716,12 @@ window.MG_SEED = {
     "en": "Helnan Port Said Hotel"
    },
    "rating": 4.5,
-   "type": "hotel"
+   "type": "hotel",
+   "lat": 31.27034,
+   "lng": 32.3153,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 86 — Same building, rebranded name: returned Panorama Port Said Hotel (formerly Helnan Port Said). Location correct, name differs — approximate.",
+   "address": "Panorama Port Said Hotel, El Cornish Street, Port Said, Egypt"
   },
   {
    "city": "بورسعيد",
@@ -27294,7 +27736,12 @@ window.MG_SEED = {
     "en": "Resta Port Said Hotel"
    },
    "rating": 4.4,
-   "type": "hotel"
+   "type": "hotel",
+   "lat": 31.26865,
+   "lng": 32.31691,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 86 — Exact name.",
+   "address": "Resta Port Said Hotel, Palestine Street, Port Said, Egypt"
   },
   {
    "city": "بورسعيد",
@@ -27309,7 +27756,12 @@ window.MG_SEED = {
     "en": "El Borg Restaurant — Seafood"
    },
    "rating": 4.5,
-   "type": "restaurant"
+   "type": "restaurant",
+   "lat": 31.27367,
+   "lng": 32.29516,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 55 — Exact name (Al Borg = El Borg); moderate relevance 55 but name+city match on Port Said corniche.",
+   "address": "Al Borg Seafood Restaurants, Port Said, Egypt"
   },
   {
    "city": "بورسعيد",
@@ -27324,7 +27776,9 @@ window.MG_SEED = {
     "en": "Fathalla Market — Port Said"
    },
    "rating": 4.4,
-   "type": "market"
+   "type": "market",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: CITY rel 52 — No Fathalla POI in Port Said. Search link."
   },
   {
    "city": "بورسعيد",
@@ -27339,7 +27793,12 @@ window.MG_SEED = {
     "en": "El Ezaby Pharmacy — Port Said"
    },
    "rating": 4.6,
-   "type": "pharmacy"
+   "type": "pharmacy",
+   "lat": 31.24581,
+   "lng": 32.2783,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 88 — Real El Ezaby branch (Aswan St); data specifies no branch. Chain branch in right city.",
+   "address": "Elezaby Pharmacy, Aswan Street, Port Said, Egypt"
   },
   {
    "city": "الإسماعيلية",
@@ -27354,7 +27813,12 @@ window.MG_SEED = {
     "en": "Mercure Ismailia Hotel"
    },
    "rating": 4.5,
-   "type": "hotel"
+   "type": "hotel",
+   "lat": 30.58578,
+   "lng": 32.28818,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 85 — Point is the tennis court on the Mercure Ismailia hotel grounds (Knights Island); name matches.",
+   "address": "Tennis Court-Mercure Ismailia Hotel Knights Island, Ismailia, Egypt"
   },
   {
    "city": "الإسماعيلية",
@@ -27369,7 +27833,12 @@ window.MG_SEED = {
     "en": "Tolip El Forsan Ismailia Hotel"
    },
    "rating": 4.4,
-   "type": "hotel"
+   "type": "hotel",
+   "lat": 30.58563,
+   "lng": 32.29373,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 75 — Exact name (transliteration variant).",
+   "address": "Tolip Elforsan Resort, Ismailia, Egypt"
   },
   {
    "city": "الإسماعيلية",
@@ -27384,7 +27853,12 @@ window.MG_SEED = {
     "en": "El Ezaby Pharmacy — Ismailia"
    },
    "rating": 4.6,
-   "type": "pharmacy"
+   "type": "pharmacy",
+   "lat": 30.61013,
+   "lng": 32.27123,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 87 — Real El Ezaby branch (Shebein St); data specifies no branch. Chain branch in right city.",
+   "address": "El Ezaby Pharmacy, Shebein Street, Ismailia, Egypt"
   },
   {
    "city": "السويس",
@@ -27399,7 +27873,9 @@ window.MG_SEED = {
     "en": "Green House Hotel Suez"
    },
    "rating": 4.3,
-   "type": "hotel"
+   "type": "hotel",
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 83 — Returned a different hotel (Port Said Hotel in Suez), not Green House. No usable match; search link."
   },
   {
    "city": "السويس",
@@ -27414,7 +27890,12 @@ window.MG_SEED = {
     "en": "El Ezaby Pharmacy — Suez"
    },
    "rating": 4.5,
-   "type": "pharmacy"
+   "type": "pharmacy",
+   "lat": 29.96321,
+   "lng": 32.55546,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 83 — Real El Ezaby branch (El Galaa St); data specifies no branch. Chain branch in right city.",
+   "address": "El Ezaby Pharmacy, El Galaa Street, El Suez, Egypt"
   }
  ],
  "categories": [

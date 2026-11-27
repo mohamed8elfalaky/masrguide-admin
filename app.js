@@ -90,6 +90,15 @@ var AI = {
   season:{ar:'أفضل موسم',en:'Best season'}, transport:{ar:'المواصلات',en:'Transport'},
   nearby:{ar:'أماكن قريبة (افصل بفاصلة)',en:'Nearby places (comma separated)'},
   lat:{ar:'خط العرض (lat)',en:'Latitude'}, lng:{ar:'خط الطول (lng)',en:'Longitude'},
+  coordsVerified:{ar:'حالة التحقق من الموقع',en:'Location verification'},
+  mapsLink:{ar:'رابط الخرائط (اختياري — يغلب على الرابط التلقائي)',en:'Maps link (optional — overrides the auto link)'},
+  address:{ar:'العنوان',en:'Address'},
+  coordsSource:{ar:'مصدر الإحداثيات',en:'Coordinates source'},
+  verified:{ar:'متحقق',en:'Verified'},
+  approximate:{ar:'تقريبي',en:'Approximate'},
+  noCoords:{ar:'بدون',en:'None'},
+  errBadCoordsVerified:{ar:'حالة تحقق غير صحيحة (verified / approximate / none)',en:'Invalid verification status (verified / approximate / none)'},
+  exportServicesCsv:{ar:'تصدير الخدمات CSV',en:'Export services CSV'},
   source:{ar:'المصدر',en:'Source'}, photoQuery:{ar:'عبارة البحث عن الصورة',en:'Photo search phrase'},
   featured:{ar:'مكان مميز / مدفوع ⭐',en:'Featured / paid ⭐'},
   photos:{ar:'معرض الصور',en:'Photo gallery'}, photoUrl:{ar:'رابط الصورة',en:'Photo URL'},
@@ -1235,6 +1244,13 @@ function placeFormHTML(p){
     '<div><label>'+esc(T('nearby'))+' (ar)</label><input data-f="nearby.ar" value="'+escAttr(((p.nearby||{}).ar||[]).join(', '))+'"></div>' +
     '<div><label>'+esc(T('nearby'))+' (en)</label><input data-f="nearby.en" value="'+escAttr(((p.nearby||{}).en||[]).join(', '))+'"></div>' +
     tx(T('lat'), 'lat', 'number') + tx(T('lng'), 'lng', 'number') +
+    '<div><label>'+esc(T('coordsVerified'))+'</label><select data-f="coordsVerified">'
+      + '<option value="">—</option>'
+      + '<option value="verified"'+(p.coordsVerified==='verified'?' selected':'')+'>'+esc(T('verified'))+'</option>'
+      + '<option value="approximate"'+(p.coordsVerified==='approximate'?' selected':'')+'>'+esc(T('approximate'))+'</option>'
+      + '<option value="none"'+(p.coordsVerified==='none'?' selected':'')+'>'+esc(T('noCoords'))+'</option>'
+      + '</select></div>' +
+    tx(T('mapsLink'), 'mapsLink') + tx(T('address'), 'address') + tx(T('coordsSource'), 'coordsSource') +
     tx(T('source'), 'source') + tx(T('photoQuery'), 'photoQuery') +
     '<div><label><input type="checkbox" data-f="featured" '+(p.featured?'checked':'')+'> '+esc(T('featured'))+'</label></div>' +
     '</div>' +
@@ -1325,12 +1341,13 @@ function renderPlaces(){
     '<select id="pcat">'+catOpts+'</select><select id="pgov">'+govOpts+'</select>' +
     '<button class="btn primary" id="btn-add-place" '+(canEdit()?'':'disabled')+'>+ '+esc(T('add'))+'</button>' +
     '<button class="btn danger" id="btn-del-sel" '+(canEdit()?'':'disabled')+'>'+esc(T('deleteSelected'))+'</button></div>' +
-    '<div class="table-wrap"><table><tr><th><input type="checkbox" id="sel-all"></th><th>'+esc(T('placeId'))+'</th><th>'+esc(T('name'))+'</th><th>'+esc(T('gov'))+'</th><th>'+esc(T('category'))+'</th><th>'+esc(T('priceEg'))+'</th><th>'+esc(T('featured'))+'</th><th>'+esc(T('actions'))+'</th></tr>' +
+    '<div class="table-wrap"><table><tr><th><input type="checkbox" id="sel-all"></th><th>'+esc(T('placeId'))+'</th><th>'+esc(T('name'))+'</th><th>'+esc(T('gov'))+'</th><th>'+esc(T('category'))+'</th><th>'+esc(T('priceEg'))+'</th><th>'+esc(T('featured'))+'</th><th>'+esc(T('coordsVerified'))+'</th><th>'+esc(T('actions'))+'</th></tr>' +
     rows.map(function(p){
       return '<tr><td><input type="checkbox" class="sel" value="'+escAttr(p.id)+'"></td>' +
         '<td dir="ltr">'+esc(p.id)+'</td><td>'+esc(L(p.name))+'</td><td>'+esc(p.gov&&p.gov.ar||'')+'</td>' +
         '<td>'+esc(p.cat||'')+'</td><td>'+(p.priceEg==null?'—':fmt(p.priceEg))+'</td>' +
         '<td>'+(p.featured?'⭐':'')+'</td>' +
+        '<td>'+(p.coordsVerified==='verified'?'✓ '+esc(T('verified')):p.coordsVerified==='approximate'?'≈ '+esc(T('approximate')):'—')+'</td>' +
         '<td><button class="btn small" data-edit-place="'+escAttr(p.id)+'">'+esc(T('edit'))+'</button> ' +
         '<button class="btn small danger" data-del-place="'+escAttr(p.id)+'" '+(canEdit()?'':'disabled')+'>'+esc(T('del'))+'</button></td></tr>';
     }).join('') + '</table></div>' +
@@ -1395,6 +1412,7 @@ function validatePlaceRow(r, existingIds, fileIds){
   if(r.rating !== '' && r.rating != null && (isNaN(Number(r.rating)) || Number(r.rating) < 0 || Number(r.rating) > 5)) errs.push(T('errBadRating'));
   if(r.lat !== '' && r.lat != null && (isNaN(Number(r.lat)) || Number(r.lat) < 22 || Number(r.lat) > 31.7)) errs.push(T('errBadCoords')+': lat');
   if(r.lng !== '' && r.lng != null && (isNaN(Number(r.lng)) || Number(r.lng) < 25 || Number(r.lng) > 36)) errs.push(T('errBadCoords')+': lng');
+  if(r.coordsVerified && ['verified','approximate','none'].indexOf(String(r.coordsVerified).trim()) < 0) errs.push(T('errBadCoordsVerified'));
   return errs;
 }
 function rowToPlace(r){
@@ -1411,7 +1429,10 @@ function rowToPlace(r){
     season: bi(r.season_ar, r.season_en), transport: bi(r.transport_ar, r.transport_en),
     nearby: { ar: r.nearby_ar ? String(r.nearby_ar).split('|').map(function(s){return s.trim();}).filter(Boolean) : [],
               en: r.nearby_en ? String(r.nearby_en).split('|').map(function(s){return s.trim();}).filter(Boolean) : [] },
-    lat: num(r.lat), lng: num(r.lng), source: r.source||'', photoQuery: r.photoQuery||'',
+    lat: num(r.lat), lng: num(r.lng),
+    coordsVerified: (function(){ var v = String(r.coordsVerified||'').trim(); if(v) return v; return (r.lat !== '' && r.lat != null) ? 'approximate' : 'none'; })(),
+    coordsSource: r.coordsSource||'', address: r.address||'', mapsLink: r.mapsLink||'',
+    source: r.source||'', photoQuery: r.photoQuery||'',
     featured: String(r.featured||'').toLowerCase() === 'true' || r.featured === true,
     photo: r.photo||'', photos: r.photo ? [{url:r.photo, author:r.photoAuthor||'', license:r.photoLicense||'', source:r.photoSource||''}] : []
   };
@@ -1439,12 +1460,12 @@ function renderImport(){
       '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-do-import" '+(canEdit() && ok.length ? '' : 'disabled')+'>'+esc(T('importNow'))+' ('+ok.length+')</button>' +
       '<button class="btn" id="btn-clear-import">'+esc(T('cancel'))+'</button></div></div>' : '');
   $('#btn-tpl-csv').onclick = function(){
-    var header = 'id,cat,gov_ar,gov_en,city_ar,city_en,name_ar,name_en,desc_ar,desc_en,rating,reviews,priceEg,priceForeign,priceStudent,priceChild,hours_ar,hours_en,duration_ar,duration_en,season_ar,season_en,transport_ar,transport_en,lat,lng,source,photoQuery,featured,photo,photoAuthor,photoLicense,photoSource';
-    var ex = 'giza-pyramids,cultural,الجيزة,Giza,الجيزة,Giza,أهرامات الجيزة,Giza Pyramids,أشهر معالم مصر,The most famous landmark of Egypt,4.9,52000,60,600,300,0,يومياً 8 ص – 5 م,Daily 8 AM – 5 PM,3 ساعات,3 hours,أكتوبر – أبريل,October – April,مترو الجيزة ثم تاكسي,Metro to Giza then taxi,29.9792,31.1342,Ministry of Tourism and Antiquities,Giza Pyramids Egypt,false,,,';
+    var header = 'id,cat,gov_ar,gov_en,city_ar,city_en,name_ar,name_en,desc_ar,desc_en,rating,reviews,priceEg,priceForeign,priceStudent,priceChild,hours_ar,hours_en,duration_ar,duration_en,season_ar,season_en,transport_ar,transport_en,lat,lng,coordsVerified,coordsSource,address,mapsLink,source,photoQuery,featured,photo,photoAuthor,photoLicense,photoSource';
+    var ex = 'giza-pyramids,cultural,الجيزة,Giza,الجيزة,Giza,أهرامات الجيزة,Giza Pyramids,أشهر معالم مصر,The most famous landmark of Egypt,4.9,52000,60,600,300,0,يومياً 8 ص – 5 م,Daily 8 AM – 5 PM,3 ساعات,3 hours,أكتوبر – أبريل,October – April,مترو الجيزة ثم تاكسي,Metro to Giza then taxi,29.9792,31.1342,verified,map.geocode,,,Ministry of Tourism and Antiquities,Giza Pyramids Egypt,false,,,';
     download('masrguide-template.csv', '\ufeff' + header + '\n' + ex + '\n', 'text/csv;charset=utf-8');
   };
   $('#btn-tpl-json').onclick = function(){
-    download('masrguide-template.json', JSON.stringify([{id:'giza-pyramids',cat:'cultural',gov_ar:'الجيزة',gov_en:'Giza',city_ar:'الجيزة',city_en:'Giza',name_ar:'أهرامات الجيزة',name_en:'Giza Pyramids',priceEg:60,priceForeign:600,lat:29.9792,lng:31.1342}], null, 1), 'application/json');
+    download('masrguide-template.json', JSON.stringify([{id:'giza-pyramids',cat:'cultural',gov_ar:'الجيزة',gov_en:'Giza',city_ar:'الجيزة',city_en:'Giza',name_ar:'أهرامات الجيزة',name_en:'Giza Pyramids',priceEg:60,priceForeign:600,lat:29.9792,lng:31.1342,coordsVerified:'verified',coordsSource:'map.geocode',address:'',mapsLink:''}], null, 1), 'application/json');
   };
   $('#btn-exp-csv').onclick = function(){ exportPlacesCSV(); };
   $('#btn-exp-json').onclick = function(){ download('masrguide-places.json', JSON.stringify(D.places, null, 1), 'application/json'); };
@@ -1517,7 +1538,7 @@ function handleImportRows(arr){
   renderImport();
 }
 function exportPlacesCSV(){
-  var headers = ['id','cat','gov_ar','gov_en','city_ar','city_en','name_ar','name_en','desc_ar','desc_en','rating','reviews','priceEg','priceForeign','priceStudent','priceChild','hours_ar','hours_en','duration_ar','duration_en','season_ar','season_en','transport_ar','transport_en','lat','lng','source','photoQuery','featured','photo'];
+  var headers = ['id','cat','gov_ar','gov_en','city_ar','city_en','name_ar','name_en','desc_ar','desc_en','rating','reviews','priceEg','priceForeign','priceStudent','priceChild','hours_ar','hours_en','duration_ar','duration_en','season_ar','season_en','transport_ar','transport_en','lat','lng','coordsVerified','coordsSource','address','mapsLink','source','photoQuery','featured','photo'];
   function q(v){
     v = v == null ? '' : String(v);
     return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
@@ -1531,10 +1552,28 @@ function exportPlacesCSV(){
       hours_ar:p.hours&&p.hours.ar, hours_en:p.hours&&p.hours.en, duration_ar:p.duration&&p.duration.ar,
       duration_en:p.duration&&p.duration.en, season_ar:p.season&&p.season.ar, season_en:p.season&&p.season.en,
       transport_ar:p.transport&&p.transport.ar, transport_en:p.transport&&p.transport.en,
-      lat:p.lat, lng:p.lng, source:p.source, photoQuery:p.photoQuery, featured:p.featured?'true':'false', photo:p.photo||'' };
+      lat:p.lat, lng:p.lng, coordsVerified:p.coordsVerified||'', coordsSource:p.coordsSource||'', address:p.address||'', mapsLink:p.mapsLink||'', source:p.source, photoQuery:p.photoQuery, featured:p.featured?'true':'false', photo:p.photo||'' };
     lines.push(headers.map(function(h){ return q(row[h]); }).join(','));
   });
   download('masrguide-places.csv', '\ufeff' + lines.join('\n'), 'text/csv;charset=utf-8');
+}
+
+function exportServicesCSV(){
+  var headers = ['id','type','city','name_ar','name_en','rating','dist','hours_ar','hours_en','lat','lng','coordsVerified','coordsSource','address','mapsLink'];
+  function q(v){
+    v = v == null ? '' : String(v);
+    return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+  }
+  var lines = [headers.join(',')];
+  D.services.forEach(function(s){
+    var row = { id:s.id, type:s.type, city:s.city,
+      name_ar:s.name&&s.name.ar, name_en:s.name&&s.name.en, rating:s.rating, dist:s.dist,
+      hours_ar:s.hours&&s.hours.ar, hours_en:s.hours&&s.hours.en,
+      lat:s.lat, lng:s.lng, coordsVerified:s.coordsVerified||'', coordsSource:s.coordsSource||'',
+      address:s.address||'', mapsLink:s.mapsLink||'' };
+    lines.push(headers.map(function(h){ return q(row[h]); }).join(','));
+  });
+  download('masrguide-services.csv', '\ufeff' + lines.join('\n'), 'text/csv;charset=utf-8');
 }
 
 /* ---------- generic small CRUD ---------- */
@@ -1728,7 +1767,8 @@ function renderServices(){
       {label: T('name'), render: function(s){ return esc(L(s.name)); }},
       {label: T('type'), render: function(s){ return esc(s.type||''); }},
       {label: T('city'), render: function(s){ return esc(s.city||''); }},
-      {label: T('rating'), render: function(s){ return s.rating == null ? '—' : esc(String(s.rating)); }}
+      {label: T('rating'), render: function(s){ return s.rating == null ? '—' : esc(String(s.rating)); }},
+      {label: T('coordsVerified'), render: function(s){ return s.coordsVerified === 'verified' ? '✓ '+esc(T('verified')) : (s.coordsVerified === 'approximate' ? '≈ '+esc(T('approximate')) : '—'); }}
     ],
     fields: [
       {k:'id', label:T('placeId')},
@@ -1737,10 +1777,17 @@ function renderServices(){
         {v:'pharmacy', l:T('pharmacy')}, {v:'hotel', l:T('hotel')}]},
       {k:'city', label:T('city')}, {k:'name', label:T('name'), type:'bi'},
       {k:'rating', label:T('rating'), type:'number'}, {k:'dist', label:T('dist')},
-      {k:'hours', label:T('hours'), type:'bi'}
+      {k:'hours', label:T('hours'), type:'bi'},
+      {k:'lat', label:T('lat'), type:'number'}, {k:'lng', label:T('lng'), type:'number'},
+      {k:'coordsVerified', label:T('coordsVerified'), type:'select', options:[
+        {v:'', l:'—'}, {v:'verified', l:T('verified')}, {v:'approximate', l:T('approximate')}, {v:'none', l:T('noCoords')}]},
+      {k:'mapsLink', label:T('mapsLink')}, {k:'address', label:T('address')}, {k:'coordsSource', label:T('coordsSource')}
     ],
-    render: renderServices
+    render: renderServices,
+    extra: '<div class="row" style="margin-top:10px"><button class="btn" id="btn-exp-svc-csv">'+esc(T('exportServicesCsv'))+'</button></div>'
   });
+  var eb = document.getElementById('btn-exp-svc-csv');
+  if(eb) eb.onclick = function(){ exportServicesCSV(); };
 }
 
 /* ---------- partners ---------- */
