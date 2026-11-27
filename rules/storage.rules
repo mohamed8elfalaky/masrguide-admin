@@ -1,0 +1,60 @@
+// ===========================================================================
+// MasrGuide — Firebase Storage Rules.
+// Deploy: Firebase console -> Storage -> Rules (paste the whole file).
+// ---------------------------------------------------------------------------
+// The admin app uploads ad images/videos to `mg_ads/<file>` (see
+// admin/app.js uploadAdFile). Public ad media is read by the public site.
+// Default: deny everything. Owner allowlist is the same as Firestore:
+//   mo.elfalaky7@gmail.com / UID rKUGHi6NZpRoKDBTPqeZamu8uWF2 / verified.
+// Staff uploads are allowed only with ads.edit (rules read the mg_admins
+// doc live, so revocation applies immediately).
+// NOTE: the app currently uploads ONLY under mg_ads/. The mg-admin/ prefix
+// is reserved for future owner-only admin files. There is no
+// mg-public/ads/ path in the app; ad media lives under mg_ads/.
+// ===========================================================================
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+    function isOwner() {
+      return isSignedIn()
+        && request.auth.uid == 'rKUGHi6NZpRoKDBTPqeZamu8uWF2'
+        && request.auth.token.email == 'mo.elfalaky7@gmail.com'
+        && request.auth.token.email_verified == true;
+    }
+    function staffDoc() {
+      return firestore.get(/databases/(default)/documents/mg_admins/$(request.auth.uid));
+    }
+    function isStaffWith(module, action) {
+      return isSignedIn()
+        && request.auth.token.email_verified == true
+        && staffDoc().data.role == 'staff'
+        && staffDoc().data.email == request.auth.token.email
+        && staffDoc().data.revoked != true
+        && staffDoc().data.permissions[module][action] == true;
+    }
+
+    // Owner-only admin files (future use).
+    match /mg-admin/{allPaths=**} {
+      allow read, write: if isOwner();
+    }
+
+    // Ad images/videos uploaded from the admin. Public read (the public
+    // site shows them); write only by the owner or staff with ads.edit,
+    // delete only by the owner or staff with ads.delete.
+    match /mg_ads/{allPaths=**} {
+      allow read: if true;
+      allow create, update: if isOwner() || isStaffWith('ads', 'edit');
+      allow delete: if isOwner() || isStaffWith('ads', 'delete');
+    }
+
+    // Everything else: deny.
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

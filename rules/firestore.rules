@@ -1,0 +1,404 @@
+// ===========================================================================
+// MasrGuide — FINAL Firestore Security Rules (v1 + devices/access + hardening
+// + roles/invites + page builder). ONE insertable block.
+// INSERT this block into al-falaky-erp/firebase/firestore.rules, INSIDE
+//   match /databases/{database}/documents {
+// right BEFORE the "// Default deny" catch-all block.
+// It reuses the ERP helpers: isSignedIn() etc.
+// ---------------------------------------------------------------------------
+// ROOT OF TRUST — the owner allowlist:
+//   Owner: mo.elfalaky7@gmail.com, UID rKUGHi6NZpRoKDBTPqeZamu8uWF2,
+//   email_verified. Full access. The owner doc can never be deleted/demoted.
+//   Staff: ONLY via an owner-created invite (mg_invites). A bare Auth account
+//   with NO mg_admins doc gets NOTHING (no admin reads, no admin writes).
+//   Rules read the mg_admins doc LIVE on every request, so a revocation
+//   takes effect immediately (no token refresh needed).
+// ---------------------------------------------------------------------------
+// CHANGES vs the v1 block (everything else is verbatim):
+//  1. isMgOwner() now requires uid + email + email_verified (v1: email only).
+//  2. isMgAdmin() is replaced by isAllowlisted() + isStaffWith(module,action).
+//  3. Content reads (places/services/categories/partners/translations/ads/
+//     sponsored/advertisers/plans/ratings/pages) now require mayReadContent():
+//     not device-blocked AND (access mode public OR a valid access session).
+//  4. Content writes are owner OR staff with the matching module permission
+//     (view/edit/delete separate). mg_plans write is owner-only.
+//  5. mg_settings: read public; write owner, or staff with settings.edit/
+//     delete — EXCEPT keys access/payment/navigation/features (owner-only).
+//  6. mg_admins: self get; owner list/create/update/delete (never the owner
+//     doc); staff claim create ONLY via a valid invite (see below).
+//  7. mg_users: self read/create (role 'user'); staff users.view/edit/delete
+//     on PUBLIC users only; owner manages.
+//  8. mg_ratings: public read + validated public create; update/delete =
+//     owner or staff ratings.edit/delete.
+//  9. mg_bookings / mg_ad_stats / mg_subscriptions reads: owner or staff
+//     with reports.view (plus self for subscriptions); creates stay as v1.
+// 10. mg_audit: read owner, or staff for their OWN entries only
+//     (resource.data.by == uid); create by any allowlisted account for its
+//     OWN actions (by == uid); update/delete: NOBODY (append-only).
+// 11. NEW collections: mg_devices, mg_access_codes, mg_access_sessions,
+//     mg_code_uses, mg_invites, mg_pages, mg_page_versions.
+// 12. Photos field-level enforcement on mg_places: a staff edit that
+//     CHANGES the photos array additionally requires photos.edit.
+// ---------------------------------------------------------------------------
+// HONEST LIMITS (read before deploying):
+//  * Anonymous Auth MUST be enabled in the console for the rules-level
+//    device block + access sessions to work (Authentication -> Sign-in
+//    method -> Anonymous -> Enable). Without it, device blocking and the
+//    access gate are client-side only (bypassable).
+//  * The passcode hash in mg_settings/access is public-readable (the gate
+//    must read it). A weak passcode can be brute-forced offline — use long
+//    random codes instead of short passcodes.
+//  * mg_access_codes docs are public-readable by hash (the hash IS the
+//    lookup key). Plaintexts are never stored.
+//  * Invite docs are public-readable BY ID ONLY (the random invite code is
+//    the capability). There is no list access to invites.
+//  * get() calls inside rules count as document reads.
+// ===========================================================================
+
+    // ------------------------- MasrGuide ----------------------------------
+    // Owner allowlist (root of trust).
+    function isMgOwner() {
+      return isSignedIn()
+        && request.auth.uid == 'rKUGHi6NZpRoKDBTPqeZamu8uWF2'
+        && request.auth.token.email == 'mo.elfalaky7@gmail.com'
+        && request.auth.token.email_verified == true;
+    }
+    // The caller's mg_admins doc (owner or claimed staff). Errors (missing
+    // doc) fail closed: a bare Auth account gets nothing.
+    function staffDoc() {
+      return get(/databases/$(database)/documents/mg_admins/$(request.auth.uid));
+    }
+    // Any allowlisted account: owner, or a staff doc with matching email,
+    // verified email, not revoked.
+    function isAllowlisted() {
+      return isMgOwner() || (isSignedIn()
+        && request.auth.token.email_verified == true
+        && staffDoc().data.email == request.auth.token.email
+        && staffDoc().data.revoked != true);
+    }
+    // Granular staff permission: role staff, not revoked, email matches,
+    // and permissions[module][action] == true.
+    function isStaffWith(module, action) {
+      return isSignedIn()
+        && request.auth.token.email_verified == true
+        && staffDoc().data.role == 'staff'
+        && staffDoc().data.email == request.auth.token.email
+        && staffDoc().data.revoked != true
+        && staffDoc().data.permissions[module][action] == true;
+    }
+    // Owner-only settings keys (security-adjacent).
+    function isOwnerOnlySetting(key) {
+      return key == 'access' || key == 'payment'
+        || key == 'navigation' || key == 'features';
+    }
+
+    // ---- Device block + access mode (public-content gate) ----
+    function isDeviceBlocked() {
+      return isSignedIn()
+        && exists(/databases/$(database)/documents/mg_devices/$(request.auth.uid))
+        && get(/databases/$(database)/documents/mg_devices/$(request.auth.uid)).data.blocked == true;
+    }
+    function accessMode() {
+      return exists(/databases/$(database)/documents/mg_settings/access)
+        ? get(/databases/$(database)/documents/mg_settings/access).data.mode : 'public';
+    }
+    function hasValidSession() {
+      return isSignedIn()
+        && exists(/databases/$(database)/documents/mg_access_sessions/$(request.auth.uid))
+        && get(/databases/$(database)/documents/mg_access_sessions/$(request.auth.uid)).data.revoked != true
+        && get(/databases/$(database)/documents/mg_access_sessions/$(request.auth.uid)).data.expiresAt > request.time.toMillis();
+    }
+    function mayReadContent() {
+      return !isDeviceBlocked()
+        && (accessMode() == 'public' || accessMode() == null || hasValidSession());
+    }
+    // Photos array unchanged by this write (field-level photo enforcement).
+    function photosUnchanged() {
+      return (!('photos' in request.resource.data) && !('photos' in resource.data))
+        || (('photos' in request.resource.data) && ('photos' in resource.data)
+            && request.resource.data.photos == resource.data.photos);
+    }
+
+    // Admins / staff registry. Owner bootstraps it; staff join ONLY via a
+    // valid invite (see mg_invites). The owner doc can never be updated or
+    // deleted, and its role can never change.
+    match /mg_admins/{uid} {
+      allow get: if isMgOwner() || (isSignedIn() && request.auth.uid == uid);
+      allow list: if isMgOwner();
+      allow create: if isMgOwner()
+        || (isSignedIn() && request.auth.token.email_verified == true
+            && request.auth.uid == uid
+            && request.resource.data.email == request.auth.token.email
+            && request.resource.data.role == 'staff'
+            && request.resource.data.revoked == false
+            && request.resource.data.keys().hasOnly(['email', 'role', 'permissions', 'revoked', 'invitedBy', 'createdAt', 'inviteId'])
+            && exists(/databases/$(database)/documents/mg_invites/$(request.resource.data.inviteId))
+            && get(/databases/$(database)/documents/mg_invites/$(request.resource.data.inviteId)).data.email == request.auth.token.email
+            && get(/databases/$(database)/documents/mg_invites/$(request.resource.data.inviteId)).data.used == false
+            && get(/databases/$(database)/documents/mg_invites/$(request.resource.data.inviteId)).data.expiresAt > request.time.toMillis());
+      allow update: if isMgOwner()
+        && uid != 'rKUGHi6NZpRoKDBTPqeZamu8uWF2'
+        && request.resource.data.role == 'staff'
+        && request.resource.data.email == resource.data.email;
+      allow delete: if isMgOwner()
+        && uid != 'rKUGHi6NZpRoKDBTPqeZamu8uWF2';
+    }
+
+    // Invites (owner-created). The invite code (doc id) is the capability:
+    // single-doc get is public so the activation flow can verify it before
+    // any account exists; there is NO list access. The claimer may only
+    // flip used=true / usedBy=uid on their own invite.
+    match /mg_invites/{inviteId} {
+      allow get: if true;
+      allow list: if isMgOwner();
+      allow create: if isMgOwner();
+      allow update: if isMgOwner()
+        || (isSignedIn() && request.auth.token.email_verified == true
+            && resource.data.email == request.auth.token.email
+            && resource.data.used == false
+            && request.resource.data.diff(resource.data).changedKeys().hasOnly(['used', 'usedBy'])
+            && request.resource.data.used == true
+            && request.resource.data.usedBy == request.auth.uid);
+      allow delete: if isMgOwner();
+    }
+
+    // Public content — read by everyone (unless device-blocked or gated),
+    // write by owner or staff with the matching module permission.
+    match /mg_places/{placeId} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('places', 'view');
+      allow create: if isMgOwner()
+        || (isStaffWith('places', 'edit')
+            && (!('photos' in request.resource.data)
+                || request.resource.data.photos.size() == 0
+                || isStaffWith('photos', 'edit')));
+      allow update: if isMgOwner()
+        || (isStaffWith('places', 'edit')
+            && (photosUnchanged() || isStaffWith('photos', 'edit')));
+      allow delete: if isMgOwner() || isStaffWith('places', 'delete');
+    }
+    match /mg_services/{serviceId} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('services', 'view');
+      allow create, update: if isMgOwner() || isStaffWith('services', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('services', 'delete');
+    }
+    match /mg_categories/{catId} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('categories', 'view');
+      allow create, update: if isMgOwner() || isStaffWith('categories', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('categories', 'delete');
+    }
+    match /mg_partners/{partnerId} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('ads', 'view');
+      allow create, update: if isMgOwner() || isStaffWith('ads', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('ads', 'delete');
+    }
+    // Site settings: UI texts, theme, homepage sections, bot config,
+    // languages list. Read is public (the public site and the login page
+    // need it). Writes: owner, or staff with settings.edit/delete —
+    // EXCEPT access/payment/navigation/features (owner-only).
+    match /mg_settings/{key} {
+      allow read: if true;
+      allow create, update: if isMgOwner()
+        || (isStaffWith('settings', 'edit') && !isOwnerOnlySetting(key));
+      allow delete: if isMgOwner()
+        || (isStaffWith('settings', 'delete') && !isOwnerOnlySetting(key));
+    }
+    // Translation tables per language (mg_translations/{langCode}).
+    match /mg_translations/{langCode} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('translations', 'view');
+      allow create, update: if isMgOwner() || isStaffWith('translations', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('translations', 'delete');
+    }
+    // Ads + sponsored placements (public site renders only active/in-date ones).
+    match /mg_ads/{adId} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('ads', 'view');
+      allow create, update: if isMgOwner() || isStaffWith('ads', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('ads', 'delete');
+    }
+    match /mg_sponsored/{spId} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('sponsored', 'view');
+      allow create, update: if isMgOwner() || isStaffWith('sponsored', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('sponsored', 'delete');
+    }
+    // Advertiser profiles.
+    match /mg_advertisers/{advId} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('ads', 'view');
+      allow create, update: if isMgOwner() || isStaffWith('ads', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('ads', 'delete');
+    }
+    // Subscription plans (paywall structure — no payment processing here).
+    // Read public (paywall UI); write owner-only.
+    match /mg_plans/{planId} {
+      allow read: if mayReadContent() || isMgOwner();
+      allow create, update, delete: if isMgOwner();
+    }
+    match /mg_subscriptions/{subId} {
+      allow read: if isMgOwner() || isStaffWith('reports', 'view')
+        || (isSignedIn() && request.auth.uid == resource.data.userId);
+      allow create, update, delete: if isMgOwner();
+    }
+
+    // Ratings & comments: anyone can create (validated), owner/staff moderate.
+    match /mg_ratings/{ratingId} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('ratings', 'view');
+      allow create: if request.resource.data.stars is int
+        && request.resource.data.stars >= 1
+        && request.resource.data.stars <= 5
+        && request.resource.data.placeId is string
+        && (!('comment' in request.resource.data)
+            || request.resource.data.comment.size() <= 500);
+      allow update: if isMgOwner() || isStaffWith('ratings', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('ratings', 'delete');
+    }
+
+    // Ticket bookings recorded by the public site (commission source).
+    match /mg_bookings/{bookingId} {
+      allow read: if isMgOwner() || isStaffWith('reports', 'view');
+      allow create: if request.resource.data.placeId is string
+        && request.resource.data.amount is int
+        && request.resource.data.amount >= 0;
+      allow update, delete: if isMgOwner();
+    }
+
+    // Saved trips of signed-in users (anonymous users keep trips locally).
+    match /mg_trips/{tripId} {
+      allow read: if isMgOwner()
+        || (isSignedIn() && request.auth.uid == resource.data.userId);
+      allow create: if isSignedIn()
+        && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if isMgOwner()
+        || (isSignedIn() && request.auth.uid == resource.data.userId);
+    }
+
+    // App users (public accounts): self-read/create (role 'user' only);
+    // staff with users.* manage PUBLIC users only; owner manages.
+    match /mg_users/{uid} {
+      allow get: if isMgOwner() || isStaffWith('users', 'view')
+        || (isSignedIn() && request.auth.uid == uid);
+      allow list: if isMgOwner() || isStaffWith('users', 'view');
+      allow create: if isSignedIn() && request.auth.uid == uid
+        && (!('role' in request.resource.data)
+            || request.resource.data.role == 'user');
+      allow update: if isMgOwner()
+        || (isStaffWith('users', 'edit')
+            && (!('role' in resource.data) || resource.data.role == 'user')
+            && request.resource.data.role == 'user');
+      allow delete: if isMgOwner() || isStaffWith('users', 'delete');
+    }
+
+    // Ad view/click events: create-only, validated shape; owner/staff-reports read.
+    match /mg_ad_stats/{eventId} {
+      allow read: if isMgOwner() || isStaffWith('reports', 'view');
+      allow create: if request.resource.data.keys().hasOnly(['adId', 'type', 'at'])
+        && request.resource.data.type in ['view', 'click'];
+      allow update, delete: if false;
+    }
+
+    // Audit log (who changed what, when) — append-only. Anyone allowlisted
+    // may create entries for their OWN actions (by == uid). Staff read only
+    // their own entries; the owner reads all. NOBODY updates or deletes.
+    match /mg_audit/{logId} {
+      allow read: if isMgOwner()
+        || (isSignedIn() && request.auth.uid == resource.data.by);
+      allow create: if isAllowlisted()
+        && request.resource.data.by == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    // ---- Devices & access control (owner-only management) ----
+    // Devices: owner lists/blocks; a device may create/update ONLY its own
+    // doc (id == its auth uid for anonymous, or the admin's device id) and
+    // may NEVER set blocked=true itself; it may only touch lastSeen/UA/TZ/
+    // language/location fields. Single-doc get by the device itself is
+    // allowed so it can check its own blocked state.
+    match /mg_devices/{deviceId} {
+      allow get: if isMgOwner()
+        || (isSignedIn() && request.auth.uid == deviceId);
+      allow list: if isMgOwner();
+      allow create: if isMgOwner()
+        || (isSignedIn() && request.auth.uid == deviceId
+            && request.resource.data.deviceId == deviceId
+            && request.resource.data.blocked == false
+            && !('blockedAt' in request.resource.data)
+            && !('blockedBy' in request.resource.data));
+      allow update: if isMgOwner()
+        || (isSignedIn() && request.auth.uid == deviceId
+            && request.resource.data.blocked == resource.data.blocked
+            && request.resource.data.diff(resource.data).changedKeys()
+               .hasOnly(['lastSeen', 'ua', 'deviceType', 'browser', 'os', 'tz', 'lang', 'ipCity', 'ipCountry']));
+      allow delete: if isMgOwner();
+    }
+
+    // Access codes: the doc id IS the SHA-256 of the code. Single-doc get
+    // is public (the hash is the lookup key; plaintexts are never stored).
+    // List and all writes are owner-only.
+    match /mg_access_codes/{codeHash} {
+      allow get: if true;
+      allow list: if isMgOwner();
+      allow create, update, delete: if isMgOwner();
+    }
+
+    // Access sessions (device-linked, created after a passcode/code check).
+    // A session doc id is the device uid. Create/update by the device
+    // itself only with a valid code behind it (single-use codes need their
+    // mg_code_uses marker to exist first); the owner may revoke (update) or
+    // delete any session.
+    match /mg_access_sessions/{sessionId} {
+      allow read: if isMgOwner()
+        || (isSignedIn() && request.auth.uid == resource.data.deviceId);
+      allow create: if isSignedIn() && request.auth.uid == sessionId
+        && request.resource.data.deviceId == request.auth.uid
+        && request.resource.data.mode in ['passcode', 'code']
+        && request.resource.data.expiresAt is int
+        && request.resource.data.expiresAt > request.time.toMillis()
+        && (request.resource.data.mode == 'passcode'
+            || (exists(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash))
+                && get(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash)).data.revoked != true
+                && (get(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash)).data.expiresAt == null
+                    || get(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash)).data.expiresAt > request.time.toMillis())
+                && (get(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash)).data.single == false
+                    || exists(/databases/$(database)/documents/mg_code_uses/$(request.resource.data.codeHash))
+                    || exists(/databases/$(database)/documents/mg_code_uses/$(request.resource.data.codeHash + '_' + request.auth.uid)))));
+      allow update: if isMgOwner()
+        || (isSignedIn() && request.auth.uid == sessionId
+            && request.resource.data.deviceId == resource.data.deviceId
+            && request.resource.data.revoked == resource.data.revoked
+            && request.resource.data.mode == resource.data.mode);
+      allow delete: if isMgOwner();
+    }
+
+    // Code-use markers: single-use codes get one marker doc {codeHash} that
+    // can only ever be created ONCE (create on an existing doc is denied);
+    // multi-use codes get one marker per device {codeHash}_{uid}. The
+    // marker proves the code was consumed by this device. No updates.
+    match /mg_code_uses/{useId} {
+      allow read: if isMgOwner();
+      allow create: if isSignedIn()
+        && request.resource.data.codeHash is string
+        && request.resource.data.deviceId == request.auth.uid
+        && (useId == request.resource.data.codeHash
+            || useId == request.resource.data.codeHash + '_' + request.auth.uid)
+        && exists(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash))
+        && get(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash)).data.revoked != true
+        && (get(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash)).data.expiresAt == null
+            || get(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash)).data.expiresAt > request.time.toMillis());
+      allow update, delete: if false;
+    }
+
+    // ---- Page builder ----
+    // Pages: public reads ONLY published pages (and only when the device is
+    // not blocked and the access mode allows it). Drafts are visible to the
+    // owner and to staff with pages.view. Writes need pages.edit/delete.
+    // The page doc id is its slug.
+    match /mg_pages/{pageId} {
+      allow get: if (resource.data.status == 'published' && mayReadContent())
+        || isMgOwner() || isStaffWith('pages', 'view');
+      allow list: if isMgOwner() || isStaffWith('pages', 'view');
+      allow create, update: if isMgOwner() || isStaffWith('pages', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('pages', 'delete');
+    }
+    // Page versions (publish snapshots): append-only.
+    match /mg_page_versions/{versionId} {
+      allow read: if isMgOwner() || isStaffWith('pages', 'view');
+      allow create: if isMgOwner() || isStaffWith('pages', 'edit');
+      allow update, delete: if false;
+    }
