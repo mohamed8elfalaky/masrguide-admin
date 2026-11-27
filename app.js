@@ -16,7 +16,13 @@ var COLLS = { places:'mg_places', services:'mg_services', categories:'mg_categor
   partners:'mg_partners', ads:'mg_ads', sponsored:'mg_sponsored', advertisers:'mg_advertisers',
   plans:'mg_plans', subscriptions:'mg_subscriptions', ratings:'mg_ratings',
   bookings:'mg_bookings', trips:'mg_trips', users:'mg_users', admins:'mg_admins',
-  adStats:'mg_ad_stats', audit:'mg_audit', settings:'mg_settings', translations:'mg_translations' };
+  adStats:'mg_ad_stats', audit:'mg_audit', settings:'mg_settings', translations:'mg_translations',
+  devices:'mg_devices', accessCodes:'mg_access_codes', accessSessions:'mg_access_sessions',
+  codeUses:'mg_code_uses', invites:'mg_invites', pages:'mg_pages', pageVersions:'mg_page_versions' };
+var OWNER_UID = 'rKUGHi6NZpRoKDBTPqeZamu8uWF2';
+// Permission modules (each with view/edit/delete). 'reports' is view-only.
+// 'photos' governs changing the photos array on places (rules-enforced).
+var PERM_MODULES = ['places','services','categories','ads','sponsored','photos','translations','ratings','reports','users','settings','pages'];
 
 /* ---------- admin UI strings (ar/en) ---------- */
 var AI = {
@@ -33,7 +39,7 @@ var AI = {
   navAds:{ar:'الإعلانات',en:'Ads'}, navSponsored:{ar:'الرعاية',en:'Sponsored'},
   navPayment:{ar:'وضع الدفع',en:'Payment mode'}, navLanguages:{ar:'اللغات والترجمات',en:'Languages & Translations'},
   navHomepage:{ar:'الصفحة الرئيسية',en:'Homepage'}, navSettings:{ar:'الإعدادات',en:'Settings'},
-  navUsers:{ar:'المستخدمون والمديرون',en:'Users & Managers'}, navRatings:{ar:'التقييمات',en:'Ratings'},
+  navUsers:{ar:'المستخدمون والصلاحيات',en:'Users & Permissions'}, navRatings:{ar:'التقييمات',en:'Ratings'},
   navTrips:{ar:'رحلات المستخدمين',en:'User trips'}, navAudit:{ar:'سجل التعديلات',en:'Audit log'},
   navSeed:{ar:'البيانات الافتراضية',en:'Seed data'},
   navBot:{ar:'بوت مخطط الرحلات',en:'Trip-planner bot'},
@@ -62,6 +68,9 @@ var AI = {
   effectiveConfig:{ar:'الإعداد الفعّال (كما يراه البوت)',en:'Effective config (as the bot sees it)'},
   botNote:{ar:'البوت يعمل بقواعد فقط على بيانات الموقع — بدون أي API مدفوع وبدون تكلفة. يقرأ هذا الإعداد من Firestore (mg_settings/bot) مع قيم افتراضية مضمّنة كاحتياطي.',en:'The bot is rule-based over the site’s own data — no paid API, zero cost. It reads this config from Firestore (mg_settings/bot) with bundled defaults as fallback.'},
   save:{ar:'حفظ',en:'Save'}, cancel:{ar:'إلغاء',en:'Cancel'}, edit:{ar:'تعديل',en:'Edit'},
+  copy:{ar:'نسخ',en:'Copy'},
+  desc:{ar:'الوصف',en:'Description'}, subtitle:{ar:'العنوان الفرعي',en:'Subtitle'},
+  photoCredits:{ar:'حقوق الصور',en:'Photo credits'},
   del:{ar:'حذف',en:'Delete'}, add:{ar:'إضافة',en:'Add'}, search:{ar:'بحث…',en:'Search…'},
   confirm:{ar:'تأكيد',en:'Confirm'}, back:{ar:'رجوع',en:'Back'}, yes:{ar:'نعم',en:'Yes'}, no:{ar:'لا',en:'No'},
   name:{ar:'الاسم',en:'Name'}, actions:{ar:'إجراءات',en:'Actions'}, all:{ar:'الكل',en:'All'},
@@ -158,7 +167,204 @@ var AI = {
   selectAll:{ar:'تحديد الكل',en:'Select all'}, deleteSelected:{ar:'حذف المحدد',en:'Delete selected'},
   bulkDeleteConfirm:{ar:'هل أنت متأكد من حذف العناصر المحددة؟',en:'Are you sure you want to delete the selected items?'},
   exportAll:{ar:'تصدير كامل',en:'Full export'}, importMode:{ar:'وضع الاستيراد',en:'Import mode'},
-  upsert:{ar:'إضافة أو تحديث',en:'Add or update'}, photoCreditsNote:{ar:'اسم المصور والترخيص والمصدر يُحفظان هنا ويظهران في لوحة الإدارة فقط؛ الموقع العام يعرض صفحة «حقوق الصور» فقط ولا يكتب الأسماء على الكروت.',en:'Photographer, license and source are stored here and shown in the admin panel only; the public site shows only the “Photo credits” page and never writes names on place cards.'}
+  upsert:{ar:'إضافة أو تحديث',en:'Add or update'}, photoCreditsNote:{ar:'اسم المصور والترخيص والمصدر يُحفظان هنا ويظهران في لوحة الإدارة فقط؛ الموقع العام يعرض صفحة «حقوق الصور» فقط ولا يكتب الأسماء على الكروت.',en:'Photographer, license and source are stored here and shown in the admin panel only; the public site shows only the “Photo credits” page and never writes names on place cards.'},
+  /* --- new sidebar groups --- */
+  navPhotos:{ar:'الصور',en:'Photos'}, navPages:{ar:'الصفحات والأقسام',en:'Pages & Sections'},
+  navGroupLanguages:{ar:'اللغات',en:'Languages'},
+  navUsersPerms:{ar:'المستخدمون والصلاحيات',en:'Users & Permissions'},
+  navDevicesAccess:{ar:'الأجهزة والوصول',en:'Devices & Access'},
+  navDevices:{ar:'الأجهزة والجلسات',en:'Devices & Sessions'},
+  navAccess:{ar:'وضع الوصول',en:'Access mode'},
+  navSecurity:{ar:'الأمان',en:'Security'}, navReports:{ar:'التقارير',en:'Reports'},
+  /* --- help lines (one short line per screen) --- */
+  help_dashboard:{ar:'نظرة سريعة على الموقع: الأرقام المهمة وإجراءات سريعة.',en:'A quick look at the site: key numbers and quick actions.'},
+  help_places:{ar:'أضف أو عدّل أو احذف الأماكن السياحية.',en:'Add, edit or delete tourist places.'},
+  help_categories:{ar:'الأقسام وأنواع السياحة والمحافظات.',en:'Categories, tourism types and governorates.'},
+  help_services:{ar:'المطاعم والفنادق والصيدليات والمتاجر القريبة من الأماكن.',en:'Restaurants, hotels, pharmacies and shops near places.'},
+  help_import:{ar:'استورد مئات الأماكن دفعة واحدة أو صدّر البيانات.',en:'Import hundreds of places at once, or export the data.'},
+  help_photos:{ar:'كل صور الأماكن في مكان واحد: من لديه صور ومن ينقصه، وبأي ترخيص.',en:'All place photos in one place: who has photos, who is missing them, and under which license.'},
+  help_ads:{ar:'إعلانات البانر في الموقع العام.',en:'Banner ads on the public site.'},
+  help_sponsored:{ar:'أماكن وإعلانات ممولة من معلنين.',en:'Sponsored places and ads from advertisers.'},
+  help_partners:{ar:'شركاء الموقع: جهات سياحية وفنادق ووكالات.',en:'Site partners: tourism authorities, hotels and agencies.'},
+  help_pages:{ar:'ابنِ صفحات الموقع بنفسك: أضف أقساماً ورتّبها وانشرها.',en:'Build the site pages yourself: add blocks, reorder them and publish.'},
+  help_homepage:{ar:'أقسام الصفحة الرئيسية وعنوانها وألوانها.',en:'Homepage sections, title and colors.'},
+  help_languages:{ar:'لغات الموقع وترجمات كل نص.',en:'Site languages and translations of every text.'},
+  help_users:{ar:'من يدخل لوحة الإدارة وما الذي يستطيع فعله — الدعوات والصلاحيات.',en:'Who can enter the admin panel and what they can do — invites and permissions.'},
+  help_devices:{ar:'كل جهاز دخل الموقع أو اللوحة، مع حظر أي جهاز.',en:'Every device that entered the site or the panel, with blocking per device.'},
+  help_access:{ar:'من يستطيع فتح الموقع: للجميع، أو برمز مرور، أو بأكواد اشتراك.',en:'Who can open the site: everyone, or with a passcode, or with subscription codes.'},
+  help_settings:{ar:'اسم الموقع ووصفه ومصدر بياناته.',en:'Site name, description and data source.'},
+  help_payment:{ar:'وضع الدفع وخطط الاشتراك (بدون بوابة دفع حقيقية).',en:'Payment mode and subscription plans (no real payment gateway).'},
+  help_bot:{ar:'رسائل بوت مخطط الرحلات وقواعده وقوائم تجهيزاته.',en:'Trip-planner bot messages, rules and packing lists.'},
+  help_seed:{ar:'البيانات الافتراضية: استيراد بداية جاهزة للموقع.',en:'Starter data: import a ready-made starting set for the site.'},
+  help_security:{ar:'حماية الحساب: التحقق بخطوتين ومدة الجلسة وكلمة المرور.',en:'Account protection: two-step verification, session length and password.'},
+  help_audit:{ar:'سجل بكل تغيير: من فعل ماذا ومتى. لا يمكن حذف السجل.',en:'A log of every change: who did what and when. The log cannot be deleted.'},
+  help_reports:{ar:'أرقام الموقع: التقييمات والرحلات والحجوزات والاشتراكات.',en:'Site numbers: ratings, trips, bookings and subscriptions.'},
+  help_ratings:{ar:'تقييمات الزوار وتعليقاتهم: أظهرها أو أخفها.',en:'Visitor ratings and comments: show or hide them.'},
+  help_trips:{ar:'رحلات حفظها المستخدمون من مخطط الرحلات.',en:'Trips users saved from the trip planner.'},
+  /* --- devices --- */
+  devicesTitle:{ar:'الأجهزة والجلسات',en:'Devices & Sessions'},
+  devicesNote:{ar:'حظر الأجهزة على الويب هو «أفضل جهد» فقط: الحظر يعتمد على هوية المتصفح، ويمكن لأي شخص تجاوزه بمسح بيانات الموقع أو استخدام متصفح آخر. الحظر القوي يحتاج تسجيل دخول بحساب.\nDevice blocking on the web is best-effort only: it relies on the browser identity, and anyone can bypass it by clearing site data or using another browser. Strong blocking needs a signed-in account.',en:'Device blocking on the web is best-effort only: it relies on the browser identity, and anyone can bypass it by clearing site data or using another browser. Strong blocking needs a signed-in account.\nحظر الأجهزة على الويب هو «أفضل جهد» فقط: الحظر يعتمد على هوية المتصفح، ويمكن لأي شخص تجاوزه بمسح بيانات الموقع أو استخدام متصفح آخر. الحظر القوي يحتاج تسجيل دخول بحساب.'},
+  devId:{ar:'معرّف الجهاز',en:'Device ID'}, devType:{ar:'نوع الجهاز',en:'Device type'},
+  devBrowser:{ar:'المتصفح',en:'Browser'}, devOS:{ar:'النظام',en:'System'},
+  devFirst:{ar:'أول دخول',en:'First seen'}, devLast:{ar:'آخر دخول',en:'Last seen'},
+  devLoc:{ar:'الموقع التقريبي',en:'Approx. location'}, devStatus:{ar:'الحالة',en:'Status'},
+  blocked:{ar:'محظور',en:'Blocked'}, active:{ar:'نشط',en:'Active'},
+  block:{ar:'حظر',en:'Block'}, unblock:{ar:'فك الحظر',en:'Unblock'},
+  devicesEmpty:{ar:'لم يسجّل أي جهاز بعد.',en:'No device has been recorded yet.'},
+  devicesRefresh:{ar:'تحديث القائمة',en:'Refresh list'},
+  anonAuthNote:{ar:'ملاحظة: الحظر على مستوى القواعد يحتاج تفعيل «الدخول المجهول» من إعدادات Firebase (Authentication ← طرق الدخول ← مجهول). بدونه يعمل الحظر من الواجهة فقط.',en:'Note: rules-level blocking needs Anonymous sign-in enabled in Firebase settings (Authentication → Sign-in methods → Anonymous). Without it, blocking works from the interface only.'},
+  /* --- access mode --- */
+  accessTitle:{ar:'وضع الوصول إلى الموقع',en:'Site access mode'},
+  accessModePublic:{ar:'عام للجميع',en:'Public for everyone'},
+  accessModePasscode:{ar:'برمز مرور',en:'With a passcode'},
+  accessModeCodes:{ar:'بأكواد اشتراك',en:'With subscription codes'},
+  accessNote:{ar:'حدود الحماية على موقع ثابت (GitHub Pages، بدون خادم): رمز المرور محفوظ كصيغة مجزّأة يمكن قراءتها، فكلمة مرور قصيرة يمكن تخمينها — استخدم رمزاً طويلاً عشوائياً أو أكواداً طويلة. حدود الاستخدام «أفضل جهد» بدون خادم، ومن يمسح بيانات متصفحه يحصل على هوية جهاز جديدة. الجلسات تنتهي ويمكن إلغاؤها من هنا.\nLimits of protection on a static site (GitHub Pages, no server): the passcode is stored hashed but readable, so a short passcode can be brute-forced — use a long random passcode or long codes. Usage limits are best-effort without a server, and clearing browser data gives a new device identity. Sessions expire and can be revoked here.',en:'Limits of protection on a static site (GitHub Pages, no server): the passcode is stored hashed but readable, so a short passcode can be brute-forced — use a long random passcode or long codes. Usage limits are best-effort without a server, and clearing browser data gives a new device identity. Sessions expire and can be revoked here.\nحدود الحماية على موقع ثابت (GitHub Pages، بدون خادم): رمز المرور محفوظ كصيغة مجزّأة يمكن قراءتها، فكلمة مرور قصيرة يمكن تخمينها — استخدم رمزاً طويلاً عشوائياً أو أكواداً طويلة. حدود الاستخدام «أفضل جهد» بدون خادم، ومن يمسح بيانات متصفحه يحصل على هوية جهاز جديدة. الجلسات تنتهي ويمكن إلغاؤها من هنا.'},
+  passcodeSet:{ar:'تعيين رمز مرور',en:'Set passcode'},
+  passcodeChange:{ar:'تغيير رمز المرور',en:'Change passcode'},
+  passcodeNew:{ar:'رمز المرور الجديد (8 أحرف على الأقل)',en:'New passcode (at least 8 characters)'},
+  passcodeConfirm:{ar:'تأكيد رمز المرور',en:'Confirm passcode'},
+  passcodeSaved:{ar:'تم حفظ رمز المرور (مجزّأ فقط، بلا نص صريح).',en:'Passcode saved (hash only, no plaintext).'},
+  passcodeMismatch:{ar:'رمزا المرور غير متطابقين.',en:'Passcodes do not match.'},
+  passcodeShort:{ar:'رمز المرور قصير جداً — 8 أحرف على الأقل، ويفضّل أطول.',en:'Passcode too short — at least 8 characters, longer is better.'},
+  passcodeSet2:{ar:'رمز مرور معيّن',en:'Passcode is set'},
+  passcodeNotSet:{ar:'لم يُعيّن رمز مرور بعد.',en:'No passcode set yet.'},
+  codeGen:{ar:'توليد أكواد اشتراك',en:'Generate subscription codes'},
+  codeCount:{ar:'العدد',en:'Count'}, codeSingle:{ar:'استخدام واحد',en:'Single-use'},
+  codeMulti:{ar:'متعدد الاستخدام',en:'Multi-use'}, codeExpiry:{ar:'تاريخ الانتهاء',en:'Expiry date'},
+  codeMaxUses:{ar:'أقصى عدد استخدامات',en:'Max uses'}, codeLabel:{ar:'وصف الكود',en:'Code label'},
+  codeGenerate:{ar:'توليد',en:'Generate'},
+  codeShowOnce:{ar:'الأكواد التالية تظهر مرة واحدة فقط — انسخها الآن واحفظها في مكان آمن:',en:'The following codes are shown only once — copy them now and store them safely:'},
+  codeCopied:{ar:'تم النسخ',en:'Copied'},
+  codeHash:{ar:'البصمة (أول 12 حرفاً)',en:'Fingerprint (first 12 chars)'},
+  codeUses:{ar:'الاستخدامات',en:'Uses'}, codeStatus:{ar:'الحالة',en:'Status'},
+  codeRevoked:{ar:'ملغى',en:'Revoked'}, codeExpired:{ar:'منتهي',en:'Expired'},
+  codeUsedUp:{ar:'اكتملت الاستخدامات',en:'Uses exhausted'},
+  codeRevoke:{ar:'إلغاء',en:'Revoke'}, codeEnable:{ar:'تفعيل',en:'Enable'},
+  sessions:{ar:'جلسات الوصول',en:'Access sessions'},
+  sessionDevice:{ar:'الجهاز',en:'Device'}, sessionExpires:{ar:'ينتهي في',en:'Expires'},
+  sessionRevoke:{ar:'إلغاء الجلسة',en:'Revoke session'},
+  sessionRevoked:{ar:'ملغاة',en:'Revoked'},
+  accessModeSaved:{ar:'تم حفظ وضع الوصول.',en:'Access mode saved.'},
+  hideForgot:{ar:'إخفاء زر «نسيت كلمة المرور» من شاشة الدخول',en:'Hide the “forgot password” button from the login screen'},
+  hideForgotNote:{ar:'عند التفعيل يختفي الزر من شاشة الدخول؛ ويمكن إعادة إظهاره فقط من داخل حساب مسجّل (من هذه الشاشة).',en:'When on, the button disappears from the login screen; it can be shown again only from inside a signed-in account (from this screen).'},
+  sessionTimeout:{ar:'إنهاء الجلسة بعد خمول (دقائق)',en:'Sign out after idle (minutes)'},
+  sessionTimeoutNote:{ar:'بعد هذه المدة دون أي نشاط يُسجَّل خروجك تلقائياً، مع تنبيه قبلها بدقيقة.',en:'After this long without any activity you are signed out automatically, with a warning one minute before.'},
+  /* --- verification / login hardening --- */
+  verifyRequired:{ar:'هذا البريد غير موثّق بعد. أرسلنا رابط توثيق إلى بريدك — افتحه ثم سجّل الدخول مجدداً.',en:'This email is not verified yet. We sent a verification link to your email — open it, then sign in again.'},
+  sendVerify:{ar:'إرسال رابط التوثيق',en:'Send verification link'},
+  verifySent:{ar:'تم إرسال رابط التوثيق إلى بريدك.',en:'Verification link sent to your email.'},
+  verifyFail:{ar:'تعذّر إرسال رابط التوثيق. حاول مجدداً.',en:'Could not send the verification link. Try again.'},
+  resetGeneric:{ar:'لو الإيميل مسجل هيوصله رابط إعادة التعيين',en:'If the email is registered, a reset link will reach it'},
+  loginLocked:{ar:'محاولات كثيرة فاشلة — انتظر',en:'Too many failed attempts — wait'},
+  loginLockedNote:{ar:'محاولات الدخول الفاشلة مسجلة أيضاً في سجلات Firebase.',en:'Failed sign-in attempts are also recorded in Firebase logs.'},
+  totpTitle:{ar:'التحقق بخطوتين (اختياري)',en:'Two-step verification (optional)'},
+  totpNote:{ar:'يربط حساب المالك بتطبيق مصادقة (مثل Google Authenticator). يحتاج تفعيل Identity Platform من إعدادات Firebase؛ بدونه يفشل التسجيل برسالة واضحة.',en:'Links the owner account to an authenticator app (e.g. Google Authenticator). Needs Identity Platform enabled in Firebase settings; without it enrollment fails with a clear error.'},
+  totpEnrolled:{ar:'التحقق بخطوتين مفعّل على هذا الحساب.',en:'Two-step verification is on for this account.'},
+  totpNotEnrolled:{ar:'التحقق بخطوتين غير مفعّل.',en:'Two-step verification is off.'},
+  totpEnroll:{ar:'تفعيل التحقق بخطوتين',en:'Enable two-step verification'},
+  totpSecret:{ar:'السر (أدخله يدوياً في تطبيق المصادقة)',en:'Secret (enter it manually in your authenticator app)'},
+  totpCode:{ar:'كود 6 أرقام من التطبيق',en:'6-digit code from the app'},
+  totpVerify:{ar:'تأكيد التفعيل',en:'Confirm enrollment'},
+  totpChallenge:{ar:'أدخل كود تطبيق المصادقة',en:'Enter the code from your authenticator app'},
+  totpFail:{ar:'الكود غير صحيح أو انتهت صلاحيته.',en:'Code is wrong or expired.'},
+  totpUnavailable:{ar:'التحقق بخطوتين غير متاح في هذه النسخة (مسار Firebase Auth للمصادقة المتعددة غير موجود).',en:'Two-step verification is unavailable in this build (the Firebase Auth multi-factor path is missing).'},
+  activateInvite:{ar:'تفعيل دعوة',en:'Activate an invite'},
+  inviteCode:{ar:'كود الدعوة',en:'Invite code'},
+  inviteCheck:{ar:'التحقق من الدعوة',en:'Check invite'},
+  inviteInvalid:{ar:'الدعوة غير صالحة أو منتهية.',en:'Invite is invalid or expired.'},
+  inviteValid:{ar:'الدعوة صالحة — أنشئ كلمة مرور قوية لحسابك.',en:'Invite is valid — create a strong password for your account.'},
+  inviteEmail:{ar:'البريد المدعو',en:'Invited email'},
+  inviteExpiryDays:{ar:'الصلاحية (أيام)',en:'Validity (days)'},
+  inviteCreate:{ar:'إنشاء دعوة',en:'Create invite'},
+  inviteLink:{ar:'رابط الدعوة (شاركه بنفسك — لا نرسل إيميلات)',en:'Invite link (share it yourself — we send no emails)'},
+  inviteUsed:{ar:'مستخدمة',en:'Used'}, inviteActive:{ar:'سارية',en:'Active'},
+  inviteRevoked:{ar:'ملغاة',en:'Revoked'},
+  createAccount:{ar:'إنشاء الحساب',en:'Create account'},
+  accountCreated:{ar:'تم إنشاء الحساب — تحقق من بريدك بالرابط ثم سجّل الدخول.',en:'Account created — verify your email with the link, then sign in.'},
+  claimInvite:{ar:'إكمال التفعيل',en:'Complete activation'},
+  claimNote:{ar:'حسابك موثّق لكنه غير مضاف بعد — أدخل كود الدعوة لإكمال التفعيل.',en:'Your account is verified but not added yet — enter the invite code to complete activation.'},
+  claimDone:{ar:'تم التفعيل — أهلاً بك.',en:'Activation complete — welcome.'},
+  newPassword:{ar:'كلمة المرور الجديدة (12 حرفاً على الأقل)',en:'New password (at least 12 characters)'},
+  passwordShort:{ar:'كلمة المرور قصيرة — 12 حرفاً على الأقل.',en:'Password too short — at least 12 characters.'},
+  /* --- users / staff / permissions --- */
+  staffList:{ar:'الموظفون',en:'Staff'},
+  staffNote:{ar:'المالك فقط يدير الموظفين. صلاحيات الموظفين تطبقها قواعد قاعدة البيانات لحظة بلحظة، وإلغاء الصلاحية يسري فوراً.',en:'Only the owner manages staff. Staff permissions are enforced live by the database rules, and revoking a permission takes effect immediately.'},
+  inviteList:{ar:'الدعوات',en:'Invites'},
+  permMatrix:{ar:'مصفوفة الصلاحيات',en:'Permission matrix'},
+  permView:{ar:'عرض',en:'View'}, permEdit:{ar:'تعديل',en:'Edit'}, permDelete:{ar:'حذف',en:'Delete'},
+  staffRevoke:{ar:'إلغاء الصلاحيات',en:'Revoke permissions'},
+  staffRestore:{ar:'إعادة الصلاحيات',en:'Restore permissions'},
+  ownerRow:{ar:'المالك (لا يمكن حذفه أو تنزيله)',en:'Owner (cannot be deleted or demoted)'},
+  restricted:{ar:'هذه الصفحة غير متاحة لدورك.',en:'This page is not available for your role.'},
+  ownerOnly:{ar:'هذه الصفحة للمالك فقط.',en:'This page is owner-only.'},
+  /* --- photos overview --- */
+  photosTitle:{ar:'الصور',en:'Photos'},
+  photosCoverage:{ar:'تغطية الصور',en:'Photo coverage'},
+  withPhotos:{ar:'بها صور',en:'With photos'}, withoutPhotos:{ar:'بدون صور',en:'Without photos'},
+  licenseFilter:{ar:'الترخيص',en:'License'},
+  creditsPreview:{ar:'معاينة حقوق الصور',en:'Photo credits preview'},
+  /* --- reports --- */
+  reportsTitle:{ar:'التقارير',en:'Reports'},
+  pendingRatings:{ar:'تقييمات بانتظار المراجعة',en:'Ratings awaiting review'},
+  activeAds:{ar:'إعلانات نشطة',en:'Active ads'},
+  staffCount:{ar:'عدد الموظفين',en:'Staff count'},
+  blockedDevices:{ar:'أجهزة محظورة',en:'Blocked devices'},
+  /* --- dashboard quick actions --- */
+  quickActions:{ar:'إجراءات سريعة',en:'Quick actions'},
+  addPlace:{ar:'إضافة مكان',en:'Add place'},
+  newPage:{ar:'صفحة جديدة',en:'New page'},
+  newInvite:{ar:'دعوة جديدة',en:'New invite'},
+  newAd:{ar:'إعلان جديد',en:'New ad'},
+  seedStatus:{ar:'حالة البيانات الافتراضية',en:'Seed data status'},
+  seedDone2:{ar:'تم الاستيراد',en:'Imported'},
+  seedNotDone:{ar:'لم تُستورد بعد',en:'Not imported yet'},
+  /* --- pages builder --- */
+  pagesTitle:{ar:'الصفحات والأقسام',en:'Pages & Sections'},
+  pagesNote:{ar:'ابنِ صفحات الموقع: كل صفحة مجموعة أقسام (بلوكات) ترتبها وتنشرها. الموقع العام يعرض الصفحات المنشورة فقط.',en:'Build the site pages: each page is a set of blocks you arrange and publish. The public site shows published pages only.'},
+  pageSlug:{ar:'الرابط (حروف إنجليزية وأرقام وشرطات فقط)',en:'Link (English letters, digits and hyphens only)'},
+  pageStatus:{ar:'الحالة',en:'Status'}, draft:{ar:'مسودة',en:'Draft'}, published:{ar:'منشورة',en:'Published'},
+  pageVisible:{ar:'ظاهرة',en:'Visible'},
+  pageBlocks:{ar:'أقسام الصفحة',en:'Page blocks'},
+  addBlock:{ar:'إضافة قسم',en:'Add block'},
+  blockType:{ar:'نوع القسم',en:'Block type'},
+  publish:{ar:'نشر',en:'Publish'}, unpublish:{ar:'إلغاء النشر',en:'Unpublish'},
+  versions:{ar:'النسخ السابقة',en:'Previous versions'},
+  rollback:{ar:'استرجاع هذه النسخة',en:'Restore this version'},
+  preview:{ar:'معاينة',en:'Preview'},
+  pageDuplicate:{ar:'نسخة',en:'Duplicate'},
+  slugInvalid:{ar:'الرابط غير صالح — حروف إنجليزية صغيرة وأرقام وشرطات فقط.',en:'Invalid link — lowercase English letters, digits and hyphens only.'},
+  slugTaken:{ar:'هذا الرابط مستخدم بالفعل.',en:'This link is already used.'},
+  blockHero:{ar:'واجهة كبيرة',en:'Hero'}, blockCategories:{ar:'شبكة الأقسام',en:'Categories grid'},
+  blockFeatured:{ar:'أماكن مميزة',en:'Featured places'}, blockBanner:{ar:'بانر',en:'Banner'},
+  blockTextImage:{ar:'نص وصورة',en:'Text + image'}, blockVideo:{ar:'فيديو',en:'Video'},
+  blockGallery:{ar:'معرض صور',en:'Gallery'}, blockFaq:{ar:'أسئلة شائعة',en:'FAQ'},
+  blockContact:{ar:'تواصل',en:'Contact'}, blockAd:{ar:'إعلان',en:'Ad'},
+  blockMap:{ar:'خريطة',en:'Map'}, blockHtml:{ar:'كود آمن',en:'Safe HTML'},
+  /* --- menus & features --- */
+  menusTitle:{ar:'القوائم والتنقل',en:'Menus & navigation'},
+  menusNote:{ar:'روابط القائمة العلوية والتذييل وشريط التنقل السفلي في الموقع العام.',en:'Top menu, footer and bottom navigation links on the public site.'},
+  menuMain:{ar:'القائمة الرئيسية',en:'Main menu'}, menuFooter:{ar:'التذييل',en:'Footer'},
+  menuBottom:{ar:'شريط التنقل السفلي',en:'Bottom navigation'},
+  menuTarget:{ar:'الوجهة (مسار أو رابط)',en:'Target (route or link)'},
+  menuIcon:{ar:'الأيقونة',en:'Icon'},
+  featuresTitle:{ar:'المزايا المفعّلة',en:'Enabled features'},
+  featuresNote:{ar:'إخفاء ميزة من الموقع العام (البوت، المخطط، التقييمات، المفضلة، الرحلات، الإعلانات).',en:'Hide a feature from the public site (bot, planner, ratings, favorites, trips, ads).'},
+  featureBot:{ar:'البوت',en:'Bot'}, featurePlanner:{ar:'مخطط الرحلات',en:'Trip planner'},
+  featureRatings:{ar:'التقييمات',en:'Ratings'}, featureFavorites:{ar:'المفضلة',en:'Favorites'},
+  featureTrips:{ar:'الرحلات',en:'Trips'}, featureAds:{ar:'الإعلانات',en:'Ads'},
+  /* --- security screen --- */
+  securityTitle:{ar:'الأمان',en:'Security'},
+  emailVerified:{ar:'البريد موثّق',en:'Email verified'},
+  emailNotVerified:{ar:'البريد غير موثّق',en:'Email not verified'},
+  passwordPolicy:{ar:'سياسة كلمة المرور',en:'Password policy'},
+  passwordPolicyNote:{ar:'تُضبط من إعدادات Firebase (Authentication ← الإعدادات ← سياسة كلمة المرور). الموصى به: 12 حرفاً على الأقل، مع أحرف كبيرة وصغيرة وأرقام ورموز.',en:'Set in Firebase settings (Authentication → Settings → Password policy). Recommended: at least 12 characters, with upper/lowercase letters, numbers and symbols.'},
+  idleWarn:{ar:'سيتم تسجيل خروجك بعد دقيقة لعدم النشاط.',en:'You will be signed out in one minute due to inactivity.'},
+  idleOut:{ar:'تم تسجيل خروجك لعدم النشاط.',en:'You were signed out due to inactivity.'},
+  appCheckNote:{ar:'App Check (اختياري): يحمي قاعدة البيانات من الطلبات خارج التطبيق. فعّله من إعدادات Firebase ثم ضع مفتاح reCAPTCHA في ملف الإعدادات.',en:'App Check (optional): protects the database from requests outside the app. Enable it in Firebase settings, then put the reCAPTCHA key in the config file.'},
+  /* --- auto seed --- */
+  seedAutoRunning:{ar:'جارٍ استيراد البيانات الافتراضية تلقائياً (أول دخول للمالك)…',en:'Importing default data automatically (owner first sign-in)…'},
+  seedAutoDone:{ar:'تم الاستيراد التلقائي للبيانات الافتراضية.',en:'Default data imported automatically.'},
+  seedAutoSkipped:{ar:'البيانات الافتراضية مستوردة من قبل — تم التخطي.',en:'Default data was already imported — skipped.'}
 };
 var uiLang = 'ar';
 function T(k){ var e = AI[k]; if(!e) return k; return e[uiLang] || e.ar || k; }
@@ -167,13 +373,18 @@ function T(k){ var e = AI[k]; if(!e) return k; return e[uiLang] || e.ar || k; }
 var S = {
   user:null, role:null, isOwner:false, isAdmin:false, online:false, testMode:false,
   sec:'dashboard', data:null, editing:null, importRows:null, langFilter:'all',
-  ratingsFilter:'all', auditFilter:'all', trLang:'ar', trMissingOnly:false
+  ratingsFilter:'all', auditFilter:'all', trLang:'ar', trMissingOnly:false,
+  perms:null, hideForgot:false, lastActivity:Date.now(), idleWarned:false,
+  idleTimer:null, loginFails:0, loginLockedUntil:0, loginLockouts:0, pageEditing:null,
+  pageBlockEdit:-1, photosFilter:'all', photosQuery:'', devicesFilter:'all',
+  totpSecret:null, totpSession:null, mfaResolver:null, seedMarker:null
 };
 var D = null; // data container, see emptyData()
 function emptyData(){
   return { places:[], services:[], categories:[], partners:[], ads:[], sponsored:[],
     advertisers:[], plans:[], subscriptions:[], users:[], admins:[], ratings:[],
-    bookings:[], trips:[], audit:[], adStats:[], settings:{}, translations:{}, languages:[] };
+    bookings:[], trips:[], audit:[], adStats:[], settings:{}, translations:{}, languages:[],
+    devices:[], accessCodes:[], accessSessions:[], codeUses:[], invites:[], pages:[], pageVersions:[] };
 }
 function L(o){ if(!o) return ''; if(typeof o === 'string') return o; return o.ar || o.en || ''; }
 function fmt(n){ return Number(n||0).toLocaleString('en-US'); }
@@ -193,8 +404,177 @@ function showMsg(el, msg, kind){
   el.textContent = msg; el.hidden = false;
   el.className = 'msg' + (kind ? ' ' + kind : '');
 }
-function canEdit(){ return S.role === 'owner' || S.role === 'admin' || S.role === 'editor'; }
+function canEdit(){ return S.role === 'owner' || S.role === 'admin' || S.role === 'editor' || S.role === 'staff'; }
 function isViewer(){ return S.role === 'viewer'; }
+/* ---------- granular permissions (owner = everything; staff = matrix) ---------- */
+function myPerms(){
+  if(S.isOwner) return null; // null = all allowed
+  if(S.perms) return S.perms;
+  var doc = (D && D.admins || []).find(function(a){ return S.user && a.id === S.user.uid; });
+  return (doc && doc.permissions) || {};
+}
+function canDo(module, action){
+  if(S.isOwner) return true;
+  var p = myPerms();
+  return !!(p && p[module] && p[module][action] === true);
+}
+function canViewSection(sec){
+  if(S.isOwner) return true;
+  var map = { dashboard:true, places:['places','view'], categories:['categories','view'],
+    services:['services','view'], import:['places','edit'], photos:['places','view'],
+    ads:['ads','view'], sponsored:['sponsored','view'], partners:['ads','view'],
+    pages:['pages','view'], homepage:['settings','view'], languages:['translations','view'],
+    users:false, devices:false, access:false, settings:['settings','view'],
+    payment:false, bot:['settings','view'], seed:false, security:false,
+    audit:true, reports:['reports','view'], ratings:['ratings','view'], trips:['reports','view'] };
+  var m = map[sec];
+  if(m === true) return true;
+  if(m === false) return false;
+  if(!m) return true;
+  return canDo(m[0], m[1]);
+}
+// Which permission module governs a writeDoc/deleteDoc call (collection key -> module).
+var PERM_MAP = { places:'places', services:'services', categories:'categories',
+  ads:'ads', sponsored:'sponsored', advertisers:'ads', plans:null, translations:'translations',
+  ratings:'ratings', users:'users', admins:null, devices:null, accessCodes:null,
+  accessSessions:null, codeUses:null, invites:null, pages:'pages', pageVersions:'pages' };
+function writeAllowed(key, id, action){
+  if(S.isOwner) return true;
+  if(key === 'settings'){
+    if(id === 'access' || id === 'payment' || id === 'navigation' || id === 'features') return false;
+    return canDo('settings', action === 'delete' ? 'delete' : 'edit');
+  }
+  var mod = PERM_MAP[key];
+  if(mod === null || mod === undefined) return false;
+  return canDo(mod, action === 'delete' ? 'delete' : 'edit');
+}
+
+/* ---------- crypto / device / pure decision helpers ---------- */
+function getCrypto(){
+  if(typeof window !== 'undefined' && window.crypto && window.crypto.subtle) return window.crypto;
+  if(typeof globalThis !== 'undefined' && globalThis.crypto && globalThis.crypto.subtle) return globalThis.crypto;
+  return null;
+}
+function sha256Hex(str){
+  var c = getCrypto();
+  if(!c) return Promise.reject(new Error('crypto-unavailable'));
+  var bytes = new TextEncoder().encode(str);
+  return c.subtle.digest('SHA-256', bytes).then(function(buf){
+    return Array.prototype.map.call(new Uint8Array(buf), function(b){
+      return ('0' + b.toString(16)).slice(-2);
+    }).join('');
+  });
+}
+function randHex(n){
+  var c = getCrypto();
+  var out = '';
+  if(c && c.getRandomValues){
+    var a = new Uint8Array(n);
+    c.getRandomValues(a);
+    for(var i=0;i<n;i++) out += ('0' + a[i].toString(16)).slice(-2);
+    return out;
+  }
+  for(var j=0;j<n;j++) out += ('0' + Math.floor(Math.random()*256).toString(16)).slice(-2);
+  return out;
+}
+function newDeviceId(){
+  var c = getCrypto();
+  if(c && c.randomUUID) return c.randomUUID();
+  return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(ch){
+    var r = Math.floor(Math.random()*16);
+    return (ch === 'x' ? r : (r & 0x3 | 0x8)).toString(16);
+  });
+}
+function getDeviceId(){
+  try{
+    var id = window.localStorage.getItem('mg_device_id');
+    if(!id){ id = newDeviceId(); window.localStorage.setItem('mg_device_id', id); }
+    return id;
+  }catch(e){ return newDeviceId(); }
+}
+function parseUA(ua){
+  ua = ua || '';
+  var type = /iPad|Tablet/i.test(ua) ? 'tablet' : (/Mobi|Android|iPhone/i.test(ua) ? 'mobile' : 'desktop');
+  var browser = 'other';
+  if(/Edg\//i.test(ua)) browser = 'Edge';
+  else if(/OPR\//i.test(ua)) browser = 'Opera';
+  else if(/Chrome\//i.test(ua)) browser = 'Chrome';
+  else if(/Firefox\//i.test(ua)) browser = 'Firefox';
+  else if(/Safari\//i.test(ua)) browser = 'Safari';
+  var os = 'other';
+  if(/Windows/i.test(ua)) os = 'Windows';
+  else if(/iPhone|iPad/i.test(ua)) os = 'iOS';
+  else if(/Android/i.test(ua)) os = 'Android';
+  else if(/Mac OS/i.test(ua)) os = 'macOS';
+  else if(/Linux/i.test(ua)) os = 'Linux';
+  return {deviceType:type, browser:browser, os:os};
+}
+/* Pure decision: can this staff permission set do module/action? (mirrors rules) */
+function staffCan(perms, module, action){
+  return !!(perms && perms[module] && perms[module][action] === true);
+}
+/* Pure decision: is this account allowlisted? (mirrors the rules root of trust) */
+function allowlistCheck(user, adminDoc){
+  if(!user || !adminDoc) return {ok:false, reason:'no-doc'};
+  if(adminDoc.email !== user.email) return {ok:false, reason:'email-mismatch'};
+  if(adminDoc.revoked === true) return {ok:false, reason:'revoked'};
+  if(user.emailVerified === false) return {ok:false, reason:'unverified'};
+  return {ok:true, role: adminDoc.role || 'staff'};
+}
+/* Pure decision: is this invite claimable for this email right now? */
+function validateInviteClaim(invite, email, verified, nowMs){
+  if(!invite) return {ok:false, reason:'not-found'};
+  if(invite.email !== email) return {ok:false, reason:'email-mismatch'};
+  if(invite.used === true) return {ok:false, reason:'used'};
+  if(invite.revoked === true) return {ok:false, reason:'revoked'};
+  if(invite.expiresAt != null && Number(invite.expiresAt) <= (nowMs || Date.now())) return {ok:false, reason:'expired'};
+  if(!verified) return {ok:false, reason:'unverified'};
+  return {ok:true};
+}
+function slugValid(slug){
+  return typeof slug === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug);
+}
+function slugify(text){
+  var s = String(text || '').toLowerCase().trim()
+    .replace(/[أإآا]/g, 'a').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  return s || 'page';
+}
+function pageVisibleToPublic(page){
+  return !!(page && page.status === 'published');
+}
+function featureEnabled(features, key){
+  if(!features) return true;
+  return features[key] !== false;
+}
+/* Safe-HTML sanitizer (small, hand-written, no external lib): strips
+   script/iframe/form/style, on* attributes, javascript: URLs. */
+function sanitizeHtml(html){
+  var raw = String(html || '');
+  raw = raw.replace(/<script[\s\S]*?<\/script\s*>/gi, '');
+  raw = raw.replace(/<style[\s\S]*?<\/style\s*>/gi, '');
+  raw = raw.replace(/<\/?(iframe|form|object|embed|link|meta|base|title|svg|math)[^>]*>/gi, '');
+  raw = raw.replace(/\son\w+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '');
+  raw = raw.replace(/(href|src)\s*=\s*("javascript:[^"]*"|'javascript:[^']*'|javascript:[^\s>]+)/gi, '$1="#"');
+  return raw;
+}
+function genCode(){
+  var chars = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+  function part(n){ var s = ''; for(var i=0;i<n;i++) s += chars[Math.floor(Math.random()*chars.length)]; return s; }
+  return 'MG-' + part(4) + '-' + part(4);
+}
+function shortId(id){ return String(id || '').slice(0, 8); }
+function fmtDate(ms){
+  if(ms == null) return '—';
+  var d = new Date(Number(ms));
+  if(isNaN(d.getTime())) return String(ms).slice(0, 16);
+  return d.toISOString().slice(0, 16).replace('T', ' ');
+}
+function fmtDateShort(ms){
+  if(ms == null) return '—';
+  var d = new Date(Number(ms));
+  if(isNaN(d.getTime())) return String(ms).slice(0, 10);
+  return d.toISOString().slice(0, 10);
+}
 
 /* ---------- Firebase ---------- */
 function fbMod(){ return FB.mod; }
@@ -215,31 +595,145 @@ function initFirebase(){
     FB.db = fsMod.getFirestore(FB.app);
     FB.mod = Object.assign({}, appMod, authMod, fsMod);
     FB.ready = true;
+    // App Check (OFF unless a reCAPTCHA v3 site key is set in firebase-config.js).
+    var acKey = window.MG_APP_CHECK_KEY || '';
+    if(acKey){
+      return import('https://www.gstatic.com/firebasejs/10.12.2/firebase-app-check.js').then(function(ac){
+        try{
+          ac.initializeAppCheck(FB.app, { provider: new ac.ReCaptchaV3Provider(acKey), isTokenAutoRefreshEnabled: true });
+        }catch(e){}
+        return true;
+      }).catch(function(){ return true; });
+    }
     return true;
   }).catch(function(){ FB.ready = false; return false; });
 }
 
 function checkAdmin(user){
-  // Owner email always passes; otherwise mg_admins/{uid} must exist.
-  if(user.email === OWNER_EMAIL) return Promise.resolve({role:'owner', isOwner:true});
+  // Allowlist root of trust: owner (UID + email + verified) OR a claimed
+  // invitee with a mg_admins/{uid} doc (matching email, verified, not revoked).
+  // A bare Auth account with no mg_admins doc gets NOTHING.
+  var email = (user.email || '').toLowerCase();
+  if(email === OWNER_EMAIL || user.uid === OWNER_UID){
+    if(user.emailVerified === false) return Promise.resolve({role:'owner', isOwner:true, unverified:true});
+    return Promise.resolve({role:'owner', isOwner:true});
+  }
   if(!FB.ready) return Promise.resolve(null);
   return FB.mod.getDoc(fdoc(COLLS.admins, user.uid)).then(function(snap){
-    if(!snap.exists()) return null;
-    var d = snap.data();
-    return {role: d.role || 'admin', isOwner:false, perms: d.permissions || {}};
+    if(!snap.exists()) return {role:null, isOwner:false, noDoc:true};
+    var d = snap.data() || {};
+    var check = allowlistCheck(user, d);
+    if(!check.ok) return {role:null, isOwner:false, reason:check.reason};
+    return {role:'staff', isOwner:false, perms: d.permissions || {}, data:d};
   }).catch(function(){ return null; });
 }
 
 function ensureOwnerAdminDoc(user){
-  if(user.email !== OWNER_EMAIL || !FB.ready) return Promise.resolve();
+  if((user.email || '').toLowerCase() !== OWNER_EMAIL || !FB.ready) return Promise.resolve();
   return FB.mod.getDoc(fdoc(COLLS.admins, user.uid)).then(function(snap){
     if(!snap.exists()){
       return FB.mod.setDoc(fdoc(COLLS.admins, user.uid), {
-        email: user.email, role: 'owner', permissions: {all:true},
+        email: user.email, role: 'owner', permissions: {all:true}, revoked:false,
         createdAt: new Date().toISOString(), createdBy: 'bootstrap'
       });
     }
+    var d = snap.data() || {};
+    if(d.role !== 'owner' || d.revoked === true){
+      return FB.mod.setDoc(fdoc(COLLS.admins, user.uid), {
+        email: user.email, role: 'owner', revoked:false, updatedAt: new Date().toISOString()
+      }, {merge:true});
+    }
   }).catch(function(){});
+}
+
+/* ---------- device registration (admin app side) ---------- */
+function registerMyDevice(){
+  if(!FB.ready) return Promise.resolve();
+  var ua = (typeof navigator !== 'undefined' && navigator.userAgent) || '';
+  var parsed = parseUA(ua);
+  var id = getDeviceId();
+  var rec = { deviceId:id, lastSeen:Date.now(), ua:ua, deviceType:parsed.deviceType,
+    browser:parsed.browser, os:parsed.os, tz:'', lang:'', blocked:false };
+  try{ rec.tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; }catch(e){}
+  try{ rec.lang = (typeof navigator !== 'undefined' && (navigator.language || '')) || ''; }catch(e){}
+  return FB.mod.getDoc(fdoc(COLLS.devices, id)).then(function(snap){
+    if(!snap.exists()){
+      rec.firstSeen = Date.now();
+      return FB.mod.setDoc(fdoc(COLLS.devices, id), rec).then(function(){ fetchDeviceGeo(id); });
+    }
+    return FB.mod.setDoc(fdoc(COLLS.devices, id), { lastSeen:rec.lastSeen, ua:rec.ua,
+      deviceType:rec.deviceType, browser:rec.browser, os:rec.os, tz:rec.tz, lang:rec.lang }, {merge:true});
+  }).catch(function(){});
+}
+function fetchDeviceGeo(deviceId){
+  try{
+    if(typeof fetch !== 'function') return;
+    fetch('https://ipapi.co/json/', {mode:'cors'}).then(function(r){ return r.json(); }).then(function(j){
+      if(!j || !FB.ready) return;
+      return FB.mod.setDoc(fdoc(COLLS.devices, deviceId), { ipCity:j.city || '', ipCountry:j.country_name || '' }, {merge:true});
+    }).catch(function(){});
+  }catch(e){}
+}
+
+/* ---------- idle session timeout ---------- */
+function armIdleTimer(){
+  if(S.idleTimer){ clearInterval(S.idleTimer); S.idleTimer = null; }
+  if(!S.user) return;
+  var mins = (D && D.settings && D.settings.access && D.settings.access.sessionTimeoutMin) || 30;
+  S.lastActivity = Date.now(); S.idleWarned = false;
+  function tick(){
+    var elapsed = Date.now() - S.lastActivity;
+    if(elapsed >= (mins - 1) * 60000 && !S.idleWarned){
+      S.idleWarned = true; toast(T('idleWarn'));
+    }
+    if(elapsed >= mins * 60000){
+      clearInterval(S.idleTimer); S.idleTimer = null;
+      toast(T('idleOut'));
+      signOutUser(true);
+    }
+  }
+  S.idleTimer = setInterval(tick, 15000);
+  if(typeof window !== 'undefined' && !S._idleBound){
+    S._idleBound = true;
+    ['click','keydown','pointerdown'].forEach(function(ev){
+      window.addEventListener(ev, function(){ S.lastActivity = Date.now(); S.idleWarned = false; }, {passive:true});
+    });
+  }
+}
+function signOutUser(idle){
+  var u = S.user;
+  writeAudit('auth.logout', idle ? 'idle' : 'manual', {email: u && u.email}, null);
+  if(FB.ready && FB.auth){ FB.mod.signOut(FB.auth).catch(function(){}); }
+  S.user = null; S.role = null; S.isOwner = false; S.isAdmin = false; S.perms = null;
+  if(S.idleTimer){ clearInterval(S.idleTimer); S.idleTimer = null; }
+  showLoginView(); resetLoginMsg();
+  var em = document.getElementById('login-email'); if(em) em.value = OWNER_EMAIL;
+}
+function showLoginView(){
+  $('#login-view').hidden = false;
+  $('#app-view').hidden = true;
+}
+function resetLoginMsg(){ var m = $('#login-msg'); if(m){ m.textContent = ''; m.className = 'msg'; } }
+
+/* ---------- auto-seed: first verified owner login only ---------- */
+function autoSeedDecision(marker){
+  return (marker && marker.done === true) ? 'skip' : 'run';
+}
+function maybeAutoSeed(){
+  if(!S.isOwner) return Promise.resolve('not-owner');
+  if(!FB.ready) return Promise.resolve('offline');
+  return FB.mod.getDoc(fdoc(COLLS.settings, 'seed')).then(function(snap){
+    if(autoSeedDecision(snap.exists() ? snap.data() : null) === 'skip') return 'skipped';
+    toast(T('seedAutoRunning'));
+    // Marker FIRST (reduces races); seedImport is idempotent (setDoc by id).
+    return FB.mod.setDoc(fdoc(COLLS.settings, 'seed'),
+      {done:false, status:'running', at:new Date().toISOString(), by:S.user.email, version:1}, {merge:true})
+    .then(function(){ return seedImport({quiet:true}); })
+    .then(function(){
+      return FB.mod.setDoc(fdoc(COLLS.settings, 'seed'),
+        {done:true, status:'done', at:new Date().toISOString(), by:S.user.email, version:1}, {merge:true});
+    }).then(function(){ S.seedMarker = {done:true}; toast(T('seedAutoDone')); return 'done'; });
+  }).catch(function(){ return 'error'; });
 }
 
 /* ---------- data layer (Firestore or local) ---------- */
@@ -264,7 +758,8 @@ function loadAll(){
   }
   var jobs = [];
   ['places','services','categories','partners','ads','sponsored','advertisers','plans',
-   'subscriptions','ratings','bookings','trips','users','admins','adStats','audit'
+   'subscriptions','ratings','bookings','trips','users','admins','adStats','audit',
+   'devices','accessCodes','accessSessions','codeUses','invites','pages','pageVersions'
   ].forEach(function(key){
     jobs.push(FB.mod.getDocs(fcoll(COLLS[key])).then(function(qs){
       var arr = [];
@@ -298,7 +793,7 @@ function findIn(key, id){
 /* Write with audit. `before` is captured from local data; Firestore write
    uses setDoc (upsert) / deleteDoc. Audit entries are append-only. */
 function writeDoc(key, id, data, action){
-  if(!canEdit()){ toast(T('readOnly')); return Promise.reject(new Error('read-only')); }
+  if(!canEdit() || !writeAllowed(key, id, action || 'update')){ toast(T('readOnly')); return Promise.reject(new Error('no-permission')); }
   var before = findIn(key, id) ? JSON.parse(JSON.stringify(findIn(key, id))) : null;
   var apply = function(){
     if(Array.isArray(D[key])){
@@ -318,7 +813,7 @@ function writeDoc(key, id, data, action){
   });
 }
 function deleteDoc(key, id, action){
-  if(!canEdit()){ toast(T('readOnly')); return Promise.reject(new Error('read-only')); }
+  if(!canEdit() || !writeAllowed(key, id, 'delete')){ toast(T('readOnly')); return Promise.reject(new Error('no-permission')); }
   var before = findIn(key, id) ? JSON.parse(JSON.stringify(findIn(key, id))) : null;
   var apply = function(){
     if(Array.isArray(D[key])){
@@ -379,13 +874,21 @@ function applyI18n(){
   $('#btn-lang-toggle').textContent = uiLang === 'ar' ? 'English' : 'العربية';
 }
 function showSection(sec){
+  if(!canViewSection(sec)){
+    var el = $('#sec-' + sec);
+    if(el) el.innerHTML = '<div class="card"><p class="msg err">' + esc(T('restricted')) + '</p></div>';
+    sec = 'dashboard';
+  }
   S.sec = sec;
   $$('#nav button').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-sec') === sec); });
   $$('.sec').forEach(function(s){ s.hidden = s.id !== 'sec-' + sec; });
   var titles = { dashboard:'📊', places:'📍', import:'📥', categories:'🗂️', services:'🍽️',
     partners:'🤝', ads:'📣', sponsored:'⭐', payment:'💳', languages:'🌍', homepage:'🏠',
-    settings:'⚙️', users:'👥', ratings:'💬', trips:'🧳', audit:'📜', bot:'🤖', seed:'🌱' };
+    settings:'⚙️', users:'👥', ratings:'💬', trips:'🧳', audit:'📜', bot:'🤖', seed:'🌱',
+    devices:'📱', access:'🔑', photos:'🖼️', pages:'📄', security:'🛡️', reports:'📈' };
   $('#sec-title').textContent = (titles[sec] || '') + ' ' + T('nav' + sec.charAt(0).toUpperCase() + sec.slice(1));
+  var help = $('#sec-help');
+  if(help) help.textContent = T('help_' + sec) || '';
   $('#sidebar').classList.remove('open');
   renderSection(sec);
 }
@@ -395,7 +898,8 @@ function renderSection(sec){
     ads:renderAds, sponsored:renderSponsored, payment:renderPayment,
     languages:renderLanguages, homepage:renderHomepage, settings:renderSettings,
     users:renderUsers, ratings:renderRatings, trips:renderTrips, audit:renderAudit,
-    bot:renderBot, seed:renderSeed }[sec];
+    bot:renderBot, seed:renderSeed, devices:renderDevices, access:renderAccess,
+    photos:renderPhotos, pages:renderPages, security:renderSecurity, reports:renderReports }[sec];
   if(fn) fn();
 }
 function setModeBadge(){
@@ -411,43 +915,235 @@ function enterApp(){
   $('#user-role').textContent = S.role || '—';
   setModeBadge();
   showSection('dashboard');
+  armIdleTimer();
+  registerMyDevice();
 }
 
 /* ---------- auth UI ---------- */
+function loginFailLockout(){
+  var now = Date.now();
+  if(S.loginLockedUntil > now) return Math.ceil((S.loginLockedUntil - now) / 1000);
+  return 0;
+}
+function noteLoginFail(){
+  S.loginFails++;
+  if(S.loginFails >= 3){
+    var step = S.loginLockouts || 0; // 0 -> 30s, 1 -> 60s, 2+ -> 120s
+    var secs = step === 0 ? 30 : (step === 1 ? 60 : 120);
+    S.loginLockedUntil = Date.now() + secs * 1000;
+    S.loginFails = 0;
+    S.loginLockouts = (S.loginLockouts || 0) + 1;
+    return secs;
+  }
+  return 0;
+}
+function afterLoginSuccess(user, res){
+  S.user = user; S.role = res.role; S.isOwner = !!res.isOwner; S.isAdmin = true;
+  S.perms = res.perms || (S.isOwner ? null : {});
+  S.loginFails = 0; S.loginLockedUntil = 0; S.loginLockouts = 0;
+  writeAudit('auth.login', 'mg_admins/' + user.uid, null, {email:user.email, role:res.role});
+  return ensureOwnerAdminDoc(user)
+    .then(function(){ return registerMyDevice(); })
+    .then(function(){ return loadAll(); })
+    .then(function(){ enterApp(); armIdleTimer(); return maybeAutoSeed(); });
+}
+function showVerifyPanel(user){
+  var msg = $('#login-msg');
+  showMsg(msg, T('verifyRequired'), 'err');
+  var panel = $('#verify-panel');
+  if(panel){
+    panel.hidden = false;
+    var btn = $('#btn-send-verify');
+    if(btn) btn.onclick = function(){
+      FB.mod.sendEmailVerification(user).then(function(){ showMsg(msg, T('verifySent'), 'ok'); })
+        .catch(function(){ showMsg(msg, T('verifyFail'), 'err'); });
+    };
+  }
+}
+function showClaimPanel(user){
+  var msg = $('#login-msg');
+  showMsg(msg, T('claimNote'), 'err');
+  var panel = $('#claim-panel');
+  if(panel){
+    panel.hidden = false;
+    var btn = $('#btn-claim');
+    if(btn) btn.onclick = function(){ claimInvite(user); };
+  }
+}
 function bindAuth(){
   $('#btn-login').addEventListener('click', function(){
     var email = $('#login-email').value.trim();
     var pass = $('#login-pass').value;
     var msg = $('#login-msg');
     if(!FB.ready){ showMsg(msg, T('fbUnavailable'), 'err'); return; }
+    var locked = loginFailLockout();
+    if(locked){ showMsg(msg, T('loginLocked') + ' — ' + locked + 's', 'err'); return; }
     FB.mod.signInWithEmailAndPassword(FB.auth, email, pass).then(function(cred){
       return checkAdmin(cred.user).then(function(res){
-        if(!res){
-          var uid = cred.user.uid;
+        if(!res || !res.role){
+          if(res && res.unverified){ showVerifyPanel(cred.user); return; }
+          if(res && res.noDoc){ showClaimPanel(cred.user); return; }
           FB.mod.signOut(FB.auth);
-          showMsg(msg, T('accessDenied') + ' ' + uid, 'err');
+          showMsg(msg, T('accessDenied'), 'err');
           return;
         }
-        S.user = cred.user; S.role = res.role; S.isOwner = !!res.isOwner; S.isAdmin = true;
-        return ensureOwnerAdminDoc(cred.user).then(function(){ return loadAll(); }).then(enterApp);
+        return afterLoginSuccess(cred.user, res);
       });
-    }).catch(function(){
-      showMsg(msg, T('wrongCreds'), 'err');
+    }).catch(function(err){
+      // Multi-factor (TOTP) challenge?
+      if(err && err.code === 'auth/multi-factor-auth-required' && err.resolver){
+        S.mfaResolver = err.resolver;
+        var totp = $('#totp-panel');
+        if(totp){ totp.hidden = false; }
+        showMsg(msg, T('totpChallenge'), 'err');
+        return;
+      }
+      var secs = noteLoginFail();
+      showMsg(msg, secs ? (T('loginLocked') + ' — ' + secs + 's. ' + T('loginLockedNote')) : T('wrongCreds'), 'err');
     });
+  });
+  var totpBtn = $('#btn-totp-verify');
+  if(totpBtn) totpBtn.addEventListener('click', function(){
+    var code = ($('#totp-code').value || '').trim();
+    var msg = $('#login-msg');
+    var resolver = S.mfaResolver;
+    if(!resolver || !FB.mod.TotpMultiFactorGenerator){ showMsg(msg, T('totpUnavailable'), 'err'); return; }
+    try{
+      var hint = resolver.hints && resolver.hints[0];
+      var assertion = FB.mod.TotpMultiFactorGenerator.assertionForSignIn(hint.uid, code);
+      resolver.resolveSignIn(assertion).then(function(cred){
+        return checkAdmin(cred.user).then(function(res){
+          if(!res || !res.role){ FB.mod.signOut(FB.auth); showMsg(msg, T('accessDenied'), 'err'); return; }
+          return afterLoginSuccess(cred.user, res);
+        });
+      }).catch(function(){ showMsg(msg, T('totpFail'), 'err'); });
+    }catch(e){ showMsg(msg, T('totpUnavailable'), 'err'); }
   });
   $('#btn-forgot').addEventListener('click', function(){
     var email = $('#login-email').value.trim();
     var msg = $('#login-msg');
-    if(!email){ showMsg(msg, T('email'), 'err'); return; }
-    if(!FB.ready){ showMsg(msg, T('fbUnavailable'), 'err'); return; }
+    if(!email){ showMsg(msg, T('resetGeneric'), 'ok'); return; }
+    if(!FB.ready){ showMsg(msg, T('resetGeneric'), 'ok'); return; }
+    // ALWAYS the same generic message — never reveal whether the account exists.
     FB.mod.sendPasswordResetEmail(FB.auth, email).then(function(){
-      showMsg(msg, T('resetSent'), 'ok');
-    }).catch(function(){ showMsg(msg, T('resetFail'), 'err'); });
+      showMsg(msg, T('resetGeneric'), 'ok');
+    }).catch(function(){ showMsg(msg, T('resetGeneric'), 'ok'); });
   });
-  $('#btn-logout').addEventListener('click', function(){
-    if(FB.ready && FB.auth) FB.mod.signOut(FB.auth);
-    location.reload();
+  $('#btn-logout').addEventListener('click', function(){ signOutUser(false); });
+  var actLink = $('#link-activate');
+  if(actLink) actLink.addEventListener('click', function(e){
+    e.preventDefault();
+    var p = $('#activate-panel'); if(p) p.hidden = false;
+    var lp = $('#login-panel'); if(lp) lp.hidden = true;
   });
+  var actBack = $('#btn-activate-back');
+  if(actBack) actBack.addEventListener('click', function(){
+    var p = $('#activate-panel'); if(p) p.hidden = true;
+    var lp = $('#login-panel'); if(lp) lp.hidden = false;
+  });
+  var actCheck = $('#btn-invite-check');
+  if(actCheck) actCheck.addEventListener('click', function(){ checkInviteForActivation(); });
+  var actCreate = $('#btn-create-account');
+  if(actCreate) actCreate.addEventListener('click', function(){ createAccountFromInvite(); });
+}
+/* Load the login-screen settings (hideForgotPassword) before sign-in. */
+function loadLoginSettings(){
+  if(!FB.ready) return Promise.resolve();
+  return FB.mod.getDoc(fdoc(COLLS.settings, 'access')).then(function(snap){
+    var d = snap.exists() ? snap.data() : {};
+    S.hideForgot = d.hideForgotPassword === true;
+    var btn = $('#btn-forgot');
+    if(btn) btn.style.display = S.hideForgot ? 'none' : '';
+  }).catch(function(){});
+}
+/* Invite activation: FIRST verify a valid invite exists for the email;
+   ONLY then show the password form. */
+function checkInviteForActivation(){
+  var email = ($('#invite-email').value || '').trim().toLowerCase();
+  var code = ($('#invite-code').value || '').trim();
+  var msg = $('#activate-msg');
+  if(!email || !code){ showMsg(msg, T('inviteInvalid'), 'err'); return; }
+  if(!FB.ready){ showMsg(msg, T('fbUnavailable'), 'err'); return; }
+  FB.mod.getDoc(fdoc(COLLS.invites, code)).then(function(snap){
+    if(!snap.exists()){ showMsg(msg, T('inviteInvalid'), 'err'); return; }
+    var inv = snap.data() || {}; inv.id = snap.id;
+    var v = validateInviteClaim(inv, email, true, Date.now());
+    if(!v.ok){ showMsg(msg, T('inviteInvalid'), 'err'); return; }
+    S._invite = inv;
+    showMsg(msg, T('inviteValid'), 'ok');
+    var pf = $('#activate-pass-form'); if(pf) pf.hidden = false;
+  }).catch(function(){ showMsg(msg, T('inviteInvalid'), 'err'); });
+}
+function createAccountFromInvite(){
+  var email = ($('#invite-email').value || '').trim().toLowerCase();
+  var pass = $('#invite-pass').value || '';
+  var msg = $('#activate-msg');
+  if(!S._invite){ showMsg(msg, T('inviteInvalid'), 'err'); return; }
+  if(pass.length < 12){ showMsg(msg, T('passwordShort'), 'err'); return; }
+  if(!FB.ready){ showMsg(msg, T('fbUnavailable'), 'err'); return; }
+  FB.mod.createUserWithEmailAndPassword(FB.auth, email, pass).then(function(cred){
+    return FB.mod.sendEmailVerification(cred.user).then(function(){
+      showMsg(msg, T('accountCreated'), 'ok');
+      var pf = $('#activate-pass-form'); if(pf) pf.hidden = true;
+    });
+  }).catch(function(e){
+    showMsg(msg, T('wrongCreds') + (e && e.code ? ' (' + e.code + ')' : ''), 'err');
+  });
+}
+/* Claim an invite after sign-in (verified account, no mg_admins doc yet). */
+function claimInvite(user){
+  var code = ($('#claim-code').value || '').trim();
+  var msg = $('#login-msg');
+  if(!code || !FB.ready){ showMsg(msg, T('inviteInvalid'), 'err'); return; }
+  FB.mod.getDoc(fdoc(COLLS.invites, code)).then(function(snap){
+    if(!snap.exists()){ showMsg(msg, T('inviteInvalid'), 'err'); return; }
+    var inv = snap.data() || {}; inv.id = snap.id;
+    var v = validateInviteClaim(inv, (user.email || '').toLowerCase(), user.emailVerified === true, Date.now());
+    if(!v.ok){ showMsg(msg, T('inviteInvalid'), 'err'); return; }
+    var batch = FB.mod.writeBatch(FB.db);
+    batch.set(fdoc(COLLS.admins, user.uid), { email:user.email, role:'staff',
+      permissions: inv.permissions || {}, revoked:false, invitedBy: inv.createdBy || null,
+      inviteId: code, createdAt: new Date().toISOString() });
+    // Rules allow the claimer to change ONLY used/usedBy on the invite.
+    batch.update(fdoc(COLLS.invites, code), { used:true, usedBy:user.uid });
+    return batch.commit().then(function(){
+      writeAudit('invite.claim', COLLS.invites + '/' + code, null, {by:user.email});
+      showMsg(msg, T('claimDone'), 'ok');
+      return checkAdmin(user).then(function(res){
+        if(res && res.role) return afterLoginSuccess(user, res);
+      });
+    });
+  }).catch(function(){ showMsg(msg, T('inviteInvalid'), 'err'); });
+}
+/* TOTP enrollment (owner, from the Security screen). Guarded: if the
+   multi-factor SDK path is missing, report it plainly instead of faking it. */
+function enrollTotpStart(){
+  if(!FB.ready || !S.user){ toast(T('fbUnavailable')); return Promise.resolve(false); }
+  if(!FB.mod.multiFactor || !FB.mod.TotpMultiFactorGenerator){ toast(T('totpUnavailable')); return Promise.resolve(false); }
+  try{
+    var session = FB.mod.multiFactor(S.user).getSession();
+    return Promise.resolve(session).then(function(sess){
+      return FB.mod.TotpMultiFactorGenerator.generateSecret(sess);
+    }).then(function(secret){
+      S.totpSecret = secret;
+      var el = $('#totp-secret'); if(el) el.textContent = secret.secretKey || '';
+      var qr = $('#totp-uri'); if(qr) qr.textContent = secret.generateQrCodeUrl ? secret.generateQrCodeUrl() : '';
+      var panel = $('#totp-enroll-panel'); if(panel) panel.hidden = false;
+      return true;
+    }).catch(function(){ toast(T('totpUnavailable')); return false; });
+  }catch(e){ toast(T('totpUnavailable')); return Promise.resolve(false); }
+}
+function enrollTotpFinish(){
+  var code = ($('#totp-enroll-code').value || '').trim();
+  if(!S.totpSecret){ toast(T('totpUnavailable')); return; }
+  try{
+    var assertion = FB.mod.TotpMultiFactorGenerator.assertionForEnrollment(S.totpSecret, code);
+    FB.mod.multiFactor(S.user).enroll(assertion, 'authenticator').then(function(){
+      toast(T('totpEnrolled'));
+      writeAudit('security.totp-enroll', 'mg_admins/' + S.user.uid, null, {email:S.user.email});
+      renderSection('security');
+    }).catch(function(){ toast(T('totpFail')); });
+  }catch(e){ toast(T('totpUnavailable')); }
 }
 
 /* ---------- dashboard ---------- */
@@ -473,7 +1169,20 @@ function renderDashboard(){
     '<div class="stat"><b>'+clicks+'</b><span>'+esc(T('adClicks'))+'</span></div>' +
     '<div class="stat"><b>'+D.subscriptions.length+'</b><span>'+esc(T('subscriptions'))+'</span></div>' +
     '<div class="stat"><b>'+D.places.filter(function(p){return p.featured;}).length+'</b><span>'+esc(T('featured'))+'</span></div>' +
+    '<div class="stat"><b>'+D.places.filter(function(p){return (p.photos||[]).length;}).length+'/'+places.length+'</b><span>'+esc(T('photosCoverage'))+'</span></div>' +
+    '<div class="stat"><b>'+D.ratings.filter(function(r){return r.visible===false;}).length+'</b><span>'+esc(T('pendingRatings'))+'</span></div>' +
+    '<div class="stat"><b>'+D.ads.filter(function(a){return a.active!==false;}).length+'</b><span>'+esc(T('activeAds'))+'</span></div>' +
+    '<div class="stat"><b>'+D.admins.filter(function(a){return a.role==='staff';}).length+'</b><span>'+esc(T('staffCount'))+'</span></div>' +
+    '<div class="stat"><b>'+D.devices.filter(function(d){return d.blocked===true;}).length+'</b><span>'+esc(T('blockedDevices'))+'</span></div>' +
+    '<div class="stat"><b>'+(S.seedMarker && S.seedMarker.done ? esc(T('seedDone2')) : esc(T('seedNotDone')))+'</b><span>'+esc(T('seedStatus'))+'</span></div>' +
     '</div>' +
+    '<div class="card"><h3>'+esc(T('quickActions'))+'</h3><div class="row">' +
+      '<button class="btn primary" data-go="places">'+esc(T('addPlace'))+'</button>' +
+      '<button class="btn" data-go="pages">'+esc(T('newPage'))+'</button>' +
+      '<button class="btn" data-go="users">'+esc(T('newInvite'))+'</button>' +
+      '<button class="btn" data-go="ads">'+esc(T('newAd'))+'</button>' +
+      '<button class="btn" data-go="seed">'+esc(T('seedStatus'))+'</button>' +
+    '</div></div>' +
     '<div class="grid c2"><div class="card"><h3>'+esc(T('byCat'))+'</h3>' +
       cats.map(function(c){ return '<div class="row" style="justify-content:space-between"><span>'+esc(L(c.name)||c.id)+'</span><b>'+(byCat[c.id]||0)+'</b></div>'; }).join('') +
     '</div><div class="card"><h3>'+esc(T('byGov'))+'</h3>' +
@@ -486,6 +1195,9 @@ function renderDashboard(){
         recent.map(function(a){ return '<tr><td>'+esc((a.at||'').slice(0,16).replace('T',' '))+'</td><td>'+esc(a.byEmail||a.by||'')+'</td><td>'+esc(a.action||'')+'</td><td dir="ltr">'+esc(a.target||'')+'</td></tr>'; }).join('') + '</table>'
       : '<p class="muted">'+esc(T('noData'))+'</p>') +
     '</div>';
+  $$('#sec-dashboard [data-go]').forEach(function(b){
+    b.addEventListener('click', function(){ showSection(b.getAttribute('data-go')); });
+  });
 }
 
 /* ---------- places ---------- */
@@ -1456,46 +2168,151 @@ function renderSettings(){
 
 /* ---------- users & managers ---------- */
 var MGR_SECTIONS = ['dashboard','places','import','categories','services','partners','ads','sponsored','payment','languages','homepage','settings','users','ratings','trips','audit','bot','seed'];
+function permMatrixHTML(prefix, perms){
+  perms = perms || {};
+  var html = '<div class="table-wrap"><table><tr><th>'+esc(T('permissions'))+'</th><th>'+esc(T('permView'))+'</th><th>'+esc(T('permEdit'))+'</th><th>'+esc(T('permDelete'))+'</th></tr>';
+  PERM_MODULES.forEach(function(m){
+    var p = perms[m] || {};
+    html += '<tr><td>'+esc(moduleLabel(m))+'</td>' +
+      '<td><input type="checkbox" data-perm="'+prefix+':'+m+':view"'+(p.view?' checked':'')+'></td>' +
+      '<td><input type="checkbox" data-perm="'+prefix+':'+m+':edit"'+(p.edit?' checked':'')+'></td>' +
+      '<td><input type="checkbox" data-perm="'+prefix+':'+m+':delete"'+(p.delete?' checked':'')+'></td></tr>';
+  });
+  return html + '</table></div>';
+}
+function moduleLabel(m){
+  var map = { places:'navPlaces', services:'navServices', categories:'navCategories',
+    ads:'navAds', sponsored:'navSponsored', photos:'navPhotos', translations:'navLanguages',
+    ratings:'navRatings', reports:'navReports', users:'navUsers', settings:'navSettings', pages:'navPages' };
+  return T(map[m] || m);
+}
+function readPermMatrix(prefix, scope){
+  var perms = {};
+  (scope || document).querySelectorAll('[data-perm]').forEach(function(cb){
+    var parts = cb.getAttribute('data-perm').split(':');
+    if(parts[0] !== prefix) return;
+    perms[parts[1]] = perms[parts[1]] || {};
+    perms[parts[1]][parts[2]] = cb.checked === true;
+  });
+  return perms;
+}
 function renderUsers(){
   var el = $('#sec-users');
-  el.innerHTML =
-    '<div class="card"><h3>'+esc(T('managers'))+' ('+D.admins.length+')</h3>' +
-    '<p class="muted small">'+esc(T('inviteNote'))+'</p>' +
+  var html = '';
+  if(S.isOwner){
+    html += '<div class="card"><h3>'+esc(T('staffList'))+' ('+D.admins.length+')</h3>' +
+    '<p class="muted small">'+esc(T('staffNote'))+'</p>' +
     '<div class="table-wrap"><table><tr><th>'+esc(T('email'))+'</th><th>'+esc(T('role'))+'</th><th>'+esc(T('permissions'))+'</th><th>'+esc(T('actions'))+'</th></tr>' +
     D.admins.map(function(a){
-      var perms = a.permissions && a.permissions.all ? 'all' : (a.permissions ? Object.keys(a.permissions).filter(function(k){ return a.permissions[k]; }).join(', ') : '—');
-      return '<tr><td dir="ltr">'+esc(a.email||a.id)+'</td><td>'+esc(a.role||'')+'</td><td>'+esc(perms)+'</td>' +
-        '<td>'+(S.isOwner && S.user && a.id !== S.user.uid ? '<button class="btn small danger" data-mgr-del="'+escAttr(a.id)+'">'+esc(T('remove'))+'</button>' : '')+'</td></tr>';
-    }).join('') + '</table></div>' +
-    (S.isOwner ? '<div class="form-grid" style="margin-top:12px">' +
-    '<div><label>'+esc(T('uid'))+'</label><input id="mgr-uid" dir="ltr"></div>' +
-    '<div><label>'+esc(T('email'))+'</label><input id="mgr-email" dir="ltr"></div>' +
-    '<div><label>'+esc(T('role'))+'</label><select id="mgr-role"><option value="admin">admin</option><option value="editor">editor</option><option value="viewer">viewer</option></select></div>' +
-    '<div><label>'+esc(T('permissions'))+'</label><div id="mgr-perms">' +
-      MGR_SECTIONS.map(function(s){ return '<label style="display:inline-block;margin-inline-end:10px"><input type="checkbox" value="'+s+'" checked> '+s+'</label>'; }).join('') +
-    '</div></div></div>' +
-    '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-mgr-add">'+esc(T('addManager'))+'</button></div>'
-    : '<p class="muted small">'+esc(T('ownerOnly'))+'</p>') + '</div>' +
-    '<div class="card"><h3>'+esc(T('user'))+' ('+D.users.length+')</h3>' +
+      var isOwnerRow = a.role === 'owner' || a.id === OWNER_UID;
+      var perms = a.permissions && a.permissions.all ? 'all' : (a.permissions ? Object.keys(a.permissions).filter(function(k){ return a.permissions[k] && (a.permissions[k].view || a.permissions[k].edit || a.permissions[k].delete); }).join(', ') : '—');
+      return '<tr><td dir="ltr">'+esc(a.email||a.id)+'</td><td>'+esc(isOwnerRow ? T('ownerRow') : (a.role||'staff'))+(a.revoked ? ' — '+esc(T('staffRevoke')) : '')+'</td><td>'+esc(perms)+'</td>' +
+        '<td>'+(isOwnerRow ? '' :
+          '<button class="btn small" data-mgr-edit="'+escAttr(a.id)+'">'+esc(T('permMatrix'))+'</button> ' +
+          (a.revoked ? '<button class="btn small" data-mgr-restore="'+escAttr(a.id)+'">'+esc(T('staffRestore'))+'</button> ' : '<button class="btn small danger" data-mgr-revoke="'+escAttr(a.id)+'">'+esc(T('staffRevoke'))+'</button> ') +
+          '<button class="btn small danger" data-mgr-del="'+escAttr(a.id)+'">'+esc(T('remove'))+'</button>')+'</td></tr>';
+    }).join('') + '</table></div></div>' +
+    '<div class="card" id="staff-edit-card" hidden><h3>'+esc(T('permMatrix'))+'</h3><div id="staff-edit-body"></div></div>' +
+    '<div class="card"><h3>'+esc(T('addManager'))+'</h3>' +
+    '<p class="muted small">لإضافة مدير: أنشئ دعوة بالبريد والصلاحيات، ثم شارك رابط الدعوة معه — يفعّل حسابه بنفسه ولا نرسل أي كلمة مرور.</p>' +
+    '<p class="muted small">'+esc(T('inviteLink'))+'</p>' +
+    '<div class="form-grid"><div><label>'+esc(T('inviteEmail'))+'</label><input id="inv-email" dir="ltr"></div>' +
+    '<div><label>'+esc(T('inviteExpiryDays'))+'</label><input id="inv-days" type="number" value="7" min="1" max="365"></div></div>' +
+    '<div style="margin-top:10px">'+permMatrixHTML('inv', {})+'</div>' +
+    '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-inv-create">'+esc(T('inviteCreate'))+'</button></div>' +
+    '<div id="inv-result" style="margin-top:10px"></div></div>' +
+    '<div class="card"><h3>'+esc(T('inviteList'))+' ('+D.invites.length+')</h3>' +
+    (D.invites.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('inviteEmail'))+'</th><th>'+esc(T('inviteCode'))+'</th><th>'+esc(T('inviteExpiryDays'))+'</th><th>'+esc(T('codeStatus'))+'</th><th>'+esc(T('actions'))+'</th></tr>' +
+      D.invites.map(function(inv){
+        var st = inv.used ? T('inviteUsed') : (inv.revoked ? T('inviteRevoked') : (inv.expiresAt && inv.expiresAt < Date.now() ? T('codeExpired') : T('inviteActive')));
+        return '<tr><td dir="ltr">'+esc(inv.email||'')+'</td><td dir="ltr">'+esc(inv.id)+'</td><td>'+esc(fmtDateShort(inv.expiresAt))+'</td><td>'+esc(st)+'</td>' +
+          '<td>'+(inv.used || inv.revoked ? '' : '<button class="btn small danger" data-inv-revoke="'+escAttr(inv.id)+'">'+esc(T('codeRevoke'))+'</button> ') +
+          '<button class="btn small danger" data-inv-del="'+escAttr(inv.id)+'">'+esc(T('del'))+'</button></td></tr>';
+      }).join('') + '</table></div>' : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>';
+  } else {
+    html += '<div class="card"><p class="muted">'+esc(T('ownerOnly'))+'</p></div>';
+  }
+  html += '<div class="card"><h3>'+esc(T('user'))+' ('+D.users.length+')</h3>' +
     (D.users.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('email'))+'</th><th>'+esc(T('role'))+'</th><th>'+esc(T('paidAccess'))+'</th></tr>' +
       D.users.map(function(u){ return '<tr><td dir="ltr">'+esc(u.email||u.id)+'</td><td>'+esc(u.role||'user')+'</td><td>'+(u.paidAccess?'✓':'—')+'</td></tr>'; }).join('') + '</table></div>'
     : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>';
+  el.innerHTML = html;
   el.querySelectorAll('[data-mgr-del]').forEach(function(b){
     b.onclick = function(){
+      var a = findIn('admins', b.getAttribute('data-mgr-del'));
+      if(a && (a.role === 'owner' || a.id === OWNER_UID)){ toast(T('ownerRow')); return; }
       if(!window.confirm(T('confirmDelete'))) return;
       deleteDoc('admins', b.getAttribute('data-mgr-del')).then(function(){ toast(T('deleted')); renderUsers(); });
     };
   });
-  var addBtn = $('#btn-mgr-add');
-  if(addBtn) addBtn.onclick = function(){
-    var uid = $('#mgr-uid').value.trim();
-    var email = $('#mgr-email').value.trim();
-    if(!uid || !email){ toast(T('uid') + ' + ' + T('email')); return; }
-    var perms = {};
-    $$('#mgr-perms input:checked').forEach(function(cb){ perms[cb.value] = true; });
-    writeDoc('admins', uid, {email:email, role:$('#mgr-role').value, permissions:perms, createdAt:new Date().toISOString(), createdBy:S.user?S.user.email:''}, 'create')
-      .then(function(){ toast(T('saved')); renderUsers(); });
+  el.querySelectorAll('[data-mgr-revoke]').forEach(function(b){
+    b.onclick = function(){
+      var a = findIn('admins', b.getAttribute('data-mgr-revoke'));
+      if(!a) return;
+      var data = Object.assign({}, a); delete data.id; data.revoked = true;
+      writeDoc('admins', a.id, data, 'revoke').then(function(){ toast(T('saved')); renderUsers(); });
+    };
+  });
+  el.querySelectorAll('[data-mgr-restore]').forEach(function(b){
+    b.onclick = function(){
+      var a = findIn('admins', b.getAttribute('data-mgr-restore'));
+      if(!a) return;
+      var data = Object.assign({}, a); delete data.id; data.revoked = false;
+      writeDoc('admins', a.id, data, 'restore').then(function(){ toast(T('saved')); renderUsers(); });
+    };
+  });
+  el.querySelectorAll('[data-mgr-edit]').forEach(function(b){
+    b.onclick = function(){
+      var a = findIn('admins', b.getAttribute('data-mgr-edit'));
+      if(!a) return;
+      var card = $('#staff-edit-card'); var body = $('#staff-edit-body');
+      card.hidden = false;
+      body.innerHTML = '<p><b dir="ltr">'+esc(a.email||a.id)+'</b></p>' + permMatrixHTML('staff', a.permissions || {}) +
+        '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-staff-save">'+esc(T('save'))+'</button></div>';
+      $('#btn-staff-save').onclick = function(){
+        var perms = readPermMatrix('staff', body);
+        var data = Object.assign({}, a); delete data.id; data.permissions = perms;
+        writeDoc('admins', a.id, data, 'permissions').then(function(){ toast(T('saved')); renderUsers(); });
+      };
+      card.scrollIntoView();
+    };
+  });
+  var createBtn = $('#btn-inv-create');
+  if(createBtn) createBtn.onclick = function(){
+    var email = ($('#inv-email').value || '').trim().toLowerCase();
+    var days = parseInt(($('#inv-days').value || '7'), 10) || 7;
+    if(!email || email.indexOf('@') < 0){ toast(T('email')); return; }
+    var perms = readPermMatrix('inv', el);
+    var code = 'INV-' + randHex(4).toUpperCase();
+    var inv = { email:email, permissions:perms, expiresAt: Date.now() + days*86400000,
+      used:false, usedBy:null, revoked:false, createdBy: S.user ? S.user.uid : 'owner',
+      createdAt: new Date().toISOString() };
+    writeDoc('invites', code, inv, 'invite.create').then(function(){
+      var link = (window.MG_ADMIN_URL || location.origin + location.pathname) + '#invite=' + code;
+      var res = $('#inv-result');
+      if(res) res.innerHTML = '<p class="msg ok">'+esc(T('inviteLink'))+'</p><div class="row"><input readonly dir="ltr" value="'+escAttr(link)+'" id="inv-link-out"><button class="btn" id="btn-inv-copy">'+esc(T('copy'))+'</button></div>';
+      var cp = $('#btn-inv-copy');
+      if(cp) cp.onclick = function(){
+        var inp = $('#inv-link-out'); if(inp){ inp.select(); try{ document.execCommand('copy'); }catch(e){} }
+        toast(T('codeCopied'));
+      };
+      toast(T('saved')); renderUsers();
+    });
   };
+  el.querySelectorAll('[data-inv-revoke]').forEach(function(b){
+    b.onclick = function(){
+      var inv = findIn('invites', b.getAttribute('data-inv-revoke'));
+      if(!inv) return;
+      var data = Object.assign({}, inv); delete data.id; data.revoked = true;
+      writeDoc('invites', inv.id, data, 'invite.revoke').then(function(){ toast(T('saved')); renderUsers(); });
+    };
+  });
+  el.querySelectorAll('[data-inv-del]').forEach(function(b){
+    b.onclick = function(){
+      if(!window.confirm(T('confirmDelete'))) return;
+      deleteDoc('invites', b.getAttribute('data-inv-del')).then(function(){ toast(T('deleted')); renderUsers(); });
+    };
+  });
 }
 
 /* ---------- ratings moderation ---------- */
@@ -1736,6 +2553,8 @@ function renderBot(){
 function renderAudit(){
   var el = $('#sec-audit');
   var list = (D.audit||[]).filter(function(a){
+    // Staff see ONLY their own entries; owner sees all. No delete control.
+    if(!S.isOwner && S.user && a.by !== S.user.uid) return false;
     if(S.auditFilter === 'all') return true;
     return a.action === S.auditFilter;
   }).slice(0, 200);
@@ -1772,10 +2591,11 @@ function renderSeed(){
   var btn = $('#btn-seed-run');
   if(btn) btn.onclick = function(){ seedImport(); };
 }
-function seedImport(){
+function seedImport(opts){
+  opts = opts || {};
   var seed = window.MG_SEED;
   if(!seed){ toast(T('seedEmpty')); return Promise.resolve(); }
-  if(FB.ready && D.places.length){
+  if(FB.ready && D.places.length && !opts.quiet){
     if(!window.confirm(T('seedTitle') + ' — ' + D.places.length + ' places already exist. Overwrite?')) return Promise.resolve();
   }
   var prog = $('#seed-progress');
@@ -1784,6 +2604,7 @@ function seedImport(){
     D.places = seed.places.map(function(p){ return JSON.parse(JSON.stringify(p)); });
     D.services = seed.services.map(function(p){ return JSON.parse(JSON.stringify(p)); });
     D.categories = seed.categories.map(function(p){ return JSON.parse(JSON.stringify(p)); });
+    D.pages = (seed.pages || []).map(function(p){ return JSON.parse(JSON.stringify(p)); });
     D.translations = seed.translations || {};
     D.languages = seed.languages || [];
     D.settings = seed.settings || {};
@@ -1808,6 +2629,9 @@ function seedImport(){
   batchWrite(COLLS.places, seed.places.map(function(p){ var c = Object.assign({}, p); var id = c.id; delete c.id; return {id:id, data:c}; }));
   batchWrite(COLLS.services, seed.services.map(function(p){ var c = Object.assign({}, p); var id = c.id; delete c.id; return {id:id, data:c}; }));
   batchWrite(COLLS.categories, seed.categories.map(function(p){ var c = Object.assign({}, p); var id = c.id; delete c.id; return {id:id, data:c}; }));
+  if(seed.pages && seed.pages.length){
+    batchWrite(COLLS.pages, seed.pages.map(function(p){ var c = Object.assign({}, p); var id = c.id; delete c.id; return {id:id, data:c}; }));
+  }
   Object.keys(seed.translations||{}).forEach(function(code){
     chain = chain.then(function(){ return FB.mod.setDoc(FB.mod.doc(FB.db, COLLS.translations, code), seed.translations[code]); });
   });
@@ -1822,6 +2646,641 @@ function seedImport(){
   }).then(function(){ return loadAll(); }).then(function(){
     setProg(T('seedDone')); toast(T('seedDone')); renderSeed();
   }).catch(function(e){ setProg('Error: ' + (e && e.message)); });
+}
+
+/* ---------- devices & sessions ---------- */
+function renderDevices(){
+  var el = $('#sec-devices');
+  if(!S.isOwner){ el.innerHTML = '<div class="card"><p class="msg err">'+esc(T('ownerOnly'))+'</p></div>'; return; }
+  var q = (S.devicesQuery || '').toLowerCase();
+  var list = D.devices.filter(function(d){
+    if(S.devicesFilter === 'blocked' && d.blocked !== true) return false;
+    if(S.devicesFilter === 'active' && d.blocked === true) return false;
+    if(q && String(d.deviceId||'').toLowerCase().indexOf(q) < 0 && String(d.browser||'').toLowerCase().indexOf(q) < 0 && String(d.os||'').toLowerCase().indexOf(q) < 0) return false;
+    return true;
+  });
+  el.innerHTML = '<div class="card"><h3>'+esc(T('devicesTitle'))+' ('+D.devices.length+')</h3>' +
+    '<p class="muted small" style="white-space:pre-line">'+esc(T('devicesNote'))+'</p>' +
+    '<p class="muted small">'+esc(T('anonAuthNote'))+'</p>' +
+    '<div class="row"><input id="dev-q" placeholder="'+escAttr(T('search'))+'" value="'+escAttr(S.devicesQuery||'')+'" style="flex:1">' +
+    '<select id="dev-f" style="width:160px"><option value="all"'+(S.devicesFilter==='all'?' selected':'')+'>'+esc(T('all'))+'</option>' +
+    '<option value="active"'+(S.devicesFilter==='active'?' selected':'')+'>'+esc(T('active'))+'</option>' +
+    '<option value="blocked"'+(S.devicesFilter==='blocked'?' selected':'')+'>'+esc(T('blocked'))+'</option></select>' +
+    '<button class="btn" id="btn-dev-refresh">'+esc(T('devicesRefresh'))+'</button></div>' +
+    (list.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('devId'))+'</th><th>'+esc(T('devType'))+'</th><th>'+esc(T('devBrowser'))+'</th><th>'+esc(T('devOS'))+'</th><th>'+esc(T('devFirst'))+'</th><th>'+esc(T('devLast'))+'</th><th>'+esc(T('devLoc'))+'</th><th>'+esc(T('devStatus'))+'</th><th>'+esc(T('actions'))+'</th></tr>' +
+    list.map(function(d){
+      var loc = [d.ipCity, d.ipCountry].filter(Boolean).join(', ') || (d.tz || '—');
+      return '<tr'+(d.blocked?' class="draft-row"':'')+'><td dir="ltr">'+esc(shortId(d.deviceId||d.id))+'</td><td>'+esc(d.deviceType||'—')+'</td><td>'+esc(d.browser||'—')+'</td><td>'+esc(d.os||'—')+'</td><td>'+esc(fmtDate(d.firstSeen))+'</td><td>'+esc(fmtDate(d.lastSeen))+'</td><td>'+esc(loc)+'</td><td>'+esc(d.blocked ? T('blocked') : T('active'))+'</td>' +
+        '<td><button class="btn small '+(d.blocked?'':'danger')+'" data-dev-toggle="'+escAttr(d.id)+'">'+esc(d.blocked ? T('unblock') : T('block'))+'</button></td></tr>';
+    }).join('') + '</table></div>' : '<p class="muted">'+esc(T('devicesEmpty'))+'</p>') + '</div>';
+  $('#dev-q').oninput = function(e){ S.devicesQuery = e.target.value; renderDevices(); var inp = $('#dev-q'); if(inp){ inp.focus(); inp.setSelectionRange(inp.value.length, inp.value.length); } };
+  $('#dev-f').onchange = function(e){ S.devicesFilter = e.target.value; renderDevices(); };
+  $('#btn-dev-refresh').onclick = function(){ loadAll().then(function(){ renderDevices(); }); };
+  el.querySelectorAll('[data-dev-toggle]').forEach(function(b){
+    b.onclick = function(){
+      var d = findIn('devices', b.getAttribute('data-dev-toggle'));
+      if(!d) return;
+      var data = Object.assign({}, d); delete data.id;
+      data.blocked = d.blocked !== true;
+      data.blockedAt = data.blocked ? Date.now() : null;
+      data.blockedBy = data.blocked ? (S.user && S.user.email) : null;
+      writeDoc('devices', d.id, data, data.blocked ? 'device.block' : 'device.unblock')
+        .then(function(){ toast(T('saved')); renderDevices(); });
+    };
+  });
+}
+
+/* ---------- access mode ---------- */
+function renderAccess(){
+  var el = $('#sec-access');
+  if(!S.isOwner){ el.innerHTML = '<div class="card"><p class="msg err">'+esc(T('ownerOnly'))+'</p></div>'; return; }
+  var acc = (D.settings && D.settings.access) || {};
+  var mode = acc.mode || 'public';
+  function modeRadio(v, label){
+    return '<label style="display:block;margin:6px 0"><input type="radio" name="acc-mode" value="'+v+'"'+(mode===v?' checked':'')+'> '+esc(label)+'</label>';
+  }
+  el.innerHTML = '<div class="card"><h3>'+esc(T('accessTitle'))+'</h3>' +
+    '<p class="muted small" style="white-space:pre-line">'+esc(T('accessNote'))+'</p>' +
+    modeRadio('public', T('accessModePublic')) + modeRadio('passcode', T('accessModePasscode')) + modeRadio('codes', T('accessModeCodes')) +
+    '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-acc-mode">'+esc(T('save'))+'</button></div></div>' +
+    '<div class="card"><h3>'+esc(T('passcodeSet'))+'</h3>' +
+    '<p class="muted small">'+esc(acc.passcodeHash ? T('passcodeSet2') : T('passcodeNotSet'))+'</p>' +
+    '<div class="form-grid"><div><label>'+esc(T('passcodeNew'))+'</label><input id="acc-pass1" type="password" dir="ltr"></div>' +
+    '<div><label>'+esc(T('passcodeConfirm'))+'</label><input id="acc-pass2" type="password" dir="ltr"></div></div>' +
+    '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-acc-pass">'+esc(T('passcodeChange'))+'</button></div></div>' +
+    '<div class="card"><h3>'+esc(T('codeGen'))+'</h3>' +
+    '<div class="form-grid"><div><label>'+esc(T('codeCount'))+'</label><input id="acc-code-count" type="number" value="5" min="1" max="50"></div>' +
+    '<div><label>'+esc(T('codeLabel'))+'</label><input id="acc-code-label"></div>' +
+    '<div><label>'+esc(T('codeExpiry'))+'</label><input id="acc-code-exp" type="date"></div>' +
+    '<div><label>'+esc(T('codeMaxUses'))+'</label><input id="acc-code-max" type="number" value="1" min="1"></div></div>' +
+    '<div class="row" style="margin-top:10px"><label><input type="checkbox" id="acc-code-single" checked> '+esc(T('codeSingle'))+'</label>' +
+    '<button class="btn primary" id="btn-acc-gen">'+esc(T('codeGenerate'))+'</button></div>' +
+    '<div id="acc-gen-out" style="margin-top:10px"></div></div>' +
+    '<div class="card"><h3>'+esc(T('codeGen'))+' ('+D.accessCodes.length+')</h3>' +
+    (D.accessCodes.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('codeLabel'))+'</th><th>'+esc(T('codeHash'))+'</th><th>'+esc(T('codeUses'))+'</th><th>'+esc(T('codeExpiry'))+'</th><th>'+esc(T('codeStatus'))+'</th><th>'+esc(T('actions'))+'</th></tr>' +
+    D.accessCodes.map(function(c){
+      var st = c.revoked ? T('codeRevoked') : (c.expiresAt && c.expiresAt < Date.now() ? T('codeExpired') : ((c.maxUses && (c.uses||0) >= c.maxUses) ? T('codeUsedUp') : T('inviteActive')));
+      return '<tr><td>'+esc(c.label||'')+'</td><td dir="ltr">'+esc(String(c.id||'').slice(0,12))+'</td><td>'+esc(String(c.uses||0)+' / '+String(c.maxUses||'∞'))+'</td><td>'+esc(fmtDateShort(c.expiresAt))+'</td><td>'+esc(st)+'</td>' +
+        '<td>'+(c.revoked ? '<button class="btn small" data-code-enable="'+escAttr(c.id)+'">'+esc(T('codeEnable'))+'</button> ' : '<button class="btn small danger" data-code-revoke="'+escAttr(c.id)+'">'+esc(T('codeRevoke'))+'</button> ') +
+        '<button class="btn small danger" data-code-del="'+escAttr(c.id)+'">'+esc(T('del'))+'</button></td></tr>';
+    }).join('') + '</table></div>' : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>' +
+    '<div class="card"><h3>'+esc(T('sessions'))+' ('+D.accessSessions.length+')</h3>' +
+    (D.accessSessions.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('sessionDevice'))+'</th><th>'+esc(T('accessTitle'))+'</th><th>'+esc(T('date'))+'</th><th>'+esc(T('sessionExpires'))+'</th><th>'+esc(T('codeStatus'))+'</th><th>'+esc(T('actions'))+'</th></tr>' +
+    D.accessSessions.map(function(s){
+      var st = s.revoked ? T('sessionRevoked') : (s.expiresAt && s.expiresAt < Date.now() ? T('codeExpired') : T('active'));
+      return '<tr><td dir="ltr">'+esc(shortId(s.deviceId||s.id))+'</td><td>'+esc(s.mode||'')+'</td><td>'+esc(fmtDate(s.createdAt))+'</td><td>'+esc(fmtDate(s.expiresAt))+'</td><td>'+esc(st)+'</td>' +
+        '<td>'+(s.revoked ? '' : '<button class="btn small danger" data-sess-revoke="'+escAttr(s.id)+'">'+esc(T('sessionRevoke'))+'</button>')+'</td></tr>';
+    }).join('') + '</table></div>' : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>' +
+    '<div class="card"><h3>'+esc(T('hideForgot'))+'</h3>' +
+    '<p class="muted small">'+esc(T('hideForgotNote'))+'</p>' +
+    '<label><input type="checkbox" id="acc-hide-forgot"'+(acc.hideForgotPassword?' checked':'')+'> '+esc(T('hideForgot'))+'</label>' +
+    '<div class="form-grid" style="margin-top:10px"><div><label>'+esc(T('sessionTimeout'))+'</label><input id="acc-timeout" type="number" value="'+escAttr(String(acc.sessionTimeoutMin || 30))+'" min="5" max="480"></div></div>' +
+    '<p class="muted small">'+esc(T('sessionTimeoutNote'))+'</p>' +
+    '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-acc-sec">'+esc(T('save'))+'</button></div></div>';
+  $('#btn-acc-mode').onclick = function(){
+    var v = 'public';
+    $$('input[name="acc-mode"]').forEach(function(r){ if(r.checked) v = r.value; });
+    var next = Object.assign({}, acc); next.mode = v;
+    writeDoc('settings', 'access', next, 'access.mode').then(function(){ toast(T('accessModeSaved')); renderAccess(); });
+  };
+  $('#btn-acc-pass').onclick = function(){
+    var p1 = $('#acc-pass1').value, p2 = $('#acc-pass2').value;
+    if(p1.length < 8){ toast(T('passcodeShort')); return; }
+    if(p1 !== p2){ toast(T('passcodeMismatch')); return; }
+    var salt = randHex(16);
+    sha256Hex(salt + p1).then(function(hash){
+      var next = Object.assign({}, acc); next.passcodeSalt = salt; next.passcodeHash = hash;
+      return writeDoc('settings', 'access', next, 'access.passcode');
+    }).then(function(){ toast(T('passcodeSaved')); renderAccess(); })
+      .catch(function(){ toast(T('passcodeShort')); });
+  };
+  $('#btn-acc-gen').onclick = function(){
+    var count = parseInt($('#acc-code-count').value || '5', 10) || 5;
+    var label = $('#acc-code-label').value || '';
+    var expVal = $('#acc-code-exp').value;
+    var maxUses = $('#acc-code-single').checked ? 1 : (parseInt($('#acc-code-max').value || '1', 10) || 1);
+    var out = $('#acc-gen-out');
+    out.innerHTML = '<p class="muted">'+esc(T('codeShowOnce'))+'</p><div id="acc-gen-list"></div>';
+    var plain = [];
+    var chain = Promise.resolve();
+    for(var i=0;i<count;i++){
+      (function(){
+        var code = genCode();
+        chain = chain.then(function(){
+          return sha256Hex(code).then(function(hash){
+            plain.push(code);
+            return writeDoc('accessCodes', hash, { label:label, single: maxUses === 1, singleUse: maxUses === 1,
+              expiresAt: expVal ? new Date(expVal + 'T23:59:59').getTime() : null,
+              maxUses: maxUses, uses: 0, revoked:false,
+              createdAt: new Date().toISOString(), createdBy: S.user ? S.user.email : '' }, 'code.create');
+          });
+        });
+      })();
+    }
+    chain.then(function(){
+      var list = $('#acc-gen-list');
+      if(list) list.innerHTML = plain.map(function(c){
+        return '<div class="row"><input readonly dir="ltr" value="'+escAttr(c)+'"><button class="btn small" data-copy-code="'+escAttr(c)+'">'+esc(T('copy'))+'</button></div>';
+      }).join('');
+      $$('[data-copy-code]').forEach(function(b){
+        b.onclick = function(){
+          var v = b.getAttribute('data-copy-code');
+          if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(v).then(function(){ toast(T('codeCopied')); });
+          else toast(T('codeCopied'));
+        };
+      });
+      loadAll().then(function(){ renderAccess(); });
+    });
+  };
+  el.querySelectorAll('[data-code-revoke],[data-code-enable]').forEach(function(b){
+    b.onclick = function(){
+      var id = b.getAttribute('data-code-revoke') || b.getAttribute('data-code-enable');
+      var c = findIn('accessCodes', id); if(!c) return;
+      var data = Object.assign({}, c); delete data.id; data.revoked = !c.revoked;
+      writeDoc('accessCodes', id, data, 'code.revoke').then(function(){ toast(T('saved')); renderAccess(); });
+    };
+  });
+  el.querySelectorAll('[data-code-del]').forEach(function(b){
+    b.onclick = function(){
+      if(!window.confirm(T('confirmDelete'))) return;
+      deleteDoc('accessCodes', b.getAttribute('data-code-del')).then(function(){ toast(T('deleted')); renderAccess(); });
+    };
+  });
+  el.querySelectorAll('[data-sess-revoke]').forEach(function(b){
+    b.onclick = function(){
+      var s = findIn('accessSessions', b.getAttribute('data-sess-revoke')); if(!s) return;
+      var data = Object.assign({}, s); delete data.id; data.revoked = true;
+      writeDoc('accessSessions', s.id, data, 'session.revoke').then(function(){ toast(T('saved')); renderAccess(); });
+    };
+  });
+  $('#btn-acc-sec').onclick = function(){
+    var next = Object.assign({}, acc);
+    next.hideForgotPassword = $('#acc-hide-forgot').checked === true;
+    next.sessionTimeoutMin = parseInt($('#acc-timeout').value || '30', 10) || 30;
+    writeDoc('settings', 'access', next, 'access.security').then(function(){
+      S.hideForgot = next.hideForgotPassword;
+      var fb = $('#btn-forgot'); if(fb) fb.style.display = S.hideForgot ? 'none' : '';
+      toast(T('saved')); renderAccess();
+    });
+  };
+}
+
+/* ---------- photos overview ---------- */
+function renderPhotos(){
+  var el = $('#sec-photos');
+  var withP = D.places.filter(function(p){ return (p.photos||[]).length; });
+  var withoutP = D.places.filter(function(p){ return !(p.photos||[]).length; });
+  var licenses = {};
+  D.places.forEach(function(p){ (p.photos||[]).forEach(function(ph){ licenses[ph.license || '—'] = (licenses[ph.license || '—']||0)+1; }); });
+  var q = (S.photosQuery || '').toLowerCase();
+  var list = D.places.filter(function(p){
+    if(S.photosFilter === 'with' && !(p.photos||[]).length) return false;
+    if(S.photosFilter === 'without' && (p.photos||[]).length) return false;
+    if(S.photosFilter !== 'all' && S.photosFilter !== 'with' && S.photosFilter !== 'without'){
+      if(!(p.photos||[]).some(function(ph){ return (ph.license||'') === S.photosFilter; })) return false;
+    }
+    if(q && L(p.name).toLowerCase().indexOf(q) < 0) return false;
+    return true;
+  });
+  el.innerHTML = '<div class="grid c3">' +
+    '<div class="stat"><b>'+D.places.length+'</b><span>'+esc(T('totalPlaces'))+'</span></div>' +
+    '<div class="stat"><b>'+withP.length+'</b><span>'+esc(T('withPhotos'))+'</span></div>' +
+    '<div class="stat"><b>'+withoutP.length+'</b><span>'+esc(T('withoutPhotos'))+'</span></div></div>' +
+    '<div class="card"><h3>'+esc(T('photosTitle'))+'</h3>' +
+    '<div class="row"><input id="ph-q" placeholder="'+escAttr(T('search'))+'" value="'+escAttr(S.photosQuery||'')+'" style="flex:1">' +
+    '<select id="ph-f" style="width:200px"><option value="all"'+(S.photosFilter==='all'?' selected':'')+'>'+esc(T('all'))+'</option>' +
+    '<option value="with"'+(S.photosFilter==='with'?' selected':'')+'>'+esc(T('withPhotos'))+'</option>' +
+    '<option value="without"'+(S.photosFilter==='without'?' selected':'')+'>'+esc(T('withoutPhotos'))+'</option>' +
+    Object.keys(licenses).map(function(l){ return '<option value="'+escAttr(l)+'"'+(S.photosFilter===l?' selected':'')+'>'+esc(l)+' ('+licenses[l]+')</option>'; }).join('') +
+    '</select></div>' +
+    (list.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('place'))+'</th><th>'+esc(T('photos'))+'</th><th>'+esc(T('licenseFilter'))+'</th><th>'+esc(T('photoCredits'))+'</th></tr>' +
+    list.map(function(p){
+      var phs = p.photos || [];
+      var lic = phs.map(function(x){ return x.license || '—'; }).filter(function(v,i,a){ return a.indexOf(v)===i; }).join(', ');
+      var cr = phs.map(function(x){ return x.credit || x.photographer || ''; }).filter(Boolean).filter(function(v,i,a){ return a.indexOf(v)===i; }).join('; ');
+      return '<tr><td>'+esc(L(p.name))+'</td><td>'+phs.length+'</td><td>'+esc(lic||'—')+'</td><td class="muted small">'+esc(cr||'—')+'</td></tr>';
+    }).join('') + '</table></div>' : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>' +
+    '<div class="card"><h3>'+esc(T('creditsPreview'))+'</h3><p class="muted small">'+esc(T('photoCreditsNote'))+'</p>' +
+    (Object.keys(licenses).length ? '<div class="kv">' + Object.keys(licenses).map(function(l){ return '<b>'+esc(l)+'</b><span>'+licenses[l]+'</span>'; }).join('') + '</div>' : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>';
+  $('#ph-q').oninput = function(e){ S.photosQuery = e.target.value; renderPhotos(); var inp = $('#ph-q'); if(inp){ inp.focus(); inp.setSelectionRange(inp.value.length, inp.value.length); } };
+  $('#ph-f').onchange = function(e){ S.photosFilter = e.target.value; renderPhotos(); };
+}
+
+/* ---------- reports ---------- */
+function renderReports(){
+  var el = $('#sec-reports');
+  var views = 0, clicks = 0;
+  D.adStats.forEach(function(s){ if(s.type === 'view') views++; else if(s.type === 'click') clicks++; });
+  el.innerHTML = '<div class="grid c4">' +
+    '<div class="stat"><b>'+D.ratings.length+'</b><span>'+esc(T('totalRatings'))+'</span></div>' +
+    '<div class="stat"><b>'+D.trips.length+'</b><span>'+esc(T('navTrips'))+'</span></div>' +
+    '<div class="stat"><b>'+D.bookings.length+'</b><span>'+esc(T('totalBookings'))+'</span></div>' +
+    '<div class="stat"><b>'+D.subscriptions.length+'</b><span>'+esc(T('subscriptions'))+'</span></div>' +
+    '<div class="stat"><b>'+views+'</b><span>'+esc(T('adViews'))+'</span></div>' +
+    '<div class="stat"><b>'+clicks+'</b><span>'+esc(T('adClicks'))+'</span></div>' +
+    '<div class="stat"><b>'+D.ratings.filter(function(r){return r.visible===false;}).length+'</b><span>'+esc(T('pendingRatings'))+'</span></div>' +
+    '<div class="stat"><b>'+D.ads.filter(function(a){return a.active!==false;}).length+'</b><span>'+esc(T('activeAds'))+'</span></div></div>' +
+    '<div class="card"><h3>'+esc(T('navRatings'))+'</h3><div class="row"><button class="btn" data-go="ratings">'+esc(T('navRatings'))+'</button> <button class="btn" data-go="trips">'+esc(T('navTrips'))+'</button> <button class="btn" data-go="audit">'+esc(T('navAudit'))+'</button></div></div>' +
+    '<div class="card"><h3>'+esc(T('totalBookings'))+' ('+D.bookings.length+')</h3>' +
+    (D.bookings.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('user'))+'</th><th>'+esc(T('place'))+'</th><th>'+esc(T('date'))+'</th><th>'+esc(T('status'))+'</th></tr>' +
+      D.bookings.slice(0,20).map(function(b){ var p = findIn('places', b.placeId); return '<tr><td dir="ltr">'+esc(b.userId||b.email||'')+'</td><td>'+esc(p ? L(p.name) : (b.placeId||''))+'</td><td>'+esc((b.at||'').slice(0,10))+'</td><td>'+esc(b.status||'')+'</td></tr>'; }).join('') + '</table></div>' : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>';
+  $$('#sec-reports [data-go]').forEach(function(b){
+    b.addEventListener('click', function(){ showSection(b.getAttribute('data-go')); });
+  });
+}
+
+/* ---------- security ---------- */
+function renderSecurity(){
+  var el = $('#sec-security');
+  if(!S.isOwner){ el.innerHTML = '<div class="card"><p class="msg err">'+esc(T('ownerOnly'))+'</p></div>'; return; }
+  var verified = S.user && S.user.emailVerified === true;
+  var acc = (D.settings && D.settings.access) || {};
+  el.innerHTML = '<div class="card"><h3>'+esc(T('securityTitle'))+'</h3>' +
+    '<div class="kv"><b>'+esc(T('email'))+'</b><span dir="ltr">'+esc(S.user ? S.user.email : '')+'</span>' +
+    '<b>'+esc(T('emailVerified'))+'</b><span>'+esc(verified ? T('emailVerified') : T('emailNotVerified'))+'</span></div>' +
+    (verified ? '' : '<div class="row" style="margin-top:10px"><button class="btn" id="btn-sec-verify">'+esc(T('sendVerify'))+'</button></div>') + '</div>' +
+    '<div class="card"><h3>'+esc(T('totpTitle'))+'</h3><p class="muted small">'+esc(T('totpNote'))+'</p>' +
+    '<p>'+esc(T('totpNotEnrolled'))+'</p>' +
+    '<div class="row"><button class="btn primary" id="btn-totp-start">'+esc(T('totpEnroll'))+'</button></div>' +
+    '<div id="totp-enroll-panel" hidden style="margin-top:10px"><div class="kv"><b>'+esc(T('totpSecret'))+'</b><span id="totp-secret" dir="ltr"></span></div>' +
+    '<p class="tiny muted" dir="ltr" id="totp-uri"></p>' +
+    '<div class="row"><input id="totp-enroll-code" placeholder="123456" dir="ltr" style="width:140px"><button class="btn primary" id="btn-totp-finish">'+esc(T('totpVerify'))+'</button></div></div></div>' +
+    '<div class="card"><h3>'+esc(T('sessionTimeout'))+'</h3><p class="muted small">'+esc(T('sessionTimeoutNote'))+'</p>' +
+    '<div class="form-grid"><div><label>'+esc(T('sessionTimeout'))+'</label><input id="sec-timeout" type="number" value="'+escAttr(String(acc.sessionTimeoutMin || 30))+'" min="5" max="480"></div></div>' +
+    '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-sec-timeout">'+esc(T('save'))+'</button></div></div>' +
+    '<div class="card"><h3>'+esc(T('passwordPolicy'))+'</h3><p class="muted small">'+esc(T('passwordPolicyNote'))+'</p></div>' +
+    '<div class="card"><h3>App Check</h3><p class="muted small">'+esc(T('appCheckNote'))+'</p></div>' +
+    '<div class="card"><h3>'+esc(T('navAudit'))+'</h3><div class="row"><button class="btn" id="btn-sec-audit">'+esc(T('navAudit'))+'</button></div></div>';
+  var vb = $('#btn-sec-verify');
+  if(vb) vb.onclick = function(){
+    FB.mod.sendEmailVerification(S.user).then(function(){ toast(T('verifySent')); }).catch(function(){ toast(T('verifyFail')); });
+  };
+  $('#btn-totp-start').onclick = function(){ enrollTotpStart(); };
+  var tf = $('#btn-totp-finish');
+  if(tf) tf.onclick = function(){ enrollTotpFinish(); };
+  $('#btn-sec-timeout').onclick = function(){
+    var next = Object.assign({}, acc);
+    next.sessionTimeoutMin = parseInt($('#sec-timeout').value || '30', 10) || 30;
+    writeDoc('settings', 'access', next, 'access.security').then(function(){ toast(T('saved')); renderSecurity(); });
+  };
+  $('#btn-sec-audit').onclick = function(){ showSection('audit'); };
+}
+
+/* ---------- pages builder ---------- */
+var BLOCK_TYPES = ['hero','categoriesGrid','featuredPlaces','banner','textImage','video','gallery','faq','contact','ad','map','safeHtml'];
+function blockLabel(type){ return T('block' + type.charAt(0).toUpperCase() + type.slice(1)); }
+function renderBlockHTML(b){
+  var p = b.props || {};
+  function txt(v){ return esc((v && (v[uiLang] || v.ar || v.en)) || ''); }
+  function style(){
+    var s = '';
+    if(p.bg) s += 'background:' + escAttr(p.bg) + ';';
+    if(p.color) s += 'color:' + escAttr(p.color) + ';';
+    return s ? ' style="' + s + '"' : '';
+  }
+  switch(b.type){
+    case 'hero':
+      return '<div class="card hero-block"'+style()+'><h2>'+txt(p.title)+'</h2><p>'+txt(p.subtitle)+'</p>' +
+        (p.image ? '<img src="'+escAttr(p.image)+'" alt="" style="max-width:100%">' : '') +
+        (p.link ? '<div class="row"><a class="btn primary" href="'+escAttr(p.link)+'">'+txt(p.linkText)+'</a></div>' : '') + '</div>';
+    case 'categoriesGrid': return '<div class="card"><h3>'+txt(p.title)+'</h3><p class="muted">'+esc(T('blockCategories'))+'</p></div>';
+    case 'featuredPlaces': return '<div class="card"><h3>'+txt(p.title)+'</h3><p class="muted">'+esc(T('blockFeatured'))+'</p></div>';
+    case 'banner':
+      return '<div class="card"'+style()+'><h3>'+txt(p.title)+'</h3><p>'+txt(p.subtitle)+'</p>' +
+        (p.link ? '<a class="btn" href="'+escAttr(p.link)+'">'+txt(p.linkText)+'</a>' : '') + '</div>';
+    case 'textImage':
+      return '<div class="card"'+style()+'><h3>'+txt(p.title)+'</h3><p>'+txt(p.subtitle)+'</p>' +
+        (p.image ? '<img src="'+escAttr(p.image)+'" alt="" style="max-width:100%">' : '') + '</div>';
+    case 'video':
+      return '<div class="card"><h3>'+txt(p.title)+'</h3>' +
+        (p.videoUrl ? '<p class="muted" dir="ltr">'+esc(p.videoUrl)+'</p>' : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>';
+    case 'gallery':
+      return '<div class="card"><h3>'+txt(p.title)+'</h3><div class="row">' +
+        ((p.images||[]).map(function(u){ return '<img src="'+escAttr(u)+'" alt="" style="width:120px;height:80px;object-fit:cover;border-radius:8px">'; }).join('')) + '</div></div>';
+    case 'faq':
+      return '<div class="card"><h3>'+txt(p.title)+'</h3>' +
+        ((p.faq||[]).map(function(f){ return '<p><b>'+esc(f.q||'')+'</b><br>'+esc(f.a||'')+'</p>'; }).join('')) + '</div>';
+    case 'contact':
+      return '<div class="card"><h3>'+txt(p.title)+'</h3><p>'+txt(p.subtitle)+'</p></div>';
+    case 'ad':
+      return '<div class="card"><h3>'+txt(p.title)+'</h3><p class="muted">Ad: '+esc(p.adId||'')+'</p></div>';
+    case 'map':
+      return '<div class="card"><h3>'+txt(p.title)+'</h3><p class="muted">Map: '+esc(p.placeId||((p.lat||'')+','+(p.lng||'')))+'</p></div>';
+    case 'safeHtml':
+      return '<div class="card">'+sanitizeHtml(p.html || '')+'</div>';
+    default: return '<div class="card"><p class="muted">'+esc(b.type)+'</p></div>';
+  }
+}
+function renderPagePreview(page){
+  return (page.blocks||[]).map(renderBlockHTML).join('');
+}
+function newBlock(type){
+  return { id:'b' + Date.now().toString(36) + Math.floor(Math.random()*1000), type:type,
+    props:{ title:{ar:'',en:''}, subtitle:{ar:'',en:''}, image:'', bg:'', color:'', link:'', linkText:{ar:'',en:''} } };
+}
+function renderPages(){
+  var el = $('#sec-pages');
+  if(!canDo('pages','view') && !S.isOwner){ el.innerHTML = '<div class="card"><p class="msg err">'+esc(T('restricted'))+'</p></div>'; return; }
+  var html = '';
+  if(S.pageEditing){
+    var pg = S.pageDraft;
+    if(!pg){ S.pageEditing = null; }
+    else {
+      html += '<div class="card"><div class="row"><button class="btn" id="btn-page-back">← '+esc(T('pagesTitle'))+'</button></div>' +
+        '<h3>'+esc(L(pg.title) || pg.slug)+'</h3>' +
+        '<div class="form-grid"><div><label>'+esc(T('name'))+' (ar)</label><input id="pg-title-ar" value="'+escAttr((pg.title||{}).ar||'')+'"></div>' +
+        '<div><label>'+esc(T('name'))+' (en)</label><input id="pg-title-en" value="'+escAttr((pg.title||{}).en||'')+'"></div>' +
+        '<div><label>'+esc(T('pageSlug'))+'</label><input id="pg-slug" dir="ltr" value="'+escAttr(pg.slug||'')+'"></div>' +
+        '<div><label>'+esc(T('order'))+'</label><input id="pg-order" type="number" value="'+escAttr(String(pg.order||0))+'"></div>' +
+        '<div><label>'+esc(T('pageStatus'))+'</label><select id="pg-status"><option value="draft"'+(pg.status==='draft'?' selected':'')+'>'+esc(T('draft'))+'</option><option value="published"'+(pg.status==='published'?' selected':'')+'>'+esc(T('published'))+'</option></select></div>' +
+        '<div><label>'+esc(T('pageVisible'))+'</label><select id="pg-visible"><option value="1"'+(pg.visible!==false?' selected':'')+'>'+esc(T('show'))+'</option><option value="0"'+(pg.visible===false?' selected':'')+'>'+esc(T('hide'))+'</option></select></div></div>' +
+        '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-page-save">'+esc(T('save'))+'</button> ' +
+        '<button class="btn" id="btn-page-publish">'+esc(T('publish'))+'</button></div></div>' +
+        '<div class="card"><h3>'+esc(T('pageBlocks'))+' ('+(pg.blocks||[]).length+')</h3>' +
+        '<div class="row"><select id="pg-block-type" style="width:220px">' + BLOCK_TYPES.map(function(t){ return '<option value="'+t+'">'+esc(blockLabel(t))+'</option>'; }).join('') + '</select>' +
+        '<button class="btn primary" id="btn-block-add">'+esc(T('addBlock'))+'</button></div>' +
+        '<div id="pg-blocks">' + (pg.blocks||[]).map(function(b, i){
+          return '<div class="card" style="margin-top:10px"><div class="row"><b>'+esc(blockLabel(b.type))+'</b><span class="muted small">'+esc((b.props && b.props.title && (b.props.title.ar||b.props.title.en)) || '')+'</span>' +
+            '<button class="btn small" data-blk-up="'+i+'">↑</button><button class="btn small" data-blk-down="'+i+'">↓</button>' +
+            '<button class="btn small" data-blk-dup="'+i+'">'+esc(T('pageDuplicate'))+'</button>' +
+            '<button class="btn small" data-blk-edit="'+i+'">'+esc(T('edit'))+'</button>' +
+            '<button class="btn small danger" data-blk-del="'+i+'">'+esc(T('del'))+'</button></div>' +
+            (S.pageBlockEdit === i ? blockEditorHTML(b, i) : '') + '</div>';
+        }).join('') + '</div></div>' +
+        '<div class="card"><h3>'+esc(T('preview'))+'</h3><div id="pg-preview">'+renderPagePreview(pg)+'</div></div>' +
+        '<div class="card"><h3>'+esc(T('versions'))+' ('+D.pageVersions.filter(function(v){ return v.pageId === pg.id; }).length+')</h3>' +
+        (D.pageVersions.filter(function(v){ return v.pageId === pg.id; }).length ?
+          D.pageVersions.filter(function(v){ return v.pageId === pg.id; }).map(function(v){
+            return '<div class="row"><span>'+esc(fmtDate(v.at))+'</span><span class="muted small">'+esc(v.by||'')+' — '+esc(v.note||'')+'</span><button class="btn small" data-ver-rollback="'+escAttr(v.id)+'">'+esc(T('rollback'))+'</button></div>';
+          }).join('') : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>';
+      el.innerHTML = html;
+      bindPageEditor(pg);
+      return;
+    }
+  }
+  html += '<div class="card"><h3>'+esc(T('pagesTitle'))+' ('+D.pages.length+')</h3>' +
+    '<p class="muted small">'+esc(T('pagesNote'))+'</p>' +
+    '<div class="form-grid"><div><label>'+esc(T('name'))+' (ar)</label><input id="pg-new-title-ar"></div>' +
+    '<div><label>'+esc(T('name'))+' (en)</label><input id="pg-new-title-en"></div>' +
+    '<div><label>'+esc(T('pageSlug'))+'</label><input id="pg-new-slug" dir="ltr"></div></div>' +
+    '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-page-new">'+esc(T('add'))+'</button></div></div>' +
+    '<div class="card">' +
+    (D.pages.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('name'))+'</th><th>'+esc(T('pageSlug'))+'</th><th>'+esc(T('pageStatus'))+'</th><th>'+esc(T('pageBlocks'))+'</th><th>'+esc(T('actions'))+'</th></tr>' +
+    D.pages.map(function(p){
+      return '<tr><td>'+esc(L(p.title) || p.slug)+'</td><td dir="ltr">'+esc(p.slug||p.id)+'</td><td>'+esc(p.status === 'published' ? T('published') : T('draft'))+'</td><td>'+((p.blocks||[]).length)+'</td>' +
+        '<td><button class="btn small" data-page-edit="'+escAttr(p.id)+'">'+esc(T('edit'))+'</button> ' +
+        (p.status === 'published' ? '<button class="btn small" data-page-unpub="'+escAttr(p.id)+'">'+esc(T('unpublish'))+'</button> ' : '<button class="btn small" data-page-pub="'+escAttr(p.id)+'">'+esc(T('publish'))+'</button> ') +
+        '<button class="btn small" data-page-dup="'+escAttr(p.id)+'">'+esc(T('pageDuplicate'))+'</button> ' +
+        '<button class="btn small danger" data-page-del="'+escAttr(p.id)+'">'+esc(T('del'))+'</button></td></tr>';
+    }).join('') + '</table></div>' : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>' +
+    menusFeaturesHTML();
+  el.innerHTML = html;
+  bindPagesList();
+  bindMenusFeatures();
+}
+function blockEditorHTML(b, i){
+  var p = b.props || {};
+  function tx(label, key, val){
+    return '<div><label>'+esc(label)+'</label><input data-bf="'+key+'" value="'+escAttr(val==null?'':val)+'"></div>';
+  }
+  var h = '<div class="form-grid" style="margin-top:10px">' +
+    tx(T('name')+' (ar)', 'title.ar', (p.title||{}).ar) + tx(T('name')+' (en)', 'title.en', (p.title||{}).en) +
+    tx(T('subtitle') || 'subtitle', 'subtitle.ar', (p.subtitle||{}).ar) + tx(T('subtitle') || 'subtitle', 'subtitle.en', (p.subtitle||{}).en);
+  if(b.type === 'hero' || b.type === 'textImage' || b.type === 'banner'){
+    h += tx('image URL', 'image', p.image) + tx('link', 'link', p.link);
+  }
+  if(b.type === 'video') h += tx('video URL', 'videoUrl', p.videoUrl);
+  if(b.type === 'gallery') h += '<div><label>images (one URL per line)</label><textarea data-bf="images" rows="3">'+esc((p.images||[]).join('\n'))+'</textarea></div>';
+  if(b.type === 'faq') h += '<div><label>Q | A (one per line)</label><textarea data-bf="faq" rows="3">'+esc((p.faq||[]).map(function(f){ return (f.q||'')+' | '+(f.a||''); }).join('\n'))+'</textarea></div>';
+  if(b.type === 'map') h += tx('placeId', 'placeId', p.placeId) + tx('lat', 'lat', p.lat) + tx('lng', 'lng', p.lng);
+  if(b.type === 'ad') h += tx('ad id', 'adId', p.adId);
+  if(b.type === 'safeHtml') h += '<div><label>HTML</label><textarea data-bf="html" rows="4">'+esc(p.html||'')+'</textarea></div>';
+  h += tx('bg color', 'bg', p.bg) + tx('text color', 'color', p.color) + '</div>' +
+    '<div class="row" style="margin-top:8px"><button class="btn primary small" data-blk-save="'+i+'">'+esc(T('save'))+'</button></div>';
+  return h;
+}
+function readBlockForm(container){
+  var props = {};
+  container.querySelectorAll('[data-bf]').forEach(function(inp){
+    var key = inp.getAttribute('data-bf');
+    var val = inp.value;
+    if(key === 'images'){ props.images = val.split('\n').map(function(s){ return s.trim(); }).filter(Boolean); return; }
+    if(key === 'faq'){
+      props.faq = val.split('\n').map(function(s){ var parts = s.split('|'); return {q:(parts[0]||'').trim(), a:(parts[1]||'').trim()}; }).filter(function(f){ return f.q; });
+      return;
+    }
+    var parts = key.split('.');
+    if(parts.length === 2){ props[parts[0]] = props[parts[0]] || {}; props[parts[0]][parts[1]] = val; }
+    else props[key] = val;
+  });
+  return props;
+}
+function bindPageEditor(pg){
+  $('#btn-page-back').onclick = function(){ S.pageEditing = null; S.pageBlockEdit = -1; renderPages(); };
+  $('#btn-page-save').onclick = function(){
+    savePageDraft(pg, false);
+  };
+  $('#btn-page-publish').onclick = function(){
+    savePageDraft(pg, true);
+  };
+  $('#btn-block-add').onclick = function(){
+    var type = $('#pg-block-type').value;
+    pg.blocks = pg.blocks || [];
+    pg.blocks.push(newBlock(type));
+    S.pageBlockEdit = pg.blocks.length - 1;
+    renderPages();
+  };
+  $$('#sec-pages [data-blk-up]').forEach(function(b){
+    b.onclick = function(){
+      var i = parseInt(b.getAttribute('data-blk-up'), 10);
+      if(i > 0){ var t = pg.blocks[i-1]; pg.blocks[i-1] = pg.blocks[i]; pg.blocks[i] = t; renderPages(); }
+    };
+  });
+  $$('#sec-pages [data-blk-down]').forEach(function(b){
+    b.onclick = function(){
+      var i = parseInt(b.getAttribute('data-blk-down'), 10);
+      if(i < pg.blocks.length - 1){ var t = pg.blocks[i+1]; pg.blocks[i+1] = pg.blocks[i]; pg.blocks[i] = t; renderPages(); }
+    };
+  });
+  $$('#sec-pages [data-blk-dup]').forEach(function(b){
+    b.onclick = function(){
+      var i = parseInt(b.getAttribute('data-blk-dup'), 10);
+      var c = JSON.parse(JSON.stringify(pg.blocks[i])); c.id = 'b' + Date.now().toString(36);
+      pg.blocks.splice(i + 1, 0, c); renderPages();
+    };
+  });
+  $$('#sec-pages [data-blk-del]').forEach(function(b){
+    b.onclick = function(){
+      if(!window.confirm(T('confirmDelete'))) return;
+      pg.blocks.splice(parseInt(b.getAttribute('data-blk-del'), 10), 1);
+      S.pageBlockEdit = -1; renderPages();
+    };
+  });
+  $$('#sec-pages [data-blk-edit]').forEach(function(b){
+    b.onclick = function(){ S.pageBlockEdit = parseInt(b.getAttribute('data-blk-edit'), 10); renderPages(); };
+  });
+  $$('#sec-pages [data-blk-save]').forEach(function(b){
+    b.onclick = function(){
+      var i = parseInt(b.getAttribute('data-blk-save'), 10);
+      var card = b.closest('.card');
+      var props = readBlockForm(card);
+      if(pg.blocks[i].type === 'safeHtml' && props.html) props.html = sanitizeHtml(props.html);
+      pg.blocks[i].props = Object.assign({}, pg.blocks[i].props, props);
+      S.pageBlockEdit = -1; renderPages();
+    };
+  });
+  $$('#sec-pages [data-ver-rollback]').forEach(function(b){
+    b.onclick = function(){
+      var v = findIn('pageVersions', b.getAttribute('data-ver-rollback'));
+      if(!v) return;
+      pg.blocks = JSON.parse(JSON.stringify(v.blocks || []));
+      pg.title = v.title || pg.title;
+      pg.status = 'draft';
+      savePageDraft(pg, false);
+    };
+  });
+}
+function savePageDraft(pg, publish){
+  pg.title = { ar: $('#pg-title-ar').value, en: $('#pg-title-en').value };
+  pg.slug = $('#pg-slug').value.trim();
+  pg.order = parseInt($('#pg-order').value || '0', 10) || 0;
+  pg.status = $('#pg-status').value;
+  pg.visible = $('#pg-visible').value === '1';
+  if(!slugValid(pg.slug)){ toast(T('slugInvalid')); return; }
+  if(pg.slug !== pg.id && findIn('pages', pg.slug)){ toast(T('slugTaken')); return; }
+  pg.updatedAt = new Date().toISOString();
+  pg.updatedBy = S.user ? S.user.email : '';
+  var job = Promise.resolve();
+  if(publish){
+    pg.status = 'published';
+    var n = D.pageVersions.filter(function(v){ return v.pageId === pg.id; }).length + 1;
+    job = writeDoc('pageVersions', pg.id + '_' + n, { pageId: pg.id, blocks: pg.blocks || [],
+      title: pg.title, at: new Date().toISOString(), by: pg.updatedBy, note: 'publish v' + n }, 'page.version');
+  }
+  job.then(function(){
+    return writeDoc('pages', pg.id, stripId(pg), publish ? 'page.publish' : 'page.save');
+  }).then(function(){
+    toast(T('saved'));
+    S.pageEditing = null; S.pageBlockEdit = -1;
+    loadAll().then(function(){ renderPages(); });
+  });
+}
+function bindPagesList(){
+  var nb = $('#btn-page-new');
+  if(nb) nb.onclick = function(){
+    var titleAr = $('#pg-new-title-ar').value.trim();
+    var titleEn = $('#pg-new-title-en').value.trim();
+    var slug = $('#pg-new-slug').value.trim() || slugify(titleEn || titleAr);
+    if(!slugValid(slug)){ toast(T('slugInvalid')); return; }
+    if(findIn('pages', slug)){ toast(T('slugTaken')); return; }
+    var page = { slug:slug, title:{ar:titleAr, en:titleEn}, status:'draft', order: D.pages.length,
+      visible:true, blocks:[], updatedAt:new Date().toISOString(), updatedBy: S.user ? S.user.email : '' };
+    writeDoc('pages', slug, page, 'page.create').then(function(){
+      toast(T('saved')); S.pageEditing = slug; S.pageDraft = Object.assign({id:slug}, JSON.parse(JSON.stringify(page)));
+      renderPages();
+    });
+  };
+  $$('#sec-pages [data-page-edit]').forEach(function(b){
+    b.onclick = function(){
+      var p = findIn('pages', b.getAttribute('data-page-edit'));
+      if(!p) return;
+      S.pageEditing = p.id;
+      S.pageDraft = JSON.parse(JSON.stringify(p));
+      S.pageBlockEdit = -1;
+      renderPages();
+    };
+  });
+  $$('#sec-pages [data-page-pub],#sec-pages [data-page-unpub]').forEach(function(b){
+    b.onclick = function(){
+      var id = b.getAttribute('data-page-pub') || b.getAttribute('data-page-unpub');
+      var p = findIn('pages', id); if(!p) return;
+      var data = Object.assign({}, p); delete data.id;
+      data.status = b.hasAttribute('data-page-pub') ? 'published' : 'draft';
+      writeDoc('pages', id, data, 'page.publish').then(function(){ toast(T('saved')); renderPages(); });
+    };
+  });
+  $$('#sec-pages [data-page-dup]').forEach(function(b){
+    b.onclick = function(){
+      var p = findIn('pages', b.getAttribute('data-page-dup')); if(!p) return;
+      var slug = p.slug + '-copy';
+      if(findIn('pages', slug)){ toast(T('slugTaken')); return; }
+      var data = JSON.parse(JSON.stringify(p)); delete data.id; data.slug = slug; data.status = 'draft';
+      writeDoc('pages', slug, data, 'page.create').then(function(){ toast(T('saved')); renderPages(); });
+    };
+  });
+  $$('#sec-pages [data-page-del]').forEach(function(b){
+    b.onclick = function(){
+      if(!window.confirm(T('confirmDelete'))) return;
+      deleteDoc('pages', b.getAttribute('data-page-del')).then(function(){ toast(T('deleted')); renderPages(); });
+    };
+  });
+}
+function menusFeaturesHTML(){
+  var nav = (D.settings && D.settings.navigation) || {};
+  var feats = (D.settings && D.settings.features) || {};
+  function menuList(key, label){
+    var items = (nav.menus && nav.menus[key]) || [];
+    return '<div class="card"><h3>'+esc(label)+'</h3>' +
+      (items.length ? items.map(function(it, i){
+        return '<div class="row"><span>'+esc((it.label && (it.label.ar||it.label.en)) || it.id)+'</span><span class="muted small" dir="ltr">'+esc(it.target||'')+'</span>' +
+          '<button class="btn small" data-menu-up="'+key+':'+i+'">↑</button><button class="btn small" data-menu-down="'+key+':'+i+'">↓</button>' +
+          '<button class="btn small danger" data-menu-del="'+key+':'+i+'">'+esc(T('del'))+'</button></div>';
+      }).join('') : '<p class="muted">'+esc(T('noData'))+'</p>') +
+      '<div class="form-grid" style="margin-top:8px"><div><label>'+esc(T('name'))+' (ar)</label><input id="menu-'+key+'-ar"></div>' +
+      '<div><label>'+esc(T('name'))+' (en)</label><input id="menu-'+key+'-en"></div>' +
+      '<div><label>'+esc(T('menuTarget'))+'</label><input id="menu-'+key+'-target" dir="ltr" placeholder="#/p/home"></div></div>' +
+      '<div class="row" style="margin-top:8px"><button class="btn" data-menu-add="'+key+'">'+esc(T('add'))+'</button></div></div>';
+  }
+  var featKeys = ['bot','planner','ratings','favorites','trips','ads'];
+  return '<div class="card"><h3>'+esc(T('menusTitle'))+'</h3><p class="muted small">'+esc(T('menusNote'))+'</p></div>' +
+    menuList('main', T('menuMain')) + menuList('footer', T('menuFooter')) + menuList('bottomNav', T('menuBottom')) +
+    '<div class="card"><h3>'+esc(T('featuresTitle'))+'</h3><p class="muted small">'+esc(T('featuresNote'))+'</p>' +
+    featKeys.map(function(k){
+      return '<label style="display:block;margin:6px 0"><input type="checkbox" data-feat="'+k+'"'+(featureEnabled(feats, k)?' checked':'')+'> '+esc(T('feature' + k.charAt(0).toUpperCase() + k.slice(1)))+'</label>';
+    }).join('') +
+    '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-feat-save">'+esc(T('save'))+'</button></div></div>';
+}
+function bindMenusFeatures(){
+  $$('#sec-pages [data-menu-add]').forEach(function(b){
+    b.onclick = function(){
+      var key = b.getAttribute('data-menu-add');
+      var ar = $('#menu-' + key + '-ar').value.trim();
+      var en = $('#menu-' + key + '-en').value.trim();
+      var target = $('#menu-' + key + '-target').value.trim();
+      if(!ar && !en){ toast(T('name')); return; }
+      var nav = JSON.parse(JSON.stringify((D.settings && D.settings.navigation) || {menus:{main:[],footer:[],bottomNav:[]}}));
+      nav.menus = nav.menus || {main:[], footer:[], bottomNav:[]};
+      nav.menus[key] = nav.menus[key] || [];
+      nav.menus[key].push({ id:'m' + Date.now().toString(36), label:{ar:ar, en:en}, target:target, order: nav.menus[key].length, visible:true });
+      writeDoc('settings', 'navigation', nav, 'nav.add').then(function(){ toast(T('saved')); renderPages(); });
+    };
+  });
+  $$('#sec-pages [data-menu-del]').forEach(function(b){
+    b.onclick = function(){
+      var parts = b.getAttribute('data-menu-del').split(':');
+      var nav = JSON.parse(JSON.stringify((D.settings && D.settings.navigation) || {}));
+      nav.menus[parts[0]].splice(parseInt(parts[1], 10), 1);
+      writeDoc('settings', 'navigation', nav, 'nav.delete').then(function(){ toast(T('saved')); renderPages(); });
+    };
+  });
+  $$('#sec-pages [data-menu-up],#sec-pages [data-menu-down]').forEach(function(b){
+    b.onclick = function(){
+      var attr = b.getAttribute('data-menu-up') || b.getAttribute('data-menu-down');
+      var parts = attr.split(':');
+      var dir = b.hasAttribute('data-menu-up') ? -1 : 1;
+      var nav = JSON.parse(JSON.stringify((D.settings && D.settings.navigation) || {}));
+      var arr = nav.menus[parts[0]]; var i = parseInt(parts[1], 10);
+      if(i + dir < 0 || i + dir >= arr.length) return;
+      var t = arr[i+dir]; arr[i+dir] = arr[i]; arr[i] = t;
+      writeDoc('settings', 'navigation', nav, 'nav.reorder').then(function(){ toast(T('saved')); renderPages(); });
+    };
+  });
+  var fs = $('#btn-feat-save');
+  if(fs) fs.onclick = function(){
+    var feats = {};
+    $$('#sec-pages [data-feat]').forEach(function(cb){ feats[cb.getAttribute('data-feat')] = cb.checked === true; });
+    writeDoc('settings', 'features', feats, 'features.save').then(function(){ toast(T('saved')); renderPages(); });
+  };
 }
 
 /* ---------- boot ---------- */
@@ -1849,17 +3308,29 @@ function boot(){
   }
   initFirebase().then(function(ok){
     if(!ok){ return; } // login view stays; login attempts report fbUnavailable
+    loadLoginSettings();
     FB.mod.onAuthStateChanged(FB.auth, function(user){
       if(!user) return;
       checkAdmin(user).then(function(res){
-        if(!res){ FB.mod.signOut(FB.auth); return; }
+        if(!res || !res.role){ FB.mod.signOut(FB.auth); return; }
         S.user = user; S.role = res.role; S.isOwner = !!res.isOwner; S.isAdmin = true;
-        ensureOwnerAdminDoc(user).then(function(){ return loadAll(); }).then(enterApp);
+        S.perms = res.perms || (S.isOwner ? null : {});
+        ensureOwnerAdminDoc(user).then(function(){ return loadAll(); }).then(function(){
+          enterApp();
+          return maybeAutoSeed();
+        });
       });
     });
   });
 }
 document.addEventListener('DOMContentLoaded', boot);
 if(document.readyState !== 'loading') boot();
-window.MGADMIN = { get state(){ return S; }, get data(){ return D; }, T:T, showSection:showSection, loadAll:loadAll, writeDoc:writeDoc, deleteDoc:deleteDoc, undoAudit:undoAudit, validatePlaceRow:validatePlaceRow, rowToPlace:rowToPlace, trCompletion:trCompletion, seedImport:seedImport };
+window.MGADMIN = { get state(){ return S; }, get data(){ return D; }, T:T, showSection:showSection, loadAll:loadAll, writeDoc:writeDoc, deleteDoc:deleteDoc, undoAudit:undoAudit, validatePlaceRow:validatePlaceRow, rowToPlace:rowToPlace, trCompletion:trCompletion, seedImport:seedImport,
+  sha256Hex:sha256Hex, genCode:genCode, parseUA:parseUA, validateInviteClaim:validateInviteClaim,
+  staffCan:staffCan, allowlistCheck:allowlistCheck, slugValid:slugValid, slugify:slugify,
+  sanitizeHtml:sanitizeHtml, canDo:canDo, pageVisibleToPublic:pageVisibleToPublic,
+  featureEnabled:featureEnabled, maybeAutoSeed:maybeAutoSeed, autoSeedDecision:autoSeedDecision,
+  renderBlockHTML:renderBlockHTML, armIdleTimer:armIdleTimer,
+  loginFailLockout:loginFailLockout, noteLoginFail:noteLoginFail, checkAdmin:checkAdmin,
+  OWNER_UID:OWNER_UID, PERM_MODULES:PERM_MODULES };
 })();

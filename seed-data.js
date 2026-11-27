@@ -26333,10 +26333,6 @@ window.MG_SEED = {
      "text": "المفضلة ♥",
      "status": "approved"
     },
-    "navAdmin": {
-     "text": "لوحة الإدارة",
-     "status": "approved"
-    },
     "footNote": {
      "text": "دليلك للسياحة في مصر — الأسعار تقريبية (2026)، تأكد قبل الزيارة.",
      "status": "approved"
@@ -26426,7 +26422,7 @@ window.MG_SEED = {
      "status": "approved"
     },
     "booked": {
-     "text": "تم تسجيل طلب حجز التذكرة! ستظهر العمولة في لوحة الإدارة.",
+     "text": "تم تسجيل طلب حجز التذكرة!",
      "status": "approved"
     },
     "addedTrip": {
@@ -26599,10 +26595,6 @@ window.MG_SEED = {
     },
     "noFav": {
      "text": "لا توجد أماكن مفضلة بعد — اضغط ♥ على أي مكان.",
-     "status": "approved"
-    },
-    "adminTitle": {
-     "text": "لوحة تحكم الإدارة",
      "status": "approved"
     },
     "enter": {
@@ -26787,30 +26779,6 @@ window.MG_SEED = {
     },
     "reviewsCount": {
      "text": "تقييم",
-     "status": "approved"
-    },
-    "adminLogin": {
-     "text": "تسجيل دخول الإدارة",
-     "status": "approved"
-    },
-    "adminEmail": {
-     "text": "البريد الإلكتروني للإدارة",
-     "status": "approved"
-    },
-    "adminPassword": {
-     "text": "كلمة مرور الإدارة",
-     "status": "approved"
-    },
-    "forgotPass": {
-     "text": "نسيت كلمة المرور / إنشاء كلمة مرور",
-     "status": "approved"
-    },
-    "resetSent": {
-     "text": "تم إرسال إيميل إعادة تعيين كلمة المرور",
-     "status": "approved"
-    },
-    "loginError": {
-     "text": "فشل تسجيل الدخول — تحقق من بياناتك",
      "status": "approved"
     },
     "filterPrice": {
@@ -27084,6 +27052,134 @@ window.MG_SEED = {
     "botDays": {
      "text": "أيام",
      "status": "approved"
+    },
+    "navExplore": {
+     "text": "استكشف",
+     "status": "approved"
+    },
+    "navTrips": {
+     "text": "رحلتي",
+     "status": "approved"
+    },
+    "navAccount": {
+     "text": "حسابي",
+     "status": "approved"
+    },
+    "exploreByType": {
+     "text": "اكتشف حسب النوع",
+     "status": "approved"
+    },
+    "featuredPlaces": {
+     "text": "أماكن مميزة",
+     "status": "approved"
+    },
+    "planTripBanner": {
+     "text": "خطط رحلتك بنفسك",
+     "status": "approved"
+    },
+    "planTripBannerSub": {
+     "text": "اجمع الأماكن اللي تحبها واحنا نرتب لك رحلة متكاملة.",
+     "status": "approved"
+    },
+    "startPlanning": {
+     "text": "ابدأ التخطيط",
+     "status": "approved"
+    },
+    "trips": {
+     "text": "رحلاتي",
+     "status": "approved"
+    },
+    "todaysStops": {
+     "text": "محطات اليوم",
+     "status": "approved"
+    },
+    "optimizeRoute": {
+     "text": "تحسين المسار",
+     "status": "approved"
+    },
+    "stops": {
+     "text": "محطة",
+     "status": "approved"
+    },
+    "walkMin": {
+     "text": "دقيقة مشي",
+     "status": "approved"
+    },
+    "rideMin": {
+     "text": "دقيقة بالسيارة",
+     "status": "approved"
+    },
+    "kmUnit": {
+     "text": "كم",
+     "status": "approved"
+    },
+    "noTripsYet": {
+     "text": "لا توجد رحلات محفوظة بعد — خطط رحلتك الأولى من مخطط الرحلات.",
+     "status": "approved"
+    },
+    "saveTrip": {
+     "text": "حفظ الرحلة",
+     "status": "approved"
+    },
+    "tripSaved": {
+     "text": "تم حفظ الرحلة",
+     "status": "approved"
+    },
+    "account": {
+     "text": "حسابي",
+     "status": "approved"
+    },
+    "sampleTrip": {
+     "text": "رحلة مقترحة",
+     "status": "approved"
+    },
+    "sampleTripNote": {
+     "text": "رحلة مقترحة من أماكن حقيقية في القاهرة — يمكنك تعديلها أو حفظ نسختك الخاصة.",
+     "status": "approved"
+    },
+    "viewMap": {
+     "text": "عرض الخريطة",
+     "status": "approved"
+    },
+    "dayPlan": {
+     "text": "خطة اليوم",
+     "status": "approved"
+    },
+    "totalDistance": {
+     "text": "المسافة الإجمالية",
+     "status": "approved"
+    },
+    "notifications": {
+     "text": "الإشعارات",
+     "status": "approved"
+    },
+    "noNotifications": {
+     "text": "لا توجد إشعارات جديدة",
+     "status": "approved"
+    },
+    "searchPhShort": {
+     "text": "ابحث عن مكان في مصر...",
+     "status": "approved"
+    },
+    "deleteTrip": {
+     "text": "حذف الرحلة",
+     "status": "approved"
+    },
+    "viewDayPlan": {
+     "text": "عرض خطة اليوم",
+     "status": "approved"
+    },
+    "mapNote": {
+     "text": "خريطة توضيحية",
+     "status": "approved"
+    },
+    "aboutApp": {
+     "text": "عن مصر جايد",
+     "status": "approved"
+    },
+    "routeOptimized": {
+     "text": "تم تحسين ترتيب المحطات",
+     "status": "approved"
     }
    }
   },
@@ -27117,10 +27213,6 @@ window.MG_SEED = {
     },
     "navFav": {
      "text": "Favorites ♥",
-     "status": "approved"
-    },
-    "navAdmin": {
-     "text": "Admin",
      "status": "approved"
     },
     "footNote": {
@@ -27212,7 +27304,7 @@ window.MG_SEED = {
      "status": "approved"
     },
     "booked": {
-     "text": "Ticket booking recorded! Its commission shows in the admin dashboard.",
+     "text": "Ticket booking recorded!",
      "status": "approved"
     },
     "addedTrip": {
@@ -27385,10 +27477,6 @@ window.MG_SEED = {
     },
     "noFav": {
      "text": "No favorites yet — tap ♥ on any place.",
-     "status": "approved"
-    },
-    "adminTitle": {
-     "text": "Admin Dashboard",
      "status": "approved"
     },
     "enter": {
@@ -27573,30 +27661,6 @@ window.MG_SEED = {
     },
     "reviewsCount": {
      "text": "ratings",
-     "status": "approved"
-    },
-    "adminLogin": {
-     "text": "Admin login",
-     "status": "approved"
-    },
-    "adminEmail": {
-     "text": "Admin email",
-     "status": "approved"
-    },
-    "adminPassword": {
-     "text": "Admin password",
-     "status": "approved"
-    },
-    "forgotPass": {
-     "text": "Forgot password / create password",
-     "status": "approved"
-    },
-    "resetSent": {
-     "text": "Password reset email sent",
-     "status": "approved"
-    },
-    "loginError": {
-     "text": "Login failed — please check your credentials",
      "status": "approved"
     },
     "filterPrice": {
@@ -27870,6 +27934,134 @@ window.MG_SEED = {
     "botDays": {
      "text": "days",
      "status": "approved"
+    },
+    "navExplore": {
+     "text": "Explore",
+     "status": "approved"
+    },
+    "navTrips": {
+     "text": "My Trips",
+     "status": "approved"
+    },
+    "navAccount": {
+     "text": "My Account",
+     "status": "approved"
+    },
+    "exploreByType": {
+     "text": "Explore by type",
+     "status": "approved"
+    },
+    "featuredPlaces": {
+     "text": "Featured places",
+     "status": "approved"
+    },
+    "planTripBanner": {
+     "text": "Plan your trip yourself",
+     "status": "approved"
+    },
+    "planTripBannerSub": {
+     "text": "Collect the places you love and we'll arrange a complete trip for you.",
+     "status": "approved"
+    },
+    "startPlanning": {
+     "text": "Start planning",
+     "status": "approved"
+    },
+    "trips": {
+     "text": "Trips",
+     "status": "approved"
+    },
+    "todaysStops": {
+     "text": "Today's stops",
+     "status": "approved"
+    },
+    "optimizeRoute": {
+     "text": "Optimize route",
+     "status": "approved"
+    },
+    "stops": {
+     "text": "stops",
+     "status": "approved"
+    },
+    "walkMin": {
+     "text": "min walk",
+     "status": "approved"
+    },
+    "rideMin": {
+     "text": "min drive",
+     "status": "approved"
+    },
+    "kmUnit": {
+     "text": "km",
+     "status": "approved"
+    },
+    "noTripsYet": {
+     "text": "No saved trips yet — plan your first trip from the trip planner.",
+     "status": "approved"
+    },
+    "saveTrip": {
+     "text": "Save trip",
+     "status": "approved"
+    },
+    "tripSaved": {
+     "text": "Trip saved",
+     "status": "approved"
+    },
+    "account": {
+     "text": "My account",
+     "status": "approved"
+    },
+    "sampleTrip": {
+     "text": "Suggested trip",
+     "status": "approved"
+    },
+    "sampleTripNote": {
+     "text": "A suggested trip built from real places in Cairo — you can edit it or save your own copy.",
+     "status": "approved"
+    },
+    "viewMap": {
+     "text": "View map",
+     "status": "approved"
+    },
+    "dayPlan": {
+     "text": "Day plan",
+     "status": "approved"
+    },
+    "totalDistance": {
+     "text": "Total distance",
+     "status": "approved"
+    },
+    "notifications": {
+     "text": "Notifications",
+     "status": "approved"
+    },
+    "noNotifications": {
+     "text": "No new notifications",
+     "status": "approved"
+    },
+    "searchPhShort": {
+     "text": "Search for a place in Egypt...",
+     "status": "approved"
+    },
+    "deleteTrip": {
+     "text": "Delete trip",
+     "status": "approved"
+    },
+    "viewDayPlan": {
+     "text": "View day plan",
+     "status": "approved"
+    },
+    "mapNote": {
+     "text": "Schematic map",
+     "status": "approved"
+    },
+    "aboutApp": {
+     "text": "About MasrGuide",
+     "status": "approved"
+    },
+    "routeOptimized": {
+     "text": "Route optimized",
+     "status": "approved"
     }
    }
   },
@@ -27903,10 +28095,6 @@ window.MG_SEED = {
     },
     "navFav": {
      "text": "Favoris ♥",
-     "status": "approved"
-    },
-    "navAdmin": {
-     "text": "Administration",
      "status": "approved"
     },
     "footNote": {
@@ -27998,7 +28186,7 @@ window.MG_SEED = {
      "status": "approved"
     },
     "booked": {
-     "text": "Demande de réservation enregistrée ! La commission apparaîtra dans le tableau de bord.",
+     "text": "Demande de réservation enregistrée !",
      "status": "approved"
     },
     "addedTrip": {
@@ -28171,10 +28359,6 @@ window.MG_SEED = {
     },
     "noFav": {
      "text": "Aucun favori pour le moment — touchez ♥ sur un lieu.",
-     "status": "approved"
-    },
-    "adminTitle": {
-     "text": "Tableau de bord administrateur",
      "status": "approved"
     },
     "enter": {
@@ -28359,30 +28543,6 @@ window.MG_SEED = {
     },
     "reviewsCount": {
      "text": "avis",
-     "status": "approved"
-    },
-    "adminLogin": {
-     "text": "Connexion administrateur",
-     "status": "approved"
-    },
-    "adminEmail": {
-     "text": "E-mail administrateur",
-     "status": "approved"
-    },
-    "adminPassword": {
-     "text": "Mot de passe administrateur",
-     "status": "approved"
-    },
-    "forgotPass": {
-     "text": "Mot de passe oublié / créer un mot de passe",
-     "status": "approved"
-    },
-    "resetSent": {
-     "text": "E-mail de réinitialisation du mot de passe envoyé",
-     "status": "approved"
-    },
-    "loginError": {
-     "text": "Échec de la connexion — vérifiez vos identifiants",
      "status": "approved"
     },
     "filterPrice": {
@@ -28656,6 +28816,134 @@ window.MG_SEED = {
     "botDays": {
      "text": "jours",
      "status": "approved"
+    },
+    "navExplore": {
+     "text": "Explorer",
+     "status": "approved"
+    },
+    "navTrips": {
+     "text": "Mes voyages",
+     "status": "approved"
+    },
+    "navAccount": {
+     "text": "Mon compte",
+     "status": "approved"
+    },
+    "exploreByType": {
+     "text": "Explorer par type",
+     "status": "approved"
+    },
+    "featuredPlaces": {
+     "text": "Lieux en vedette",
+     "status": "approved"
+    },
+    "planTripBanner": {
+     "text": "Planifiez votre voyage",
+     "status": "approved"
+    },
+    "planTripBannerSub": {
+     "text": "Rassemblez les lieux que vous aimez et nous vous organisons un voyage complet.",
+     "status": "approved"
+    },
+    "startPlanning": {
+     "text": "Commencer à planifier",
+     "status": "approved"
+    },
+    "trips": {
+     "text": "Mes voyages",
+     "status": "approved"
+    },
+    "todaysStops": {
+     "text": "Étapes du jour",
+     "status": "approved"
+    },
+    "optimizeRoute": {
+     "text": "Optimiser l'itinéraire",
+     "status": "approved"
+    },
+    "stops": {
+     "text": "arrêts",
+     "status": "approved"
+    },
+    "walkMin": {
+     "text": "min à pied",
+     "status": "approved"
+    },
+    "rideMin": {
+     "text": "min en voiture",
+     "status": "approved"
+    },
+    "kmUnit": {
+     "text": "km",
+     "status": "approved"
+    },
+    "noTripsYet": {
+     "text": "Aucun voyage enregistré — planifiez votre premier voyage depuis le planificateur.",
+     "status": "approved"
+    },
+    "saveTrip": {
+     "text": "Enregistrer le voyage",
+     "status": "approved"
+    },
+    "tripSaved": {
+     "text": "Voyage enregistré",
+     "status": "approved"
+    },
+    "account": {
+     "text": "Mon compte",
+     "status": "approved"
+    },
+    "sampleTrip": {
+     "text": "Voyage suggéré",
+     "status": "approved"
+    },
+    "sampleTripNote": {
+     "text": "Voyage suggéré à partir de lieux réels au Caire — modifiez-le ou enregistrez votre propre copie.",
+     "status": "approved"
+    },
+    "viewMap": {
+     "text": "Voir la carte",
+     "status": "approved"
+    },
+    "dayPlan": {
+     "text": "Programme du jour",
+     "status": "approved"
+    },
+    "totalDistance": {
+     "text": "Distance totale",
+     "status": "approved"
+    },
+    "notifications": {
+     "text": "Notifications",
+     "status": "approved"
+    },
+    "noNotifications": {
+     "text": "Aucune nouvelle notification",
+     "status": "approved"
+    },
+    "searchPhShort": {
+     "text": "Rechercher un lieu en Égypte…",
+     "status": "approved"
+    },
+    "deleteTrip": {
+     "text": "Supprimer le voyage",
+     "status": "approved"
+    },
+    "viewDayPlan": {
+     "text": "Voir le programme du jour",
+     "status": "approved"
+    },
+    "mapNote": {
+     "text": "Carte schématique",
+     "status": "approved"
+    },
+    "aboutApp": {
+     "text": "À propos de MasrGuide",
+     "status": "approved"
+    },
+    "routeOptimized": {
+     "text": "Ordre des étapes optimisé",
+     "status": "approved"
     }
    }
   },
@@ -28689,10 +28977,6 @@ window.MG_SEED = {
     },
     "navFav": {
      "text": "Favoriten ♥",
-     "status": "approved"
-    },
-    "navAdmin": {
-     "text": "Verwaltung",
      "status": "approved"
     },
     "footNote": {
@@ -28784,7 +29068,7 @@ window.MG_SEED = {
      "status": "approved"
     },
     "booked": {
-     "text": "Ticketbuchung erfasst! Die Provision erscheint im Admin-Dashboard.",
+     "text": "Ticketbuchung erfasst!",
      "status": "approved"
     },
     "addedTrip": {
@@ -28957,10 +29241,6 @@ window.MG_SEED = {
     },
     "noFav": {
      "text": "Noch keine Favoriten — tippen Sie bei einem Ort auf ♥.",
-     "status": "approved"
-    },
-    "adminTitle": {
-     "text": "Admin-Dashboard",
      "status": "approved"
     },
     "enter": {
@@ -29145,30 +29425,6 @@ window.MG_SEED = {
     },
     "reviewsCount": {
      "text": "Bewertungen",
-     "status": "approved"
-    },
-    "adminLogin": {
-     "text": "Admin-Anmeldung",
-     "status": "approved"
-    },
-    "adminEmail": {
-     "text": "Admin-E-Mail",
-     "status": "approved"
-    },
-    "adminPassword": {
-     "text": "Admin-Passwort",
-     "status": "approved"
-    },
-    "forgotPass": {
-     "text": "Passwort vergessen / Passwort erstellen",
-     "status": "approved"
-    },
-    "resetSent": {
-     "text": "E-Mail zum Zurücksetzen des Passworts gesendet",
-     "status": "approved"
-    },
-    "loginError": {
-     "text": "Anmeldung fehlgeschlagen — bitte Zugangsdaten prüfen",
      "status": "approved"
     },
     "filterPrice": {
@@ -29442,6 +29698,134 @@ window.MG_SEED = {
     "botDays": {
      "text": "Tage",
      "status": "approved"
+    },
+    "navExplore": {
+     "text": "Entdecken",
+     "status": "approved"
+    },
+    "navTrips": {
+     "text": "Meine Reisen",
+     "status": "approved"
+    },
+    "navAccount": {
+     "text": "Mein Konto",
+     "status": "approved"
+    },
+    "exploreByType": {
+     "text": "Nach Art entdecken",
+     "status": "approved"
+    },
+    "featuredPlaces": {
+     "text": "Empfohlene Orte",
+     "status": "approved"
+    },
+    "planTripBanner": {
+     "text": "Planen Sie Ihre Reise selbst",
+     "status": "approved"
+    },
+    "planTripBannerSub": {
+     "text": "Sammeln Sie die Orte, die Ihnen gefallen, und wir stellen Ihnen eine komplette Reise zusammen.",
+     "status": "approved"
+    },
+    "startPlanning": {
+     "text": "Planung starten",
+     "status": "approved"
+    },
+    "trips": {
+     "text": "Meine Reisen",
+     "status": "approved"
+    },
+    "todaysStops": {
+     "text": "Stationen heute",
+     "status": "approved"
+    },
+    "optimizeRoute": {
+     "text": "Route optimieren",
+     "status": "approved"
+    },
+    "stops": {
+     "text": "Stopps",
+     "status": "approved"
+    },
+    "walkMin": {
+     "text": "Min. zu Fuß",
+     "status": "approved"
+    },
+    "rideMin": {
+     "text": "Min. mit dem Auto",
+     "status": "approved"
+    },
+    "kmUnit": {
+     "text": "km",
+     "status": "approved"
+    },
+    "noTripsYet": {
+     "text": "Noch keine gespeicherten Reisen — planen Sie Ihre erste Reise mit dem Reiseplaner.",
+     "status": "approved"
+    },
+    "saveTrip": {
+     "text": "Reise speichern",
+     "status": "approved"
+    },
+    "tripSaved": {
+     "text": "Reise gespeichert",
+     "status": "approved"
+    },
+    "account": {
+     "text": "Mein Konto",
+     "status": "approved"
+    },
+    "sampleTrip": {
+     "text": "Vorgeschlagene Reise",
+     "status": "approved"
+    },
+    "sampleTripNote": {
+     "text": "Vorgeschlagene Reise aus echten Orten in Kairo — bearbeiten Sie sie oder speichern Sie Ihre eigene Kopie.",
+     "status": "approved"
+    },
+    "viewMap": {
+     "text": "Karte ansehen",
+     "status": "approved"
+    },
+    "dayPlan": {
+     "text": "Tagesplan",
+     "status": "approved"
+    },
+    "totalDistance": {
+     "text": "Gesamtstrecke",
+     "status": "approved"
+    },
+    "notifications": {
+     "text": "Benachrichtigungen",
+     "status": "approved"
+    },
+    "noNotifications": {
+     "text": "Keine neuen Benachrichtigungen",
+     "status": "approved"
+    },
+    "searchPhShort": {
+     "text": "Ort in Ägypten suchen…",
+     "status": "approved"
+    },
+    "deleteTrip": {
+     "text": "Reise löschen",
+     "status": "approved"
+    },
+    "viewDayPlan": {
+     "text": "Tagesplan ansehen",
+     "status": "approved"
+    },
+    "mapNote": {
+     "text": "Schematische Karte",
+     "status": "approved"
+    },
+    "aboutApp": {
+     "text": "Über MasrGuide",
+     "status": "approved"
+    },
+    "routeOptimized": {
+     "text": "Reihenfolge der Stationen optimiert",
+     "status": "approved"
     }
    }
   },
@@ -29475,10 +29859,6 @@ window.MG_SEED = {
     },
     "navFav": {
      "text": "Favoritos ♥",
-     "status": "approved"
-    },
-    "navAdmin": {
-     "text": "Administración",
      "status": "approved"
     },
     "footNote": {
@@ -29570,7 +29950,7 @@ window.MG_SEED = {
      "status": "approved"
     },
     "booked": {
-     "text": "¡Reserva de entrada registrada! La comisión aparecerá en el panel de administración.",
+     "text": "¡Reserva de entrada registrada!",
      "status": "approved"
     },
     "addedTrip": {
@@ -29743,10 +30123,6 @@ window.MG_SEED = {
     },
     "noFav": {
      "text": "Aún no hay favoritos: toca ♥ en cualquier lugar.",
-     "status": "approved"
-    },
-    "adminTitle": {
-     "text": "Panel de administración",
      "status": "approved"
     },
     "enter": {
@@ -29931,30 +30307,6 @@ window.MG_SEED = {
     },
     "reviewsCount": {
      "text": "valoraciones",
-     "status": "approved"
-    },
-    "adminLogin": {
-     "text": "Acceso de administrador",
-     "status": "approved"
-    },
-    "adminEmail": {
-     "text": "Correo del administrador",
-     "status": "approved"
-    },
-    "adminPassword": {
-     "text": "Contraseña del administrador",
-     "status": "approved"
-    },
-    "forgotPass": {
-     "text": "Olvidé mi contraseña / crear contraseña",
-     "status": "approved"
-    },
-    "resetSent": {
-     "text": "Correo de restablecimiento de contraseña enviado",
-     "status": "approved"
-    },
-    "loginError": {
-     "text": "Error al iniciar sesión: comprueba tus datos",
      "status": "approved"
     },
     "filterPrice": {
@@ -30228,6 +30580,134 @@ window.MG_SEED = {
     "botDays": {
      "text": "días",
      "status": "approved"
+    },
+    "navExplore": {
+     "text": "Explorar",
+     "status": "approved"
+    },
+    "navTrips": {
+     "text": "Mis viajes",
+     "status": "approved"
+    },
+    "navAccount": {
+     "text": "Mi cuenta",
+     "status": "approved"
+    },
+    "exploreByType": {
+     "text": "Explorar por tipo",
+     "status": "approved"
+    },
+    "featuredPlaces": {
+     "text": "Lugares destacados",
+     "status": "approved"
+    },
+    "planTripBanner": {
+     "text": "Planifica tu viaje",
+     "status": "approved"
+    },
+    "planTripBannerSub": {
+     "text": "Reúne los lugares que te gustan y te organizamos un viaje completo.",
+     "status": "approved"
+    },
+    "startPlanning": {
+     "text": "Empezar a planificar",
+     "status": "approved"
+    },
+    "trips": {
+     "text": "Mis viajes",
+     "status": "approved"
+    },
+    "todaysStops": {
+     "text": "Paradas de hoy",
+     "status": "approved"
+    },
+    "optimizeRoute": {
+     "text": "Optimizar la ruta",
+     "status": "approved"
+    },
+    "stops": {
+     "text": "paradas",
+     "status": "approved"
+    },
+    "walkMin": {
+     "text": "min a pie",
+     "status": "approved"
+    },
+    "rideMin": {
+     "text": "min en coche",
+     "status": "approved"
+    },
+    "kmUnit": {
+     "text": "km",
+     "status": "approved"
+    },
+    "noTripsYet": {
+     "text": "Aún no hay viajes guardados: planifica tu primer viaje desde el planificador.",
+     "status": "approved"
+    },
+    "saveTrip": {
+     "text": "Guardar viaje",
+     "status": "approved"
+    },
+    "tripSaved": {
+     "text": "Viaje guardado",
+     "status": "approved"
+    },
+    "account": {
+     "text": "Mi cuenta",
+     "status": "approved"
+    },
+    "sampleTrip": {
+     "text": "Viaje sugerido",
+     "status": "approved"
+    },
+    "sampleTripNote": {
+     "text": "Viaje sugerido con lugares reales de El Cairo: modifícalo o guarda tu propia copia.",
+     "status": "approved"
+    },
+    "viewMap": {
+     "text": "Ver mapa",
+     "status": "approved"
+    },
+    "dayPlan": {
+     "text": "Plan del día",
+     "status": "approved"
+    },
+    "totalDistance": {
+     "text": "Distancia total",
+     "status": "approved"
+    },
+    "notifications": {
+     "text": "Notificaciones",
+     "status": "approved"
+    },
+    "noNotifications": {
+     "text": "No hay notificaciones nuevas",
+     "status": "approved"
+    },
+    "searchPhShort": {
+     "text": "Buscar un lugar en Egipto…",
+     "status": "approved"
+    },
+    "deleteTrip": {
+     "text": "Eliminar viaje",
+     "status": "approved"
+    },
+    "viewDayPlan": {
+     "text": "Ver plan del día",
+     "status": "approved"
+    },
+    "mapNote": {
+     "text": "Mapa esquemático",
+     "status": "approved"
+    },
+    "aboutApp": {
+     "text": "Acerca de MasrGuide",
+     "status": "approved"
+    },
+    "routeOptimized": {
+     "text": "Orden de paradas optimizado",
+     "status": "approved"
     }
    }
   },
@@ -30261,10 +30741,6 @@ window.MG_SEED = {
     },
     "navFav": {
      "text": "Preferiti ♥",
-     "status": "approved"
-    },
-    "navAdmin": {
-     "text": "Amministrazione",
      "status": "approved"
     },
     "footNote": {
@@ -30356,7 +30832,7 @@ window.MG_SEED = {
      "status": "approved"
     },
     "booked": {
-     "text": "Prenotazione registrata! La commissione apparirà nella dashboard.",
+     "text": "Prenotazione registrata!",
      "status": "approved"
     },
     "addedTrip": {
@@ -30529,10 +31005,6 @@ window.MG_SEED = {
     },
     "noFav": {
      "text": "Nessun preferito — tocca ♥ su un luogo.",
-     "status": "approved"
-    },
-    "adminTitle": {
-     "text": "Pannello di amministrazione",
      "status": "approved"
     },
     "enter": {
@@ -30717,30 +31189,6 @@ window.MG_SEED = {
     },
     "reviewsCount": {
      "text": "recensioni",
-     "status": "approved"
-    },
-    "adminLogin": {
-     "text": "Accesso amministratore",
-     "status": "approved"
-    },
-    "adminEmail": {
-     "text": "Email amministratore",
-     "status": "approved"
-    },
-    "adminPassword": {
-     "text": "Password amministratore",
-     "status": "approved"
-    },
-    "forgotPass": {
-     "text": "Password dimenticata / crea password",
-     "status": "approved"
-    },
-    "resetSent": {
-     "text": "Email di reimpostazione password inviata",
-     "status": "approved"
-    },
-    "loginError": {
-     "text": "Accesso non riuscito — controlla le credenziali",
      "status": "approved"
     },
     "filterPrice": {
@@ -31014,6 +31462,134 @@ window.MG_SEED = {
     "botDays": {
      "text": "giorni",
      "status": "approved"
+    },
+    "navExplore": {
+     "text": "Esplora",
+     "status": "approved"
+    },
+    "navTrips": {
+     "text": "I miei viaggi",
+     "status": "approved"
+    },
+    "navAccount": {
+     "text": "Il mio account",
+     "status": "approved"
+    },
+    "exploreByType": {
+     "text": "Esplora per tipo",
+     "status": "approved"
+    },
+    "featuredPlaces": {
+     "text": "Luoghi in evidenza",
+     "status": "approved"
+    },
+    "planTripBanner": {
+     "text": "Pianifica il tuo viaggio",
+     "status": "approved"
+    },
+    "planTripBannerSub": {
+     "text": "Raccogli i luoghi che ami e ti organizziamo un viaggio completo.",
+     "status": "approved"
+    },
+    "startPlanning": {
+     "text": "Inizia a pianificare",
+     "status": "approved"
+    },
+    "trips": {
+     "text": "I miei viaggi",
+     "status": "approved"
+    },
+    "todaysStops": {
+     "text": "Tappe di oggi",
+     "status": "approved"
+    },
+    "optimizeRoute": {
+     "text": "Ottimizza il percorso",
+     "status": "approved"
+    },
+    "stops": {
+     "text": "tappe",
+     "status": "approved"
+    },
+    "walkMin": {
+     "text": "min a piedi",
+     "status": "approved"
+    },
+    "rideMin": {
+     "text": "min in auto",
+     "status": "approved"
+    },
+    "kmUnit": {
+     "text": "km",
+     "status": "approved"
+    },
+    "noTripsYet": {
+     "text": "Nessun viaggio salvato — pianifica il tuo primo viaggio dal pianificatore.",
+     "status": "approved"
+    },
+    "saveTrip": {
+     "text": "Salva viaggio",
+     "status": "approved"
+    },
+    "tripSaved": {
+     "text": "Viaggio salvato",
+     "status": "approved"
+    },
+    "account": {
+     "text": "Il mio account",
+     "status": "approved"
+    },
+    "sampleTrip": {
+     "text": "Viaggio suggerito",
+     "status": "approved"
+    },
+    "sampleTripNote": {
+     "text": "Viaggio suggerito con luoghi reali del Cairo — modificalo o salva la tua copia.",
+     "status": "approved"
+    },
+    "viewMap": {
+     "text": "Vedi mappa",
+     "status": "approved"
+    },
+    "dayPlan": {
+     "text": "Piano del giorno",
+     "status": "approved"
+    },
+    "totalDistance": {
+     "text": "Distanza totale",
+     "status": "approved"
+    },
+    "notifications": {
+     "text": "Notifiche",
+     "status": "approved"
+    },
+    "noNotifications": {
+     "text": "Nessuna nuova notifica",
+     "status": "approved"
+    },
+    "searchPhShort": {
+     "text": "Cerca un luogo in Egitto…",
+     "status": "approved"
+    },
+    "deleteTrip": {
+     "text": "Elimina viaggio",
+     "status": "approved"
+    },
+    "viewDayPlan": {
+     "text": "Vedi piano del giorno",
+     "status": "approved"
+    },
+    "mapNote": {
+     "text": "Mappa schematica",
+     "status": "approved"
+    },
+    "aboutApp": {
+     "text": "Informazioni su MasrGuide",
+     "status": "approved"
+    },
+    "routeOptimized": {
+     "text": "Ordine delle tappe ottimizzato",
+     "status": "approved"
     }
    }
   },
@@ -31047,10 +31623,6 @@ window.MG_SEED = {
     },
     "navFav": {
      "text": "Избранное ♥",
-     "status": "approved"
-    },
-    "navAdmin": {
-     "text": "Панель администратора",
      "status": "approved"
     },
     "footNote": {
@@ -31142,7 +31714,7 @@ window.MG_SEED = {
      "status": "approved"
     },
     "booked": {
-     "text": "Бронирование билета записано! Комиссия появится в панели администратора.",
+     "text": "Бронирование билета записано!",
      "status": "approved"
     },
     "addedTrip": {
@@ -31315,10 +31887,6 @@ window.MG_SEED = {
     },
     "noFav": {
      "text": "Пока нет избранного — нажмите ♥ на любом месте.",
-     "status": "approved"
-    },
-    "adminTitle": {
-     "text": "Панель администратора",
      "status": "approved"
     },
     "enter": {
@@ -31503,30 +32071,6 @@ window.MG_SEED = {
     },
     "reviewsCount": {
      "text": "отзывов",
-     "status": "approved"
-    },
-    "adminLogin": {
-     "text": "Вход администратора",
-     "status": "approved"
-    },
-    "adminEmail": {
-     "text": "Email администратора",
-     "status": "approved"
-    },
-    "adminPassword": {
-     "text": "Пароль администратора",
-     "status": "approved"
-    },
-    "forgotPass": {
-     "text": "Забыли пароль / создать пароль",
-     "status": "approved"
-    },
-    "resetSent": {
-     "text": "Письмо для сброса пароля отправлено",
-     "status": "approved"
-    },
-    "loginError": {
-     "text": "Ошибка входа — проверьте данные",
      "status": "approved"
     },
     "filterPrice": {
@@ -31800,6 +32344,134 @@ window.MG_SEED = {
     "botDays": {
      "text": "дней",
      "status": "approved"
+    },
+    "navExplore": {
+     "text": "Открыть",
+     "status": "approved"
+    },
+    "navTrips": {
+     "text": "Мои поездки",
+     "status": "approved"
+    },
+    "navAccount": {
+     "text": "Мой аккаунт",
+     "status": "approved"
+    },
+    "exploreByType": {
+     "text": "По видам туризма",
+     "status": "approved"
+    },
+    "featuredPlaces": {
+     "text": "Избранные места",
+     "status": "approved"
+    },
+    "planTripBanner": {
+     "text": "Спланируйте поездку сами",
+     "status": "approved"
+    },
+    "planTripBannerSub": {
+     "text": "Соберите места, которые вам нравятся, а мы составим для вас полноценное путешествие.",
+     "status": "approved"
+    },
+    "startPlanning": {
+     "text": "Начать планирование",
+     "status": "approved"
+    },
+    "trips": {
+     "text": "Мои поездки",
+     "status": "approved"
+    },
+    "todaysStops": {
+     "text": "Остановки сегодня",
+     "status": "approved"
+    },
+    "optimizeRoute": {
+     "text": "Оптимизировать маршрут",
+     "status": "approved"
+    },
+    "stops": {
+     "text": "остановок",
+     "status": "approved"
+    },
+    "walkMin": {
+     "text": "мин пешком",
+     "status": "approved"
+    },
+    "rideMin": {
+     "text": "мин на машине",
+     "status": "approved"
+    },
+    "kmUnit": {
+     "text": "км",
+     "status": "approved"
+    },
+    "noTripsYet": {
+     "text": "Сохранённых поездок пока нет — спланируйте первую поездку в планировщике.",
+     "status": "approved"
+    },
+    "saveTrip": {
+     "text": "Сохранить поездку",
+     "status": "approved"
+    },
+    "tripSaved": {
+     "text": "Поездка сохранена",
+     "status": "approved"
+    },
+    "account": {
+     "text": "Мой аккаунт",
+     "status": "approved"
+    },
+    "sampleTrip": {
+     "text": "Предложенная поездка",
+     "status": "approved"
+    },
+    "sampleTripNote": {
+     "text": "Предложенная поездка по реальным местам Каира — измените её или сохраните свою копию.",
+     "status": "approved"
+    },
+    "viewMap": {
+     "text": "Показать карту",
+     "status": "approved"
+    },
+    "dayPlan": {
+     "text": "План дня",
+     "status": "approved"
+    },
+    "totalDistance": {
+     "text": "Общая дистанция",
+     "status": "approved"
+    },
+    "notifications": {
+     "text": "Уведомления",
+     "status": "approved"
+    },
+    "noNotifications": {
+     "text": "Новых уведомлений нет",
+     "status": "approved"
+    },
+    "searchPhShort": {
+     "text": "Найти место в Египте…",
+     "status": "approved"
+    },
+    "deleteTrip": {
+     "text": "Удалить поездку",
+     "status": "approved"
+    },
+    "viewDayPlan": {
+     "text": "Показать план дня",
+     "status": "approved"
+    },
+    "mapNote": {
+     "text": "Схематическая карта",
+     "status": "approved"
+    },
+    "aboutApp": {
+     "text": "О MasrGuide",
+     "status": "approved"
+    },
+    "routeOptimized": {
+     "text": "Порядок остановок оптимизирован",
+     "status": "approved"
     }
    }
   },
@@ -31833,10 +32505,6 @@ window.MG_SEED = {
     },
     "navFav": {
      "text": "收藏 ♥",
-     "status": "approved"
-    },
-    "navAdmin": {
-     "text": "管理面板",
      "status": "approved"
     },
     "footNote": {
@@ -31928,7 +32596,7 @@ window.MG_SEED = {
      "status": "approved"
     },
     "booked": {
-     "text": "门票预订已记录！佣金将显示在管理面板中。",
+     "text": "门票预订已记录！",
      "status": "approved"
     },
     "addedTrip": {
@@ -32101,10 +32769,6 @@ window.MG_SEED = {
     },
     "noFav": {
      "text": "暂无收藏——点击任意景点上的 ♥。",
-     "status": "approved"
-    },
-    "adminTitle": {
-     "text": "管理面板",
      "status": "approved"
     },
     "enter": {
@@ -32289,30 +32953,6 @@ window.MG_SEED = {
     },
     "reviewsCount": {
      "text": "条评价",
-     "status": "approved"
-    },
-    "adminLogin": {
-     "text": "管理员登录",
-     "status": "approved"
-    },
-    "adminEmail": {
-     "text": "管理员邮箱",
-     "status": "approved"
-    },
-    "adminPassword": {
-     "text": "管理员密码",
-     "status": "approved"
-    },
-    "forgotPass": {
-     "text": "忘记密码 / 创建密码",
-     "status": "approved"
-    },
-    "resetSent": {
-     "text": "密码重置邮件已发送",
-     "status": "approved"
-    },
-    "loginError": {
-     "text": "登录失败——请检查您的凭证",
      "status": "approved"
     },
     "filterPrice": {
@@ -32586,6 +33226,134 @@ window.MG_SEED = {
     "botDays": {
      "text": "天",
      "status": "approved"
+    },
+    "navExplore": {
+     "text": "探索",
+     "status": "approved"
+    },
+    "navTrips": {
+     "text": "我的行程",
+     "status": "approved"
+    },
+    "navAccount": {
+     "text": "我的账户",
+     "status": "approved"
+    },
+    "exploreByType": {
+     "text": "按类型探索",
+     "status": "approved"
+    },
+    "featuredPlaces": {
+     "text": "精选景点",
+     "status": "approved"
+    },
+    "planTripBanner": {
+     "text": "自己规划行程",
+     "status": "approved"
+    },
+    "planTripBannerSub": {
+     "text": "收集您喜欢的地方，我们为您安排完整的旅程。",
+     "status": "approved"
+    },
+    "startPlanning": {
+     "text": "开始规划",
+     "status": "approved"
+    },
+    "trips": {
+     "text": "我的行程",
+     "status": "approved"
+    },
+    "todaysStops": {
+     "text": "今日站点",
+     "status": "approved"
+    },
+    "optimizeRoute": {
+     "text": "优化路线",
+     "status": "approved"
+    },
+    "stops": {
+     "text": "个站点",
+     "status": "approved"
+    },
+    "walkMin": {
+     "text": "分钟步行",
+     "status": "approved"
+    },
+    "rideMin": {
+     "text": "分钟车程",
+     "status": "approved"
+    },
+    "kmUnit": {
+     "text": "公里",
+     "status": "approved"
+    },
+    "noTripsYet": {
+     "text": "暂无保存的行程——请使用行程规划器规划您的第一次旅行。",
+     "status": "approved"
+    },
+    "saveTrip": {
+     "text": "保存行程",
+     "status": "approved"
+    },
+    "tripSaved": {
+     "text": "行程已保存",
+     "status": "approved"
+    },
+    "account": {
+     "text": "我的账户",
+     "status": "approved"
+    },
+    "sampleTrip": {
+     "text": "推荐行程",
+     "status": "approved"
+    },
+    "sampleTripNote": {
+     "text": "根据开罗真实景点推荐的行程——您可以修改或保存自己的版本。",
+     "status": "approved"
+    },
+    "viewMap": {
+     "text": "查看地图",
+     "status": "approved"
+    },
+    "dayPlan": {
+     "text": "当日计划",
+     "status": "approved"
+    },
+    "totalDistance": {
+     "text": "总距离",
+     "status": "approved"
+    },
+    "notifications": {
+     "text": "通知",
+     "status": "approved"
+    },
+    "noNotifications": {
+     "text": "暂无新通知",
+     "status": "approved"
+    },
+    "searchPhShort": {
+     "text": "搜索埃及的景点…",
+     "status": "approved"
+    },
+    "deleteTrip": {
+     "text": "删除行程",
+     "status": "approved"
+    },
+    "viewDayPlan": {
+     "text": "查看当日计划",
+     "status": "approved"
+    },
+    "mapNote": {
+     "text": "示意图",
+     "status": "approved"
+    },
+    "aboutApp": {
+     "text": "关于 MasrGuide",
+     "status": "approved"
+    },
+    "routeOptimized": {
+     "text": "站点顺序已优化",
+     "status": "approved"
     }
    }
   },
@@ -32619,10 +33387,6 @@ window.MG_SEED = {
     },
     "navFav": {
      "text": "お気に入り ♥",
-     "status": "approved"
-    },
-    "navAdmin": {
-     "text": "管理画面",
      "status": "approved"
     },
     "footNote": {
@@ -32714,7 +33478,7 @@ window.MG_SEED = {
      "status": "approved"
     },
     "booked": {
-     "text": "チケット予約を記録しました！手数料は管理画面に表示されます。",
+     "text": "チケット予約を記録しました！",
      "status": "approved"
     },
     "addedTrip": {
@@ -32887,10 +33651,6 @@ window.MG_SEED = {
     },
     "noFav": {
      "text": "お気に入りはまだありません——場所の ♥ をタップしてください。",
-     "status": "approved"
-    },
-    "adminTitle": {
-     "text": "管理ダッシュボード",
      "status": "approved"
     },
     "enter": {
@@ -33075,30 +33835,6 @@ window.MG_SEED = {
     },
     "reviewsCount": {
      "text": "件の評価",
-     "status": "approved"
-    },
-    "adminLogin": {
-     "text": "管理者ログイン",
-     "status": "approved"
-    },
-    "adminEmail": {
-     "text": "管理者のメールアドレス",
-     "status": "approved"
-    },
-    "adminPassword": {
-     "text": "管理者パスワード",
-     "status": "approved"
-    },
-    "forgotPass": {
-     "text": "パスワードを忘れた / パスワードを作成",
-     "status": "approved"
-    },
-    "resetSent": {
-     "text": "パスワードリセットメールを送信しました",
-     "status": "approved"
-    },
-    "loginError": {
-     "text": "ログインに失敗しました——認証情報を確認してください",
      "status": "approved"
     },
     "filterPrice": {
@@ -33372,6 +34108,134 @@ window.MG_SEED = {
     "botDays": {
      "text": "日間",
      "status": "approved"
+    },
+    "navExplore": {
+     "text": "探す",
+     "status": "approved"
+    },
+    "navTrips": {
+     "text": "マイ旅行",
+     "status": "approved"
+    },
+    "navAccount": {
+     "text": "アカウント",
+     "status": "approved"
+    },
+    "exploreByType": {
+     "text": "タイプ別に探す",
+     "status": "approved"
+    },
+    "featuredPlaces": {
+     "text": "注目のスポット",
+     "status": "approved"
+    },
+    "planTripBanner": {
+     "text": "自分で旅行を計画",
+     "status": "approved"
+    },
+    "planTripBannerSub": {
+     "text": "好きな場所を集めれば、完璧な旅行プランをご用意します。",
+     "status": "approved"
+    },
+    "startPlanning": {
+     "text": "計画を始める",
+     "status": "approved"
+    },
+    "trips": {
+     "text": "マイ旅行",
+     "status": "approved"
+    },
+    "todaysStops": {
+     "text": "今日のストップ",
+     "status": "approved"
+    },
+    "optimizeRoute": {
+     "text": "ルートを最適化",
+     "status": "approved"
+    },
+    "stops": {
+     "text": "か所",
+     "status": "approved"
+    },
+    "walkMin": {
+     "text": "分徒歩",
+     "status": "approved"
+    },
+    "rideMin": {
+     "text": "分ドライブ",
+     "status": "approved"
+    },
+    "kmUnit": {
+     "text": "km",
+     "status": "approved"
+    },
+    "noTripsYet": {
+     "text": "保存された旅行はまだありません——プランナーで最初の旅行を計画しましょう。",
+     "status": "approved"
+    },
+    "saveTrip": {
+     "text": "旅行を保存",
+     "status": "approved"
+    },
+    "tripSaved": {
+     "text": "旅行を保存しました",
+     "status": "approved"
+    },
+    "account": {
+     "text": "アカウント",
+     "status": "approved"
+    },
+    "sampleTrip": {
+     "text": "おすすめの旅行",
+     "status": "approved"
+    },
+    "sampleTripNote": {
+     "text": "カイロの実際の観光地から作られたおすすめの旅行——編集するか、自分のコピーを保存できます。",
+     "status": "approved"
+    },
+    "viewMap": {
+     "text": "地図を見る",
+     "status": "approved"
+    },
+    "dayPlan": {
+     "text": "当日のプラン",
+     "status": "approved"
+    },
+    "totalDistance": {
+     "text": "総距離",
+     "status": "approved"
+    },
+    "notifications": {
+     "text": "通知",
+     "status": "approved"
+    },
+    "noNotifications": {
+     "text": "新しい通知はありません",
+     "status": "approved"
+    },
+    "searchPhShort": {
+     "text": "エジプトの場所を検索…",
+     "status": "approved"
+    },
+    "deleteTrip": {
+     "text": "旅行を削除",
+     "status": "approved"
+    },
+    "viewDayPlan": {
+     "text": "当日のプランを見る",
+     "status": "approved"
+    },
+    "mapNote": {
+     "text": "概略図",
+     "status": "approved"
+    },
+    "aboutApp": {
+     "text": "MasrGuide について",
+     "status": "approved"
+    },
+    "routeOptimized": {
+     "text": "ストップの順序を最適化しました",
+     "status": "approved"
     }
    }
   },
@@ -33405,10 +34269,6 @@ window.MG_SEED = {
     },
     "navFav": {
      "text": "Favoriler ♥",
-     "status": "approved"
-    },
-    "navAdmin": {
-     "text": "Yönetim",
      "status": "approved"
     },
     "footNote": {
@@ -33500,7 +34360,7 @@ window.MG_SEED = {
      "status": "approved"
     },
     "booked": {
-     "text": "Bilet rezervasyonu kaydedildi! Komisyon yönetim panelinde görünecek.",
+     "text": "Bilet rezervasyonu kaydedildi!",
      "status": "approved"
     },
     "addedTrip": {
@@ -33673,10 +34533,6 @@ window.MG_SEED = {
     },
     "noFav": {
      "text": "Henüz favori yok — herhangi bir yerdeki ♥ simgesine dokunun.",
-     "status": "approved"
-    },
-    "adminTitle": {
-     "text": "Yönetim Paneli",
      "status": "approved"
     },
     "enter": {
@@ -33861,30 +34717,6 @@ window.MG_SEED = {
     },
     "reviewsCount": {
      "text": "değerlendirme",
-     "status": "approved"
-    },
-    "adminLogin": {
-     "text": "Yönetici girişi",
-     "status": "approved"
-    },
-    "adminEmail": {
-     "text": "Yönetici e-postası",
-     "status": "approved"
-    },
-    "adminPassword": {
-     "text": "Yönetici şifresi",
-     "status": "approved"
-    },
-    "forgotPass": {
-     "text": "Şifremi unuttum / şifre oluştur",
-     "status": "approved"
-    },
-    "resetSent": {
-     "text": "Şifre sıfırlama e-postası gönderildi",
-     "status": "approved"
-    },
-    "loginError": {
-     "text": "Giriş başarısız — bilgilerinizi kontrol edin",
      "status": "approved"
     },
     "filterPrice": {
@@ -34158,6 +34990,134 @@ window.MG_SEED = {
     "botDays": {
      "text": "gün",
      "status": "approved"
+    },
+    "navExplore": {
+     "text": "Keşfet",
+     "status": "approved"
+    },
+    "navTrips": {
+     "text": "Seyahatlerim",
+     "status": "approved"
+    },
+    "navAccount": {
+     "text": "Hesabım",
+     "status": "approved"
+    },
+    "exploreByType": {
+     "text": "Türe göre keşfet",
+     "status": "approved"
+    },
+    "featuredPlaces": {
+     "text": "Öne çıkan yerler",
+     "status": "approved"
+    },
+    "planTripBanner": {
+     "text": "Seyahatini kendin planla",
+     "status": "approved"
+    },
+    "planTripBannerSub": {
+     "text": "Sevdiğiniz yerleri toplayın, size eksiksiz bir seyahat düzenleyelim.",
+     "status": "approved"
+    },
+    "startPlanning": {
+     "text": "Planlamaya başla",
+     "status": "approved"
+    },
+    "trips": {
+     "text": "Seyahatlerim",
+     "status": "approved"
+    },
+    "todaysStops": {
+     "text": "Bugünün durakları",
+     "status": "approved"
+    },
+    "optimizeRoute": {
+     "text": "Rotayı optimize et",
+     "status": "approved"
+    },
+    "stops": {
+     "text": "durak",
+     "status": "approved"
+    },
+    "walkMin": {
+     "text": "dk yürüme",
+     "status": "approved"
+    },
+    "rideMin": {
+     "text": "dk araçla",
+     "status": "approved"
+    },
+    "kmUnit": {
+     "text": "km",
+     "status": "approved"
+    },
+    "noTripsYet": {
+     "text": "Henüz kaydedilmiş seyahat yok — ilk seyahatinizi planlayıcıdan oluşturun.",
+     "status": "approved"
+    },
+    "saveTrip": {
+     "text": "Seyahati kaydet",
+     "status": "approved"
+    },
+    "tripSaved": {
+     "text": "Seyahat kaydedildi",
+     "status": "approved"
+    },
+    "account": {
+     "text": "Hesabım",
+     "status": "approved"
+    },
+    "sampleTrip": {
+     "text": "Önerilen seyahat",
+     "status": "approved"
+    },
+    "sampleTripNote": {
+     "text": "Kahire'deki gerçek yerlerden oluşturulan önerilen seyahat — düzenleyin veya kendi kopyanızı kaydedin.",
+     "status": "approved"
+    },
+    "viewMap": {
+     "text": "Haritayı görüntüle",
+     "status": "approved"
+    },
+    "dayPlan": {
+     "text": "Gün planı",
+     "status": "approved"
+    },
+    "totalDistance": {
+     "text": "Toplam mesafe",
+     "status": "approved"
+    },
+    "notifications": {
+     "text": "Bildirimler",
+     "status": "approved"
+    },
+    "noNotifications": {
+     "text": "Yeni bildirim yok",
+     "status": "approved"
+    },
+    "searchPhShort": {
+     "text": "Mısır'da bir yer arayın…",
+     "status": "approved"
+    },
+    "deleteTrip": {
+     "text": "Seyahati sil",
+     "status": "approved"
+    },
+    "viewDayPlan": {
+     "text": "Gün planını görüntüle",
+     "status": "approved"
+    },
+    "mapNote": {
+     "text": "Şematik harita",
+     "status": "approved"
+    },
+    "aboutApp": {
+     "text": "MasrGuide hakkında",
+     "status": "approved"
+    },
+    "routeOptimized": {
+     "text": "Durak sırası optimize edildi",
+     "status": "approved"
     }
    }
   },
@@ -34191,10 +35151,6 @@ window.MG_SEED = {
     },
     "navFav": {
      "text": "Favoritos ♥",
-     "status": "approved"
-    },
-    "navAdmin": {
-     "text": "Administração",
      "status": "approved"
     },
     "footNote": {
@@ -34286,7 +35242,7 @@ window.MG_SEED = {
      "status": "approved"
     },
     "booked": {
-     "text": "Reserva de bilhete registada! A comissão aparecerá no painel de administração.",
+     "text": "Reserva de bilhete registada!",
      "status": "approved"
     },
     "addedTrip": {
@@ -34459,10 +35415,6 @@ window.MG_SEED = {
     },
     "noFav": {
      "text": "Ainda não há favoritos — toque em ♥ em qualquer local.",
-     "status": "approved"
-    },
-    "adminTitle": {
-     "text": "Painel de administração",
      "status": "approved"
     },
     "enter": {
@@ -34647,30 +35599,6 @@ window.MG_SEED = {
     },
     "reviewsCount": {
      "text": "avaliações",
-     "status": "approved"
-    },
-    "adminLogin": {
-     "text": "Login de administrador",
-     "status": "approved"
-    },
-    "adminEmail": {
-     "text": "E-mail do administrador",
-     "status": "approved"
-    },
-    "adminPassword": {
-     "text": "Palavra-passe do administrador",
-     "status": "approved"
-    },
-    "forgotPass": {
-     "text": "Esqueci a palavra-passe / criar palavra-passe",
-     "status": "approved"
-    },
-    "resetSent": {
-     "text": "E-mail de reposição de palavra-passe enviado",
-     "status": "approved"
-    },
-    "loginError": {
-     "text": "Falha no login — verifique as suas credenciais",
      "status": "approved"
     },
     "filterPrice": {
@@ -34943,6 +35871,134 @@ window.MG_SEED = {
     },
     "botDays": {
      "text": "dias",
+     "status": "approved"
+    },
+    "navExplore": {
+     "text": "Explorar",
+     "status": "approved"
+    },
+    "navTrips": {
+     "text": "As minhas viagens",
+     "status": "approved"
+    },
+    "navAccount": {
+     "text": "A minha conta",
+     "status": "approved"
+    },
+    "exploreByType": {
+     "text": "Explorar por tipo",
+     "status": "approved"
+    },
+    "featuredPlaces": {
+     "text": "Locais em destaque",
+     "status": "approved"
+    },
+    "planTripBanner": {
+     "text": "Planeie a sua viagem",
+     "status": "approved"
+    },
+    "planTripBannerSub": {
+     "text": "Junte os locais de que gosta e organizamos uma viagem completa para si.",
+     "status": "approved"
+    },
+    "startPlanning": {
+     "text": "Começar a planear",
+     "status": "approved"
+    },
+    "trips": {
+     "text": "As minhas viagens",
+     "status": "approved"
+    },
+    "todaysStops": {
+     "text": "Paragens de hoje",
+     "status": "approved"
+    },
+    "optimizeRoute": {
+     "text": "Otimizar o percurso",
+     "status": "approved"
+    },
+    "stops": {
+     "text": "paragens",
+     "status": "approved"
+    },
+    "walkMin": {
+     "text": "min a pé",
+     "status": "approved"
+    },
+    "rideMin": {
+     "text": "min de carro",
+     "status": "approved"
+    },
+    "kmUnit": {
+     "text": "km",
+     "status": "approved"
+    },
+    "noTripsYet": {
+     "text": "Ainda não há viagens guardadas — planeie a sua primeira viagem no planeador.",
+     "status": "approved"
+    },
+    "saveTrip": {
+     "text": "Guardar viagem",
+     "status": "approved"
+    },
+    "tripSaved": {
+     "text": "Viagem guardada",
+     "status": "approved"
+    },
+    "account": {
+     "text": "A minha conta",
+     "status": "approved"
+    },
+    "sampleTrip": {
+     "text": "Viagem sugerida",
+     "status": "approved"
+    },
+    "sampleTripNote": {
+     "text": "Viagem sugerida com locais reais do Cairo — edite-a ou guarde a sua própria cópia.",
+     "status": "approved"
+    },
+    "viewMap": {
+     "text": "Ver mapa",
+     "status": "approved"
+    },
+    "dayPlan": {
+     "text": "Plano do dia",
+     "status": "approved"
+    },
+    "totalDistance": {
+     "text": "Distância total",
+     "status": "approved"
+    },
+    "notifications": {
+     "text": "Notificações",
+     "status": "approved"
+    },
+    "noNotifications": {
+     "text": "Não há notificações novas",
+     "status": "approved"
+    },
+    "searchPhShort": {
+     "text": "Pesquisar um lugar no Egito…",
+     "status": "approved"
+    },
+    "deleteTrip": {
+     "text": "Eliminar viagem",
+     "status": "approved"
+    },
+    "viewDayPlan": {
+     "text": "Ver plano do dia",
+     "status": "approved"
+    },
+    "mapNote": {
+     "text": "Mapa esquemático",
+     "status": "approved"
+    },
+    "aboutApp": {
+     "text": "Sobre o MasrGuide",
+     "status": "approved"
+    },
+    "routeOptimized": {
+     "text": "Ordem das paragens otimizada",
      "status": "approved"
     }
    }
@@ -35325,6 +36381,144 @@ window.MG_SEED = {
   "payment": {
    "mode": "free"
   },
+  "access": {
+   "mode": "public",
+   "hideForgotPassword": false,
+   "sessionTimeoutMin": 30
+  },
+  "navigation": {
+   "menus": {
+    "main": [
+     {
+      "id": "home",
+      "label": {
+       "ar": "الرئيسية",
+       "en": "Home"
+      },
+      "target": "#/home",
+      "order": 0,
+      "visible": true
+     },
+     {
+      "id": "explore",
+      "label": {
+       "ar": "استكشف",
+       "en": "Explore"
+      },
+      "target": "#/category/all",
+      "order": 1,
+      "visible": true
+     },
+     {
+      "id": "trips",
+      "label": {
+       "ar": "رحلتي",
+       "en": "My trips"
+      },
+      "target": "#/trips",
+      "order": 2,
+      "visible": true
+     },
+     {
+      "id": "favorites",
+      "label": {
+       "ar": "المفضلة",
+       "en": "Favorites"
+      },
+      "target": "#/favorites",
+      "order": 3,
+      "visible": true
+     },
+     {
+      "id": "account",
+      "label": {
+       "ar": "حسابي",
+       "en": "My account"
+      },
+      "target": "#/account",
+      "order": 4,
+      "visible": true
+     }
+    ],
+    "footer": [
+     {
+      "id": "credits",
+      "label": {
+       "ar": "حقوق الصور",
+       "en": "Photo credits"
+      },
+      "target": "#/credits",
+      "order": 0,
+      "visible": true
+     }
+    ],
+    "bottomNav": [
+     {
+      "id": "home",
+      "label": {
+       "ar": "الرئيسية",
+       "en": "Home"
+      },
+      "target": "#/home",
+      "icon": "⌂",
+      "order": 0,
+      "visible": true
+     },
+     {
+      "id": "explore",
+      "label": {
+       "ar": "استكشف",
+       "en": "Explore"
+      },
+      "target": "#/category/all",
+      "icon": "◎",
+      "order": 1,
+      "visible": true
+     },
+     {
+      "id": "trips",
+      "label": {
+       "ar": "رحلتي",
+       "en": "My trips"
+      },
+      "target": "#/trips",
+      "icon": "✈",
+      "order": 2,
+      "visible": true
+     },
+     {
+      "id": "favorites",
+      "label": {
+       "ar": "المفضلة",
+       "en": "Favorites"
+      },
+      "target": "#/favorites",
+      "icon": "♥",
+      "order": 3,
+      "visible": true
+     },
+     {
+      "id": "account",
+      "label": {
+       "ar": "حسابي",
+       "en": "My account"
+      },
+      "target": "#/account",
+      "icon": "👤",
+      "order": 4,
+      "visible": true
+     }
+    ]
+   }
+  },
+  "features": {
+   "bot": true,
+   "planner": true,
+   "ratings": true,
+   "favorites": true,
+   "trips": true,
+   "ads": true
+  },
   "homepage": {
    "sections": [
     {
@@ -35353,19 +36547,24 @@ window.MG_SEED = {
      "order": 4
     },
     {
-     "id": "footer",
+     "id": "ads",
      "visible": true,
      "order": 5
+    },
+    {
+     "id": "footer",
+     "visible": true,
+     "order": 6
     }
    ],
    "hero": {
     "title": {
-     "ar": "اكتشف مصر كما لم ترها من قبل",
-     "en": "Discover Egypt like never before"
+     "ar": "اكتشف مصر بطريقتك الخاصة",
+     "en": "Discover Egypt your own way"
     },
     "subtitle": {
-     "ar": "أماكن حقيقية، أسعار تذاكر، طرق وصول، خدمات قريبة، ومخطط رحلات ذكي — كل مصر في تطبيق واحد.",
-     "en": "Real places, ticket prices, routes, nearby services and a smart trip planner — all of Egypt in one app."
+     "ar": "أماكن تستحق الزيارة، وتجارب لا تُنسى.",
+     "en": "Places worth visiting, experiences never to forget."
     }
    }
   },
@@ -35375,6 +36574,84 @@ window.MG_SEED = {
    "logo": ""
   }
  },
+ "pages": [
+  {
+   "id": "home",
+   "slug": "home",
+   "title": {
+    "ar": "الصفحة الرئيسية",
+    "en": "Home"
+   },
+   "status": "draft",
+   "order": 0,
+   "visible": true,
+   "blocks": [
+    {
+     "id": "b-hero",
+     "type": "hero",
+     "props": {
+      "title": {
+       "ar": "اكتشف مصر بطريقتك الخاصة",
+       "en": "Discover Egypt your own way"
+      },
+      "subtitle": {
+       "ar": "أماكن تستحق الزيارة، وتجارب لا تُنسى.",
+       "en": "Places worth visiting, experiences never to forget."
+      },
+      "image": "",
+      "bg": "",
+      "color": "",
+      "link": "#/planner",
+      "linkText": {
+       "ar": "خطط رحلتك",
+       "en": "Plan your trip"
+      }
+     }
+    },
+    {
+     "id": "b-cats",
+     "type": "categoriesGrid",
+     "props": {
+      "title": {
+       "ar": "استكشف حسب النوع",
+       "en": "Explore by type"
+      }
+     }
+    },
+    {
+     "id": "b-feat",
+     "type": "featuredPlaces",
+     "props": {
+      "title": {
+       "ar": "أماكن مميزة",
+       "en": "Featured places"
+      }
+     }
+    },
+    {
+     "id": "b-plan",
+     "type": "banner",
+     "props": {
+      "title": {
+       "ar": "خطط رحلتك",
+       "en": "Plan your trip"
+      },
+      "subtitle": {
+       "ar": "برنامج يومي وتكلفة تقديرية وقائمة تجهيزات.",
+       "en": "Daily itinerary, estimated cost and packing list."
+      },
+      "link": "#/planner",
+      "linkText": {
+       "ar": "ابدأ التخطيط",
+       "en": "Start planning"
+      }
+     }
+    }
+   ],
+   "updatedAt": "2026-11-28T00:00:00Z",
+   "updatedBy": "seed"
+  }
+ ],
  "meta": {
   "dataUpdated": "2026-11-28",
   "version": "2.0",

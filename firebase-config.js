@@ -14,3 +14,8 @@ window.MG_FIREBASE_CONFIG = {
 window.MG_OWNER_EMAIL = 'mo.elfalaky7@gmail.com';
 window.MG_ADMIN_URL = 'https://mohamed8elfalaky.github.io/masrguide-admin/';
 window.MG_PUBLIC_URL = 'https://mohamed8elfalaky.github.io/masrguide/';
+
+/* App Check (reCAPTCHA v3) site key — EMPTY by default = OFF.
+   To enable: Firebase console → App Check → register this web app with
+   reCAPTCHA v3, then paste the site key here. Do NOT put secrets here. */
+window.MG_APP_CHECK_KEY = '';

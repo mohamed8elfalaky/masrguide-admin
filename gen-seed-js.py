@@ -123,6 +123,27 @@ fs.writeFileSync('/tmp/i18n-extract.json', JSON.stringify({
             'dataSource': 'Ministry of Tourism and Antiquities / Egyptian Tourism Authority',
         },
         'payment': {'mode': 'free'},
+        'access': {'mode': 'public', 'hideForgotPassword': False, 'sessionTimeoutMin': 30},
+        'navigation': {'menus': {
+            'main': [
+                {'id': 'home', 'label': {'ar': 'الرئيسية', 'en': 'Home'}, 'target': '#/home', 'order': 0, 'visible': True},
+                {'id': 'explore', 'label': {'ar': 'استكشف', 'en': 'Explore'}, 'target': '#/category/all', 'order': 1, 'visible': True},
+                {'id': 'trips', 'label': {'ar': 'رحلتي', 'en': 'My trips'}, 'target': '#/trips', 'order': 2, 'visible': True},
+                {'id': 'favorites', 'label': {'ar': 'المفضلة', 'en': 'Favorites'}, 'target': '#/favorites', 'order': 3, 'visible': True},
+                {'id': 'account', 'label': {'ar': 'حسابي', 'en': 'My account'}, 'target': '#/account', 'order': 4, 'visible': True},
+            ],
+            'footer': [
+                {'id': 'credits', 'label': {'ar': 'حقوق الصور', 'en': 'Photo credits'}, 'target': '#/credits', 'order': 0, 'visible': True},
+            ],
+            'bottomNav': [
+                {'id': 'home', 'label': {'ar': 'الرئيسية', 'en': 'Home'}, 'target': '#/home', 'icon': '⌂', 'order': 0, 'visible': True},
+                {'id': 'explore', 'label': {'ar': 'استكشف', 'en': 'Explore'}, 'target': '#/category/all', 'icon': '◎', 'order': 1, 'visible': True},
+                {'id': 'trips', 'label': {'ar': 'رحلتي', 'en': 'My trips'}, 'target': '#/trips', 'icon': '✈', 'order': 2, 'visible': True},
+                {'id': 'favorites', 'label': {'ar': 'المفضلة', 'en': 'Favorites'}, 'target': '#/favorites', 'icon': '♥', 'order': 3, 'visible': True},
+                {'id': 'account', 'label': {'ar': 'حسابي', 'en': 'My account'}, 'target': '#/account', 'icon': '👤', 'order': 4, 'visible': True},
+            ],
+        }},
+        'features': {'bot': True, 'planner': True, 'ratings': True, 'favorites': True, 'trips': True, 'ads': True},
         'homepage': {
             'sections': [
                 {'id': 'hero', 'visible': True, 'order': 0},
@@ -130,17 +151,45 @@ fs.writeFileSync('/tmp/i18n-extract.json', JSON.stringify({
                 {'id': 'featured', 'visible': True, 'order': 2},
                 {'id': 'places', 'visible': True, 'order': 3},
                 {'id': 'planner', 'visible': True, 'order': 4},
-                {'id': 'footer', 'visible': True, 'order': 5},
+                {'id': 'ads', 'visible': True, 'order': 5},
+                {'id': 'footer', 'visible': True, 'order': 6},
             ],
             'hero': {
-                'title': {'ar': 'اكتشف مصر كما لم ترها من قبل',
-                          'en': 'Discover Egypt like never before'},
-                'subtitle': {'ar': 'أماكن حقيقية، أسعار تذاكر، طرق وصول، خدمات قريبة، ومخطط رحلات ذكي — كل مصر في تطبيق واحد.',
-                             'en': 'Real places, ticket prices, routes, nearby services and a smart trip planner — all of Egypt in one app.'},
+                'title': {'ar': 'اكتشف مصر بطريقتك الخاصة',
+                          'en': 'Discover Egypt your own way'},
+                'subtitle': {'ar': 'أماكن تستحق الزيارة، وتجارب لا تُنسى.',
+                             'en': 'Places worth visiting, experiences never to forget.'},
             },
         },
         'theme': {'primary': '#0e7490', 'accent': '#b45309', 'logo': ''},
     }
+
+    # Starter home page (DRAFT — the public site keeps its built-in sections
+    # until the owner publishes this page from the admin).
+    pages = [{
+        'id': 'home',
+        'slug': 'home',
+        'title': {'ar': 'الصفحة الرئيسية', 'en': 'Home'},
+        'status': 'draft',
+        'order': 0,
+        'visible': True,
+        'blocks': [
+            {'id': 'b-hero', 'type': 'hero', 'props': {
+                'title': {'ar': 'اكتشف مصر بطريقتك الخاصة', 'en': 'Discover Egypt your own way'},
+                'subtitle': {'ar': 'أماكن تستحق الزيارة، وتجارب لا تُنسى.', 'en': 'Places worth visiting, experiences never to forget.'},
+                'image': '', 'bg': '', 'color': '', 'link': '#/planner', 'linkText': {'ar': 'خطط رحلتك', 'en': 'Plan your trip'}}},
+            {'id': 'b-cats', 'type': 'categoriesGrid', 'props': {
+                'title': {'ar': 'استكشف حسب النوع', 'en': 'Explore by type'}}},
+            {'id': 'b-feat', 'type': 'featuredPlaces', 'props': {
+                'title': {'ar': 'أماكن مميزة', 'en': 'Featured places'}}},
+            {'id': 'b-plan', 'type': 'banner', 'props': {
+                'title': {'ar': 'خطط رحلتك', 'en': 'Plan your trip'},
+                'subtitle': {'ar': 'برنامج يومي وتكلفة تقديرية وقائمة تجهيزات.', 'en': 'Daily itinerary, estimated cost and packing list.'},
+                'link': '#/planner', 'linkText': {'ar': 'ابدأ التخطيط', 'en': 'Start planning'}}},
+        ],
+        'updatedAt': '2026-11-28T00:00:00Z',
+        'updatedBy': 'seed',
+    }]
 
     seed = {
         'places': data['places'],
@@ -149,6 +198,7 @@ fs.writeFileSync('/tmp/i18n-extract.json', JSON.stringify({
         'translations': translations,
         'languages': languages,
         'settings': settings,
+        'pages': pages,
         'meta': data.get('meta', {}),
     }
     with open(OUT, 'w', encoding='utf-8') as f:

@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
 <title>MasrGuide — لوحة الإدارة</title>
 <link rel="stylesheet" href="styles.css?v=1.0">
 </head>
@@ -13,12 +14,44 @@
     <div class="login-logo">🇪🇬 MasrGuide</div>
     <h1 data-i18n="adminLogin">لوحة تحكم الإدارة</h1>
     <p class="muted" data-i18n="loginHint">سجّل الدخول بحساب المالك عبر Firebase Auth.</p>
-    <label data-i18n="email">البريد الإلكتروني</label>
-    <input id="login-email" type="email" dir="ltr" value="mo.elfalaky7@gmail.com" autocomplete="username">
-    <label data-i18n="password">كلمة المرور</label>
-    <input id="login-pass" type="password" dir="ltr" autocomplete="current-password" placeholder="••••••••">
-    <button id="btn-login" class="btn primary block" data-i18n="login">دخول</button>
-    <button id="btn-forgot" class="btn link block" data-i18n="forgotPass">نسيت كلمة المرور / إنشاء كلمة مرور</button>
+    <div id="login-panel">
+      <label data-i18n="email">البريد الإلكتروني</label>
+      <input id="login-email" type="email" dir="ltr" value="mo.elfalaky7@gmail.com" autocomplete="username">
+      <label data-i18n="password">كلمة المرور</label>
+      <input id="login-pass" type="password" dir="ltr" autocomplete="current-password" placeholder="••••••••">
+      <button id="btn-login" class="btn primary block" data-i18n="login">دخول</button>
+      <button id="btn-forgot" class="btn link block" data-i18n="forgotPass">نسيت كلمة المرور / إنشاء كلمة مرور</button>
+      <a id="link-activate" href="#" class="tiny muted" data-i18n="activateInvite">تفعيل دعوة</a>
+    </div>
+    <div id="verify-panel" hidden>
+      <p class="msg err" data-i18n="verifyRequired">هذا البريد غير موثّق بعد. أرسلنا رابط توثيق إلى بريدك — افتحه ثم سجّل الدخول مجدداً.</p>
+      <button id="btn-send-verify" class="btn primary block" data-i18n="sendVerify">إرسال رابط التوثيق</button>
+    </div>
+    <div id="claim-panel" hidden>
+      <p class="msg err" data-i18n="claimNote">حسابك موثّق لكنه غير مضاف بعد — أدخل كود الدعوة لإكمال التفعيل.</p>
+      <label data-i18n="inviteCode">كود الدعوة</label>
+      <input id="claim-code" type="text" dir="ltr">
+      <button id="btn-claim" class="btn primary block" data-i18n="claimInvite">إكمال التفعيل</button>
+    </div>
+    <div id="totp-panel" hidden>
+      <label data-i18n="totpChallenge">أدخل كود تطبيق المصادقة</label>
+      <input id="totp-code" type="text" inputmode="numeric" dir="ltr" placeholder="123456">
+      <button id="btn-totp-verify" class="btn primary block" data-i18n="totpVerify">تأكيد التفعيل</button>
+    </div>
+    <div id="activate-panel" hidden>
+      <label data-i18n="inviteEmail">البريد المدعو</label>
+      <input id="invite-email" type="email" dir="ltr" autocomplete="email">
+      <label data-i18n="inviteCode">كود الدعوة</label>
+      <input id="invite-code" type="text" dir="ltr">
+      <button id="btn-invite-check" class="btn primary block" data-i18n="inviteCheck">التحقق من الدعوة</button>
+      <div id="activate-msg" class="msg" hidden></div>
+      <div id="activate-pass-form" hidden>
+        <label data-i18n="newPassword">كلمة المرور الجديدة (12 حرفاً على الأقل)</label>
+        <input id="invite-pass" type="password" dir="ltr" autocomplete="new-password">
+        <button id="btn-create-account" class="btn primary block" data-i18n="createAccount">إنشاء الحساب</button>
+      </div>
+      <button id="btn-activate-back" class="btn link block">← <span data-i18n="login">دخول</span></button>
+    </div>
     <div id="login-msg" class="msg" hidden></div>
     <p class="tiny muted" data-i18n="loginNote">لا توجد كلمة مرور تجريبية. كلمة المرور يحددها المالك بنفسه، ويمكن إعادة تعيينها بالإيميل من الزر أعلاه.</p>
   </div>
@@ -38,23 +71,39 @@
     </div>
     <nav id="nav">
       <button data-sec="dashboard" class="active">📊 <span data-i18n="navDashboard">لوحة المعلومات</span></button>
+      <div class="nav-group" data-i18n="navPlaces">الأماكن</div>
       <button data-sec="places">📍 <span data-i18n="navPlaces">الأماكن</span></button>
-      <button data-sec="import">📥 <span data-i18n="navImport">استيراد / تصدير</span></button>
       <button data-sec="categories">🗂️ <span data-i18n="navCategories">الأقسام والمحافظات</span></button>
       <button data-sec="services">🍽️ <span data-i18n="navServices">الخدمات والفنادق</span></button>
-      <button data-sec="partners">🤝 <span data-i18n="navPartners">الشراكات</span></button>
+      <button data-sec="import">📥 <span data-i18n="navImport">استيراد / تصدير</span></button>
+      <div class="nav-group" data-i18n="navPhotos">الصور</div>
+      <button data-sec="photos">🖼️ <span data-i18n="navPhotos">الصور</span></button>
+      <div class="nav-group" data-i18n="navAds">الإعلانات</div>
       <button data-sec="ads">📣 <span data-i18n="navAds">الإعلانات</span></button>
       <button data-sec="sponsored">⭐ <span data-i18n="navSponsored">الرعاية</span></button>
-      <button data-sec="payment">💳 <span data-i18n="navPayment">وضع الدفع</span></button>
-      <button data-sec="languages">🌍 <span data-i18n="navLanguages">اللغات والترجمات</span></button>
+      <button data-sec="partners">🤝 <span data-i18n="navPartners">الشراكات</span></button>
+      <div class="nav-group" data-i18n="navPages">الصفحات والأقسام</div>
+      <button data-sec="pages">📄 <span data-i18n="navPages">الصفحات والأقسام</span></button>
       <button data-sec="homepage">🏠 <span data-i18n="navHomepage">الصفحة الرئيسية</span></button>
+      <div class="nav-group" data-i18n="navGroupLanguages">اللغات</div>
+      <button data-sec="languages">🌍 <span data-i18n="navLanguages">اللغات والترجمات</span></button>
+      <div class="nav-group" data-i18n="navUsersPerms">المستخدمون والصلاحيات</div>
+      <button data-sec="users">👥 <span data-i18n="navUsersPerms">المستخدمون والصلاحيات</span></button>
+      <div class="nav-group" data-i18n="navDevicesAccess">الأجهزة والوصول</div>
+      <button data-sec="devices">📱 <span data-i18n="navDevices">الأجهزة والجلسات</span></button>
+      <button data-sec="access">🔑 <span data-i18n="navAccess">وضع الوصول</span></button>
+      <div class="nav-group" data-i18n="navSettings">الإعدادات</div>
       <button data-sec="settings">⚙️ <span data-i18n="navSettings">الإعدادات</span></button>
-      <button data-sec="users">👥 <span data-i18n="navUsers">المستخدمون والمديرون</span></button>
+      <button data-sec="payment">💳 <span data-i18n="navPayment">وضع الدفع</span></button>
+      <button data-sec="bot">🤖 <span data-i18n="navBot">بوت مخطط الرحلات</span></button>
+      <button data-sec="seed">🌱 <span data-i18n="navSeed">البيانات الافتراضية</span></button>
+      <div class="nav-group" data-i18n="navSecurity">الأمان</div>
+      <button data-sec="security">🛡️ <span data-i18n="navSecurity">الأمان</span></button>
+      <button data-sec="audit">📜 <span data-i18n="navAudit">سجل التعديلات</span></button>
+      <div class="nav-group" data-i18n="navReports">التقارير</div>
+      <button data-sec="reports">📈 <span data-i18n="navReports">التقارير</span></button>
       <button data-sec="ratings">💬 <span data-i18n="navRatings">التقييمات</span></button>
       <button data-sec="trips">🧳 <span data-i18n="navTrips">رحلات المستخدمين</span></button>
-      <button data-sec="bot">🤖 <span data-i18n="navBot">بوت مخطط الرحلات</span></button>
-      <button data-sec="audit">📜 <span data-i18n="navAudit">سجل التعديلات</span></button>
-      <button data-sec="seed">🌱 <span data-i18n="navSeed">البيانات الافتراضية</span></button>
     </nav>
     <div class="side-foot">
       <a id="link-public" href="https://mohamed8elfalaky.github.io/masrguide/" target="_blank" rel="noopener" data-i18n="viewPublic">عرض الموقع العام ↗</a>
@@ -68,6 +117,7 @@
       <h2 id="sec-title">📊</h2>
       <span id="mode-badge" class="badge warn" hidden></span>
     </header>
+    <div id="sec-help" class="sec-help muted small"></div>
     <div id="toast" class="toast" hidden></div>
 
     <section id="sec-dashboard" class="sec"></section>
@@ -75,14 +125,20 @@
     <section id="sec-import" class="sec" hidden></section>
     <section id="sec-categories" class="sec" hidden></section>
     <section id="sec-services" class="sec" hidden></section>
+    <section id="sec-photos" class="sec" hidden></section>
     <section id="sec-partners" class="sec" hidden></section>
     <section id="sec-ads" class="sec" hidden></section>
     <section id="sec-sponsored" class="sec" hidden></section>
+    <section id="sec-pages" class="sec" hidden></section>
     <section id="sec-payment" class="sec" hidden></section>
     <section id="sec-languages" class="sec" hidden></section>
     <section id="sec-homepage" class="sec" hidden></section>
     <section id="sec-settings" class="sec" hidden></section>
     <section id="sec-users" class="sec" hidden></section>
+    <section id="sec-devices" class="sec" hidden></section>
+    <section id="sec-access" class="sec" hidden></section>
+    <section id="sec-security" class="sec" hidden></section>
+    <section id="sec-reports" class="sec" hidden></section>
     <section id="sec-ratings" class="sec" hidden></section>
     <section id="sec-trips" class="sec" hidden></section>
     <section id="sec-bot" class="sec" hidden></section>
@@ -92,8 +148,8 @@
 </div>
 
 <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
-<script src="firebase-config.js?v=1.0"></script>
+<script src="firebase-config.js?v=1.1"></script>
 <script src="seed-data.js?v=1.0" onerror="window.MG_SEED=null"></script>
-<script src="app.js?v=1.0"></script>
+<script src="app.js?v=1.1"></script>
 </body>
 </html>
