@@ -38541,6 +38541,68 @@ window.MG_SEED = {
   "payment": {
    "mode": "free"
   },
+  "booking": {
+   "dailyCap": 5,
+   "enabled": false,
+   "texts": {
+    "bkDate": {
+     "ar": "التاريخ",
+     "en": "Date"
+    },
+    "bkFailed": {
+     "ar": "تعذّر إرسال الطلب — حاول مجدداً.",
+     "en": "Could not send the request — please try again."
+    },
+    "bkLimit": {
+     "ar": "وصلت للحد اليومي للطلبات من هذا الجهاز — حاول غداً.",
+     "en": "You reached today’s request limit for this device — try again tomorrow."
+    },
+    "bkName": {
+     "ar": "الاسم",
+     "en": "Name"
+    },
+    "bkOffline": {
+     "ar": "الحجز غير متاح حالياً — تحقق من الاتصال وحاول مجدداً.",
+     "en": "Booking is unavailable right now — check your connection and try again."
+    },
+    "bkPhone": {
+     "ar": "رقم التليفون",
+     "en": "Phone number"
+    },
+    "bkSend": {
+     "ar": "إرسال الطلب",
+     "en": "Send request"
+    },
+    "bkSuccess": {
+     "ar": "تم إرسال طلبك بنجاح — سيؤكده المالك قريباً.",
+     "en": "Your request was sent — the owner will confirm it soon."
+    },
+    "bookingSub": {
+     "ar": "أرسل طلبك وسيؤكده المالك. بدون دفع — الطلب مجرد حجز.",
+     "en": "Send your request and the owner will confirm it. No payment — the request is only a booking."
+    },
+    "bookingTitle": {
+     "ar": "احجز زيارتك",
+     "en": "Book your visit"
+    },
+    "errDate": {
+     "ar": "اختر تاريخاً صحيحاً.",
+     "en": "Choose a valid date."
+    },
+    "errDatePast": {
+     "ar": "التاريخ لا يمكن أن يكون في الماضي.",
+     "en": "The date cannot be in the past."
+    },
+    "errName": {
+     "ar": "اكتب الاسم (حرفان على الأقل).",
+     "en": "Enter your name (at least 2 characters)."
+    },
+    "errPhone": {
+     "ar": "اكتب رقم تليفون صحيح (6–20 رقماً).",
+     "en": "Enter a valid phone number (6–20 digits)."
+    }
+   }
+  },
   "access": {
    "mode": "public",
    "hideForgotPassword": false,

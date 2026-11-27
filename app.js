@@ -15,14 +15,14 @@ var FB = { app:null, auth:null, db:null, mod:null, ready:false };
 var COLLS = { places:'mg_places', services:'mg_services', categories:'mg_categories',
   partners:'mg_partners', ads:'mg_ads', sponsored:'mg_sponsored', advertisers:'mg_advertisers',
   plans:'mg_plans', subscriptions:'mg_subscriptions', ratings:'mg_ratings',
-  bookings:'mg_bookings', trips:'mg_trips', users:'mg_users', admins:'mg_admins',
+  bookings:'mg_bookings', requests:'mg_requests', trips:'mg_trips', users:'mg_users', admins:'mg_admins',
   adStats:'mg_ad_stats', audit:'mg_audit', settings:'mg_settings', translations:'mg_translations',
   devices:'mg_devices', accessCodes:'mg_access_codes', accessSessions:'mg_access_sessions',
   codeUses:'mg_code_uses', invites:'mg_invites', pages:'mg_pages', pageVersions:'mg_page_versions' };
 var OWNER_UID = 'rKUGHi6NZpRoKDBTPqeZamu8uWF2';
 // Permission modules (each with view/edit/delete). 'reports' is view-only.
 // 'photos' governs changing the photos array on places (rules-enforced).
-var PERM_MODULES = ['places','services','categories','ads','sponsored','photos','translations','ratings','reports','users','settings','pages'];
+var PERM_MODULES = ['places','services','categories','ads','sponsored','photos','translations','ratings','reports','users','settings','pages','requests'];
 
 /* ---------- admin UI strings (ar/en) ---------- */
 var AI = {
@@ -106,6 +106,40 @@ var AI = {
   exportServicesCsv:{ar:'تصدير الخدمات CSV',en:'Export services CSV'},
   source:{ar:'المصدر',en:'Source'}, photoQuery:{ar:'عبارة البحث عن الصورة',en:'Photo search phrase'},
   featured:{ar:'مكان مميز / مدفوع ⭐',en:'Featured / paid ⭐'},
+navRequests:{ar:'طلبات الحجز',en:'Booking requests'},
+  help_requests:{ar:'طلبات الحجز من الزوار: أكّد أو ارفض، وصدّر القائمة. إعدادات الحجز (التفعيل والحد اليومي والنصوص) في الأعلى.',en:'Visitor booking requests: confirm or reject, and export the list. Booking settings (enable, daily cap, texts) are at the top.'},
+  reqNew:{ar:'جديد',en:'New'},
+  reqConfirmed:{ar:'مؤكد',en:'Confirmed'},
+  reqRejected:{ar:'مرفوض',en:'Rejected'},
+  reqStatus:{ar:'الحالة',en:'Status'},
+  reqTarget:{ar:'الحجز لـ',en:'Booking for'},
+  reqName:{ar:'اسم الزائر',en:'Visitor name'},
+  reqDate:{ar:'تاريخ الحجز',en:'Booking date'},
+  reqPhone:{ar:'التليفون',en:'Phone'},
+  reqCreated:{ar:'أُرسل في',en:'Received at'},
+  reqConfirm:{ar:'تأكيد',en:'Confirm'},
+  reqReject:{ar:'رفض',en:'Reject'},
+  reqSettings:{ar:'إعدادات الحجز',en:'Booking settings'},
+  reqEnabled:{ar:'تفعيل الحجز من الموقع العام',en:'Enable booking on the public site'},
+  reqEnabledNote:{ar:'الحجز متوقف افتراضياً. فعّله من هنا فقط بعد نشر قواعد mg_requests — بدونه يرفض Firebase الطلبات.',en:'Booking is OFF by default. Enable it here only after the mg_requests rules are published — without them Firebase rejects requests.'},
+  reqDailyCap:{ar:'الحد اليومي للطلبات (لكل جهاز)',en:'Daily request limit (per device)'},
+  reqLimitNote:{ar:'حدّ تقريبي: يُحفظ عدّاد لكل جهاز في Firestore وتفحصه القواعد، لكن بلا خادم خلفي يمكن لجهاز متعمّد تجاوزه (مسح البيانات أو تغيير المعرّف). لا تعتمد عليه وحده ضد إساءة متعمّدة.',en:'Best-effort limit: a per-device counter is stored in Firestore and checked by the rules, but with no backend a determined device can bypass it (clearing data or changing its id). Do not rely on it alone against deliberate abuse.'},
+  reqTexts:{ar:'نصوص نموذج الحجز (عربي / English)',en:'Booking form texts (Arabic / English)'},
+  reqExportCsv:{ar:'تصدير الطلبات CSV',en:'Export requests CSV'},
+  reqExportJson:{ar:'تصدير الطلبات JSON',en:'Export requests JSON'},
+  listingLevel:{ar:'مستوى الإدراج',en:'Listing level'},
+  listingFree:{ar:'مجاني',en:'Free'},
+  listingPaid:{ar:'مدفوع',en:'Paid'},
+  listingPrice:{ar:'سعر الإدراج (ج.م)',en:'Listing price (EGP)'},
+  listingStartDate:{ar:'تاريخ بداية الإدراج',en:'Listing start date'},
+  errBadType:{ar:'نوع خدمة غير صحيح',en:'Invalid service type'},
+  errBadListingLevel:{ar:'مستوى إدراج غير صحيح (free / paid)',en:'Invalid listing level (free / paid)'},
+  errBadListingPrice:{ar:'سعر إدراج غير صحيح',en:'Invalid listing price'},
+  errBadDate:{ar:'تاريخ غير صحيح (YYYY-MM-DD)',en:'Invalid date (YYYY-MM-DD)'},
+  errBadPhoneVerified:{ar:'قيمة phoneVerified غير صحيحة (true / false)',en:'Invalid phoneVerified value (true / false)'},
+  svcImportTitle:{ar:'استيراد خدمات (CSV / JSON / Excel)',en:'Import services (CSV / JSON / Excel)'},
+  svcTemplateCsv:{ar:'قالب خدمات CSV',en:'Services CSV template'},
+  svcTemplateJson:{ar:'قالب خدمات JSON',en:'Services JSON template'},
   photos:{ar:'معرض الصور',en:'Photo gallery'}, photoUrl:{ar:'رابط الصورة',en:'Photo URL'},
   photoAuthor:{ar:'اسم المصور',en:'Photographer'}, photoLicense:{ar:'الترخيص',en:'License'},
   photoSource:{ar:'مصدر الصورة',en:'Photo source'}, addPhoto:{ar:'إضافة صورة',en:'Add photo'},
@@ -386,7 +420,7 @@ function T(k){ var e = AI[k]; if(!e) return k; return e[uiLang] || e.ar || k; }
 /* ---------- state ---------- */
 var S = {
   user:null, role:null, isOwner:false, isAdmin:false, online:false, testMode:false,
-  sec:'dashboard', data:null, editing:null, importRows:null, langFilter:'all',
+  sec:'dashboard', data:null, editing:null, importRows:null, langFilter:'all', reqFilter:'all', serviceImportRows:null,
   ratingsFilter:'all', auditFilter:'all', trLang:'ar', trMissingOnly:false,
   perms:null, hideForgot:false, lastActivity:Date.now(), idleWarned:false,
   idleTimer:null, loginFails:0, loginLockedUntil:0, loginLockouts:0, pageEditing:null,
@@ -397,7 +431,7 @@ var D = null; // data container, see emptyData()
 function emptyData(){
   return { places:[], services:[], categories:[], partners:[], ads:[], sponsored:[],
     advertisers:[], plans:[], subscriptions:[], users:[], admins:[], ratings:[],
-    bookings:[], trips:[], audit:[], adStats:[], settings:{}, translations:{}, languages:[],
+    bookings:[], requests:[], trips:[], audit:[], adStats:[], settings:{}, translations:{}, languages:[],
     devices:[], accessCodes:[], accessSessions:[], codeUses:[], invites:[], pages:[], pageVersions:[] };
 }
 function L(o){ if(!o) return ''; if(typeof o === 'string') return o; return o.ar || o.en || ''; }
@@ -440,7 +474,7 @@ function canViewSection(sec){
     pages:['pages','view'], homepage:['settings','view'], languages:['translations','view'],
     users:false, devices:false, access:false, settings:['settings','view'],
     payment:false, bot:['settings','view'], seed:false, security:false,
-    audit:true, reports:['reports','view'], ratings:['ratings','view'], trips:['reports','view'] };
+    audit:true, reports:['reports','view'], ratings:['ratings','view'], trips:['reports','view'], requests:['requests','view'] };
   var m = map[sec];
   if(m === true) return true;
   if(m === false) return false;
@@ -451,7 +485,7 @@ function canViewSection(sec){
 var PERM_MAP = { places:'places', services:'services', categories:'categories',
   ads:'ads', sponsored:'sponsored', advertisers:'ads', plans:null, translations:'translations',
   ratings:'ratings', users:'users', admins:null, devices:null, accessCodes:null,
-  accessSessions:null, codeUses:null, invites:null, pages:'pages', pageVersions:'pages' };
+  accessSessions:null, codeUses:null, invites:null, pages:'pages', pageVersions:'pages', requests:'requests' };
 function writeAllowed(key, id, action){
   if(S.isOwner) return true;
   if(key === 'settings'){
@@ -773,7 +807,7 @@ function loadAll(){
   var jobs = [];
   ['places','services','categories','partners','ads','sponsored','advertisers','plans',
    'subscriptions','ratings','bookings','trips','users','admins','adStats','audit',
-   'devices','accessCodes','accessSessions','codeUses','invites','pages','pageVersions'
+   'devices','accessCodes','accessSessions','codeUses','invites','pages','pageVersions','requests'
   ].forEach(function(key){
     jobs.push(FB.mod.getDocs(fcoll(COLLS[key])).then(function(qs){
       var arr = [];
@@ -899,7 +933,7 @@ function showSection(sec){
   var titles = { dashboard:'📊', places:'📍', import:'📥', categories:'🗂️', services:'🍽️',
     partners:'🤝', ads:'📣', sponsored:'⭐', payment:'💳', languages:'🌍', homepage:'🏠',
     settings:'⚙️', users:'👥', ratings:'💬', trips:'🧳', audit:'📜', bot:'🤖', seed:'🌱',
-    devices:'📱', access:'🔑', photos:'🖼️', pages:'📄', security:'🛡️', reports:'📈' };
+    devices:'📱', access:'🔑', photos:'🖼️', pages:'📄', security:'🛡️', reports:'📈', requests:'📅' };
   $('#sec-title').textContent = (titles[sec] || '') + ' ' + T('nav' + sec.charAt(0).toUpperCase() + sec.slice(1));
   var help = $('#sec-help');
   if(help) help.textContent = T('help_' + sec) || '';
@@ -913,7 +947,7 @@ function renderSection(sec){
     languages:renderLanguages, homepage:renderHomepage, settings:renderSettings,
     users:renderUsers, ratings:renderRatings, trips:renderTrips, audit:renderAudit,
     bot:renderBot, seed:renderSeed, devices:renderDevices, access:renderAccess,
-    photos:renderPhotos, pages:renderPages, security:renderSecurity, reports:renderReports }[sec];
+    photos:renderPhotos, pages:renderPages, security:renderSecurity, reports:renderReports, requests:renderRequests }[sec];
   if(fn) fn();
 }
 function setModeBadge(){
@@ -1456,6 +1490,7 @@ function renderImport(){
     '<button class="btn" id="btn-tpl-json">'+esc(T('downloadTemplateJson'))+'</button>' +
     '<button class="btn" id="btn-exp-csv">'+esc(T('exportCsv'))+'</button>' +
     '<button class="btn" id="btn-exp-json">'+esc(T('exportJson'))+'</button></div></div>' +
+    + serviceImportHTML() +
     (rows ? '<div class="card"><h3>'+esc(T('preview'))+' — '+esc(T('rowsOk'))+': '+ok.length+' • '+esc(T('rowsBad'))+': '+bad.length+'</h3>' +
       '<div class="table-wrap"><table><tr><th>#</th><th>'+esc(T('placeId'))+'</th><th>'+esc(T('name'))+'</th><th>'+esc(T('category'))+'</th><th>'+esc(T('status'))+'</th></tr>' +
       rows.slice(0, 100).map(function(r, i){
@@ -1474,6 +1509,7 @@ function renderImport(){
   };
   $('#btn-exp-csv').onclick = function(){ exportPlacesCSV(); };
   $('#btn-exp-json').onclick = function(){ download('masrguide-places.json', JSON.stringify(D.places, null, 1), 'application/json'); };
+  bindServiceImport();
   var fileInput = $('#imp-file');
   fileInput.onchange = function(){
     var f = fileInput.files[0]; if(!f) return;
@@ -1564,7 +1600,7 @@ function exportPlacesCSV(){
 }
 
 function exportServicesCSV(){
-  var headers = ['id','type','city','name_ar','name_en','rating','dist','hours_ar','hours_en','lat','lng','coordsVerified','coordsSource','address','mapsLink','phone','phoneSource','phoneVerified','phoneNote'];
+  var headers = ['id','type','city','name_ar','name_en','rating','dist','hours_ar','hours_en','lat','lng','coordsVerified','coordsSource','address','mapsLink','phone','phoneSource','phoneVerified','phoneNote','listingLevel','listingPrice','listingStartDate'];
   function q(v){
     v = v == null ? '' : String(v);
     return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
@@ -1578,15 +1614,16 @@ function exportServicesCSV(){
       address:s.address||'', mapsLink:s.mapsLink||'',
       phone:s.phone||'', phoneSource:s.phoneSource||'',
       phoneVerified:(s.phoneVerified===true?'true':s.phoneVerified===false?'false':''),
-      phoneNote:s.phoneNote||'' };
+      phoneNote:s.phoneNote||'',
+      listingLevel:s.listingLevel||'free', listingPrice:(s.listingPrice == null ? '' : s.listingPrice), listingStartDate:s.listingStartDate||'' };
     lines.push(headers.map(function(h){ return q(row[h]); }).join(','));
   });
   download('masrguide-services.csv', '\ufeff' + lines.join('\n'), 'text/csv;charset=utf-8');
 }
 
 function downloadServicesTemplate(){
-  var headers = ['id','type','city','name_ar','name_en','rating','dist','hours_ar','hours_en','lat','lng','coordsVerified','coordsSource','address','mapsLink','phone','phoneSource','phoneVerified','phoneNote'];
-  var ex = 'svc-c9,hotel,القاهرة,فندق فورسيزونز نايل بلازا,Four Seasons Hotel Cairo at Nile Plaza,4.8,600 م,,,,,verified,map.geocode,,,+20 2 2791 7000,https://www.fourseasons.com/caironp/,true,branch';
+  var headers = ['id','type','city','name_ar','name_en','rating','dist','hours_ar','hours_en','lat','lng','coordsVerified','coordsSource','address','mapsLink','phone','phoneSource','phoneVerified','phoneNote','listingLevel','listingPrice','listingStartDate'];
+  var ex = 'svc-c9,hotel,القاهرة,فندق فورسيزونز نايل بلازا,Four Seasons Hotel Cairo at Nile Plaza,4.8,600 م,,,,,verified,map.geocode,,,+20 2 2791 7000,https://www.fourseasons.com/caironp/,true,branch,free,,';
   download('masrguide-services-template.csv', '\ufeff' + headers.join(',') + '\n' + ex + '\n', 'text/csv;charset=utf-8');
 }
 
@@ -1783,7 +1820,8 @@ function renderServices(){
       {label: T('city'), render: function(s){ return esc(s.city||''); }},
       {label: T('rating'), render: function(s){ return s.rating == null ? '—' : esc(String(s.rating)); }},
       {label: T('coordsVerified'), render: function(s){ return s.coordsVerified === 'verified' ? '✓ '+esc(T('verified')) : (s.coordsVerified === 'approximate' ? '≈ '+esc(T('approximate')) : '—'); }},
-      {label: T('phone'), render: function(s){ return s.phone ? '<span dir="ltr">'+esc(s.phone)+'</span>' + (s.phoneVerified ? ' ✓' : ' ⚠') : '—'; }}
+      {label: T('phone'), render: function(s){ return s.phone ? '<span dir="ltr">'+esc(s.phone)+'</span>' + (s.phoneVerified ? ' ✓' : ' ⚠') : '—'; }},
+      {label: T('listingLevel'), render: function(s){ return s.listingLevel === 'paid' ? '💰 '+esc(T('listingPaid')) + (s.listingPrice != null ? ' ('+esc(String(s.listingPrice))+')' : '') : esc(T('listingFree')); }}
     ],
     fields: [
       {k:'id', label:T('placeId')},
@@ -1798,9 +1836,18 @@ function renderServices(){
         {v:'', l:'—'}, {v:'verified', l:T('verified')}, {v:'approximate', l:T('approximate')}, {v:'none', l:T('noCoords')}]},
       {k:'mapsLink', label:T('mapsLink')}, {k:'address', label:T('address')}, {k:'coordsSource', label:T('coordsSource')},
       {k:'phone', label:T('phone')}, {k:'phoneSource', label:T('phoneSource')},
-      {k:'phoneVerified', label:T('phoneVerified'), type:'checkbox'}, {k:'phoneNote', label:T('phoneNote')}
+      {k:'phoneVerified', label:T('phoneVerified'), type:'checkbox'}, {k:'phoneNote', label:T('phoneNote')},
+      {k:'listingLevel', label:T('listingLevel'), type:'select', options:[
+        {v:'free', l:T('listingFree')}, {v:'paid', l:T('listingPaid')}]},
+      {k:'listingPrice', label:T('listingPrice'), type:'number'},
+      {k:'listingStartDate', label:T('listingStartDate'), type:'date'}
     ],
     render: renderServices,
+    onSave: function(data){
+      if(data.listingLevel !== 'paid'){ data.listingPrice = null; data.listingStartDate = null; }
+      if(data.listingStartDate === '') data.listingStartDate = null;
+      return data;
+    },
     extra: '<div class="row" style="margin-top:10px"><button class="btn" id="btn-exp-svc-csv">'+esc(T('exportServicesCsv'))+'</button><button class="btn" id="btn-tpl-svc-csv">'+esc(T('servicesTemplateCsv'))+'</button></div>'
   });
   var eb = document.getElementById('btn-exp-svc-csv');
@@ -2418,6 +2465,263 @@ function renderRatings(){
       deleteDoc('ratings', b.getAttribute('data-rate-del')).then(function(){ toast(T('deleted')); renderRatings(); });
     };
   });
+}
+
+/* ---------- SECTION B: booking requests section + settings ----------
+   Paste the functions below right before the "saved trips" comment
+   (anchor: "/* ---------- saved trips ---------- *​/", ~line 2404).
+   Wiring edits (COLLS, PERM_MODULES, PERM_MAP, canViewSection,
+   renderSection, titles, S, emptyData, loadAll, nav + section element
+   in index.html) are in admin-booking-PATCH-NOTES.md, edits 2–9. */
+
+/* Admin-editable booking texts (the tb() keys in the public patch).
+   bookThis / bkTarget stay bundled-only (button chrome, not form text). */
+var BK_TEXT_KEYS = ['bookingTitle','bookingSub','bkSend','bkSuccess','bkOffline','bkFailed','bkLimit','bkName','bkDate','bkPhone','errName','errDate','errDatePast','errPhone'];
+var BK_TEXT_LABELS = {
+  bookingTitle:'عنوان النموذج', bookingSub:'الوصف تحت العنوان',
+  bkSend:'نص زر الإرسال', bkSuccess:'رسالة النجاح',
+  bkOffline:'رسالة عدم الاتصال', bkFailed:'رسالة فشل الإرسال',
+  bkLimit:'رسالة بلوغ الحد اليومي', bkName:'تسمية حقل الاسم',
+  bkDate:'تسمية حقل التاريخ', bkPhone:'تسمية حقل التليفون',
+  errName:'رسالة خطأ الاسم', errDate:'رسالة خطأ التاريخ',
+  errDatePast:'رسالة التاريخ الماضي', errPhone:'رسالة خطأ التليفون'
+};
+function bookingTextInputs(b){
+  var t = (b && b.texts) || {};
+  return BK_TEXT_KEYS.map(function(k){
+    var v = t[k] || {};
+    return '<div><label>'+esc(BK_TEXT_LABELS[k])+' (ar)</label><input data-bk-text="'+k+'.ar" value="'+escAttr(v.ar||'')+'"></div>'
+      + '<div><label>'+esc(BK_TEXT_LABELS[k])+' (en)</label><input data-bk-text="'+k+'.en" value="'+escAttr(v.en||'')+'"></div>';
+  }).join('');
+}
+function reqStatusLabel(s){
+  if(s === 'confirmed') return T('reqConfirmed');
+  if(s === 'rejected') return T('reqRejected');
+  return T('reqNew');
+}
+function setReqStatus(id, status){
+  var r = findIn('requests', id);
+  if(!r) return;
+  var data = Object.assign({}, r); delete data.id; data.status = status;
+  writeDoc('requests', id, data, 'request.' + status).then(function(){ toast(T('saved')); renderRequests(); }).catch(function(){});
+}
+function exportRequestsCSV(){
+  var headers = ['id','targetType','targetId','targetName','name','date','phone','status','deviceId','day','createdAt'];
+  function q(v){
+    v = v == null ? '' : String(v);
+    return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+  }
+  var lines = [headers.join(',')];
+  (D.requests || []).forEach(function(r){
+    var tgt = r.targetType === 'service' ? findIn('services', r.targetId) : findIn('places', r.targetId);
+    var row = { id:r.id, targetType:r.targetType, targetId:r.targetId,
+      targetName: tgt ? L(tgt.name) : '', name:r.name, date:r.date, phone:r.phone,
+      status:r.status, deviceId:r.deviceId, day:r.day, createdAt:r.createdAt };
+    lines.push(headers.map(function(h){ return q(row[h]); }).join(','));
+  });
+  download('masrguide-requests.csv', '\ufeff' + lines.join('\n'), 'text/csv;charset=utf-8');
+}
+function exportRequestsJSON(){
+  download('masrguide-requests.json', JSON.stringify(D.requests || [], null, 1), 'application/json');
+}
+function renderRequests(){
+  var el = $('#sec-requests');
+  var b = (D.settings && D.settings.booking) || {};
+  var all = D.requests || [];
+  var counts = { all: all.length, new: 0, confirmed: 0, rejected: 0 };
+  all.forEach(function(r){ if(counts[r.status] != null) counts[r.status]++; });
+  var f = S.reqFilter || 'all';
+  var list = all.filter(function(r){ return f === 'all' || r.status === f; })
+    .slice().sort(function(x, y){ return (y.createdAt || 0) - (x.createdAt || 0); });
+  el.innerHTML = '<div class="card"><h3>'+esc(T('reqSettings'))+'</h3>'
+    + '<p class="muted small">'+esc(T('reqEnabledNote'))+'</p>'
+    + '<div class="form-grid">'
+    + '<div><label><input type="checkbox" id="bk-set-enabled" '+(b.enabled ? 'checked' : '')+'> '+esc(T('reqEnabled'))+'</label></div>'
+    + '<div><label>'+esc(T('reqDailyCap'))+'</label><input id="bk-set-cap" type="number" min="1" max="100" value="'+escAttr(String(b.dailyCap == null ? 5 : b.dailyCap))+'"></div>'
+    + '</div>'
+    + '<p class="muted small">'+esc(T('reqLimitNote'))+'</p>'
+    + '<h4>'+esc(T('reqTexts'))+'</h4><div class="form-grid">'
+    + bookingTextInputs(b)
+    + '</div>'
+    + '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-bk-set-save" '+(canEdit() ? '' : 'disabled')+'>'+esc(T('save'))+'</button></div></div>'
+    + '<div class="card"><h3>'+esc(T('navRequests'))+' ('+all.length+')</h3>'
+    + '<div class="row"><select id="req-filter" style="width:180px">'
+    + '<option value="all"'+(f === 'all' ? ' selected' : '')+'>'+esc(T('all'))+' ('+counts.all+')</option>'
+    + '<option value="new"'+(f === 'new' ? ' selected' : '')+'>'+esc(T('reqNew'))+' ('+counts.new+')</option>'
+    + '<option value="confirmed"'+(f === 'confirmed' ? ' selected' : '')+'>'+esc(T('reqConfirmed'))+' ('+counts.confirmed+')</option>'
+    + '<option value="rejected"'+(f === 'rejected' ? ' selected' : '')+'>'+esc(T('reqRejected'))+' ('+counts.rejected+')</option></select>'
+    + ' <button class="btn" id="btn-req-exp-csv">'+esc(T('reqExportCsv'))+'</button>'
+    + ' <button class="btn" id="btn-req-exp-json">'+esc(T('reqExportJson'))+'</button></div>'
+    + (list.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('reqTarget'))+'</th><th>'+esc(T('reqName'))+'</th><th>'+esc(T('reqDate'))+'</th><th>'+esc(T('reqPhone'))+'</th><th>'+esc(T('reqCreated'))+'</th><th>'+esc(T('reqStatus'))+'</th><th>'+esc(T('actions'))+'</th></tr>'
+    + list.map(function(r){
+        var tgt = r.targetType === 'service' ? findIn('services', r.targetId) : findIn('places', r.targetId);
+        var tgtName = tgt ? L(tgt.name) : (r.targetId || '');
+        var at = r.createdAt ? new Date(r.createdAt).toISOString().slice(0, 16).replace('T', ' ') : '';
+        return '<tr><td>'+esc(tgtName)+'</td><td>'+esc(r.name || '')+'</td><td dir="ltr">'+esc(r.date || '')+'</td><td dir="ltr">'+esc(r.phone || '')+'</td><td dir="ltr">'+esc(at)+'</td><td>'+esc(reqStatusLabel(r.status))+'</td>'
+          + '<td><button class="btn small" data-req-ok="'+escAttr(r.id)+'" '+(canEdit() ? '' : 'disabled')+'>'+esc(T('reqConfirm'))+'</button> '
+          + '<button class="btn small" data-req-no="'+escAttr(r.id)+'" '+(canEdit() ? '' : 'disabled')+'>'+esc(T('reqReject'))+'</button> '
+          + '<button class="btn small danger" data-req-del="'+escAttr(r.id)+'" '+(canEdit() ? '' : 'disabled')+'>'+esc(T('del'))+'</button></td></tr>';
+      }).join('') + '</table></div>' : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>';
+  $('#btn-bk-set-save').onclick = function(){
+    var cap = parseInt(($('#bk-set-cap') || {}).value, 10);
+    if(isNaN(cap) || cap < 1) cap = 5;
+    if(cap > 100) cap = 100;
+    var texts = {};
+    $$('#sec-requests [data-bk-text]').forEach(function(inp){
+      var parts = inp.getAttribute('data-bk-text').split('.');
+      texts[parts[0]] = texts[parts[0]] || {};
+      texts[parts[0]][parts[1]] = inp.value;
+    });
+    var doc = { enabled: !!($('#bk-set-enabled') || {}).checked, dailyCap: cap, texts: texts };
+    writeDoc('settings', 'booking', doc, 'booking.settings').then(function(){
+      D.settings.booking = doc; toast(T('saved')); renderRequests();
+    }).catch(function(){});
+  };
+  $('#req-filter').onchange = function(e){ S.reqFilter = e.target.value; renderRequests(); };
+  $('#btn-req-exp-csv').onclick = function(){ exportRequestsCSV(); };
+  $('#btn-req-exp-json').onclick = function(){ exportRequestsJSON(); };
+  el.querySelectorAll('[data-req-ok]').forEach(function(btn){
+    btn.onclick = function(){ setReqStatus(btn.getAttribute('data-req-ok'), 'confirmed'); };
+  });
+  el.querySelectorAll('[data-req-no]').forEach(function(btn){
+    btn.onclick = function(){ setReqStatus(btn.getAttribute('data-req-no'), 'rejected'); };
+  });
+  el.querySelectorAll('[data-req-del]').forEach(function(btn){
+    btn.onclick = function(){
+      if(!window.confirm(T('confirmDelete'))) return;
+      deleteDoc('requests', btn.getAttribute('data-req-del')).then(function(){ toast(T('deleted')); renderRequests(); });
+    };
+  });
+}
+
+/* ---------- SECTION C: services bulk import ----------
+   Paste the functions below right after renderRequests (same insert
+   point as SECTION B). Wiring: renderImport edits in
+   admin-booking-PATCH-NOTES.md, edits 13–14. Mirrors the places
+   import (validatePlaceRow / rowToPlace / handleImportRows) and reuses
+   parseImportCSV / parseImportJSON / download / writeDoc / writeAudit /
+   toast / T / canEdit / renderImport. */
+function validateServiceRow(r, existingIds, fileIds){
+  var errs = [];
+  if(!r.id) errs.push(T('errMissingId'));
+  if(r.id && fileIds.has(r.id)) errs.push(T('errDupId'));
+  if(r.type && ['restaurant', 'market', 'pharmacy', 'hotel'].indexOf(String(r.type).trim()) < 0) errs.push(T('errBadType'));
+  if(r.rating !== '' && r.rating != null && (isNaN(Number(r.rating)) || Number(r.rating) < 0 || Number(r.rating) > 5)) errs.push(T('errBadRating'));
+  if(r.lat !== '' && r.lat != null && (isNaN(Number(r.lat)) || Number(r.lat) < 22 || Number(r.lat) > 31.7)) errs.push(T('errBadCoords') + ': lat');
+  if(r.lng !== '' && r.lng != null && (isNaN(Number(r.lng)) || Number(r.lng) < 25 || Number(r.lng) > 36)) errs.push(T('errBadCoords') + ': lng');
+  if(r.coordsVerified && ['verified', 'approximate', 'none'].indexOf(String(r.coordsVerified).trim()) < 0) errs.push(T('errBadCoordsVerified'));
+  if(r.phoneVerified && ['true', 'false'].indexOf(String(r.phoneVerified).trim()) < 0) errs.push(T('errBadPhoneVerified'));
+  if(r.listingLevel && ['free', 'paid'].indexOf(String(r.listingLevel).trim()) < 0) errs.push(T('errBadListingLevel'));
+  if(r.listingPrice !== '' && r.listingPrice != null && (isNaN(Number(r.listingPrice)) || Number(r.listingPrice) < 0)) errs.push(T('errBadListingPrice'));
+  if(r.listingStartDate && !/^\d{4}-\d{2}-\d{2}$/.test(String(r.listingStartDate).trim())) errs.push(T('errBadDate'));
+  return errs;
+}
+function rowToService(r){
+  function num(v){ return v === '' || v == null ? null : Number(v); }
+  function bi(ar, en){ return {ar: ar || '', en: en || ''}; }
+  var level = String(r.listingLevel || '').trim();
+  if(level !== 'paid') level = 'free';
+  var start = String(r.listingStartDate || '').trim();
+  return {
+    id: String(r.id || '').trim(), type: r.type || 'restaurant', city: r.city || '',
+    name: bi(r.name_ar, r.name_en), rating: num(r.rating), dist: r.dist || '',
+    hours: bi(r.hours_ar, r.hours_en),
+    lat: num(r.lat), lng: num(r.lng),
+    coordsVerified: (function(){ var v = String(r.coordsVerified || '').trim(); if(v) return v; return (r.lat !== '' && r.lat != null) ? 'approximate' : 'none'; })(),
+    coordsSource: r.coordsSource || '', address: r.address || '', mapsLink: r.mapsLink || '',
+    phone: r.phone || '', phoneSource: r.phoneSource || '',
+    phoneVerified: (function(){ var v = String(r.phoneVerified || '').trim(); if(v === 'true') return true; if(v === 'false') return false; return null; })(),
+    phoneNote: r.phoneNote || '',
+    listingLevel: level,
+    listingPrice: level === 'paid' ? num(r.listingPrice) : null,
+    listingStartDate: level === 'paid' ? (start || null) : null
+  };
+}
+function handleServiceRows(arr){
+  var existingIds = new Set(D.services.map(function(s){ return s.id; }));
+  var fileIds = new Set();
+  S.serviceImportRows = arr.map(function(r){
+    if(r._parseError){ r._errs = [r._parseError]; return r; }
+    r._errs = validateServiceRow(r, existingIds, fileIds);
+    if(r.id) fileIds.add(r.id);
+    return r;
+  });
+  renderImport();
+}
+function serviceImportHTML(){
+  var rows = S.serviceImportRows;
+  var ok = rows ? rows.filter(function(r){ return !r._errs.length; }) : [];
+  var bad = rows ? rows.filter(function(r){ return r._errs.length; }) : [];
+  var html = '<div class="card"><h3>'+esc(T('svcImportTitle'))+'</h3>'
+    + '<p class="muted">'+esc(T('importMode'))+': '+esc(T('upsert'))+'</p>'
+    + '<input type="file" id="imp-svc-file" accept=".csv,.json,.xlsx,.xls">'
+    + '<div class="row" style="margin-top:10px">'
+    + '<button class="btn" id="btn-svc-tpl-csv">'+esc(T('svcTemplateCsv'))+'</button>'
+    + '<button class="btn" id="btn-svc-tpl-json">'+esc(T('svcTemplateJson'))+'</button>'
+    + '<button class="btn" id="btn-svc-exp-csv">'+esc(T('exportServicesCsv'))+'</button></div></div>';
+  if(rows){
+    html += '<div class="card"><h3>'+esc(T('preview'))+' — '+esc(T('rowsOk'))+': '+ok.length+' • '+esc(T('rowsBad'))+': '+bad.length+'</h3>'
+      + '<div class="table-wrap"><table><tr><th>#</th><th>'+esc(T('placeId'))+'</th><th>'+esc(T('name'))+'</th><th>'+esc(T('type'))+'</th><th>'+esc(T('status'))+'</th></tr>'
+      + rows.slice(0, 100).map(function(r, i){
+          return '<tr'+(r._errs.length ? ' class="err-row"' : '')+'><td>'+(i + 1)+'</td><td dir="ltr">'+esc(r.id || '')+'</td><td>'+esc(r.name_ar || r.name_en || '')+'</td><td>'+esc(r.type || '')+'</td><td>'+(r._errs.length ? esc(r._errs.join('؛ ')) : '✓')+'</td></tr>';
+        }).join('') + '</table></div>'
+      + (rows.length > 100 ? '<p class="muted small">… '+rows.length+' rows total</p>' : '')
+      + '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-do-svc-import" '+(canEdit() && ok.length ? '' : 'disabled')+'>'+esc(T('importNow'))+' ('+ok.length+')</button>'
+      + '<button class="btn" id="btn-clear-svc-import">'+esc(T('cancel'))+'</button></div></div>';
+  }
+  return html;
+}
+function bindServiceImport(){
+  var tplCsv = $('#btn-svc-tpl-csv');
+  if(!tplCsv) return;
+  tplCsv.onclick = function(){
+    var header = 'id,type,city,name_ar,name_en,rating,dist,hours_ar,hours_en,lat,lng,coordsVerified,coordsSource,address,mapsLink,phone,phoneSource,phoneVerified,phoneNote,listingLevel,listingPrice,listingStartDate';
+    var ex = 'svc-cairo-1,restaurant,القاهرة,مطعم النيل,Nile Restaurant,4.5,0.5 كم,يومياً 9 ص – 11 م,Daily 9 AM – 11 PM,30.0444,31.2357,verified,map.geocode,كورنيش النيل,,,,,,free,,';
+    download('masrguide-services-template.csv', '\ufeff' + header + '\n' + ex + '\n', 'text/csv;charset=utf-8');
+  };
+  $('#btn-svc-tpl-json').onclick = function(){
+    download('masrguide-services-template.json', JSON.stringify([{id:'svc-cairo-1', type:'restaurant', city:'القاهرة', name_ar:'مطعم النيل', name_en:'Nile Restaurant', rating:4.5, dist:'0.5 كم', hours_ar:'يومياً 9 ص – 11 م', hours_en:'Daily 9 AM – 11 PM', lat:30.0444, lng:31.2357, coordsVerified:'verified', coordsSource:'map.geocode', address:'كورنيش النيل', mapsLink:'', phone:'', phoneSource:'', phoneVerified:null, phoneNote:'', listingLevel:'free', listingPrice:null, listingStartDate:null}], null, 1), 'application/json');
+  };
+  $('#btn-svc-exp-csv').onclick = function(){ exportServicesCSV(); };
+  var fileInput = $('#imp-svc-file');
+  fileInput.onchange = function(){
+    var f = fileInput.files[0]; if(!f) return;
+    var name = f.name.toLowerCase();
+    if(name.endsWith('.json')){
+      var r = new FileReader();
+      r.onload = function(){ handleServiceRows(parseImportJSON(r.result)); };
+      r.readAsText(f);
+    } else if(name.endsWith('.csv')){
+      var r2 = new FileReader();
+      r2.onload = function(){ handleServiceRows(parseImportCSV(r2.result)); };
+      r2.readAsText(f);
+    } else if(name.endsWith('.xlsx') || name.endsWith('.xls')){
+      if(!window.XLSX){ toast('SheetJS not loaded'); return; }
+      var r3 = new FileReader();
+      r3.onload = function(){
+        var wb = XLSX.read(r3.result, {type:'array'});
+        var ws = wb.Sheets[wb.SheetNames[0]];
+        handleServiceRows(XLSX.utils.sheet_to_json(ws, {defval:''}));
+      };
+      r3.readAsArrayBuffer(f);
+    }
+  };
+  var clr = $('#btn-clear-svc-import');
+  if(clr) clr.onclick = function(){ S.serviceImportRows = null; renderImport(); };
+  var go = $('#btn-do-svc-import');
+  if(go) go.onclick = function(){
+    var valid = S.serviceImportRows.filter(function(r){ return !r._errs.length; });
+    var chain = Promise.resolve();
+    valid.forEach(function(r){
+      var s = rowToService(r);
+      chain = chain.then(function(){ return writeDoc('services', s.id, stripId(s), 'import'); });
+    });
+    chain.then(function(){
+      writeAudit('import', 'mg_services/bulk', null, {count: valid.length, at: new Date().toISOString()});
+      toast(T('saved') + ' (' + valid.length + ')');
+      S.serviceImportRows = null; renderImport();
+    });
+  };
 }
 
 /* ---------- saved trips ---------- */
