@@ -90,6 +90,11 @@ var AI = {
   season:{ar:'أفضل موسم',en:'Best season'}, transport:{ar:'المواصلات',en:'Transport'},
   nearby:{ar:'أماكن قريبة (افصل بفاصلة)',en:'Nearby places (comma separated)'},
   lat:{ar:'خط العرض (lat)',en:'Latitude'}, lng:{ar:'خط الطول (lng)',en:'Longitude'},
+  phone:{ar:'رقم التليفون',en:'Phone number'},
+  phoneSource:{ar:'مصدر الرقم',en:'Phone source'},
+  phoneVerified:{ar:'الرقم متحقق',en:'Phone verified'},
+  phoneNote:{ar:'ملاحظة الرقم',en:'Phone note'},
+  servicesTemplateCsv:{ar:'قالب الخدمات CSV',en:'Services CSV template'},
   coordsVerified:{ar:'حالة التحقق من الموقع',en:'Location verification'},
   mapsLink:{ar:'رابط الخرائط (اختياري — يغلب على الرابط التلقائي)',en:'Maps link (optional — overrides the auto link)'},
   address:{ar:'العنوان',en:'Address'},
@@ -1559,7 +1564,7 @@ function exportPlacesCSV(){
 }
 
 function exportServicesCSV(){
-  var headers = ['id','type','city','name_ar','name_en','rating','dist','hours_ar','hours_en','lat','lng','coordsVerified','coordsSource','address','mapsLink'];
+  var headers = ['id','type','city','name_ar','name_en','rating','dist','hours_ar','hours_en','lat','lng','coordsVerified','coordsSource','address','mapsLink','phone','phoneSource','phoneVerified','phoneNote'];
   function q(v){
     v = v == null ? '' : String(v);
     return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
@@ -1570,10 +1575,19 @@ function exportServicesCSV(){
       name_ar:s.name&&s.name.ar, name_en:s.name&&s.name.en, rating:s.rating, dist:s.dist,
       hours_ar:s.hours&&s.hours.ar, hours_en:s.hours&&s.hours.en,
       lat:s.lat, lng:s.lng, coordsVerified:s.coordsVerified||'', coordsSource:s.coordsSource||'',
-      address:s.address||'', mapsLink:s.mapsLink||'' };
+      address:s.address||'', mapsLink:s.mapsLink||'',
+      phone:s.phone||'', phoneSource:s.phoneSource||'',
+      phoneVerified:(s.phoneVerified===true?'true':s.phoneVerified===false?'false':''),
+      phoneNote:s.phoneNote||'' };
     lines.push(headers.map(function(h){ return q(row[h]); }).join(','));
   });
   download('masrguide-services.csv', '\ufeff' + lines.join('\n'), 'text/csv;charset=utf-8');
+}
+
+function downloadServicesTemplate(){
+  var headers = ['id','type','city','name_ar','name_en','rating','dist','hours_ar','hours_en','lat','lng','coordsVerified','coordsSource','address','mapsLink','phone','phoneSource','phoneVerified','phoneNote'];
+  var ex = 'svc-c9,hotel,القاهرة,فندق فورسيزونز نايل بلازا,Four Seasons Hotel Cairo at Nile Plaza,4.8,600 م,,,,,verified,map.geocode,,,+20 2 2791 7000,https://www.fourseasons.com/caironp/,true,branch';
+  download('masrguide-services-template.csv', '\ufeff' + headers.join(',') + '\n' + ex + '\n', 'text/csv;charset=utf-8');
 }
 
 /* ---------- generic small CRUD ---------- */
@@ -1768,7 +1782,8 @@ function renderServices(){
       {label: T('type'), render: function(s){ return esc(s.type||''); }},
       {label: T('city'), render: function(s){ return esc(s.city||''); }},
       {label: T('rating'), render: function(s){ return s.rating == null ? '—' : esc(String(s.rating)); }},
-      {label: T('coordsVerified'), render: function(s){ return s.coordsVerified === 'verified' ? '✓ '+esc(T('verified')) : (s.coordsVerified === 'approximate' ? '≈ '+esc(T('approximate')) : '—'); }}
+      {label: T('coordsVerified'), render: function(s){ return s.coordsVerified === 'verified' ? '✓ '+esc(T('verified')) : (s.coordsVerified === 'approximate' ? '≈ '+esc(T('approximate')) : '—'); }},
+      {label: T('phone'), render: function(s){ return s.phone ? '<span dir="ltr">'+esc(s.phone)+'</span>' + (s.phoneVerified ? ' ✓' : ' ⚠') : '—'; }}
     ],
     fields: [
       {k:'id', label:T('placeId')},
@@ -1781,13 +1796,17 @@ function renderServices(){
       {k:'lat', label:T('lat'), type:'number'}, {k:'lng', label:T('lng'), type:'number'},
       {k:'coordsVerified', label:T('coordsVerified'), type:'select', options:[
         {v:'', l:'—'}, {v:'verified', l:T('verified')}, {v:'approximate', l:T('approximate')}, {v:'none', l:T('noCoords')}]},
-      {k:'mapsLink', label:T('mapsLink')}, {k:'address', label:T('address')}, {k:'coordsSource', label:T('coordsSource')}
+      {k:'mapsLink', label:T('mapsLink')}, {k:'address', label:T('address')}, {k:'coordsSource', label:T('coordsSource')},
+      {k:'phone', label:T('phone')}, {k:'phoneSource', label:T('phoneSource')},
+      {k:'phoneVerified', label:T('phoneVerified'), type:'checkbox'}, {k:'phoneNote', label:T('phoneNote')}
     ],
     render: renderServices,
-    extra: '<div class="row" style="margin-top:10px"><button class="btn" id="btn-exp-svc-csv">'+esc(T('exportServicesCsv'))+'</button></div>'
+    extra: '<div class="row" style="margin-top:10px"><button class="btn" id="btn-exp-svc-csv">'+esc(T('exportServicesCsv'))+'</button><button class="btn" id="btn-tpl-svc-csv">'+esc(T('servicesTemplateCsv'))+'</button></div>'
   });
   var eb = document.getElementById('btn-exp-svc-csv');
   if(eb) eb.onclick = function(){ exportServicesCSV(); };
+  var tb = document.getElementById('btn-tpl-svc-csv');
+  if(tb) tb.onclick = function(){ downloadServicesTemplate(); };
 }
 
 /* ---------- partners ---------- */

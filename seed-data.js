@@ -26051,7 +26051,11 @@ window.MG_SEED = {
    "lng": 31.35196,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 66 — Real Abu Tarek branch (El Marg) but data specifies no branch; chain branch in right city.",
-   "address": "Abu Tarek, Soliman Ghazl Street, Cairo, Egypt"
+   "address": "Abu Tarek, Soliman Ghazl Street, Cairo, Egypt",
+   "phone": "+20 122 121 6011",
+   "phoneSource": "https://www.koshary-aboutarek.com/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "s2",
@@ -26068,7 +26072,11 @@ window.MG_SEED = {
     "en": "Sobhy Kaber — Grills"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: CITY rel 42 — No POI found for Sobhy Kaber; city-centre coords would be misleading. Search link."
+   "coordsSource": "map.geocode: CITY rel 42 — No POI found for Sobhy Kaber; city-centre coords would be misleading. Search link.",
+   "phone": "+20 2 21288990",
+   "phoneSource": "https://www.facebook.com/profile.php?id=61568403456082&mibextid=ZbWKwL",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "s3",
@@ -26088,7 +26096,11 @@ window.MG_SEED = {
    "lng": 31.3863,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 65 — Real Carrefour but El Nozha branch, not the Downtown branch in the data. Chain branch in right city.",
-   "address": "Carrefour, Nasr Road, Cairo, Egypt"
+   "address": "Carrefour, Nasr Road, Cairo, Egypt",
+   "phone": "16061",
+   "phoneSource": "https://www.carrefouregypt.com/mafegy/en/helpcenter/topics/236",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "id": "s4",
@@ -26108,7 +26120,11 @@ window.MG_SEED = {
    "lng": 31.22995,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 86 — Real El Ezaby branch (Old Cairo); data specifies no branch. Chain branch in right city.",
-   "address": "El Ezaby Pharmacy, Cairo, Egypt"
+   "address": "El Ezaby Pharmacy, Cairo, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/elezabypharmacy/posts/pfbid02zhWADbqgCqHyhSXPd59vBz4atrkmaRun55H3kRBrALddj824Wx7TRKvQq6RMt1wul",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "id": "s5",
@@ -26125,7 +26141,11 @@ window.MG_SEED = {
     "en": "9 Pyramids Lounge"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: NONE rel 0 — Empty result for 9 Pyramids Lounge. Search link."
+   "coordsSource": "map.geocode: NONE rel 0 — Empty result for 9 Pyramids Lounge. Search link.",
+   "phone": "+20 12 1229 9999",
+   "phoneSource": "https://www.facebook.com/9PyramidsLounge/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "s6",
@@ -26145,7 +26165,11 @@ window.MG_SEED = {
    "lng": 31.14729,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 64 — Spinneys branch on Al Ahram St, Haram — matches the area in the data; cannot confirm it is THE branch (chain).",
-   "address": "Spinneys, Al Ahram Street, El Haram, Giza, Egypt"
+   "address": "Spinneys, Al Ahram Street, El Haram, Giza, Egypt",
+   "phone": "16005",
+   "phoneSource": "https://spinneys-egypt.com/en/stores",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "id": "s7",
@@ -26165,7 +26189,11 @@ window.MG_SEED = {
    "lng": 31.21318,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 67 — Generic pharmacy POI on Al Ahram St, not named Seif. Approximate point only.",
-   "address": "Pharmacies, Al Ahram Street, Giza, Egypt"
+   "address": "Pharmacies, Al Ahram Street, Giza, Egypt",
+   "phone": "19199",
+   "phoneSource": "https://seif-online.com/en/pages/about-us",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "id": "s8",
@@ -26185,7 +26213,11 @@ window.MG_SEED = {
    "lng": 32.63627,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 57 — Exact name on Luxor Nile Corniche.",
-   "address": "El-Kababgy Luxor, Cornish El Nile Street, Luxor, Egypt"
+   "address": "El-Kababgy Luxor, Cornish El Nile Street, Luxor, Egypt",
+   "phone": "+20 100 859 8314",
+   "phoneSource": "http://elkababgyluxor.com/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "s9",
@@ -26205,7 +26237,11 @@ window.MG_SEED = {
    "lng": 32.64311,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 63 — Generic supermarket POI, not named Awlad Ragab. Approximate point only.",
-   "address": "Supermarket, Saad Zaghloul Street, Luxor, Egypt"
+   "address": "Supermarket, Saad Zaghloul Street, Luxor, Egypt",
+   "phone": "+20 95 2284215",
+   "phoneSource": "http://www.awladragab.com/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "s10",
@@ -26225,7 +26261,11 @@ window.MG_SEED = {
    "lng": 32.6409,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Generic pharmacy POI, not named Nahdi. Approximate point only.",
-   "address": "Pharmacy, Maabad Luxor Street, Luxor, Egypt"
+   "address": "Pharmacy, Maabad Luxor Street, Luxor, Egypt",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number"
   },
   {
    "id": "s11",
@@ -26242,7 +26282,11 @@ window.MG_SEED = {
     "en": "Makkah — Nile Fish"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 64 — Returned a guesthouse, not the Makkah fish restaurant. No usable match; search link."
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 64 — Returned a guesthouse, not the Makkah fish restaurant. No usable match; search link.",
+   "phone": "+20 97 2440232",
+   "phoneSource": "https://www.tripadvisor.in/Restaurant_Review-g294204-d1963061-Reviews-Makka_Restaurant-Aswan_Aswan_Governorate_Nile_River_Valley.html",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "s12",
@@ -26259,7 +26303,11 @@ window.MG_SEED = {
     "en": "Dr. Ahmed Pharmacy — Aswan"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 68 — Different pharmacist (Rasha Ahmed) near Edfu, ~85km from Aswan city. No usable match; search link."
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 68 — Different pharmacist (Rasha Ahmed) near Edfu, ~85km from Aswan city. No usable match; search link.",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number"
   },
   {
    "id": "s13",
@@ -26276,7 +26324,11 @@ window.MG_SEED = {
     "en": "Kadoura — Seafood"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 58 — Generic seafood POI in El Montaza, far from Kadoura in Anfushi. No usable match; search link."
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 58 — Generic seafood POI in El Montaza, far from Kadoura in Anfushi. No usable match; search link.",
+   "phone": "+20 3 4800967",
+   "phoneSource": "https://www.tripadvisor.ie/Restaurant_Review-g295398-d2248516-Reviews-or30-Kadoura_Restaurant-Alexandria_Alexandria_Governorate.html",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "s14",
@@ -26296,7 +26348,11 @@ window.MG_SEED = {
    "lng": 29.93828,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 78 — Real Fathalla branch (Moharam Bek), not the Smouha branch in the data. Chain branch in right city.",
-   "address": "Fathalla Market, Alexandria, Egypt"
+   "address": "Fathalla Market, Alexandria, Egypt",
+   "phone": "+20 10 50215260",
+   "phoneSource": "https://www.facebook.com/aswaqfathallamarket/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "s15",
@@ -26316,7 +26372,11 @@ window.MG_SEED = {
    "lng": 29.90569,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 89 — Real El Ezaby branch (El Attareen); data specifies no branch. Chain branch in right city.",
-   "address": "El Ezaby Pharmacy, Alexandria, Egypt"
+   "address": "El Ezaby Pharmacy, Alexandria, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/elezabypharmacy/posts/pfbid02zhWADbqgCqHyhSXPd59vBz4atrkmaRun55H3kRBrALddj824Wx7TRKvQq6RMt1wul",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "id": "s16",
@@ -26336,7 +26396,11 @@ window.MG_SEED = {
    "lng": 34.29353,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 91 — Exact name, relevance 91; famous Fares restaurant in Sharm.",
-   "address": "Fares Seafood Restaurant, Malek El Bahrin Street, Sharm El Sheikh, Egypt"
+   "address": "Fares Seafood Restaurant, Malek El Bahrin Street, Sharm El Sheikh, Egypt",
+   "phone": "+20 10 24870004",
+   "phoneSource": "http://www.faresseafood.com/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "s17",
@@ -26353,7 +26417,11 @@ window.MG_SEED = {
     "en": "Ragab Supermarket — Naama"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: DISTRICT rel 52 — Only town-level match, and the point is Old Sharm area ~5km from Naama Bay. Would mislead; search link."
+   "coordsSource": "map.geocode: DISTRICT rel 52 — Only town-level match, and the point is Old Sharm area ~5km from Naama Bay. Would mislead; search link.",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number"
   },
   {
    "id": "s18",
@@ -26370,7 +26438,11 @@ window.MG_SEED = {
     "en": "Seif Pharmacy — Sharm"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 81 — Returned a different pharmacy chain (Mady), not Seif. No usable match; search link."
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 81 — Returned a different pharmacy chain (Mady), not Seif. No usable match; search link.",
+   "phone": "19199",
+   "phoneSource": "https://seif-online.com/en/pages/about-us",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "id": "s19",
@@ -26387,7 +26459,11 @@ window.MG_SEED = {
     "en": "El Halaka — Seafood"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Returned a different restaurant. No usable match for El Halaka; search link."
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Returned a different restaurant. No usable match for El Halaka; search link.",
+   "phone": "+20 100 456 2800",
+   "phoneSource": "https://elhalkafish.github.io/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "s20",
@@ -26407,7 +26483,11 @@ window.MG_SEED = {
    "lng": 33.84321,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 67 — Generic supermarket POI on Hurghada Corniche, not named Abu Ashra. Approximate point only.",
-   "address": "Supermarket, El Cornish Street, Hurghada, Egypt"
+   "address": "Supermarket, El Cornish Street, Hurghada, Egypt",
+   "phone": "+20 65 3440432",
+   "phoneSource": "http://www.abuashara.com/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "s21",
@@ -26427,7 +26507,11 @@ window.MG_SEED = {
    "lng": 34.51735,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 86 — Exact name in Dahab.",
-   "address": "Blue House Restaurant & Cafe, Dahab, South Sinai, Egypt"
+   "address": "Blue House Restaurant & Cafe, Dahab, South Sinai, Egypt",
+   "phone": "+20 106 175 9632",
+   "phoneSource": "https://www.facebook.com/permalink.php?story_fbid=pfbid0212dtZaXEQDCowPPxfdqgv9pLYR1RDxviPjsqRRLhgxKzMioiP6RpuBKpjp89qNuil&id=100064169556404",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "s22",
@@ -26444,7 +26528,11 @@ window.MG_SEED = {
     "en": "Dahab Central Pharmacy"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: STREET rel 50 — Only a street match, no pharmacy POI. Search link."
+   "coordsSource": "map.geocode: STREET rel 50 — Only a street match, no pharmacy POI. Search link.",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number"
   },
   {
    "id": "s23",
@@ -26464,7 +26552,11 @@ window.MG_SEED = {
    "lng": 25.5196,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 84 — Exact name; famous Siwa eco-lodge.",
-   "address": "Adrere Amellal, Siwa, Marsa Matrouh, Egypt"
+   "address": "Adrere Amellal, Siwa, Marsa Matrouh, Egypt",
+   "phone": "+20 2 27367879",
+   "phoneSource": "http://adrereamellal.net/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "s24",
@@ -26481,7 +26573,11 @@ window.MG_SEED = {
     "en": "Siwa Market — Dates & Olives"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: DISTRICT rel 46 — Town-level only at low relevance. Search link."
+   "coordsSource": "map.geocode: DISTRICT rel 46 — Town-level only at low relevance. Search link.",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number"
   },
   {
    "id": "s25",
@@ -26501,7 +26597,11 @@ window.MG_SEED = {
    "lng": 30.48302,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 80 — Exact name; coords match Tunis Village.",
-   "address": "Tunis Village Fayoum, Markaz Youssef El Sedeeq, El Fayoum, Egypt"
+   "address": "Tunis Village Fayoum, Markaz Youssef El Sedeeq, El Fayoum, Egypt",
+   "phone": "+20 109 230 5346",
+   "phoneSource": "https://m.facebook.com/%D9%82%D8%B1%D9%8A%D8%A9-%D8%AA%D9%88%D9%86%D8%B3-%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85-364474267066970/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "s26",
@@ -26518,7 +26618,11 @@ window.MG_SEED = {
     "en": "Modern Fayoum Pharmacy"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: STREET rel 52 — Only a road match, no pharmacy POI. Search link."
+   "coordsSource": "map.geocode: STREET rel 52 — Only a road match, no pharmacy POI. Search link.",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number"
   },
   {
    "id": "s27",
@@ -26535,7 +26639,11 @@ window.MG_SEED = {
     "en": "Hyper One — 6th of October"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: STREET rel 60 — Only a street match, no Hyper One POI. Search link."
+   "coordsSource": "map.geocode: STREET rel 60 — Only a street match, no Hyper One POI. Search link.",
+   "phone": "16404",
+   "phoneSource": "https://www.facebook.com/hyperone.eg/posts/pfbid0TSfo5hTWokS97TqaUCsvgeVSkyaVqqRfhMAeYGeoh842s9BgfwozTEUTTLU89cuMl",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "id": "s28",
@@ -26555,7 +26663,11 @@ window.MG_SEED = {
    "lng": 30.94648,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 74 — Real El Ezaby branch in 6th of October; data specifies no branch. Chain branch in right city.",
-   "address": "El Ezaby Pharmacy, Saad Ibn Aubada Street, Sixth of October, Giza, Egypt"
+   "address": "El Ezaby Pharmacy, Saad Ibn Aubada Street, Sixth of October, Giza, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/elezabypharmacy/posts/pfbid02zhWADbqgCqHyhSXPd59vBz4atrkmaRun55H3kRBrALddj824Wx7TRKvQq6RMt1wul",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "القاهرة",
@@ -26572,7 +26684,11 @@ window.MG_SEED = {
    "rating": 4.3,
    "type": "restaurant",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: CITY rel 41 — No POI for Felfela. Search link."
+   "coordsSource": "map.geocode: CITY rel 41 — No POI for Felfela. Search link.",
+   "phone": "16561",
+   "phoneSource": "http://felfela.com/",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "القاهرة",
@@ -26592,7 +26708,11 @@ window.MG_SEED = {
    "lng": 31.38666,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 87 — Abou El Sid branch in El Nozha (transliteration variant Abu Seed); the famous flagship is Zamalek but data specifies no branch. Chain branch in right city.",
-   "address": "Abu Seed Restaurant, Cairo, Cairo, Egypt"
+   "address": "Abu Seed Restaurant, Cairo, Cairo, Egypt",
+   "phone": "+20 2 27359640",
+   "phoneSource": "http://www.abouelsid.com/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "القاهرة",
@@ -26609,7 +26729,11 @@ window.MG_SEED = {
    "rating": 4.4,
    "type": "restaurant",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: STREET rel 73 — Only a street named after Naguib Mahfouz, not the cafe (Khan El-Khalili). Search link."
+   "coordsSource": "map.geocode: STREET rel 73 — Only a street named after Naguib Mahfouz, not the cafe (Khan El-Khalili). Search link.",
+   "phone": "+20 2 25903788",
+   "phoneSource": "https://www.top-rated.online/cities/Cairo/place/p/1432279/Khan+El+Khalili+Restaurant+%26+Naguib+Mahfouz+Cafe",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "الجيزة",
@@ -26629,7 +26753,11 @@ window.MG_SEED = {
    "lng": 31.20442,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 69 — Exact name on Gameat El-Dowal St, Agouza.",
-   "address": "El Dahan, 38 Gameiat El Dewal El Arabia Street, El Agouza, Giza, Egypt"
+   "address": "El Dahan, 38 Gameiat El Dewal El Arabia Street, El Agouza, Giza, Egypt",
+   "phone": "16194",
+   "phoneSource": "https://www.eldahanrestaurants.com/refund-and-shipping-policy",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "القاهرة",
@@ -26649,7 +26777,11 @@ window.MG_SEED = {
    "lng": 31.33651,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 84 — Real Saudi Market branch; data specifies no branch. Chain branch in right city.",
-   "address": "Saudi Market, Abu Bakr El Seddiq Street, Cairo, Egypt"
+   "address": "Saudi Market, Abu Bakr El Seddiq Street, Cairo, Egypt",
+   "phone": "16176",
+   "phoneSource": "https://www.facebook.com/SeoudiSupermarket/posts/pfbid0tHtAtS5chAU9vzsveyKozQtMxbzHB7EH8GdYyxiB6h1sYJpxZJLHGmu5qWdEeTJ3l",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "الجيزة",
@@ -26669,7 +26801,11 @@ window.MG_SEED = {
    "lng": 31.20542,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 62 — Generic supermarket POI, not named Kheir Zaman. Approximate point only.",
-   "address": "Supermarket, Omar Bin El Khattab Street, Giza, Egypt"
+   "address": "Supermarket, Omar Bin El Khattab Street, Giza, Egypt",
+   "phone": "16007",
+   "phoneSource": "https://www.kheirzaman.com/en/terms-and-conditions",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "القاهرة",
@@ -26689,7 +26825,11 @@ window.MG_SEED = {
    "lng": 31.33093,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 71 — Generic pharmacies POI in Nasr City, not named 19011. Approximate point only.",
-   "address": "Pharmacies, Ali Amin Street, Cairo, Egypt"
+   "address": "Pharmacies, Ali Amin Street, Cairo, Egypt",
+   "phone": "19011",
+   "phoneSource": "https://www.facebook.com/19011pharmacies/",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "الجيزة",
@@ -26709,7 +26849,11 @@ window.MG_SEED = {
    "lng": 31.18798,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 69 — Real Ali & Ali branch (Omraniya); data specifies no branch. Chain branch in right city.",
-   "address": "Ali and Ali Pharmacy, Masaken Abu El Fotouh Street, El Omraniya, Giza, Egypt"
+   "address": "Ali and Ali Pharmacy, Masaken Abu El Fotouh Street, El Omraniya, Giza, Egypt",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number"
   },
   {
    "city": "القاهرة",
@@ -26729,7 +26873,11 @@ window.MG_SEED = {
    "lng": 31.22946,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 89 — Exact name + street address.",
-   "address": "Four Seasons Hotel Cairo At Nile Plaza, 1089 Cornish El Nile Street, Cairo, Egypt"
+   "address": "Four Seasons Hotel Cairo At Nile Plaza, 1089 Cornish El Nile Street, Cairo, Egypt",
+   "phone": "+20 2 27917000",
+   "phoneSource": "https://www.fourseasons.com/caironp/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "القاهرة",
@@ -26749,7 +26897,11 @@ window.MG_SEED = {
    "lng": 31.22444,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 88 — Exact name; Gezira, Zamalek.",
-   "address": "SOFITEL Cairo Nile El Gezirah In Cairo, Montaza El Giza Street, Cairo, Egypt"
+   "address": "SOFITEL Cairo Nile El Gezirah In Cairo, Montaza El Giza Street, Cairo, Egypt",
+   "phone": "+20 2 27373737",
+   "phoneSource": "http://sofitel.accor.com/hotels/5307?merchantid=seo-maps-EG-5307&sourceid=aw-cen",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "svc-luxor-winter-palace",
@@ -26769,7 +26921,11 @@ window.MG_SEED = {
    "lng": 32.63708,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 86 — Exact name + street address.",
-   "address": "SOFITEL Winter Palace Luxor In Luxor, 17 Cornish El Nile Street, Luxor, Egypt"
+   "address": "SOFITEL Winter Palace Luxor In Luxor, 17 Cornish El Nile Street, Luxor, Egypt",
+   "phone": "+20 95 2380422",
+   "phoneSource": "https://all.accor.com/booking/en/accor/hotel/1661?offerCode=BAR3030&productCode=TWB&basketId=1661-4839c677-e457-4204-8747-60e8bbb84c8f&compositions=1&dateIn=2025-06-10&nights=3&accessibleRooms=false&hideHotelDetails=true&hideWDR=false&keepSelection=true",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "svc-luxor-steigenberger",
@@ -26789,7 +26945,11 @@ window.MG_SEED = {
    "lng": 32.63116,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 88 — Exact name on Luxor corniche.",
-   "address": "Steigenberger-Nile Palace, Luxor, Luxor, Egypt"
+   "address": "Steigenberger-Nile Palace, Luxor, Luxor, Egypt",
+   "phone": "+20 95 2366999",
+   "phoneSource": "https://hrewards.com/en/steigenberger-nile-palace-luxor",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "svc-luxor-sofra",
@@ -26809,7 +26969,11 @@ window.MG_SEED = {
    "lng": 32.6436,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 84 — Exact name + street address.",
-   "address": "Sofra Restaurant & Café, 90 Mohamed Farid 2 Street, Luxor, Egypt"
+   "address": "Sofra Restaurant & Café, 90 Mohamed Farid 2 Street, Luxor, Egypt",
+   "phone": "+20 95 2359752",
+   "phoneSource": "http://www.sofra.com.eg/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "svc-luxor-ezaby",
@@ -26829,7 +26993,11 @@ window.MG_SEED = {
    "lng": 32.64077,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 86 — Real El Ezaby branch (TV St); data specifies no branch. Chain branch in right city.",
-   "address": "El Ezaby Pharmacy, TV Street, Luxor, Egypt"
+   "address": "El Ezaby Pharmacy, TV Street, Luxor, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/elezabypharmacy/posts/pfbid0FCBcERc3gSW3N7AMQ1SL51kGgwNVt7z8fTnGsnJgEpzsj4j3DcnibQfRLUvw9F7pl",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "id": "svc-aswan-old-cataract",
@@ -26849,7 +27017,11 @@ window.MG_SEED = {
    "lng": 32.88849,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 89 — Exact name + street address.",
-   "address": "SOFITEL Legend Old Cataract Aswan, Abdel Fattah Mousa St, Aswan, Egypt"
+   "address": "SOFITEL Legend Old Cataract Aswan, Abdel Fattah Mousa St, Aswan, Egypt",
+   "phone": "+20 10 22229071",
+   "phoneSource": "https://www.mandarinoriental.com/en/aswan/old-cataract",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "svc-aswan-movenpick",
@@ -26866,7 +27038,11 @@ window.MG_SEED = {
     "en": "Mövenpick Resort Aswan"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: CITY rel 43 — No POI for Mövenpick Resort Aswan (Elephantine Island). Search link."
+   "coordsSource": "map.geocode: CITY rel 43 — No POI for Mövenpick Resort Aswan (Elephantine Island). Search link.",
+   "phone": "+20 97 2454455",
+   "phoneSource": "https://movenpick.accor.com/en/africa/egypt/aswan/resort-aswan.html?merchantid=seo-maps-EG-B4L1&sourceid=aw-cen",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "svc-aswan-almasry",
@@ -26886,7 +27062,11 @@ window.MG_SEED = {
    "lng": 32.88459,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 58 — Name matches Al-Masry restaurant, Aswan (moderate relevance 58, but name+city match).",
-   "address": "Al Masry, Airport Road, Aswan, Egypt"
+   "address": "Al Masry, Airport Road, Aswan, Egypt",
+   "phone": "+20 97 2454576",
+   "phoneSource": "https://www.top-rated.online/cities/Othman+Ahmed+Ibrahim/place/p/1307139/Al+Masry",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "id": "svc-aswan-bazaar",
@@ -26903,7 +27083,11 @@ window.MG_SEED = {
     "en": "Aswan Tourist Bazaar"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: SUB_DISTRICT rel 32 — Geocoder matched a generic tourist market in India. No Aswan bazaar POI. Search link."
+   "coordsSource": "map.geocode: SUB_DISTRICT rel 32 — Geocoder matched a generic tourist market in India. No Aswan bazaar POI. Search link.",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number"
   },
   {
    "id": "svc-aswan-ezaby",
@@ -26923,7 +27107,11 @@ window.MG_SEED = {
    "lng": 32.89414,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 66 — Real El Ezaby branch on Aswan corniche; data specifies no branch. Chain branch in right city.",
-   "address": "El Ezaby Pharmacy, Cornish El Nile Street, Markaz Aswan, Egypt"
+   "address": "El Ezaby Pharmacy, Cornish El Nile Street, Markaz Aswan, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/elezabypharmacy/posts/pfbid0FCBcERc3gSW3N7AMQ1SL51kGgwNVt7z8fTnGsnJgEpzsj4j3DcnibQfRLUvw9F7pl",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "id": "svc-qena-basma",
@@ -26943,7 +27131,11 @@ window.MG_SEED = {
    "lng": 32.71174,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 82 — Exact name in Qena.",
-   "address": "Basma Hotel, Qena, Qena, Egypt"
+   "address": "Basma Hotel, Qena, Qena, Egypt",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number"
   },
   {
    "city": "الإسكندرية",
@@ -26960,7 +27152,11 @@ window.MG_SEED = {
    "rating": 4.6,
    "type": "restaurant",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Returned a generic fish market in far-west Alexandria, not the Fish Market restaurant (Anfushi). No usable match; search link."
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Returned a generic fish market in far-west Alexandria, not the Fish Market restaurant (Anfushi). No usable match; search link.",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number"
   },
   {
    "city": "الإسكندرية",
@@ -26980,7 +27176,11 @@ window.MG_SEED = {
    "lng": 29.98577,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 74 — Exact name (transliteration variant).",
-   "address": "Abd El Wahab Village, Gamila Bohrid Street, Alexandria, Egypt"
+   "address": "Abd El Wahab Village, Gamila Bohrid Street, Alexandria, Egypt",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number"
   },
   {
    "city": "الإسكندرية",
@@ -27000,7 +27200,11 @@ window.MG_SEED = {
    "lng": 29.99241,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 77 — Exact name but a chain (El Montaza branch); data specifies no branch. Chain branch in right city.",
-   "address": "El Fallah Restaurant, El Geish Road, Alexandria, Egypt"
+   "address": "El Fallah Restaurant, El Geish Road, Alexandria, Egypt",
+   "phone": "17528",
+   "phoneSource": "https://www.facebook.com/wahid.elfalah/posts/pfbid02Cvoa7s3D6eZrCPoKwEPumM219RMe6vmE1MA4EopNyf6VEwkUaH9A4btnDdWFz8iDl",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "الإسكندرية",
@@ -27020,7 +27224,11 @@ window.MG_SEED = {
    "lng": 30.01129,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 90 — Exact name.",
-   "address": "Sheraton-Montazah Hotel, Alexandria, Egypt"
+   "address": "Sheraton-Montazah Hotel, Alexandria, Egypt",
+   "phone": "+20 3 5480550",
+   "phoneSource": "https://www.marriott.com/en-us/hotels/alysi-sheraton-montazah-hotel/overview/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "الإسكندرية",
@@ -27040,7 +27248,11 @@ window.MG_SEED = {
    "lng": 29.96545,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 89 — Exact name.",
-   "address": "Hilton-Alexandria Green Plaza, Alexandria, Egypt"
+   "address": "Hilton-Alexandria Green Plaza, Alexandria, Egypt",
+   "phone": "+20 3 4209120",
+   "phoneSource": "https://www.hilton.com/en/hotels/alygphi-hilton-alexandria-green-plaza/?SEO_id=GMB-EMEA-HI-ALYGPHI",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "الإسكندرية",
@@ -27060,7 +27272,11 @@ window.MG_SEED = {
    "lng": 30.01785,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 89 — Exact name (Palestine Helnan = Montaza Palestine Hotel).",
-   "address": "Palestine Helnan Hotel, Alexandria, Egypt"
+   "address": "Palestine Helnan Hotel, Alexandria, Egypt",
+   "phone": "17888",
+   "phoneSource": "https://all.accor.com/hotel/C6B5/index.en.shtml",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "الإسكندرية",
@@ -27080,7 +27296,11 @@ window.MG_SEED = {
    "lng": 29.93828,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 80 — Real Fathalla branch (Moharam Bek), not the Gleem branch in the data. Chain branch in right city.",
-   "address": "Fathalla Market, Alexandria, Egypt"
+   "address": "Fathalla Market, Alexandria, Egypt",
+   "phone": "15260",
+   "phoneSource": "https://www.facebook.com/Fathallamarket1948/posts/pfbid031neZEW4SnPJCKmtaDWtEKvZWCzbUAMxLHiqW4ktPZ2PvVLNGXBwvRrd48qLENsSil",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "الإسكندرية",
@@ -27100,7 +27320,11 @@ window.MG_SEED = {
    "lng": 30.01449,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 89 — Exact name but a chain; data specifies no branch. Chain branch in right city.",
-   "address": "Khalil Pharmacy, Masged El Raqip Street, Alexandria, Egypt"
+   "address": "Khalil Pharmacy, Masged El Raqip Street, Alexandria, Egypt",
+   "phone": "19040",
+   "phoneSource": "https://www.facebook.com/khalil.pharma.eg/posts/pfbid0XsdKTpEtZDeLwNp3BHGf9wKdUqyEAorPXyrUacfd35CDsugv1eUkQ2QWEZZACLEHl",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "مرسى مطروح",
@@ -27120,7 +27344,11 @@ window.MG_SEED = {
    "lng": 27.06437,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 91 — Exact name.",
-   "address": "Carols Beau Rivage Matrouh, Marsa Matrouh, Egypt"
+   "address": "Carols Beau Rivage Matrouh, Marsa Matrouh, Egypt",
+   "phone": "+20 464 851 000",
+   "phoneSource": "http://www.carolsbeaurivage.com/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "مرسى مطروح",
@@ -27137,7 +27365,11 @@ window.MG_SEED = {
    "rating": 4.5,
    "type": "pharmacy",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 68 — Returned branch is in Marina El Alamein, ~100km east of Marsa Matrouh city. Would mislead; search link."
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 68 — Returned branch is in Marina El Alamein, ~100km east of Marsa Matrouh city. Would mislead; search link.",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/reel/2121289751766146/",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "dist": "300 م",
@@ -27154,7 +27386,11 @@ window.MG_SEED = {
    "type": "restaurant",
    "city": "الغردقة",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Returned As Sammak (The Fisherman), not Samakmak. No usable match; search link."
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Returned As Sammak (The Fisherman), not Samakmak. No usable match; search link.",
+   "phone": "+20 65 3542000",
+   "phoneSource": "https://www.findinegypt.com/c/samakmak-200495",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "dist": "500 م",
@@ -27174,7 +27410,11 @@ window.MG_SEED = {
    "lng": 33.83773,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 86 — Exact name on Sheraton St, Hurghada.",
-   "address": "Starfish Seafood Restaurant, Sheraton Street, Hurghada, Egypt"
+   "address": "Starfish Seafood Restaurant, Sheraton Street, Hurghada, Egypt",
+   "phone": "+20 65 3443750",
+   "phoneSource": "https://starfish-restaurants.com/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "dist": "200 م",
@@ -27191,7 +27431,11 @@ window.MG_SEED = {
    "type": "restaurant",
    "city": "الجونة",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 58 — No Pier 88 POI; returned the town point. Search link."
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 58 — No Pier 88 POI; returned the town point. Search link.",
+   "phone": "+20 10 21888853",
+   "phoneSource": "http://www.pier88group.com/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "dist": "1 كم",
@@ -27211,7 +27455,11 @@ window.MG_SEED = {
    "lng": 33.82435,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 76 — Exact name.",
-   "address": "Steigenberger-Aldau Beach Hotel, Hurghada, Egypt"
+   "address": "Steigenberger-Aldau Beach Hotel, Hurghada, Egypt",
+   "phone": "+20 653 465 400",
+   "phoneSource": "https://steigenbergeraldauresort.com/en/steigenberger-aldau-beach",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "dist": "500 م",
@@ -27228,7 +27476,11 @@ window.MG_SEED = {
    "type": "hotel",
    "city": "خليج مكادي",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: NONE rel 0 — Empty result for Sunrise Royal Makadi Resort. Search link."
+   "coordsSource": "map.geocode: NONE rel 0 — Empty result for Sunrise Royal Makadi Resort. Search link.",
+   "phone": "+20 65 359 0390",
+   "phoneSource": "https://d1wo7kaelp5eck.cloudfront.net/sunrise-resorts.com-1611976553/cms/pressroom/17_rm_factsheet_december_2025.pdf",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "dist": "400 م",
@@ -27248,7 +27500,11 @@ window.MG_SEED = {
    "lng": 34.39499,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 88 — Exact name.",
-   "address": "Savoy Sharm El Sheikh, Sharm El Sheikh, Egypt"
+   "address": "Savoy Sharm El Sheikh, Sharm El Sheikh, Egypt",
+   "phone": "+20 69 3602500",
+   "phoneSource": "https://www.savoy-sharm.com/savoy",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "dist": "800 م",
@@ -27268,7 +27524,11 @@ window.MG_SEED = {
    "lng": 34.73473,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 87 — Exact name.",
-   "address": "Hilton-Marsa Alam Nubian Resort, Marsa Alem, Egypt"
+   "address": "Hilton-Marsa Alam Nubian Resort, Marsa Alem, Egypt",
+   "phone": "+20 65 3740060",
+   "phoneSource": "https://www.hilton.com/en/hotels/rmfhihi-hilton-marsa-alam-nubian-resort/?SEO_id=GMB-EMEA-HI-RMFHIHI",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "dist": "250 م",
@@ -27288,7 +27548,11 @@ window.MG_SEED = {
    "lng": 33.82695,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 65 — Metro supermarket in Hurghada; chain branch, specific branch not specified.",
-   "address": "Metro, Mohamed Saeid Street, Hurghada, Egypt"
+   "address": "Metro, Mohamed Saeid Street, Hurghada, Egypt",
+   "phone": "+20 65 3453022",
+   "phoneSource": "http://www.metro-markets.com/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "dist": "150 م",
@@ -27308,7 +27572,11 @@ window.MG_SEED = {
    "lng": 33.8055,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 83 — Real El Ezaby branch (airport road); data specifies no branch. Chain branch in right city.",
-   "address": "El Ezaby Pharmacy, Rardaka Airport Passage, Hurghada, Egypt"
+   "address": "El Ezaby Pharmacy, Rardaka Airport Passage, Hurghada, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/reel/2121289751766146/",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "dist": "300 م",
@@ -27325,7 +27593,11 @@ window.MG_SEED = {
    "type": "hotel",
    "city": "دهب",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 80 — Returned a different resort (Tirana), not Dahab Lagoon Club. No usable match; search link."
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 80 — Returned a different resort (Tirana), not Dahab Lagoon Club. No usable match; search link.",
+   "phone": "+20 69 3640302",
+   "phoneSource": "https://www.facebook.com/Dahablagoonclubresort/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "الفيوم",
@@ -27342,7 +27614,11 @@ window.MG_SEED = {
    "rating": null,
    "type": "hotel",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: CITY rel 47 — No POI for Helnan Auberge Fayoum (Lake Qarun). Search link."
+   "coordsSource": "map.geocode: CITY rel 47 — No POI for Helnan Auberge Fayoum (Lake Qarun). Search link.",
+   "phone": "+20 84 2981200",
+   "phoneSource": "https://www.helnan.com/en/ContactUs/?id=bfe9b20e-80b1-4e27-8006-8b7ad70f774a&hid",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "الفيوم",
@@ -27362,7 +27638,11 @@ window.MG_SEED = {
    "lng": 30.4867,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 77 — Exact name; Tunis Village area.",
-   "address": "Lazib Inn-El Fayoum, Markaz Youssef El Sedeeq, Egypt"
+   "address": "Lazib Inn-El Fayoum, Markaz Youssef El Sedeeq, Egypt",
+   "phone": "+20 84 2820000",
+   "phoneSource": "https://lazibinn.com/contact-us/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "الفيوم",
@@ -27382,7 +27662,11 @@ window.MG_SEED = {
    "lng": 30.83923,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 85 — Real El Ezaby branch (Bilal St); data specifies no branch. Chain branch in right city.",
-   "address": "El Ezaby Pharmacy, Bilal Street, El Fayoum, Egypt"
+   "address": "El Ezaby Pharmacy, Bilal Street, El Fayoum, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/reel/2121289751766146/",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "الباويطي",
@@ -27399,7 +27683,11 @@ window.MG_SEED = {
    "rating": null,
    "type": "hotel",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: NONE rel 0 — Empty result for Desert Rose Eco-Lodge. Search link."
+   "coordsSource": "map.geocode: NONE rel 0 — Empty result for Desert Rose Eco-Lodge. Search link.",
+   "phone": "+20 1556997785",
+   "phoneSource": "https://desertroseecolodge.com/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "الباويطي",
@@ -27419,7 +27707,11 @@ window.MG_SEED = {
    "lng": 28.88108,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 67 — Exact name; unique hotel in Bawiti.",
-   "address": "Qasr El Bawity Hotel, Wahat Road, El Wahat, Giza, Egypt"
+   "address": "Qasr El Bawity Hotel, Wahat Road, El Wahat, Giza, Egypt",
+   "phone": "+20 1028280975",
+   "phoneSource": "http://qasralbawity.com/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "المنيا",
@@ -27439,7 +27731,11 @@ window.MG_SEED = {
    "lng": 30.75234,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 76 — Exact name in Minya.",
-   "address": "LOTUS Hotel, El Menia, Egypt"
+   "address": "LOTUS Hotel, El Menia, Egypt",
+   "phone": "+20 86 2364541",
+   "phoneSource": "https://www.yellowpages.com.eg/ar/profile/%D9%81%D9%86%D8%AF%D9%82-%D9%84%D9%88%D8%AA%D8%B3/160948",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "المنيا",
@@ -27459,7 +27755,11 @@ window.MG_SEED = {
    "lng": 30.74655,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 80 — Exact name but a chain; data specifies no branch. Chain branch in right city.",
-   "address": "Cook Door, Adnan El Malaky Street, El Menia, Egypt"
+   "address": "Cook Door, Adnan El Malaky Street, El Menia, Egypt",
+   "phone": "16999",
+   "phoneSource": "https://www.facebook.com/cookdooreg/posts/pfbid0p9jNQoCGvzQ62C3MycUYWdrEEKcDFWsmHDyiAoyUTWZ1SzNo4hqMxkBCh3oEeWrvl",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "المنيا",
@@ -27479,7 +27779,11 @@ window.MG_SEED = {
    "lng": 30.75394,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Generic pharmacy POI, not named Seif. Approximate point only.",
-   "address": "Pharmacy, Teraat El Doset Street, El Menia, Egypt"
+   "address": "Pharmacy, Teraat El Doset Street, El Menia, Egypt",
+   "phone": "19199",
+   "phoneSource": "https://seif-online.com/en/products?list_ids=507",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "أسيوط",
@@ -27496,7 +27800,11 @@ window.MG_SEED = {
    "rating": null,
    "type": "hotel",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: CITY rel 45 — No POI for National Hotel Asyut. Search link."
+   "coordsSource": "map.geocode: CITY rel 45 — No POI for National Hotel Asyut. Search link.",
+   "phone": "+20 88 2066393",
+   "phoneSource": "https://alwataniapalacehotel.com/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "بني سويف",
@@ -27516,7 +27824,11 @@ window.MG_SEED = {
    "lng": 31.09978,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 57 — Exact name but a chain; data specifies no branch. Chain branch in right city.",
-   "address": "Awlad Ragab, Bani Sueif, Egypt"
+   "address": "Awlad Ragab, Bani Sueif, Egypt",
+   "phone": "+20 10 13238881",
+   "phoneSource": "http://www.awladragab.com/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "المنصورة",
@@ -27533,7 +27845,11 @@ window.MG_SEED = {
    "rating": null,
    "type": "restaurant",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 60 — Returned Abo Shama, not Abu Shakra. No usable match; search link."
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 60 — Returned Abo Shama, not Abu Shakra. No usable match; search link.",
+   "phone": "19090",
+   "phoneSource": "https://biteful.net/en/restaurants/abou-shakra/",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "المنصورة",
@@ -27553,7 +27869,11 @@ window.MG_SEED = {
    "lng": 31.39772,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 63 — Real Carrefour branch in Mansoura; data specifies no branch. Chain branch in right city.",
-   "address": "Carrefour, El Ashraf Street, Mansoura, Egypt"
+   "address": "Carrefour, El Ashraf Street, Mansoura, Egypt",
+   "phone": "16061",
+   "phoneSource": "https://www.carrefouregypt.com/mafegy/en/helpcenter/topics/237-privacy-and-more",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "المنصورة",
@@ -27573,7 +27893,11 @@ window.MG_SEED = {
    "lng": 31.385,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 68 — Real El Ezaby branch (Bank Misr St); data specifies no branch. Chain branch in right city.",
-   "address": "El Ezaby Pharmacy, 17 Bank Misr Street, Mansoura, Egypt"
+   "address": "El Ezaby Pharmacy, 17 Bank Misr Street, Mansoura, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "طنطا",
@@ -27590,7 +27914,11 @@ window.MG_SEED = {
    "rating": null,
    "type": "restaurant",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 56 — Returned Abou Omar, not Abu Shakra. No usable match; search link."
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 56 — Returned Abou Omar, not Abu Shakra. No usable match; search link.",
+   "phone": "19090",
+   "phoneSource": "https://biteful.net/en/restaurants/abou-shakra/",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "رأس البر",
@@ -27610,7 +27938,11 @@ window.MG_SEED = {
    "lng": 31.8425,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 77 — Exact property (Steigenberger El Lessan = the Ras El-Bar Steigenberger, at the Nile-sea tip).",
-   "address": "Steigenberger-Hotel El Lessan, Number 60 Street, Qesm Ras El Bar, Egypt"
+   "address": "Steigenberger-Hotel El Lessan, Number 60 Street, Qesm Ras El Bar, Egypt",
+   "phone": "+20 57 2535000",
+   "phoneSource": "https://hrewards.com/en/steigenberger-hotel-el-lessan-damietta",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "دمياط",
@@ -27627,7 +27959,11 @@ window.MG_SEED = {
    "rating": null,
    "type": "restaurant",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: NONE rel 0 — Empty result for KFC Damietta. Search link."
+   "coordsSource": "map.geocode: NONE rel 0 — Empty result for KFC Damietta. Search link.",
+   "phone": "19019",
+   "phoneSource": "https://www.instagram.com/reel/DQfHrIQjIfa/",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "دمياط",
@@ -27644,7 +27980,11 @@ window.MG_SEED = {
    "rating": null,
    "type": "pharmacy",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: NONE rel 0 — Empty result for El Ezaby Pharmacy Damietta. Search link."
+   "coordsSource": "map.geocode: NONE rel 0 — Empty result for El Ezaby Pharmacy Damietta. Search link.",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "المنصورة",
@@ -27661,7 +28001,11 @@ window.MG_SEED = {
    "rating": null,
    "type": "hotel",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 62 — Returned Marshal El Mahata, not the Marshal El Gezirah Hotel. No usable match; search link."
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 62 — Returned Marshal El Mahata, not the Marshal El Gezirah Hotel. No usable match; search link.",
+   "phone": "+20 50 2202530",
+   "phoneSource": "https://www.facebook.com/marshalelgezira/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "طنطا",
@@ -27681,7 +28025,11 @@ window.MG_SEED = {
    "lng": 30.98966,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 64 — Real Spinneys branch in Tanta; data specifies no branch. Chain branch in right city.",
-   "address": "Spinneys, Musbah Street, Tanta, Egypt"
+   "address": "Spinneys, Musbah Street, Tanta, Egypt",
+   "phone": "16005",
+   "phoneSource": "https://spinneys-egypt.com/en/stores",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "الزقازيق",
@@ -27701,7 +28049,11 @@ window.MG_SEED = {
    "lng": 31.49605,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 69 — Real El Ezaby branch (El Modir St); data specifies no branch. Chain branch in right city.",
-   "address": "El Ezaby Pharmacy, El Modir Street, Zaqazeq, Egypt"
+   "address": "El Ezaby Pharmacy, El Modir Street, Zaqazeq, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "بورسعيد",
@@ -27721,7 +28073,11 @@ window.MG_SEED = {
    "lng": 32.3153,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 86 — Same building, rebranded name: returned Panorama Port Said Hotel (formerly Helnan Port Said). Location correct, name differs — approximate.",
-   "address": "Panorama Port Said Hotel, El Cornish Street, Port Said, Egypt"
+   "address": "Panorama Port Said Hotel, El Cornish Street, Port Said, Egypt",
+   "phone": "+20 66 3220890",
+   "phoneSource": "https://portsaidmisrtravel.com/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "بورسعيد",
@@ -27741,7 +28097,11 @@ window.MG_SEED = {
    "lng": 32.31691,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 86 — Exact name.",
-   "address": "Resta Port Said Hotel, Palestine Street, Port Said, Egypt"
+   "address": "Resta Port Said Hotel, Palestine Street, Port Said, Egypt",
+   "phone": "+20 66 3200511",
+   "phoneSource": "https://www.facebook.com/share/CvodpxXKtsrBFav9/?mibextid=qi2Omg",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "بورسعيد",
@@ -27761,7 +28121,11 @@ window.MG_SEED = {
    "lng": 32.29516,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 55 — Exact name (Al Borg = El Borg); moderate relevance 55 but name+city match on Port Said corniche.",
-   "address": "Al Borg Seafood Restaurants, Port Said, Egypt"
+   "address": "Al Borg Seafood Restaurants, Port Said, Egypt",
+   "phone": "+20 66 3245442",
+   "phoneSource": "https://www.top-rated.online/cities/Port+Said/place/p/1201363/El+Borg+Restaurants+For+Sea+Food",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "بورسعيد",
@@ -27778,7 +28142,11 @@ window.MG_SEED = {
    "rating": 4.4,
    "type": "market",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: CITY rel 52 — No Fathalla POI in Port Said. Search link."
+   "coordsSource": "map.geocode: CITY rel 52 — No Fathalla POI in Port Said. Search link.",
+   "phone": "15260",
+   "phoneSource": "https://www.facebook.com/Fathallamarket1948/posts/pfbid0fh3oABPp3bqT7ST9smaHagYC3JGQdAGtmK6L2ZQVCFz9oYvdeyBFRSFNvTY7jcvhl",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "بورسعيد",
@@ -27798,7 +28166,11 @@ window.MG_SEED = {
    "lng": 32.2783,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 88 — Real El Ezaby branch (Aswan St); data specifies no branch. Chain branch in right city.",
-   "address": "Elezaby Pharmacy, Aswan Street, Port Said, Egypt"
+   "address": "Elezaby Pharmacy, Aswan Street, Port Said, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "الإسماعيلية",
@@ -27818,7 +28190,11 @@ window.MG_SEED = {
    "lng": 32.28818,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 85 — Point is the tennis court on the Mercure Ismailia hotel grounds (Knights Island); name matches.",
-   "address": "Tennis Court-Mercure Ismailia Hotel Knights Island, Ismailia, Egypt"
+   "address": "Tennis Court-Mercure Ismailia Hotel Knights Island, Ismailia, Egypt",
+   "phone": "+20 64 3916318",
+   "phoneSource": "https://all.accor.com/hotel/3006/index.en.shtml?utm_campaign=seo+maps&utm_medium=seo+maps&utm_source=google+Maps",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "الإسماعيلية",
@@ -27838,7 +28214,11 @@ window.MG_SEED = {
    "lng": 32.29373,
    "coordsVerified": "verified",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 75 — Exact name (transliteration variant).",
-   "address": "Tolip Elforsan Resort, Ismailia, Egypt"
+   "address": "Tolip Elforsan Resort, Ismailia, Egypt",
+   "phone": "+20 64 3138000",
+   "phoneSource": "https://tolipgroup.com/tolip-resort-el-forsan-ismailia/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "الإسماعيلية",
@@ -27858,7 +28238,11 @@ window.MG_SEED = {
    "lng": 32.27123,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 87 — Real El Ezaby branch (Shebein St); data specifies no branch. Chain branch in right city.",
-   "address": "El Ezaby Pharmacy, Shebein Street, Ismailia, Egypt"
+   "address": "El Ezaby Pharmacy, Shebein Street, Ismailia, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   },
   {
    "city": "السويس",
@@ -27875,7 +28259,11 @@ window.MG_SEED = {
    "rating": 4.3,
    "type": "hotel",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 83 — Returned a different hotel (Port Said Hotel in Suez), not Green House. No usable match; search link."
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 83 — Returned a different hotel (Port Said Hotel in Suez), not Green House. No usable match; search link.",
+   "phone": "+20 62 3191554",
+   "phoneSource": "http://www.greenhousehotel.net/",
+   "phoneVerified": true,
+   "phoneNote": "branch"
   },
   {
    "city": "السويس",
@@ -27895,7 +28283,11 @@ window.MG_SEED = {
    "lng": 32.55546,
    "coordsVerified": "approximate",
    "coordsSource": "map.geocode: FULL_ADDRESS rel 83 — Real El Ezaby branch (El Galaa St); data specifies no branch. Chain branch in right city.",
-   "address": "El Ezaby Pharmacy, El Galaa Street, El Suez, Egypt"
+   "address": "El Ezaby Pharmacy, El Galaa Street, El Suez, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
+   "phoneVerified": true,
+   "phoneNote": "hotline"
   }
  ],
  "categories": [
