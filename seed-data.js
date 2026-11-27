@@ -26030,6 +26030,5607 @@ window.MG_SEED = {
      "score": 1
     }
    ]
+  },
+  {
+   "id": "abu-sir-pyramids",
+   "cat": "historical",
+   "name": {
+    "ar": "أهرامات أبو صير",
+    "en": "Abusir Pyramids"
+   },
+   "city": {
+    "ar": "البدرشين",
+    "en": "Badrashin"
+   },
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "lat": 29.89609,
+   "lng": 31.20553,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جبانة ملكية من الأسرة الخامسة في الدولة القديمة بين الجيزة وسقارة، وجزء من موقع اليونسكو «ممفيس وجبانتها — حقول الأهرامات من الجيزة إلى دهشور». تضم أهرامات الملوك ساحورع ونفر إر كا رع ونفر إف رع وني وسر رع، ومنها عُثر على برديات أبو صير، أقدم أرشيف ورقي كبير من الدولة القديمة. الأهرامات هنا أكثر تهدماً من أهرامات الجيزة، ويجب التأكد من إمكانية الدخول قبل الزيارة.",
+    "en": "A Fifth Dynasty royal necropolis between Giza and Saqqara, part of the UNESCO site \"Memphis and its Necropolis — the Pyramid Fields from Giza to Dahshur\". It holds the pyramids of kings Sahure, Neferirkare, Neferefre and Niuserre, and yielded the Abusir Papyri, the oldest large papyrus archive of the Old Kingdom. The pyramids here are far more ruined than those at Giza, and access should be confirmed before visiting."
+   },
+   "transport": {
+    "ar": "سيارة أو أوبر من القاهرة، وغالباً تُزار مع سقارة؛ لا توجد مواصلات عامة مباشرة إلى الموقع.",
+    "en": "By car or Uber from Cairo, usually combined with Saqqara; there is no direct public transport to the site."
+   },
+   "nearby": {
+    "ar": [
+     "سقارة — هرم زوسر المدرج",
+     "دهشور — الهرم المنحني والهرم الأحمر",
+     "ممفيس — ميت رهينة"
+    ],
+    "en": [
+     "Saqqara — Step Pyramid of Djoser",
+     "Dahshur — Bent Pyramid and Red Pyramid",
+     "Memphis — Mit Rahina"
+    ]
+   },
+   "source": "Wikipedia (Abusir) / UNESCO",
+   "photoQuery": "Abusir pyramids",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/32/Pyramids_of_Abusir%2C_Ancient_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Pyramids_of_Abusir%2C_Ancient_Egypt.jpg/1280px-Pyramids_of_Abusir%2C_Ancient_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Pyramids of Abusir, Ancient Egypt.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Pyramids_of_Abusir%2C_Ancient_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Pyramids_of_Abusir%2C_Ancient_Egypt.jpg/1280px-Pyramids_of_Abusir%2C_Ancient_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyramids_of_Abusir,_Ancient_Egypt.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "abu-ghurob-sun-temples",
+   "cat": "historical",
+   "name": {
+    "ar": "معابد الشمس في أبو غراب",
+    "en": "Sun Temples of Abu Ghurob"
+   },
+   "city": {
+    "ar": "البدرشين",
+    "en": "Badrashin"
+   },
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "lat": 29.90309,
+   "lng": 31.19818,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "موقع معبدي الشمس المكتشفين من الأسرة الخامسة، معبدا الملكين أوسركاف وني وسر رع، على بعد نحو كيلومتر شمال أهرامات أبو صير. معبد ني وسر رع هو أفضل معابد الشمس المحفوظة، وكان معبداً مكشوفاً لعبادة إله الشمس رع يتوسطه مسلة رمزية. في 2022 أعلن عن اكتشاف معبد شمسي ثالث في الموقع.",
+    "en": "The site of the two excavated Fifth Dynasty sun temples, those of kings Userkaf and Niuserre, about 1 km north of the Abusir pyramids. The temple of Niuserre is the best-preserved sun temple: an open-air temple to the sun god Ra centred on a symbolic obelisk. In 2022 a third sun temple was announced at the site."
+   },
+   "transport": {
+    "ar": "سيارة أو أوبر، وتُزار عادة مع أبو صير وسقارة.",
+    "en": "By car or Uber, usually visited together with Abusir and Saqqara."
+   },
+   "nearby": {
+    "ar": [
+     "أهرامات أبو صير",
+     "سقارة — هرم زوسر المدرج"
+    ],
+    "en": [
+     "Abusir Pyramids",
+     "Saqqara — Step Pyramid of Djoser"
+    ]
+   },
+   "source": "Wikipedia (Abu Gorab / Egyptian sun temple)",
+   "photoQuery": "Abu Gorab sun temple",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/AbuGhurabSunNiuserre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e5/AbuGhurabSunNiuserre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "AbuGhurabSunNiuserre.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/AbuGhurabSunNiuserre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e5/AbuGhurabSunNiuserre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:AbuGhurabSunNiuserre.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "agricultural-museum-dokki",
+   "cat": "cultural",
+   "name": {
+    "ar": "المتحف الزراعي بالدقي",
+    "en": "Agricultural Museum, Dokki"
+   },
+   "city": {
+    "ar": "الدقي",
+    "en": "Dokki"
+   },
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "lat": 30.04656,
+   "lng": 31.20932,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أول متحف زراعي في العالم وثاني أكبر متحف متخصص في الزراعة بعد متحف بودابست، افتُتح في 15 يناير 1938 في قصر الأميرة فاطمة إسماعيل بالدقي. يضم ثمانية متاحف فرعية على مساحة 30 فداناً توثق تاريخ الزراعة في مصر منذ العصر الفرعوني، وأُغلق للترميم عام 2017 قبل أن يبدأ تشغيله التجريبي في 16 أغسطس 2025.",
+    "en": "The world’s first agricultural museum and the second largest of its kind after Budapest, opened on 15 January 1938 in the palace of Princess Fatima Ismail in Dokki. It holds eight subsidiary museums on 30 acres documenting the history of agriculture in Egypt since Pharaonic times; it closed for restoration in 2017 and began trial operation on 16 August 2025."
+   },
+   "transport": {
+    "ar": "مترو الدقي ثم مشي قصير، أو أوبر إلى المتحف الزراعي بالدقي.",
+    "en": "Metro to Dokki, then a short walk, or Uber to the Agricultural Museum in Dokki."
+   },
+   "nearby": {
+    "ar": [
+     "حديقة الأورمان",
+     "حديقة الحيوان بالجيزة"
+    ],
+    "en": [
+     "Orman Botanical Garden",
+     "Giza Zoo"
+    ]
+   },
+   "source": "State Information Service (sis.gov.eg)",
+   "photoQuery": "Agricultural Museum Dokki Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Egyptian_Agricultural_Museum_%2810607%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Egyptian_Agricultural_Museum_%2810607%29.jpg/1280px-Egyptian_Agricultural_Museum_%2810607%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Egyptian Agricultural Museum (10607).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Egyptian_Agricultural_Museum_%2810607%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Egyptian_Agricultural_Museum_%2810607%29.jpg/1280px-Egyptian_Agricultural_Museum_%2810607%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Amr F.Nagy",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian_Agricultural_Museum_(10607).jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "nilometer-roda",
+   "cat": "historical",
+   "name": {
+    "ar": "مقياس النيل بالروضة",
+    "en": "Nilometer on Rhoda Island"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.00693,
+   "lng": 31.225,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مقياس أثري لفيضان النيل في الطرف الجنوبي لجزيرة الروضة، بُني عام 861 بأمر الخليفة العباسي المتوكل وبتخطيط الفلكي الفرغاني. كان منسوب الفيضان يُقرأ من عمود رخامي مثمّن مدرّج بـ19 ذراعاً لتحديد المحصول والضرائب، وهو من أقدم الآثار الإسلامية في القاهرة ومدرج على القائمة التمهيدية لليونسكو منذ 2003.",
+    "en": "A historic gauge of the Nile flood at the southern tip of Rhoda Island, built in 861 by order of the Abbasid caliph al-Mutawakkil to a design by the astronomer al-Farghani. The flood level was read from an octagonal marble column marked in 19 cubits, fixing the harvest and the year’s taxes; it is among the oldest Islamic monuments in Cairo and has been on UNESCO’s tentative list since 2003."
+   },
+   "transport": {
+    "ar": "مترو مار جرجس (الخط الأول) ثم تاكسي أو أوبر قصير إلى الطرف الجنوبي لجزيرة الروضة.",
+    "en": "Metro to Mar Girgis (Line 1), then a short taxi or Uber ride to the southern tip of Rhoda Island."
+   },
+   "nearby": {
+    "ar": [
+     "قصر المناسترلي",
+     "متحف أم كلثوم",
+     "مجمع الأديان"
+    ],
+    "en": [
+     "Manasterly Palace",
+     "Umm Kulthum Museum",
+     "Religions Complex"
+    ]
+   },
+   "source": "Wikipedia (Nilometer)",
+   "photoQuery": "Nilometer Roda Island Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Nilometer._Roda_Innen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Nilometer._Roda_Innen.JPG/1280px-Nilometer._Roda_Innen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Nilometer. Roda Innen.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Nilometer._Roda_Innen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Nilometer._Roda_Innen.JPG/1280px-Nilometer._Roda_Innen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Willyman",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nilometer._Roda_Innen.JPG",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "manasterly-palace",
+   "cat": "historical",
+   "name": {
+    "ar": "قصر المناسترلي",
+    "en": "Manasterly Palace"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.007,
+   "lng": 31.2247,
+   "coordsVerified": "approximate",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قصر بناه حسن فؤاد المناسترلي باشا عام 1851 في الطرف الجنوبي لجزيرة الروضة، بجوار مقياس النيل. تحوّل بعد ترميمه إلى المركز الدولي للموسيقى وتُقام فيه حفلات ومعارض، وتضم حديقته متحف أم كلثوم منذ عام 2001.",
+    "en": "A palace built by Hassan Fuad al-Manasterly Pasha in 1851 at the southern tip of Rhoda Island, next to the Nilometer. After restoration it became the International Centre for Music, hosting concerts and exhibitions, and its grounds have housed the Umm Kulthum Museum since 2001."
+   },
+   "transport": {
+    "ar": "مترو مار جرجس (الخط الأول) ثم تاكسي أو أوبر قصير إلى الطرف الجنوبي لجزيرة الروضة.",
+    "en": "Metro to Mar Girgis (Line 1), then a short taxi or Uber ride to the southern tip of Rhoda Island."
+   },
+   "nearby": {
+    "ar": [
+     "مقياس النيل بالروضة",
+     "متحف أم كلثوم",
+     "مجمع الأديان"
+    ],
+    "en": [
+     "Nilometer on Rhoda Island",
+     "Umm Kulthum Museum",
+     "Religions Complex"
+    ]
+   },
+   "source": "Wikipedia (Manasterly Palace)",
+   "photoQuery": "Manasterly Palace Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/26/Al-Manasterly_Palace%2C_World_Heritage_Day%2C_Cairo_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Al-Manasterly_Palace%2C_World_Heritage_Day%2C_Cairo_03.jpg/1280px-Al-Manasterly_Palace%2C_World_Heritage_Day%2C_Cairo_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Al-Manasterly Palace, World Heritage Day, Cairo 03.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Al-Manasterly_Palace%2C_World_Heritage_Day%2C_Cairo_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Al-Manasterly_Palace%2C_World_Heritage_Day%2C_Cairo_03.jpg/1280px-Al-Manasterly_Palace%2C_World_Heritage_Day%2C_Cairo_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Hassan Hamdy wahidy",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al-Manasterly_Palace,_World_Heritage_Day,_Cairo_03.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "st-george-greek-church",
+   "cat": "religious",
+   "name": {
+    "ar": "كنيسة مار جرجس الروماني",
+    "en": "Church of Saint George (Greek Orthodox)"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0066,
+   "lng": 31.2303,
+   "coordsVerified": "approximate",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كنيسة أرثوذكسية يونانية دائرية (روتوندا) في مصر القديمة، مبنية فوق برج روماني من القرن الأول الميلادي كان جزءاً من حصن بابليون. أُعيد بناء الكنيسة الحالية عام 1909 بعد حريق 1904، وهي مقر بطريركية الإسكندرية وسائر أفريقيا للروم الأرثوذكس وتُعرف باسم «روتوندا الشرق».",
+    "en": "A circular (rotunda) Greek Orthodox church in Old Cairo, built on top of a 1st-century Roman tower that was part of the Babylon Fortress. The present church was rebuilt in 1909 after a fire in 1904; it is the seat of the Greek Orthodox Patriarchate of Alexandria and All Africa and is known as the \"Rotunda of the East\"."
+   },
+   "transport": {
+    "ar": "مترو مار جرجس (الخط الأول) — الكنيسة عند المحطة مباشرة داخل مجمع الأديان.",
+    "en": "Metro to Mar Girgis (Line 1) — the church is right at the station, inside the Religions Complex."
+   },
+   "nearby": {
+    "ar": [
+     "الكنيسة المعلقة",
+     "المتحف القبطي",
+     "الكنيسة اليهودية بن عزرا"
+    ],
+    "en": [
+     "The Hanging Church",
+     "Coptic Museum",
+     "Ben Ezra Synagogue"
+    ]
+   },
+   "source": "Wikipedia (Monastery of Saint George, Cairo)",
+   "photoQuery": "Saint George Church Old Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/26/St._George%27s_Greek_Orthodox_Church_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/St._George%27s_Greek_Orthodox_Church_2006.jpg/1280px-St._George%27s_Greek_Orthodox_Church_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "St. George's Greek Orthodox Church 2006.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/St._George%27s_Greek_Orthodox_Church_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/St._George%27s_Greek_Orthodox_Church_2006.jpg/1280px-St._George%27s_Greek_Orthodox_Church_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Tentoila (talk)",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._George%27s_Greek_Orthodox_Church_2006.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "shaar-hashamayim-synagogue",
+   "cat": "religious",
+   "name": {
+    "ar": "كنيس عدلي (شعار هشمايم)",
+    "en": "Sha'ar Hashamayim Synagogue"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.05139,
+   "lng": 31.24361,
+   "coordsVerified": "approximate",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كنيس يهودي في 17 شارع عدلي بوسط البلد، بُني بين 1899 و1908 على طراز مصري قديم، وكان يوماً أكبر مبنى في الشارع. هو الكنيس الوحيد العامل في القاهرة وتُقام فيه الصلوات في الأعياد اليهودية، رغم أن الجالية المتبقية لا تتجاوز حفنة من الأفراد.",
+    "en": "A synagogue at 17 Adly Street in Downtown Cairo, built between 1899 and 1908 in an ancient Egyptian style; it was once the largest building on the boulevard. It is the only working synagogue in Cairo, with services held on the Jewish high holidays, although the remaining community numbers only a handful of people."
+   },
+   "transport": {
+    "ar": "مترو العتبة أو محمد نجيب ثم مشي قصير إلى شارع عدلي.",
+    "en": "Metro to Attaba or Mohamed Naguib, then a short walk to Adly Street."
+   },
+   "nearby": {
+    "ar": [
+     "وسط البلد — القاهرة الخديوية",
+     "ميدان التحرير"
+    ],
+    "en": [
+     "Downtown Cairo – Khedivial Cairo",
+     "Tahrir Square"
+    ]
+   },
+   "source": "Wikipedia (Sha'ar Hashamayim Synagogue, Cairo)",
+   "photoQuery": "Sha'ar Hashamayim Synagogue Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9b/CairoShaarHashamayimSynagogue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/9b/CairoShaarHashamayimSynagogue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "CairoShaarHashamayimSynagogue.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/CairoShaarHashamayimSynagogue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/CairoShaarHashamayimSynagogue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:CairoShaarHashamayimSynagogue.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "notre-dame-basilica-heliopolis",
+   "cat": "religious",
+   "name": {
+    "ar": "كنيسة البازيليك بمصر الجديدة",
+    "en": "Basilica of Our Lady of Heliopolis"
+   },
+   "city": {
+    "ar": "مصر الجديدة",
+    "en": "Heliopolis"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0935,
+   "lng": 31.32514,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "بازيليك كاثوليكية على الطراز البيزنطي في ميدان الأهرام بمصر الجديدة، صممها ألكسندر مارسيل على غرار آيا صوفيا واكتملت عام 1913 بتمويل من البارون إمبان مؤسس مصر الجديدة. يضم سردابها رفات البارون وعائلته، وهي كاتدرائية مشاركة منذ 2008 وكنيسة عاملة.",
+    "en": "A Byzantine Revival Catholic basilica on Al-Ahram Square in Heliopolis, designed by Alexandre Marcel after the Hagia Sophia and completed in 1913, funded by Baron Empain, founder of Heliopolis. Its crypt holds the remains of the Baron and his family; it has been a co-cathedral since 2008 and remains a working church."
+   },
+   "transport": {
+    "ar": "مترو الأهرام (الخط الثالث) ثم مشي إلى ميدان الأهرام، أو أوبر.",
+    "en": "Metro to Al-Ahram (Line 3), then walk to Al-Ahram Square, or Uber."
+   },
+   "nearby": {
+    "ar": [
+     "قصر البارون إمبان",
+     "حديقة الميريلاند"
+    ],
+    "en": [
+     "Baron Empain Palace",
+     "Merryland Park"
+    ]
+   },
+   "source": "Wikipedia (Basilica of Our Lady of Heliopolis)",
+   "photoQuery": "Basilica of Notre Dame Heliopolis Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Our_Lady_of_Heliopolis_Co-Cathedral_in_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Our_Lady_of_Heliopolis_Co-Cathedral_in_2005.jpg/1280px-Our_Lady_of_Heliopolis_Co-Cathedral_in_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Our Lady of Heliopolis Co-Cathedral in 2005.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Our_Lady_of_Heliopolis_Co-Cathedral_in_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Our_Lady_of_Heliopolis_Co-Cathedral_in_2005.jpg/1280px-Our_Lady_of_Heliopolis_Co-Cathedral_in_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "XPAW (talk) (Uploads)",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Heliopolis_Co-Cathedral_in_2005.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "october-war-panorama",
+   "cat": "cultural",
+   "name": {
+    "ar": "بانوراما حرب أكتوبر",
+    "en": "October War Panorama"
+   },
+   "city": {
+    "ar": "مدينة نصر",
+    "en": "Nasr City"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.07411,
+   "lng": 31.30694,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعتان",
+    "en": "2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف ونصب تذكاري لحرب أكتوبر 1973 في مدينة نصر، افتُتح في 5 أكتوبر 1989 في مبنى أسطواني على طراز الحصون الإسلامية. يجلس الزوار على منصة دوّارة في قاعة دائرية 360 درجة أمام جدارية ضخمة لعبور قناة السويس، ويضم الموقع معرضاً مكشوفاً للدبابات والطائرات ومعدات الحرب.",
+    "en": "A museum and memorial to the October War of 1973 in Nasr City, inaugurated on 5 October 1989 in a cylindrical, fortress-like building in Islamic style. Visitors sit on a rotating platform in a 360-degree hall facing a huge mural of the crossing of the Suez Canal, and the grounds hold an open-air display of tanks, aircraft and war equipment."
+   },
+   "transport": {
+    "ar": "مترو أرض المعارض (الخط الثالث) ثم تاكسي قصير، أو أوبر إلى شارع صلاح سالم بمدينة نصر.",
+    "en": "Metro to Exhibition Land (Line 3), then a short taxi, or Uber to Salah Salem Street in Nasr City."
+   },
+   "nearby": {
+    "ar": [
+     "استاد القاهرة الدولي",
+     "النصب التذكاري للجندي المجهول"
+    ],
+    "en": [
+     "Cairo International Stadium",
+     "Unknown Soldier Memorial"
+    ]
+   },
+   "source": "Wikipedia (6th of October Panorama)",
+   "photoQuery": "October War Panorama Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/01/6th_of_October_Panorama%2C_part_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/01/6th_of_October_Panorama%2C_part_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "6th of October Panorama, part 1.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/6th_of_October_Panorama%2C_part_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/01/6th_of_October_Panorama%2C_part_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "6th of October War Panorama painters",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:6th_of_October_Panorama,_part_1.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "geological-museum-maadi",
+   "cat": "cultural",
+   "name": {
+    "ar": "المتحف الجيولوجي المصري",
+    "en": "Egyptian Geological Museum"
+   },
+   "city": {
+    "ar": "المعادي",
+    "en": "Maadi"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 29.9963,
+   "lng": 31.2286,
+   "coordsVerified": "approximate",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أول متحف جيولوجي في الشرق الأوسط وأفريقيا، أُسس عام 1901 وفُتح للجمهور في 1 ديسمبر 1904. انتقلت مجموعاته عام 1982 إلى موقعه الحالي في أثر النبي على كورنيش النيل، وتضم حفريات فقارية من الفيوم وصخوراً ومعادن ونيازك، إضافة إلى مكتبة تحوي مراجع تعود إلى 1778.",
+    "en": "The first geological museum in the Middle East and Africa, established in 1901 and opened to the public on 1 December 1904. Its collections moved in 1982 to the present site at Athar el-Nabi on the Nile Corniche, and include Fayoum vertebrate fossils, rocks, minerals and meteorites, plus a library with references dating back to 1778."
+   },
+   "transport": {
+    "ar": "مترو الزهراء ثم تاكسي قصير، أو أوبر إلى المتحف الجيولوجي على كورنيش النيل.",
+    "en": "Metro to Zahraa, then a short taxi, or Uber to the Geological Museum on the Nile Corniche."
+   },
+   "nearby": {
+    "ar": [
+     "محمية وادي دجلة"
+    ],
+    "en": [
+     "Wadi Degla Protectorate"
+    ]
+   },
+   "source": "Egyptian Mineral Resources Authority (emra.gov.eg) / Wikipedia",
+   "photoQuery": "Egyptian Geological Museum Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/de/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%AC%D9%8A%D9%88%D9%84%D9%88%D8%AC%D9%8A_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%AC%D9%8A%D9%88%D9%84%D9%88%D8%AC%D9%8A_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_04.jpg/1280px-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%AC%D9%8A%D9%88%D9%84%D9%88%D8%AC%D9%8A_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "المتحف الجيولوجي المصري 04.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%AC%D9%8A%D9%88%D9%84%D9%88%D8%AC%D9%8A_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%AC%D9%8A%D9%88%D9%84%D9%88%D8%AC%D9%8A_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_04.jpg/1280px-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%AC%D9%8A%D9%88%D9%84%D9%88%D8%AC%D9%8A_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Sherif Alyamany",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%AC%D9%8A%D9%88%D9%84%D9%88%D8%AC%D9%8A_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_04.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "railway-museum-cairo",
+   "cat": "cultural",
+   "name": {
+    "ar": "متحف السكك الحديدية",
+    "en": "Egyptian Railway Museum"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.06353,
+   "lng": 31.24907,
+   "coordsVerified": "approximate",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف بُني عام 1932 وفُتح في يناير 1933 بمناسبة مؤتمر السكك الحديدية الدولي في القاهرة، وهو أول متحف للسكك الحديدية في الشرق الأوسط. يقع في الطرف الشرقي لمحطة رمسيس ويضم أكثر من 700 قطعة من نماذج القطارات والجسور والوثائق، إضافة إلى ثلاث قاطرات بخارية محفوظة، ويوثق أول خط سكك حديدية في أفريقيا (1854).",
+    "en": "A museum built in 1932 and opened in January 1933 for the International Railway Congress in Cairo, the first railway museum in the Middle East. It stands at the eastern end of Ramses Station and holds more than 700 items — train and bridge models and documents — plus three preserved steam locomotives, documenting Africa’s first railway line (1854)."
+   },
+   "transport": {
+    "ar": "مترو الشهداء (رمسيس، الخط الأول والثاني) — المتحف في الطرف الشرقي لمحطة رمسيس.",
+    "en": "Metro to Al-Shohadaa (Ramses, Lines 1 & 2) — the museum is at the eastern end of Ramses Station."
+   },
+   "nearby": {
+    "ar": [
+     "وسط البلد — القاهرة الخديوية"
+    ],
+    "en": [
+     "Downtown Cairo – Khedivial Cairo"
+    ]
+   },
+   "source": "Wikipedia (History of rail transport in Egypt)",
+   "photoQuery": "Egyptian Railway Museum Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4b/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D9%85%D9%88%D8%AC%D9%88%D8%AF_%D9%85%D9%8A%D8%AF%D8%A7%D9%86_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D9%85%D9%88%D8%AC%D9%88%D8%AF_%D9%85%D9%8A%D8%AF%D8%A7%D9%86_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3.jpg/1280px-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D9%85%D9%88%D8%AC%D9%88%D8%AF_%D9%85%D9%8A%D8%AF%D8%A7%D9%86_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "المتحف موجود ميدان رمسيس.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D9%85%D9%88%D8%AC%D9%88%D8%AF_%D9%85%D9%8A%D8%AF%D8%A7%D9%86_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D9%85%D9%88%D8%AC%D9%88%D8%AF_%D9%85%D9%8A%D8%AF%D8%A7%D9%86_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3.jpg/1280px-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D9%85%D9%88%D8%AC%D9%88%D8%AF_%D9%85%D9%8A%D8%AF%D8%A7%D9%86_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mohamedwwwt",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D9%85%D9%88%D8%AC%D9%88%D8%AF_%D9%85%D9%8A%D8%AF%D8%A7%D9%86_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "postal-museum-cairo",
+   "cat": "cultural",
+   "name": {
+    "ar": "متحف البريد المصري",
+    "en": "Postal Museum of Egypt"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.05011,
+   "lng": 31.24911,
+   "coordsVerified": "approximate",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف لتاريخ البريد المصري في الطابق الثاني لمبنى البريد المركزي التاريخي في ميدان العتبة، أسسه الملك فؤاد الأول وافتُتح في فبراير 1934 ثم فُتح للجمهور عام 1940، وأُعيد افتتاحه عام 2022 بعد ترميم شامل. يضم أكثر من 1200 معرض: طوابع مصرية منذ 1866 وأزياء ومعدات بريدية ونماذج لمكاتب البريد، ولوحة فسيفسائية من 15 ألف طابع تُظهر الأهرامات وأبو الهول.",
+    "en": "A museum of Egypt’s postal history on the second floor of the historic Central Post Office building in Ataba Square, founded by King Fuad I and opened in February 1934 (public from 1940), reopened in 2022 after a major renovation. It holds more than 1,200 exhibits — Egyptian stamps since 1866, uniforms, postal equipment and models of post offices — and a mosaic of 15,000 stamps showing the pyramids and the Sphinx."
+   },
+   "transport": {
+    "ar": "مترو العتبة ثم مشي قصير إلى ميدان العتبة.",
+    "en": "Metro to Attaba, then a short walk to Ataba Square."
+   },
+   "nearby": {
+    "ar": [
+     "وسط البلد — القاهرة الخديوية",
+     "شارع المعز / القاهرة الفاطمية"
+    ],
+    "en": [
+     "Downtown Cairo – Khedivial Cairo",
+     "Al-Moez Street / Fatimid Cairo"
+    ]
+   },
+   "source": "Wikipedia (Postal Museum, Cairo)",
+   "photoQuery": "Postal Museum Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Attaba_Square_Post_Office_Museum_DSCF4330.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Attaba_Square_Post_Office_Museum_DSCF4330.jpg/1280px-Attaba_Square_Post_Office_Museum_DSCF4330.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Attaba Square Post Office Museum DSCF4330.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Attaba_Square_Post_Office_Museum_DSCF4330.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Attaba_Square_Post_Office_Museum_DSCF4330.jpg/1280px-Attaba_Square_Post_Office_Museum_DSCF4330.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "R Prazeres",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Attaba_Square_Post_Office_Museum_DSCF4330.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "child-museum-heliopolis",
+   "cat": "cultural",
+   "name": {
+    "ar": "متحف الطفل",
+    "en": "Children's Museum (Child Museum)"
+   },
+   "city": {
+    "ar": "مصر الجديدة",
+    "en": "Heliopolis"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.10221,
+   "lng": 31.33698,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مركز الطفل للحضارة والإبداع في مصر الجديدة، أول متحف للأطفال في الشرق الأوسط، افتُتح عام 1996 وأُعيد بناؤه وافتتاحه في نوفمبر 2012. يأخذ الأطفال في رحلة تفاعلية عبر تاريخ مصر وحضارتها داخل حدائق تمتد على 14 فداناً، وحصل على جائزة المتاحف والتراث الدولية البريطانية عام 2012.",
+    "en": "The Children’s Civilization and Creativity Center in Heliopolis, the first children’s museum in the Middle East, opened in 1996 and rebuilt and reopened in November 2012. It takes children on a hands-on journey through Egypt’s history and civilization in gardens covering 14 feddans, and won the UK Museum and Heritage International Award in 2012."
+   },
+   "transport": {
+    "ar": "مترو هارون (الخط الثالث) ثم مشي قصير إلى 34 شارع أبو بكر الصديق.",
+    "en": "Metro to Haroun (Line 3), then a short walk to 34 Abu Bakr El-Seddik Street."
+   },
+   "nearby": {
+    "ar": [
+     "حديقة الميريلاند",
+     "قصر البارون إمبان"
+    ],
+    "en": [
+     "Merryland Park",
+     "Baron Empain Palace"
+    ]
+   },
+   "source": "Wikipedia (Child Museum, Cairo) / Cairo Governorate",
+   "photoQuery": "Child Museum Cairo Heliopolis",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Children%27s_Civilisation_and_Creativity_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Children%27s_Civilisation_and_Creativity_Centre.jpg/1280px-Children%27s_Civilisation_and_Creativity_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Children's Civilisation and Creativity Centre.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Children%27s_Civilisation_and_Creativity_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Children%27s_Civilisation_and_Creativity_Centre.jpg/1280px-Children%27s_Civilisation_and_Creativity_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mallarch",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Children%27s_Civilisation_and_Creativity_Centre.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "al-muayyad-mosque",
+   "cat": "religious",
+   "name": {
+    "ar": "مسجد السلطان المؤيد شيخ",
+    "en": "Mosque of Sultan al-Muayyad"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.04335,
+   "lng": 31.25751,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد مملوكي بُني بين 1415 و1421 بأمر السلطان المؤيد شيخ على موقع سجن كان قد سُجن فيه، ويضم مدرسة وضريح السلطان. تقف مئذنتاه فوق برجي باب زويلة الفاطمي، وهي سمة فريدة لا توجد في أي مسجد آخر في القاهرة، ويُوصف بأنه آخر مسجد كبير بأعمدة (هايبوستايل) بُني في القاهرة. الصعود إلى المئذنتين يتم عبر باب زويلة وله تذكرة مستقلة.",
+    "en": "A Mamluk mosque built between 1415 and 1421 by Sultan al-Muayyad Shaykh on the site of a prison where he had once been held, containing a madrasa and the sultan’s mausoleum. Its two minarets stand on the towers of the Fatimid gate of Bab Zuweila — a feature unique to this mosque in Cairo — and it is described as the last great hypostyle mosque built in Cairo. Climbing the minarets is via Bab Zuweila, which has its own ticket."
+   },
+   "transport": {
+    "ar": "مترو باب الشعرية أو العتبة ثم مشي إلى باب زويلة في نهاية شارع المعز.",
+    "en": "Metro to Bab El-Shaaria or Attaba, then walk to Bab Zuweila at the end of Al-Moez Street."
+   },
+   "nearby": {
+    "ar": [
+     "شارع المعز / القاهرة الفاطمية",
+     "الجامع الأزهر",
+     "خان الخليلي"
+    ],
+    "en": [
+     "Al-Moez Street / Fatimid Cairo",
+     "Al-Azhar Mosque",
+     "Khan El-Khalili"
+    ]
+   },
+   "source": "Wikipedia (Mosque of Sultan al-Muayyad)",
+   "photoQuery": "Mosque of Sultan al-Muayyad Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Egypt%2C_Cairo%2C_Bab_Zuweila_and_Mosque_of_Sultan_al-Muayyad_minaret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Egypt%2C_Cairo%2C_Bab_Zuweila_and_Mosque_of_Sultan_al-Muayyad_minaret.jpg/1280px-Egypt%2C_Cairo%2C_Bab_Zuweila_and_Mosque_of_Sultan_al-Muayyad_minaret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Egypt, Cairo, Bab Zuweila and Mosque of Sultan al-Muayyad minaret.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Egypt%2C_Cairo%2C_Bab_Zuweila_and_Mosque_of_Sultan_al-Muayyad_minaret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Egypt%2C_Cairo%2C_Bab_Zuweila_and_Mosque_of_Sultan_al-Muayyad_minaret.jpg/1280px-Egypt%2C_Cairo%2C_Bab_Zuweila_and_Mosque_of_Sultan_al-Muayyad_minaret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egypt,_Cairo,_Bab_Zuweila_and_Mosque_of_Sultan_al-Muayyad_minaret.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "qaitbay-complex",
+   "cat": "religious",
+   "name": {
+    "ar": "مجمع السلطان قايتباي الجنائزي",
+    "en": "Funerary Complex of Sultan Qaytbay"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.04399,
+   "lng": 31.27492,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مجمع جنائزي إسلامي بناه السلطان المملوكي الأشرف قايتباي بين 1470 و1474 في المقابر الشمالية (قرافة المماليك). يضم مسجداً ومدرسة ملاصقة لضريح السلطان، وتُعد قبته الحجرية المنقوشة من أجمل نماذج العمارة المملوكية المتأخرة، وصورته مطبوعة على ورقة الجنيه المصري.",
+    "en": "An Islamic funerary complex built by the Mamluk sultan al-Ashraf Qaytbay between 1470 and 1474 in the Northern Cemetery (Cemetery of the Mamluks). It holds a mosque-madrasa attached to the sultan’s mausoleum, whose carved stone dome is among the finest works of late Mamluk architecture; the complex is pictured on the Egyptian one-pound banknote."
+   },
+   "transport": {
+    "ar": "أوبر أو تاكسي إلى مجمع السلطان قايتباي في المقابر الشمالية (القرافة الشرقية).",
+    "en": "Uber or taxi to the Sultan Qaytbay Complex in the Northern Cemetery (Eastern Qarafa)."
+   },
+   "nearby": {
+    "ar": [
+     "شارع المعز / القاهرة الفاطمية",
+     "قلعة صلاح الدين الأيوبي"
+    ],
+    "en": [
+     "Al-Moez Street / Fatimid Cairo",
+     "Saladin Citadel"
+    ]
+   },
+   "source": "Wikipedia (Funerary complex of Sultan Qaytbay)",
+   "photoQuery": "Funerary complex of Sultan Qaytbay Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/10/Qaytbay_mosque_DSCF3455.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Qaytbay_mosque_DSCF3455.jpg/1280px-Qaytbay_mosque_DSCF3455.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Qaytbay mosque DSCF3455.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Qaytbay_mosque_DSCF3455.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Qaytbay_mosque_DSCF3455.jpg/1280px-Qaytbay_mosque_DSCF3455.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "R Prazeres",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qaytbay_mosque_DSCF3455.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "tell-el-yahudiya",
+   "cat": "historical",
+   "name": {
+    "ar": "تل اليهودية (ليونتوبوليس)",
+    "en": "Tell el-Yahudiya (Leontopolis)"
+   },
+   "city": {
+    "ar": "شبين القناطر",
+    "en": "Shibin El Qanater"
+   },
+   "gov": {
+    "ar": "القليوبية",
+    "en": "Qalyubia"
+   },
+   "lat": 30.2934,
+   "lng": 31.33262,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "موقع أثري لمدينة ليونتوبوليس القديمة على بعد نحو كيلومترين جنوب شرق شبين القناطر، وفيه سور ترابي ضخم غامض من عصر الهكسوس ومعبدا رمسيس الثاني ورمسيس الثالث. بُني فيه في القرن الثاني قبل الميلاد معبد أونياس اليهودي، المعبد اليهودي الوحيد الذي أُقيم خارج القدس في العالم القديم، وكشفت تنقيبات 2026 عن معسكر روماني ومقابر منحوتة في الصخر. الموقع قيد التنقيب وليس مجهزاً للزيارة السياحية المنتظمة.",
+    "en": "The archaeological site of the ancient city of Leontopolis, about 2 km south-east of Shibin El Qanater, with a huge enigmatic Hyksos-period earthwork enclosure and the temples of Ramesses II and Ramesses III. In the 2nd century BCE the Jewish Temple of Onias was built here — the only Jewish temple erected outside Jerusalem in the ancient world — and 2026 excavations uncovered a Roman camp and rock-cut tombs. The site is under excavation and not set up for regular tourist visits."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "تل أتريب الأثري — أتريب",
+     "القناطر الخيرية وحدائقها"
+    ],
+    "en": [
+     "Tell Atrib — Athribis",
+     "The Delta Barrages and Gardens"
+    ]
+   },
+   "source": "State Information Service (sis.gov.eg) / Griffith Institute, Oxford",
+   "photoQuery": "Tell el-Yahudiya",
+   "featured": false,
+   "photo": null,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "stanley-bridge",
+   "cat": "historical",
+   "name": {
+    "ar": "كوبري ستانلي",
+    "en": "Stanley Bridge"
+   },
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.235,
+   "lng": 29.94861,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": {
+    "ar": "مفتوح دائماً",
+    "en": "Always open"
+   },
+   "duration": {
+    "ar": "ساعة",
+    "en": "1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كوبري ستانلي جسر فوق خليج ستانلي على كورنيش الإسكندرية، افتُتح في 2 سبتمبر 2001 بطول 400 متر وعرض 21 متراً ضمن تطوير الكورنيش. يتميز بأبراجه المستوحاة من عمارة عصر النهضة وإضاءته الليلية، وأصبح من أشهر معالم الإسكندرية للتصوير والمشي.",
+    "en": "Stanley Bridge spans Stanley Bay on the Alexandria Corniche; opened on 2 September 2001, 400 m long and 21 m wide, as part of the Corniche redevelopment. Its towers, inspired by Renaissance architecture, and its night lighting have made it one of Alexandria’s most photographed landmarks."
+   },
+   "transport": {
+    "ar": "أي مواصلة على كورنيش الإسكندرية إلى منطقة ستانلي.",
+    "en": "Any transport along the Alexandria Corniche to the Stanley area."
+   },
+   "nearby": {
+    "ar": [
+     "شاطئ ستانلي",
+     "كورنيش الإسكندرية",
+     "قصر وحدائق المنتزه"
+    ],
+    "en": [
+     "Stanley Beach",
+     "Alexandria Corniche",
+     "Montaza Palace and Gardens"
+    ]
+   },
+   "source": "Wikipedia (Arabic) — كوبري ستانلي",
+   "photoQuery": "Stanley Bridge Alexandria",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/80/Stanley_Bridge.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Stanley_Bridge.jpeg/1280px-Stanley_Bridge.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Stanley Bridge.jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Stanley_Bridge.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Stanley_Bridge.jpeg/1280px-Stanley_Bridge.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Wing045",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stanley_Bridge.jpeg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "antoniadis-garden",
+   "cat": "entertainment",
+   "name": {
+    "ar": "حدائق أنطونيادس",
+    "en": "Antoniadis Gardens"
+   },
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.20236,
+   "lng": 29.95079,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "حدائق تاريخية في الإسكندرية أُنشئت في عهد الخديوي إسماعيل على غرار حدائق فرساي، وانتقلت ملكيتها إلى البارون اليوناني جون أنطونيادس عام 1860، ثم أهداها ابنه إلى بلدية الإسكندرية عام 1918. تضم أشجاراً ونباتات نادرة وتماثيل وأعمدة أثرية، واستضافت ملوكاً، وشهدت الاجتماع التحضيري لإنشاء جامعة الدول العربية عام 1944.",
+    "en": "Historic gardens in Alexandria laid out under Khedive Ismail as a miniature Versailles; they passed to the Greek baron John Antoniadis in 1860, and his son donated them to Alexandria municipality in 1918. They hold rare trees and plants, statues and ancient columns, hosted kings, and saw the preparatory meeting for the Arab League in 1944."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "حديقة حيوان الإسكندرية",
+     "مكتبة الإسكندرية"
+    ],
+    "en": [
+     "Alexandria Zoo",
+     "Bibliotheca Alexandrina"
+    ]
+   },
+   "source": "Wikipedia (Arabic) — قصر أنطونيادس / Wikipedia — Palais d’Antoniadis",
+   "photoQuery": "Antoniadis Gardens Alexandria",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4b/%D8%A7%D9%86%D8%B7%D9%88%D9%86%D9%8A%D8%A7%D8%AF%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/%D8%A7%D9%86%D8%B7%D9%88%D9%86%D9%8A%D8%A7%D8%AF%D8%B3.jpg/1280px-%D8%A7%D9%86%D8%B7%D9%88%D9%86%D9%8A%D8%A7%D8%AF%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "انطونيادس.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/%D8%A7%D9%86%D8%B7%D9%88%D9%86%D9%8A%D8%A7%D8%AF%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/%D8%A7%D9%86%D8%B7%D9%88%D9%86%D9%8A%D8%A7%D8%AF%D8%B3.jpg/1280px-%D8%A7%D9%86%D8%B7%D9%88%D9%86%D9%8A%D8%A7%D8%AF%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Sharawy24",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%86%D8%B7%D9%88%D9%86%D9%8A%D8%A7%D8%AF%D8%B3.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "shallalat-gardens",
+   "cat": "entertainment",
+   "name": {
+    "ar": "حدائق الشلالات",
+    "en": "Shallalat Gardens"
+   },
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.20306,
+   "lng": 29.91389,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "حديقة قديمة في حي الشاطبي بالإسكندرية تشغل مساحة واسعة، بمسطحات خضراء وأشجار ونخيل وبقايا برج حجري من سور المدينة القديم. من أقدم حدائق المدينة ومتنفس شعبي للتنزه والجلوس.",
+    "en": "An old garden in the Shatby district of Alexandria covering a large area, with lawns, trees and palms and the remains of an old stone tower of the ancient city wall. One of the city’s oldest gardens and a popular place for a stroll."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "مكتبة الإسكندرية",
+     "المسرح الروماني — كوم الدكة"
+    ],
+    "en": [
+     "Bibliotheca Alexandrina",
+     "Roman Amphitheatre — Kom el-Dikka"
+    ]
+   },
+   "source": "Wikipedia — Shallalat Gardens",
+   "photoQuery": "Shallalat Gardens Alexandria",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/00/Shallalat_gardens.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Shallalat_gardens.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Shallalat gardens.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Shallalat_gardens.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/00/Shallalat_gardens.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "TheEgyptian",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shallalat_gardens.JPG",
+     "score": 2
+    },
+    {
+     "file": "Shalalat Garden.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Shalalat_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Shalalat_Garden.jpg/1280px-Shalalat_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Abdelrhman 1990",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shalalat_Garden.jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "zanqat-el-setat",
+   "cat": "entertainment",
+   "name": {
+    "ar": "زنقة الستات",
+    "en": "Zanqat El-Setat"
+   },
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.20058,
+   "lng": 29.88689,
+   "coordsVerified": "approximate",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": {
+    "ar": "يومياً من الصباح الباكر حتى ساعات متأخرة من الليل",
+    "en": "Daily from early morning until late at night"
+   },
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "من أشهر أسواق الإسكندرية الشعبية في حي المنشية، ممرات ضيقة مزدحمة تبيع مستلزمات النساء والأقمشة ومستحضرات التجميل والإكسسوارات. يعود تاريخه إلى أوائل القرن الماضي وكان يُعرف بسوق المغاربة، واشتهر أكثر بارتباطه بقضية ريا وسكينة.",
+    "en": "One of Alexandria’s most famous popular markets in the Manshiya district — crowded narrow lanes selling women’s supplies, fabrics, cosmetics and accessories. It dates to the early 20th century, was first known as the Moroccan Market, and is also famous for its link to the Raya and Sakina case."
+   },
+   "transport": {
+    "ar": "ترام إلى المنشية ثم مشي دقائق إلى سوق الترك.",
+    "en": "Tram to Manshiya, then a few minutes’ walk to Souq el-Turk."
+   },
+   "nearby": {
+    "ar": [
+     "ميدان المنشية",
+     "الكنيسة المرقسية — الإسكندرية"
+    ],
+    "en": [
+     "Manshiya Square",
+     "Saint Mark’s Church — Alexandria"
+    ]
+   },
+   "source": "Wikipedia (Arabic) — زنقة الستات",
+   "photoQuery": "Zanqat el-Setat Alexandria",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/59/%D8%B2%D9%86%D9%82%D8%A9_%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%AA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/%D8%B2%D9%86%D9%82%D8%A9_%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%AA.jpg/1280px-%D8%B2%D9%86%D9%82%D8%A9_%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%AA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "زنقة الستات.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/%D8%B2%D9%86%D9%82%D8%A9_%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%AA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/%D8%B2%D9%86%D9%82%D8%A9_%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%AA.jpg/1280px-%D8%B2%D9%86%D9%82%D8%A9_%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%AA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Hager Yasseen Mohamed",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B2%D9%86%D9%82%D8%A9_%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%AA.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "lake-idku",
+   "cat": "entertainment",
+   "name": {
+    "ar": "بحيرة إدكو",
+    "en": "Lake Idku"
+   },
+   "city": {
+    "ar": "إدكو",
+    "en": "Edku"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.25083,
+   "lng": 30.21139,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "بحيرة مياه عذبة في محافظة البحيرة غرب مدينة إدكو، مساحتها نحو 62.78 كم² وتتصل بالبحر المتوسط. تشتهر بصيد الأسماك وقوارب الصيادين وطيورها، وهي من أهم بحيرات مصر الشمالية.",
+    "en": "A freshwater lake in Beheira Governorate west of the town of Edku, about 62.78 km², connected to the Mediterranean. It is known for its fishing boats and birdlife, and is one of Egypt’s major northern lakes."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "مدينة رشيد",
+     "قلعة جوليان — رشيد"
+    ],
+    "en": [
+     "Rosetta",
+     "Fort Julien — Rosetta"
+    ]
+   },
+   "source": "Wikipedia — Lake Idku",
+   "photoQuery": "Lake Idku Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/18/Idku_1999_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/18/Idku_1999_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Idku 1999 01.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Idku_1999_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/18/Idku_1999_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "LBM1948",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Idku_1999_01.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "cleopatra-beach-matrouh",
+   "cat": "entertainment",
+   "name": {
+    "ar": "شاطئ كليوباترا",
+    "en": "Cleopatra Beach"
+   },
+   "city": {
+    "ar": "مرسى مطروح",
+    "en": "Marsa Matrouh"
+   },
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "lat": 31.37381,
+   "lng": 27.1906,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": {
+    "ar": "يومياً 9 ص – غروب الشمس",
+    "en": "Daily 9 AM–sunset"
+   },
+   "duration": {
+    "ar": "نصف يوم",
+    "en": "Half a day"
+   },
+   "season": {
+    "ar": "يونيو – سبتمبر",
+    "en": "June–September"
+   },
+   "desc": {
+    "ar": "شاطئ شهير على ساحل مرسى مطروح يتميز بصخوره البيضاء وتشكيلاته الصخرية في الماء الفيروزي، وبجواره حمّام كليوباترا الصخري. من أشهر شواطئ المدينة للسباحة والتصوير.",
+    "en": "A famous beach on the Marsa Matrouh coast, known for its white rocks and rock formations in turquoise water, next to the rock pool of Cleopatra’s Bath. One of the city’s best-known beaches for swimming and photography."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "حمام كليوباترا",
+     "شاطئ الغرام"
+    ],
+    "en": [
+     "Cleopatra’s Bath",
+     "El Gharam Beach"
+    ]
+   },
+   "source": "Wikipedia (Arabic) — مرسى مطروح",
+   "photoQuery": "Cleopatra Beach Marsa Matrouh",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Cleopatra_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Cleopatra_beach.jpg/1280px-Cleopatra_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Cleopatra beach.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Cleopatra_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Cleopatra_beach.jpg/1280px-Cleopatra_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mmelouk",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cleopatra_beach.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "rommel-beach",
+   "cat": "entertainment",
+   "name": {
+    "ar": "شاطئ روميل",
+    "en": "Rommel Beach"
+   },
+   "city": {
+    "ar": "مرسى مطروح",
+    "en": "Marsa Matrouh"
+   },
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "lat": 31.35971,
+   "lng": 27.24291,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": {
+    "ar": "يومياً 9 ص – غروب الشمس",
+    "en": "Daily 9 AM–sunset"
+   },
+   "duration": {
+    "ar": "نصف يوم",
+    "en": "Half a day"
+   },
+   "season": {
+    "ar": "يونيو – سبتمبر",
+    "en": "June–September"
+   },
+   "desc": {
+    "ar": "شاطئ هادئ داخل خليج مرسى مطروح بمياه ضحلة ورمال بيضاء، يقع في الطرف الشرقي من الخليج قرب متحف روميل. مناسب للعائلات وقريب من وسط المدينة.",
+    "en": "A calm beach inside the Marsa Matrouh bay with shallow water and white sand, at the eastern end of the bay near the Rommel Museum. Good for families and close to the city centre."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "متحف روميل",
+     "كورنيش مرسى مطروح"
+    ],
+    "en": [
+     "Rommel Museum",
+     "Marsa Matrouh Corniche"
+    ]
+   },
+   "source": "Wikipedia (Arabic) — مرسى مطروح",
+   "photoQuery": "Rommel Beach Marsa Matrouh",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Matrouh_Rommel_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Matrouh_Rommel_beach.jpg/1280px-Matrouh_Rommel_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Matrouh Rommel beach.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Matrouh_Rommel_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Matrouh_Rommel_beach.jpg/1280px-Matrouh_Rommel_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mmelouk",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matrouh_Rommel_beach.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "gharam-beach",
+   "cat": "entertainment",
+   "name": {
+    "ar": "شاطئ الغرام",
+    "en": "El Gharam Beach"
+   },
+   "city": {
+    "ar": "مرسى مطروح",
+    "en": "Marsa Matrouh"
+   },
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "lat": 31.36832,
+   "lng": 27.22167,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": {
+    "ar": "يومياً 9 ص – غروب الشمس",
+    "en": "Daily 9 AM–sunset"
+   },
+   "duration": {
+    "ar": "نصف يوم",
+    "en": "Half a day"
+   },
+   "season": {
+    "ar": "يونيو – سبتمبر",
+    "en": "June–September"
+   },
+   "desc": {
+    "ar": "شاطئ شهير في مرسى مطروح بمياهه الفيروزية وتشكيلاته الصخرية، يُصل إليه بالقارب من شاطئ البوسيت عبر نحو 250 متراً من الماء. من أشهر شواطئ المدينة ويضم مسرح ليلى مراد الصيفي.",
+    "en": "A famous Marsa Matrouh beach with turquoise water and rock formations, reached by boat from Boussit Beach across about 250 m of water. One of the city’s best-known beaches, with the Laila Mourad summer theatre."
+   },
+   "transport": {
+    "ar": "قارب من شاطئ البوسيت إلى شاطئ الغرام.",
+    "en": "Boat from Boussit Beach to El Gharam Beach."
+   },
+   "nearby": {
+    "ar": [
+     "شاطئ كليوباترا",
+     "كورنيش مرسى مطروح"
+    ],
+    "en": [
+     "Cleopatra Beach",
+     "Marsa Matrouh Corniche"
+    ]
+   },
+   "source": "Wikipedia (Arabic) — مرسى مطروح / Al-Rahhala (al-rahhala.com)",
+   "photoQuery": "Gharam Beach Marsa Matrouh",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7b/%D8%B4%D8%A7%D8%B8%D8%A6_%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%85_%D9%85%D8%B1%D8%B3%D9%89_%D9%85%D8%B7%D8%B1%D9%88%D8%AD.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%D8%B4%D8%A7%D8%B8%D8%A6_%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%85_%D9%85%D8%B1%D8%B3%D9%89_%D9%85%D8%B7%D8%B1%D9%88%D8%AD.JPG/1280px-%D8%B4%D8%A7%D8%B8%D8%A6_%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%85_%D9%85%D8%B1%D8%B3%D9%89_%D9%85%D8%B7%D8%B1%D9%88%D8%AD.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "شاظئ الغرام مرسى مطروح.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/%D8%B4%D8%A7%D8%B8%D8%A6_%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%85_%D9%85%D8%B1%D8%B3%D9%89_%D9%85%D8%B7%D8%B1%D9%88%D8%AD.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%D8%B4%D8%A7%D8%B8%D8%A6_%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%85_%D9%85%D8%B1%D8%B3%D9%89_%D9%85%D8%B7%D8%B1%D9%88%D8%AD.JPG/1280px-%D8%B4%D8%A7%D8%B8%D8%A6_%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%85_%D9%85%D8%B1%D8%B3%D9%89_%D9%85%D8%B7%D8%B1%D9%88%D8%AD.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Costaashmawy",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B4%D8%A7%D8%B8%D8%A6_%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%85_%D9%85%D8%B1%D8%B3%D9%89_%D9%85%D8%B7%D8%B1%D9%88%D8%AD.JPG",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "marsa-matrouh-corniche",
+   "cat": "entertainment",
+   "name": {
+    "ar": "كورنيش مرسى مطروح",
+    "en": "Marsa Matrouh Corniche"
+   },
+   "city": {
+    "ar": "مرسى مطروح",
+    "en": "Marsa Matrouh"
+   },
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "lat": 31.35955,
+   "lng": 27.24485,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": {
+    "ar": "مفتوح دائماً",
+    "en": "Always open"
+   },
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "الواجهة البحرية الرئيسية لمرسى مطروح وممشاها السياحي على الخليج، بالمقاهي والمحال وأماكن الجلوس والتصوير. طُوّر باسم كورنيش 30 يونيو، وافتُتحت مرحلته المطورة في 9 أغسطس 2026 بممشى أوسع وثلاث حارات في كل اتجاه من الميناء الشرقي حتى البوسيت.",
+    "en": "The main seafront promenade of Marsa Matrouh along the bay, with cafés, shops, seating and photo spots. Redeveloped as the 30 June Corniche; the upgraded stretch opened on 9 August 2026 with a wider walkway and three lanes each way from the Eastern Port to Boussit."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "شاطئ روميل",
+     "شاطئ الغرام"
+    ],
+    "en": [
+     "Rommel Beach",
+     "El Gharam Beach"
+    ]
+   },
+   "source": "State Information Service (sis.gov.eg) / YallaTravel (yallatravel.org)",
+   "photoQuery": "Marsa Matrouh Corniche",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/48/%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D9%85%D8%B1%D8%B3%D9%89_%D9%85%D8%B7%D8%B1%D9%88%D8%AD_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D9%85%D8%B1%D8%B3%D9%89_%D9%85%D8%B7%D8%B1%D9%88%D8%AD_1.jpg/1280px-%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D9%85%D8%B1%D8%B3%D9%89_%D9%85%D8%B7%D8%B1%D9%88%D8%AD_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "كورنيش مرسى مطروح 1.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D9%85%D8%B1%D8%B3%D9%89_%D9%85%D8%B7%D8%B1%D9%88%D8%AD_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D9%85%D8%B1%D8%B3%D9%89_%D9%85%D8%B7%D8%B1%D9%88%D8%AD_1.jpg/1280px-%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D9%85%D8%B1%D8%B3%D9%89_%D9%85%D8%B7%D8%B1%D9%88%D8%AD_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "ديفيد عادل وهبة خليل 2",
+     "license": "CC0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D9%85%D8%B1%D8%B3%D9%89_%D9%85%D8%B7%D8%B1%D9%88%D8%AD_1.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "shali-fortress",
+   "cat": "historical",
+   "name": {
+    "ar": "قلعة شالي",
+    "en": "Shali Fortress"
+   },
+   "city": {
+    "ar": "سيوة",
+    "en": "Siwa"
+   },
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "lat": 29.20107,
+   "lng": 25.51838,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة",
+    "en": "1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قلعة وبلدة سيوة القديمة المبنية على صخرة طبيعية من الطوب اللبن الممزوج بالملح (الكرشيف) وجذوع النخيل، وتعود إلى القرن الثالث عشر. تضررت بأمطار غزيرة عام 1926 فهجرها أهلها، وما زالت أطلالها ومسجدها تطل على الواحة وتُضاء ليلاً.",
+    "en": "The old fortress town of Siwa, built on a natural rock of salt-and-mud brick (kershif) and palm logs, dating to the 13th century. Heavy rains in 1926 damaged it and its people moved out; its ruins and mosque still overlook the oasis and are floodlit at night."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "معبد الوحي",
+     "جبل الموتى"
+    ],
+    "en": [
+     "Temple of the Oracle",
+     "Mountain of the Dead"
+    ]
+   },
+   "source": "Wikipedia — Siwa Oasis",
+   "photoQuery": "Shali Fortress Siwa",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/30/Shali_Fortress02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Shali_Fortress02.jpg/1280px-Shali_Fortress02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Shali Fortress02.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Shali_Fortress02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Shali_Fortress02.jpg/1280px-Shali_Fortress02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "ولاء",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shali_Fortress02.jpg",
+     "score": 2
+    },
+    {
+     "file": "Shali Fortress00.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Shali_Fortress00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Shali_Fortress00.jpg/1280px-Shali_Fortress00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "ولاء",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shali_Fortress00.jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "oracle-temple-siwa",
+   "cat": "historical",
+   "name": {
+    "ar": "معبد الوحي",
+    "en": "Temple of the Oracle"
+   },
+   "city": {
+    "ar": "سيوة",
+    "en": "Siwa"
+   },
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "lat": 29.20514,
+   "lng": 25.54359,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة",
+    "en": "1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "بقايا معبد وحي آمون في قرية أغورمي شرق سيوة، حيث جاء الإسكندر الأكبر عام 331 ق.م ليستشير الوحي. بعض نقوشه تعود إلى القرن الرابع ق.م، وهو أشهر موقع أثري في الواحة.",
+    "en": "The fragmentary remains of the Oracle Temple of Amun at Aghurmi village east of Siwa, where Alexander the Great came in 331 BC to consult the oracle. Some inscriptions date to the 4th century BCE; it is the oasis’s most famous ancient site."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "قلعة شالي",
+     "عين كليوباترا"
+    ],
+    "en": [
+     "Shali Fortress",
+     "Cleopatra’s Spring"
+    ]
+   },
+   "source": "Wikipedia — Siwa Oasis",
+   "photoQuery": "Temple of the Oracle Siwa",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Oracle_Temple_Siwa0-0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Oracle_Temple_Siwa0-0.jpg/1280px-Oracle_Temple_Siwa0-0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Oracle Temple Siwa0-0.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Oracle_Temple_Siwa0-0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Oracle_Temple_Siwa0-0.jpg/1280px-Oracle_Temple_Siwa0-0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "ولاء",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oracle_Temple_Siwa0-0.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "gebel-el-mawta",
+   "cat": "historical",
+   "name": {
+    "ar": "جبل الموتى",
+    "en": "Mountain of the Dead"
+   },
+   "city": {
+    "ar": "سيوة",
+    "en": "Siwa"
+   },
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "lat": 29.21144,
+   "lng": 25.52513,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة",
+    "en": "1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جبل من الحجر الجيري شمال سيوة يضم جبانة من العصرين البطلمي والروماني بعشرات المقابر المنحوتة في الصخر، أشهرها مقبرتا سي آمون ونيبيرباتوت برسومهما الملونة.",
+    "en": "A limestone hill north of Siwa holding a Ptolemaic and Roman necropolis of dozens of rock-cut tombs, the most famous being the painted tombs of Si-Amun and Niberpathot."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "قلعة شالي",
+     "معبد الوحي"
+    ],
+    "en": [
+     "Shali Fortress",
+     "Temple of the Oracle"
+    ]
+   },
+   "source": "Wikipedia — Siwa Oasis",
+   "photoQuery": "Gebel el-Mawta Siwa",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Mountain_of_the_Dead_Siwa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Mountain_of_the_Dead_Siwa.JPG/1280px-Mountain_of_the_Dead_Siwa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Mountain of the Dead Siwa.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Mountain_of_the_Dead_Siwa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Mountain_of_the_Dead_Siwa.JPG/1280px-Mountain_of_the_Dead_Siwa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Kevin Gabbert - User: (WT-shared) Kevin James at  wts wikivoyage",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mountain_of_the_Dead_Siwa.JPG",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "fatnas-island",
+   "cat": "entertainment",
+   "name": {
+    "ar": "جزيرة فطناس",
+    "en": "Fatnas Island"
+   },
+   "city": {
+    "ar": "سيوة",
+    "en": "Siwa"
+   },
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "lat": 29.19255,
+   "lng": 25.47938,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "بقعة خضراء من النخيل على شاطئ بحيرة سيوة غرب الواحة، تُصل إليها بطريق ضيق وتشتهر بأنها أفضل مكان لمشاهدة غروب الشمس في سيوة، مع نبع مياه عذبة ومقاهٍ ريفية مطلة على البحيرة.",
+    "en": "A palm-covered spot on the shore of Lake Siwa west of the oasis, reached by a narrow causeway and famous as Siwa’s best sunset viewpoint, with a freshwater spring and rustic cafés overlooking the lake."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "قلعة شالي",
+     "البحيرات المالحة في سيوة"
+    ],
+    "en": [
+     "Shali Fortress",
+     "Siwa Salt Lakes"
+    ]
+   },
+   "source": "DiscoverSiwa (discoversiwa.com) / Egypt’s official tourism platform (egypt.travel)",
+   "photoQuery": "Fatnas Island Siwa",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/02/Fatnas_Island_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Fatnas_Island_2025.jpg/1280px-Fatnas_Island_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Fatnas Island 2025.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Fatnas_Island_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Fatnas_Island_2025.jpg/1280px-Fatnas_Island_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Amr F.Nagy",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fatnas_Island_2025.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "cleopatra-spring-siwa",
+   "cat": "therapeutic",
+   "name": {
+    "ar": "عين كليوباترا",
+    "en": "Cleopatra’s Spring"
+   },
+   "city": {
+    "ar": "سيوة",
+    "en": "Siwa"
+   },
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "lat": 29.19696,
+   "lng": 25.5501,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة",
+    "en": "1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "عين مياه طبيعية دافئة في سيوة محاطة بالنخيل، تُعرف باسم عين كليوباترا ويُقال إن الملكة استحمت فيها. حوض حجري دائري تحيط به مقاهٍ ومحال، وتبلغ حرارة مياهها نحو 29 درجة مئوية.",
+    "en": "A warm natural spring in Siwa ringed with palms, known as Cleopatra’s Spring — legend says the queen bathed here. A round stone pool surrounded by cafés and shops, with water at about 29°C."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "معبد الوحي",
+     "قلعة شالي"
+    ],
+    "en": [
+     "Temple of the Oracle",
+     "Shali Fortress"
+    ]
+   },
+   "source": "Wikipedia — Siwa Oasis / DiscoverSiwa (discoversiwa.com)",
+   "photoQuery": "Cleopatra Spring Siwa",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Cleopatra_bath_Siwa00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Cleopatra_bath_Siwa00.jpg/1280px-Cleopatra_bath_Siwa00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Cleopatra bath Siwa00.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Cleopatra_bath_Siwa00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Cleopatra_bath_Siwa00.jpg/1280px-Cleopatra_bath_Siwa00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "ولاء",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cleopatra_bath_Siwa00.jpg",
+     "score": 2
+    },
+    {
+     "file": "Cleopatra bath Siwa01.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Cleopatra_bath_Siwa01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Cleopatra_bath_Siwa01.jpg/1280px-Cleopatra_bath_Siwa01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "ولاء",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cleopatra_bath_Siwa01.jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "siwa-salt-lakes",
+   "cat": "therapeutic",
+   "name": {
+    "ar": "البحيرات المالحة في سيوة",
+    "en": "Siwa Salt Lakes"
+   },
+   "city": {
+    "ar": "سيوة",
+    "en": "Siwa"
+   },
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "lat": 29.2134,
+   "lng": 25.6195,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "بحيرات وأحواض ملحية شرق واحة سيوة، مياهها شديدة الملوحة تجعل الجسم يطفو دون جهد، وتُقصد للاستشفاء والاسترخاء. تصل إليها بالسيارة في نحو 10–20 دقيقة من وسط سيوة.",
+    "en": "Salt lakes and pools east of the Siwa Oasis whose highly saline water lets the body float effortlessly; visited for relaxation and therapeutic bathing. About a 10–20 minute drive from central Siwa."
+   },
+   "transport": {
+    "ar": "سيارة من وسط سيوة (10–20 دقيقة).",
+    "en": "By car from central Siwa (10–20 minutes)."
+   },
+   "nearby": {
+    "ar": [
+     "عين كليوباترا",
+     "جزيرة فطناس"
+    ],
+    "en": [
+     "Cleopatra’s Spring",
+     "Fatnas Island"
+    ]
+   },
+   "source": "Wikipedia — Siwa Oasis / DiscoverSiwa (discoversiwa.com)",
+   "photoQuery": "Siwa salt lakes Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Siwa_Salt_pools03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Siwa_Salt_pools03.jpg/1280px-Siwa_Salt_pools03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Siwa Salt pools03.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Siwa_Salt_pools03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Siwa_Salt_pools03.jpg/1280px-Siwa_Salt_pools03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "ولاء",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siwa_Salt_pools03.jpg",
+     "score": 2
+    },
+    {
+     "file": "Siwa Salt pools01.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Siwa_Salt_pools01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Siwa_Salt_pools01.jpg/1280px-Siwa_Salt_pools01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "ولاء",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siwa_Salt_pools01.jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "mansoura-corniche",
+   "cat": "entertainment",
+   "name": {
+    "ar": "كورنيش المنصورة",
+    "en": "Mansoura Corniche"
+   },
+   "city": {
+    "ar": "المنصورة",
+    "en": "Mansoura"
+   },
+   "gov": {
+    "ar": "الدقهلية",
+    "en": "Dakahlia"
+   },
+   "lat": 31.043,
+   "lng": 31.375,
+   "coordsVerified": "approximate",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "ممشى النيل الرئيسي في المنصورة على فرع دمياط، تصطف على جانبيه المقاعد وأكشاك الشاي والمثلجات، ويزدحم بالعائلات والطلاب في المساء. الدخول مجاني، وساعة أو ساعتان من المشي تكفيان للاستمتاع بإطلالة النهر والعبّارات إلى طلخا.",
+    "en": "Mansoura's main Nile promenade on the Damietta branch, lined with benches, tea stalls and ice-cream sellers, and busy with families and students in the evening. Free to walk, and an hour or two of strolling is plenty, with ferries across to Talkha."
+   },
+   "transport": {
+    "ar": "قطار أو أتوبيس من القاهرة إلى المنصورة (نحو ساعتين)، ثم تاكسي إلى الكورنيش.",
+    "en": "Train or bus from Cairo to Mansoura (about 2 hours), then a taxi to the Corniche."
+   },
+   "nearby": {
+    "ar": [
+     "دار ابن لقمان",
+     "قصر الشناوي",
+     "مسجد الصالح أيوب"
+    ],
+    "en": [
+     "Dar Ibn Luqman",
+     "Shinnawi Palace",
+     "Al-Salih Ayyub Mosque"
+    ]
+   },
+   "source": "Take Your Backpack / MoBeaCi travel guides",
+   "photoQuery": "Mansoura Corniche Nile",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/68/Sunset_in_Mansoura.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Sunset_in_Mansoura.JPG/1280px-Sunset_in_Mansoura.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Sunset in Mansoura.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Sunset_in_Mansoura.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Sunset_in_Mansoura.JPG/1280px-Sunset_in_Mansoura.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Phevos87",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_in_Mansoura.JPG",
+     "score": 2
+    },
+    {
+     "file": "Mansoura nile at night.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mansoura_nile_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Mansoura_nile_at_night.jpg/1280px-Mansoura_nile_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Salahelshirbinii",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mansoura_nile_at_night.jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "lake-manzala",
+   "cat": "safari",
+   "name": {
+    "ar": "بحيرة المنزلة",
+    "en": "Lake Manzala"
+   },
+   "city": {
+    "ar": "المنزلة",
+    "en": "El-Manzala"
+   },
+   "gov": {
+    "ar": "الدقهلية",
+    "en": "Dakahlia"
+   },
+   "lat": 31.26667,
+   "lng": 32.2,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعتان إلى 3 ساعات",
+    "en": "2–3 hours"
+   },
+   "season": {
+    "ar": "طوال العام، وأفضلها أكتوبر–نوفمبر لموسم الطيور",
+    "en": "All year; best October–November for migratory birds"
+   },
+   "desc": {
+    "ar": "بحيرة ساحلية مالحة ضخمة بين فرع دمياط وقناة السويس، يبلغ طولها نحو 70 كم، وتُعد من أهم الأراضي الرطبة في الشرق الأوسط للطيور المهاجرة، حيث سُجل فيها 255 نوعاً من الطيور. تعيش على ضفافها قرى صيد قديمة، وتُنظم منها رحلات بالقوارب لمشاهدة الطيور، وأفضل وقت لزيارتها أكتوبر ونوفمبر.",
+    "en": "A vast brackish coastal lagoon between the Damietta branch and the Suez Canal, about 70 km long and one of the Middle East's most important wetlands for migratory birds, with 255 bird species recorded. Old fishing villages line its shores, boat trips go out for birdwatching, and the best time to visit is October–November."
+   },
+   "transport": {
+    "ar": "سيارة أو ميكروباص من المنصورة أو دمياط إلى مدينة المنزلة أو المطرية على الضفة الجنوبية للبحيرة.",
+    "en": "By car or microbus from Mansoura or Damietta to El-Manzala or El-Matariyya on the lake's southern shore."
+   },
+   "nearby": {
+    "ar": [
+     "محمية أشتوم الجميل",
+     "مدينة المنزلة"
+    ],
+    "en": [
+     "Ashtoum El-Gamil Protectorate",
+     "El-Manzala town"
+    ]
+   },
+   "source": "Wikipedia (Lake Manzala) / Shared Latitude travel guide",
+   "photoQuery": "Lake Manzala Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/86/Fishermen_in_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Fishermen_in_Egypt.jpg/1280px-Fishermen_in_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Fishermen in Egypt.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Fishermen_in_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Fishermen_in_Egypt.jpg/1280px-Fishermen_in_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Eman Shokry Hesham",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fishermen_in_Egypt.jpg",
+     "score": 2
+    },
+    {
+     "file": "Fishing Boat on the Lake of Menzelah (1878) - TIMEA.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Fishing_Boat_on_the_Lake_of_Menzelah_%281878%29_-_TIMEA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Fishing_Boat_on_the_Lake_of_Menzelah_%281878%29_-_TIMEA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Fiedler, Bernhard",
+     "license": "CC BY-SA 2.5",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fishing_Boat_on_the_Lake_of_Menzelah_(1878)_-_TIMEA.jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "gamasa-beach",
+   "cat": "entertainment",
+   "name": {
+    "ar": "شاطئ جمصة",
+    "en": "Gamasa Beach"
+   },
+   "city": {
+    "ar": "جمصة",
+    "en": "Gamasa"
+   },
+   "gov": {
+    "ar": "الدقهلية",
+    "en": "Dakahlia"
+   },
+   "lat": 31.43883,
+   "lng": 31.54423,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "يوم كامل",
+    "en": "Full day"
+   },
+   "season": {
+    "ar": "طوال العام، وأفضلها الصيف (مايو–سبتمبر)",
+    "en": "All year; best in summer (May–September)"
+   },
+   "desc": {
+    "ar": "منتجع صيفي شعبي على ساحل البحر المتوسط في الدقهلية، يبعد نحو 185 كم عن القاهرة، ويشتهر بشواطئه الرملية الناعمة الواسعة ومياهه الصافية ورطوبته المنخفضة. يضم شققاً وفيلات وشاليهات بأسعار مناسبة، ويستقبل آلاف المصطافين كل صيف.",
+    "en": "A popular summer resort on the Mediterranean coast of Dakahlia, about 185 km from Cairo, known for its wide, soft sandy beaches, clear water and low humidity. It has flats, villas and chalets at modest prices and draws thousands of holidaymakers every summer."
+   },
+   "transport": {
+    "ar": "أتوبيس أو سيارة من القاهرة إلى جمصة (نحو 3 ساعات) عبر الطريق الساحلي.",
+    "en": "Bus or car from Cairo to Gamasa (about 3 hours) via the coastal road."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Egyptopia (Dakahlia travel guide) / I Love Egypt",
+   "photoQuery": "Gamasa beach Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/35/The_Beach_of_Gamasa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/The_Beach_of_Gamasa.jpg/1280px-The_Beach_of_Gamasa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "The Beach of Gamasa.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/The_Beach_of_Gamasa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/The_Beach_of_Gamasa.jpg/1280px-The_Beach_of_Gamasa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "عمر جيفارا",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Beach_of_Gamasa.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "fuwwah-old-town",
+   "cat": "historical",
+   "name": {
+    "ar": "مدينة فوه التاريخية",
+    "en": "Fuwwah Historic Town"
+   },
+   "city": {
+    "ar": "فوه",
+    "en": "Fuwwah"
+   },
+   "gov": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr El Sheikh"
+   },
+   "lat": 31.20326,
+   "lng": 30.55035,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعتان إلى 3 ساعات",
+    "en": "2–3 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدينة نيلية عريقة على فرع رشيد، كانت من أهم موانئ النيل، وتضم أكبر تجمع للآثار الإسلامية في الدلتا، بينها الجامع المملوكي القنائي وجامع أبي المكارم العثماني. تشتهر فوه بصناعة الكليم اليدوي، وبمصنع الطرابيش الذي أنشأه محمد علي عام 1824.",
+    "en": "A historic Nile port town on the Rosetta branch, once one of the river's great harbours, holding the Delta's densest group of Islamic monuments, including the Mamluk Al-Qanai Mosque and the Ottoman Abu El-Makarim Mosque. Fuwwah is famous for its handmade kilim weaving and for the fez factory Muhammad Ali founded in 1824."
+   },
+   "transport": {
+    "ar": "سيارة أو ميكروباص من دسوق أو كفر الشيخ إلى فوه على الضفة الشرقية لفرع رشيد.",
+    "en": "By car or microbus from Desouk or Kafr El-Sheikh to Fuwwah on the east bank of the Rosetta branch."
+   },
+   "nearby": {
+    "ar": [
+     "مدينة بوتو الأثرية",
+     "مسجد سيدي إبراهيم الدسوقي"
+    ],
+    "en": [
+     "Ancient Buto",
+     "Mosque of Ibrahim El-Desouki"
+    ]
+   },
+   "source": "Real Egypt / Wikipedia (Fuwwah)",
+   "photoQuery": "Fuwwah Egypt mosque",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/72/%D8%B5%D9%86%D8%A7%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D8%AC%D8%A7%D8%AF_%D8%A7%D9%84%D9%8A%D8%AF%D9%88%D9%8A_%D8%A8%D9%81%D9%88%D8%A9_%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D9%83%D9%81%D8%B1_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/%D8%B5%D9%86%D8%A7%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D8%AC%D8%A7%D8%AF_%D8%A7%D9%84%D9%8A%D8%AF%D9%88%D9%8A_%D8%A8%D9%81%D9%88%D8%A9_%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D9%83%D9%81%D8%B1_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9.jpg/1280px-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D8%AC%D8%A7%D8%AF_%D8%A7%D9%84%D9%8A%D8%AF%D9%88%D9%8A_%D8%A8%D9%81%D9%88%D8%A9_%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D9%83%D9%81%D8%B1_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "صناعة السجاد اليدوي بفوة محافظة كفر الشيخ جمهورية مصر العربية.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/%D8%B5%D9%86%D8%A7%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D8%AC%D8%A7%D8%AF_%D8%A7%D9%84%D9%8A%D8%AF%D9%88%D9%8A_%D8%A8%D9%81%D9%88%D8%A9_%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D9%83%D9%81%D8%B1_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/%D8%B5%D9%86%D8%A7%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D8%AC%D8%A7%D8%AF_%D8%A7%D9%84%D9%8A%D8%AF%D9%88%D9%8A_%D8%A8%D9%81%D9%88%D8%A9_%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D9%83%D9%81%D8%B1_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9.jpg/1280px-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D8%AC%D8%A7%D8%AF_%D8%A7%D9%84%D9%8A%D8%AF%D9%88%D9%8A_%D8%A8%D9%81%D9%88%D8%A9_%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D9%83%D9%81%D8%B1_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "شيماء بحر",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B5%D9%86%D8%A7%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D8%AC%D8%A7%D8%AF_%D8%A7%D9%84%D9%8A%D8%AF%D9%88%D9%8A_%D8%A8%D9%81%D9%88%D8%A9_%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D9%83%D9%81%D8%B1_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9.jpg",
+     "score": 2
+    },
+    {
+     "file": "Fouah - Allan John H - 1843.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Fouah_-_Allan_John_H_-_1843.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Fouah_-_Allan_John_H_-_1843.jpg/1280px-Fouah_-_Allan_John_H_-_1843.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "John Harrison Allan",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fouah_-_Allan_John_H_-_1843.jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "sakha-virgin-mary-church",
+   "cat": "religious",
+   "name": {
+    "ar": "كنيسة السيدة العذراء مريم — سخا",
+    "en": "Church of the Virgin Mary — Sakha"
+   },
+   "city": {
+    "ar": "سخا",
+    "en": "Sakha"
+   },
+   "gov": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr El Sheikh"
+   },
+   "lat": 31.089,
+   "lng": 30.951,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "من أقدم كنائس مصر ومحطة رسمية على مسار العائلة المقدسة، إذ تقول التقاليد القبطية إن العائلة المقدسة استراحت في سخا، وترك الطفل يسوع أثر قدمه على حجر ما زال محفوظاً في الكنيسة. تأسست الكنيسة في القرن الرابع الميلادي، وأعيد بناؤها بأمر محمد علي عام 1846، وأُعيد اكتشاف حجر القدم عام 1984.",
+    "en": "One of Egypt's oldest churches and an official stop on the Holy Family Trail: Coptic tradition says the Holy Family rested at Sakha, where the Christ Child left His footprint on a stone still kept in the church. The church dates to the 4th century AD, was rebuilt by order of Muhammad Ali in 1846, and the Footprint Stone was rediscovered in 1984."
+   },
+   "transport": {
+    "ar": "سيارة أو ميكروباص من مدينة كفر الشيخ إلى سخا (نحو 10 دقائق).",
+    "en": "By car or microbus from Kafr El-Sheikh city to Sakha (about 10 minutes)."
+   },
+   "nearby": {
+    "ar": [
+     "متحف كفر الشيخ الأثري",
+     "مدينة فوه التاريخية"
+    ],
+    "en": [
+     "Kafr El Sheikh Archaeological Museum",
+     "Fuwwah Historic Town"
+    ]
+   },
+   "source": "Holy Family Trail (Ministry of Tourism and Antiquities) / Egypt Tours Club",
+   "photoQuery": "Church of the Virgin Mary Sakha",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/1a/SakhaHlVirginAntiquities.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1a/SakhaHlVirginAntiquities.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "SakhaHlVirginAntiquities.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/SakhaHlVirginAntiquities.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1a/SakhaHlVirginAntiquities.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SakhaHlVirginAntiquities.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "buto-tell-el-farain",
+   "cat": "historical",
+   "name": {
+    "ar": "مدينة بوتو الأثرية — تل الفراعين",
+    "en": "Ancient Buto — Tell el-Fara'in"
+   },
+   "city": {
+    "ar": "دسوق",
+    "en": "Desouk"
+   },
+   "gov": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr El Sheikh"
+   },
+   "lat": 31.19639,
+   "lng": 30.74472,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدينة بوتو (بر-واجيت) الأثرية، عاصمة مصر السفلى قبل التوحيد ومركز عبادة الإلهة واجيت حامية الشمال. استُوطن الموقع منذ الألفية الرابعة قبل الميلاد، وتغطي آثاره تلاً مساحته نحو كيلومتر مربع يضم معبداً وجبانة ومستوطنات، وتجري فيه حفائر المعهد الألماني للآثار وجامعة كفر الشيخ.",
+    "en": "Ancient Buto (Per-Wadjet), the capital of Lower Egypt before unification and the cult centre of the cobra goddess Wadjet, protector of the north. Settled since the 4th millennium BCE, its remains cover a mound of about 1 km² with a temple precinct, cemetery and settlements, excavated by the German Archaeological Institute and Kafrelsheikh University."
+   },
+   "transport": {
+    "ar": "سيارة أو ميكروباص من دسوق إلى تل الفراعين قرب قريتي إبطو وكوم بوتو.",
+    "en": "By car or microbus from Desouk to Tell el-Fara'in, near the villages of Ibtu and Kom Butu."
+   },
+   "nearby": {
+    "ar": [
+     "مسجد سيدي إبراهيم الدسوقي",
+     "مدينة فوه التاريخية"
+    ],
+    "en": [
+     "Mosque of Ibrahim El-Desouki",
+     "Fuwwah Historic Town"
+    ]
+   },
+   "source": "Wikipedia (Buto)",
+   "photoQuery": "Buto Tell el-Fara'in Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/70/Ruins_of_mudbrick_buildings_on_the_northern_mound_of_Buto-Desouk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ruins_of_mudbrick_buildings_on_the_northern_mound_of_Buto-Desouk.jpg/1280px-Ruins_of_mudbrick_buildings_on_the_northern_mound_of_Buto-Desouk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Ruins of mudbrick buildings on the northern mound of Buto-Desouk.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Ruins_of_mudbrick_buildings_on_the_northern_mound_of_Buto-Desouk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ruins_of_mudbrick_buildings_on_the_northern_mound_of_Buto-Desouk.jpg/1280px-Ruins_of_mudbrick_buildings_on_the_northern_mound_of_Buto-Desouk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Faris knight",
+     "license": "CC0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruins_of_mudbrick_buildings_on_the_northern_mound_of_Buto-Desouk.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "sadat-quraish-mosque",
+   "cat": "religious",
+   "name": {
+    "ar": "مسجد سادات قريش",
+    "en": "Sadat Quraish Mosque"
+   },
+   "city": {
+    "ar": "بلبيس",
+    "en": "Bilbeis"
+   },
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "lat": 30.41839,
+   "lng": 31.56345,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة",
+    "en": "1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد تاريخي في بلبيس، أسسه عمرو بن العاص عام 18 هـ (639/640 م)، ويعتقد بعض المؤرخين أنه أول مسجد بُني في مصر، أقدم من جامع عمرو بن العاص في الفسطاط. سُمي بسادات قريش تكريماً لشهداء الصحابة في معركة بلبيس، وسُجل ضمن الآثار الإسلامية بالقرار الوزاري رقم 10357 لسنة 1951.",
+    "en": "A historic mosque in Bilbeis, founded by Amr ibn al-As in 18 AH (639/640 CE); some historians believe it was the first mosque built in Egypt, older than the Mosque of Amr ibn al-As in Fustat. It is named for the Qurayshi companions martyred at the Battle of Bilbeis and was registered as an Islamic antiquity in 1951."
+   },
+   "transport": {
+    "ar": "قطار أو ميكروباص من القاهرة إلى بلبيس (نحو ساعة)، ثم مشي إلى المسجد في وسط المدينة القديمة.",
+    "en": "Train or microbus from Cairo to Bilbeis (about 1 hour), then walk to the mosque in the old town centre."
+   },
+   "nearby": {
+    "ar": [
+     "تل بسطة — بوباستيس"
+    ],
+    "en": [
+     "Tell Basta — Bubastis"
+    ]
+   },
+   "source": "Wikipedia (Sadat Quraish Mosque)",
+   "photoQuery": "Sadat Quraish Mosque Bilbeis",
+   "featured": false,
+   "photo": null,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "damietta-corniche",
+   "cat": "entertainment",
+   "name": {
+    "ar": "كورنيش دمياط",
+    "en": "Damietta Corniche"
+   },
+   "city": {
+    "ar": "دمياط",
+    "en": "Damietta"
+   },
+   "gov": {
+    "ar": "دمياط",
+    "en": "Damietta"
+   },
+   "lat": 31.415,
+   "lng": 31.814,
+   "coordsVerified": "approximate",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "ممشى الواجهة النيلية في مدينة دمياط على فرع دمياط، تصطف على جانبيه أشجار النخيل والمقاهي، وتطل منه على مراكب الصيد وحركة الميناء وأفق المدينة. مكان شعبي للمشي في المساء، والدخول إليه مجاني.",
+    "en": "The Nile waterfront promenade in Damietta city on the Damietta branch, lined with palm trees and cafés, looking out over fishing boats, port activity and the city skyline. A popular evening stroll, free to walk."
+   },
+   "transport": {
+    "ar": "أتوبيس من القاهرة إلى دمياط (نحو 3 ساعات)، ثم تاكسي إلى الكورنيش.",
+    "en": "Bus from Cairo to Damietta (about 3 hours), then a taxi to the Corniche."
+   },
+   "nearby": {
+    "ar": [
+     "مسجد عمرو بن العاص",
+     "طابية عرابي"
+    ],
+    "en": [
+     "Amr ibn al-As Mosque",
+     "Urabi Fortress"
+    ]
+   },
+   "source": "Cruise Port Guides / ArabMLS Damietta guide",
+   "photoQuery": "Damietta Corniche Nile",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/63/%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D9%86%D9%8A%D9%84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D9%86%D9%8A%D9%84.jpg/1280px-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D9%86%D9%8A%D9%84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "دمياط كورنيش النيل.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D9%86%D9%8A%D9%84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D9%86%D9%8A%D9%84.jpg/1280px-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D9%86%D9%8A%D9%84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Aya zanaty",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D9%86%D9%8A%D9%84.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "ezbet-el-borg",
+   "cat": "cultural",
+   "name": {
+    "ar": "عزبة البرج",
+    "en": "Ezbet El-Borg"
+   },
+   "city": {
+    "ar": "عزبة البرج",
+    "en": "Ezbet El-Borg"
+   },
+   "gov": {
+    "ar": "دمياط",
+    "en": "Damietta"
+   },
+   "lat": 31.50306,
+   "lng": 31.84111,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعتان",
+    "en": "2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدينة ساحلية عند مصب فرع دمياط، مقابل رأس البر، وقاعدة أكبر أسطول صيد في مصر، يعمل فيه نحو 10 آلاف صياد. تشتهر عزبة البرج ببناء السفن واليخوت الخشبية بالطرق التقليدية، وبأسواق السمك الصباحية، ويمكن عبور النيل إليها بالعبّارة من رأس البر.",
+    "en": "A coastal fishing city at the mouth of the Damietta branch, opposite Ras El-Bar, and the base of Egypt's largest fishing fleet, with about 10,000 fishermen. Ezbet El-Borg is known for building wooden ships and yachts by traditional methods and for its morning fish markets; the Nile ferry crosses to it from Ras El-Bar."
+   },
+   "transport": {
+    "ar": "عبّارة أو فلوكة عبر النيل من رأس البر، أو سيارة من دمياط (نحو 15 كم).",
+    "en": "Ferry or felucca across the Nile from Ras El-Bar, or by car from Damietta (about 15 km)."
+   },
+   "nearby": {
+    "ar": [
+     "اللسان — ملتقى النيل والبحر",
+     "مصيف رأس البر",
+     "طابية عرابي"
+    ],
+    "en": [
+     "El-Lisan",
+     "Ras El-Bar Resort",
+     "Urabi Fortress"
+    ]
+   },
+   "source": "Wikipedia (Ezbet El Borg)",
+   "photoQuery": "Ezbet El Borg Damietta",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%D8%A3%D8%B3%D8%B7%D9%88%D9%84_%D8%A7%D9%84%D8%B5%D9%8A%D8%AF_%D9%81%D9%8A_%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%B9%D8%B2%D8%A8%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AC_%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_-_%D8%B4%D9%85%D8%A7%D9%84_%D9%85%D8%B5%D8%B1_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%D8%A3%D8%B3%D8%B7%D9%88%D9%84_%D8%A7%D9%84%D8%B5%D9%8A%D8%AF_%D9%81%D9%8A_%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%B9%D8%B2%D8%A8%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AC_%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_-_%D8%B4%D9%85%D8%A7%D9%84_%D9%85%D8%B5%D8%B1_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "أسطول الصيد في مدينة عزبة البرج بمحافظة دمياط - شمال مصر - 1.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%D8%A3%D8%B3%D8%B7%D9%88%D9%84_%D8%A7%D9%84%D8%B5%D9%8A%D8%AF_%D9%81%D9%8A_%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%B9%D8%B2%D8%A8%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AC_%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_-_%D8%B4%D9%85%D8%A7%D9%84_%D9%85%D8%B5%D8%B1_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%D8%A3%D8%B3%D8%B7%D9%88%D9%84_%D8%A7%D9%84%D8%B5%D9%8A%D8%AF_%D9%81%D9%8A_%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%B9%D8%B2%D8%A8%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AC_%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_-_%D8%B4%D9%85%D8%A7%D9%84_%D9%85%D8%B5%D8%B1_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Domyati123",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A3%D8%B3%D8%B7%D9%88%D9%84_%D8%A7%D9%84%D8%B5%D9%8A%D8%AF_%D9%81%D9%8A_%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%B9%D8%B2%D8%A8%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AC_%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_-_%D8%B4%D9%85%D8%A7%D9%84_%D9%85%D8%B5%D8%B1_-_1.jpg",
+     "score": 2
+    },
+    {
+     "file": "عزبة البرج.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/%D8%B9%D8%B2%D8%A8%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1f/%D8%B9%D8%B2%D8%A8%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Zez070da",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B9%D8%B2%D8%A8%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AC.jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "amr-ibn-al-as-mosque-damietta",
+   "cat": "religious",
+   "name": {
+    "ar": "مسجد عمرو بن العاص — دمياط",
+    "en": "Amr ibn al-As Mosque — Damietta"
+   },
+   "city": {
+    "ar": "دمياط",
+    "en": "Damietta"
+   },
+   "gov": {
+    "ar": "دمياط",
+    "en": "Damietta"
+   },
+   "lat": 31.4229,
+   "lng": 31.818,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة",
+    "en": "1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "من أقدم مساجد مصر، بُني بعد الفتح العربي نحو عام 642 م على طراز جامع عمرو بن العاص في الفسطاط، ويُعد ثاني مسجد بُني في مصر وفق المصادر المحلية. حوّله الصليبيون إلى كاتدرائية مرتين أثناء احتلال دمياط، وجُدد في العهد الفاطمي عام 1106، ثم رُمم بالكامل وأُعيد افتتاحه عام 2009.",
+    "en": "One of Egypt's oldest mosques, built after the Arab conquest around 642 CE on the model of the Mosque of Amr ibn al-As in Fustat, and counted by local sources as the second mosque built in Egypt. The Crusaders turned it into a cathedral twice during their occupations of Damietta; it was renovated under the Fatimids in 1106, then fully restored and reopened in 2009."
+   },
+   "transport": {
+    "ar": "في وسط مدينة دمياط القديمة، وتصل إليها بالتاكسي أو الميكروباص من محطة الأتوبيس.",
+    "en": "In old Damietta city centre, reached by taxi or microbus from the bus station."
+   },
+   "nearby": {
+    "ar": [
+     "كورنيش دمياط",
+     "مسجد المعيني"
+    ],
+    "en": [
+     "Damietta Corniche",
+     "Al-Ma'ini Mosque"
+    ]
+   },
+   "source": "Wikipedia (Amr ibn al-As Mosque, Damietta)",
+   "photoQuery": "Amr ibn al-As Mosque Damietta",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/69/DumyatElAsMosqueFacade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/69/DumyatElAsMosqueFacade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "DumyatElAsMosqueFacade.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/DumyatElAsMosqueFacade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/69/DumyatElAsMosqueFacade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:DumyatElAsMosqueFacade.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "ashtoum-el-gamil-protectorate",
+   "cat": "safari",
+   "name": {
+    "ar": "محمية أشتوم الجميل",
+    "en": "Ashtoum El-Gamil Protectorate"
+   },
+   "city": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "lat": 31.24914,
+   "lng": 32.14469,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعتان إلى 3 ساعات",
+    "en": "2–3 hours"
+   },
+   "season": {
+    "ar": "نوفمبر – مارس (موسم الطيور المهاجرة)",
+    "en": "November–March (migratory bird season)"
+   },
+   "desc": {
+    "ar": "محمية أراضٍ رطبة أُعلنت عام 1988 في الطرف الشمالي الشرقي من بحيرة المنزلة، حيث تتصل البحيرة بالبحر المتوسط، على بعد 7 كم غرب بورسعيد. من أهم محطات الطيور المهاجرة في مصر، إذ سُجل فيها 174 نوعاً من الطيور، ويزورها نحو 224 ألف طائر في موسم الهجرة، بينها الفلامنجو والبجع والبلشون.",
+    "en": "A wetland protectorate declared in 1988 at the north-eastern corner of Lake Manzala, where the lake meets the Mediterranean, 7 km west of Port Said. One of Egypt's most important migratory-bird stations, with 174 bird species recorded and about 224,000 birds visiting in migration season, including flamingos, pelicans and herons."
+   },
+   "transport": {
+    "ar": "سيارة من بورسعيد غرباً على الطريق الساحلي إلى دمياط (7 كم)، ثم قارب مع صيادين محليين أو إدارة المحمية.",
+    "en": "By car west from Port Said on the coastal road to Damietta (7 km), then by boat with local fishermen or the reserve management."
+   },
+   "nearby": {
+    "ar": [
+     "بحيرة المنزلة",
+     "بورفؤاد والمعدية",
+     "جزيرة تنيس"
+    ],
+    "en": [
+     "Lake Manzala",
+     "Port Fouad and the Ferry",
+     "Tannis Island"
+    ]
+   },
+   "source": "Wikipedia (Port Said) / Egypt National Biodiversity Strategy (EEAA)",
+   "photoQuery": "Ashtoum El Gamil protectorate",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/db/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A7%D8%B4%D8%AA%D9%88%D9%85_%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A7%D8%B4%D8%AA%D9%88%D9%85_%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84.jpg/1280px-%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A7%D8%B4%D8%AA%D9%88%D9%85_%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "محمية اشتوم الجميل.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A7%D8%B4%D8%AA%D9%88%D9%85_%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A7%D8%B4%D8%AA%D9%88%D9%85_%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84.jpg/1280px-%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A7%D8%B4%D8%AA%D9%88%D9%85_%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mohamed kamal 1984",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A7%D8%B4%D8%AA%D9%88%D9%85_%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "el-ferdan-railway-bridge",
+   "cat": "historical",
+   "name": {
+    "ar": "كوبري الفردان للسكك الحديدية",
+    "en": "El Ferdan Railway Bridge"
+   },
+   "city": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia"
+   },
+   "gov": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia"
+   },
+   "lat": 30.65694,
+   "lng": 32.33389,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة",
+    "en": "1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أطول كوبري دوّار في العالم، يعبر الممر الملاحي الغربي لقناة السويس شمال الإسماعيلية. افتُتح في 14 نوفمبر 2001، ويبلغ طوله 640 متراً بفتحة رئيسية 340 متراً، ويدور كل ذراع من ذراعيه 90 درجة لتمر السفن. أُضيف كوبري دوّار ثانٍ للممر الشرقي الجديد وبدأ تشغيله عام 2024.",
+    "en": "The longest swing bridge in the world, crossing the western shipping lane of the Suez Canal north of Ismailia. Opened on 14 November 2001, it is 640 m long with a 340 m main span, and each of its steel arms swings 90° to let ships pass. A second swing bridge over the new eastern lane began operating in 2024."
+   },
+   "transport": {
+    "ar": "سيارة من الإسماعيلية شمالاً نحو 11 كم؛ يُشاهد الكوبري من ضفة القناة.",
+    "en": "By car about 11 km north of Ismailia; the bridge is viewed from the canal bank."
+   },
+   "nearby": {
+    "ar": [
+     "بحيرة التمساح",
+     "متحف قناة السويس"
+    ],
+    "en": [
+     "Lake Timsah",
+     "Suez Canal Museum"
+    ]
+   },
+   "source": "Britannica / Wikipedia (El Ferdan Railway Bridge)",
+   "photoQuery": "El Ferdan Railway Bridge",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/bd/El_Ferdan_Railway_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/El_Ferdan_Railway_Bridge.jpg/1280px-El_Ferdan_Railway_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "El Ferdan Railway Bridge.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/El_Ferdan_Railway_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/El_Ferdan_Railway_Bridge.jpg/1280px-El_Ferdan_Railway_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "H Nawara",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Ferdan_Railway_Bridge.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "galala-cable-car",
+   "cat": "entertainment",
+   "name": {
+    "ar": "تلفريك الجلالة",
+    "en": "Galala Cable Car"
+   },
+   "city": {
+    "ar": "العين السخنة",
+    "en": "Ain Sokhna"
+   },
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "lat": 29.46528,
+   "lng": 32.42442,
+   "coordsVerified": "verified",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة (الرحلة ذهاباً وعودة نحو 40 دقيقة)",
+    "en": "1 hour (round trip about 40 minutes)"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "تلفريك سياحي يربط منتجع بورتو السخنة على شاطئ خليج السويس بمدينة الجلالة الجديدة على قمة الهضبة. يمتد 4.37 كم بفارق ارتفاع 611 متراً، وهو أطول خط تلفريك في الشرق الأوسط وأفريقيا، بمقصورات زجاجية الأرضية تطل على الصحراء والبحر الأحمر. نفذته شركة بوما الفرنسية عام 2018.",
+    "en": "A tourist gondola linking the Porto Sokhna resort on the Gulf of Suez shore to the new Galala City on the plateau summit. It runs 4.37 km with 611 m of elevation change — the longest gondola lift in the Middle East and Africa — in glass-floored cabins overlooking the desert and the Red Sea. Built by France's POMA in 2018."
+   },
+   "transport": {
+    "ar": "سيارة من القاهرة إلى العين السخنة (نحو 90 دقيقة)، ثم إلى محطة التلفريك في بورتو السخنة.",
+    "en": "By car from Cairo to Ain Sokhna (about 90 minutes), then to the cable-car station at Porto Sokhna."
+   },
+   "nearby": {
+    "ar": [
+     "العين السخنة"
+    ],
+    "en": [
+     "Ain Sokhna"
+    ]
+   },
+   "source": "POMA (poma.net) / TripAdvisor",
+   "photoQuery": "Galala Cable Car Egypt",
+   "featured": false,
+   "photo": null,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "zawyet-el-amwat",
+   "cat": "historical",
+   "name": {
+    "ar": "زاوية الأموات",
+    "en": "Zawyet el-Amwat (City of the Dead)"
+   },
+   "city": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "lat": 28.05,
+   "lng": 30.81666667,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جبانة واسعة على الضفة الشرقية للنيل جنوب مدينة المنيا، تُعرف باسم «مدينة الموتى» وتضم آلاف القباب الطينية البيضاء الممتدة نحو 4 كيلومترات بين النيل والجبل. يضم الموقع هرماً مدرجاً صغيراً من الأسرة الثالثة، وهو الهرم الوحيد على الضفة الشرقية للنيل، ومقابر صخرية من الدولة القديمة. وما زالت الجبانة مستخدمة حتى اليوم ويدفن فيها المسلمون والأقباط.",
+    "en": "A vast cemetery on the east bank of the Nile south of Minya city, known as the 'City of the Dead', with thousands of white domed mud-brick tombs stretching about 4 km between the river and the cliffs. The site holds a small Third Dynasty step pyramid — the only pyramid on the east bank of the Nile — and Old Kingdom rock-cut tombs. It is still an active cemetery used by both Muslims and Copts."
+   },
+   "transport": {
+    "ar": "سيارة أو تاكسي من مدينة المنيا إلى الضفة الشرقية (نحو 7 كم جنوب المدينة).",
+    "en": "By car or taxi from Minya city to the east bank (about 7 km south of the city)."
+   },
+   "nearby": {
+    "ar": [
+     "مقابر بني حسن",
+     "تل العمارنة"
+    ],
+    "en": [
+     "Beni Hassan Tombs",
+     "Tell el-Amarna"
+    ]
+   },
+   "source": "Wikipedia (Zawyet el-Maiyitin)",
+   "photoQuery": "Zawyet el-Amwat Minya City of the Dead",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/ZaiyatMaiyitinCemetery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d8/ZaiyatMaiyitinCemetery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "ZaiyatMaiyitinCemetery.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/ZaiyatMaiyitinCemetery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d8/ZaiyatMaiyitinCemetery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZaiyatMaiyitinCemetery.jpg",
+     "score": 2
+    },
+    {
+     "file": "ZaiyatMaiyitinPyramid.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/ZaiyatMaiyitinPyramid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/38/ZaiyatMaiyitinPyramid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZaiyatMaiyitinPyramid.jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "antinopolis",
+   "cat": "historical",
+   "name": {
+    "ar": "أنصينا (أنتينوبوليس)",
+    "en": "Antinopolis (Antinoöpolis)"
+   },
+   "city": {
+    "ar": "ملوي",
+    "en": "Mallawi"
+   },
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "lat": 27.8075,
+   "lng": 30.88,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدينة رومانية أسسها الإمبراطور هادريان عام 130م على الضفة الشرقية للنيل تخليداً لذكرى أنتينوس، وكانت أول مدينة على الطراز الإغريقي في مصر الوسطى ومركز عبادة أنتينوس الرسمية. لم يبقَ منها فوق الأرض إلا أطلال قليلة، منها بقايا معبد رمسيس الثاني، بعد أن أُعيد استخدام حجارتها في العصر الحديث.",
+    "en": "A Roman city founded by Emperor Hadrian in AD 130 on the east bank of the Nile to commemorate Antinous, the first Hellenic-style city in Middle Egypt and the official centre of the cult of Antinous. Little survives above ground today apart from scant ruins, including remains of the Temple of Ramesses II, after its stone was reused in modern times."
+   },
+   "transport": {
+    "ar": "سيارة من ملوي إلى قرية الشيخ عبادة على الضفة الشرقية للنيل.",
+    "en": "By car from Mallawi to the village of Sheikh Ibada on the east bank of the Nile."
+   },
+   "nearby": {
+    "ar": [
+     "الأشمونين (هرموبوليس)",
+     "تونة الجبل"
+    ],
+    "en": [
+     "Hermopolis (Ashmunein)",
+     "Tuna el-Gebel"
+    ]
+   },
+   "source": "Wikipedia (Antinoöpolis)",
+   "photoQuery": "Antinopolis Antinoe Egypt Roman city",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/97/SheikhAbadaTempleRamses3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/97/SheikhAbadaTempleRamses3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "SheikhAbadaTempleRamses3.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/SheikhAbadaTempleRamses3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/97/SheikhAbadaTempleRamses3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SheikhAbadaTempleRamses3.jpg",
+     "score": 2
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "speos-artemidos",
+   "cat": "historical",
+   "name": {
+    "ar": "كهف أرتميس (إصطبل عنتر)",
+    "en": "Speos Artemidos (Istabl Antar)"
+   },
+   "city": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "lat": 27.9,
+   "lng": 30.86666667,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "معبد منحوت في الصخر كرّسته الملكة حتشبسوت للإلهة باخت، على بعد نحو كيلومترين جنوب مقابر بني حسن، ويُعرف محلياً باسم إصطبل عنتر. يحمل عتب المعبد نصاً طويلاً لحتشبسوت تشجب فيه الهكسوس وتسجل إعادة بناء ما دمروه، وقد محا سيتي الأول اسمها في مواضع منه.",
+    "en": "A rock-cut temple dedicated by Queen Hatshepsut to the lioness goddess Pakhet, about 2 km south of the Beni Hassan tombs and known locally as Istabl Antar. Its architrave bears Hatshepsut's long text denouncing the Hyksos and recording her rebuilding of what they destroyed; Seti I later replaced her name in places."
+   },
+   "transport": {
+    "ar": "سيارة من المنيا إلى بني حسن ثم نحو كيلومترين جنوباً إلى إصطبل عنتر.",
+    "en": "By car from Minya to Beni Hassan, then about 2 km further south to Istabl Antar."
+   },
+   "nearby": {
+    "ar": [
+     "مقابر بني حسن"
+    ],
+    "en": [
+     "Beni Hassan Tombs"
+    ]
+   },
+   "source": "Wikipedia (Speos Artemidos) / Princeton Encyclopedia of Classical Sites",
+   "photoQuery": "Speos Artemidos Istabl Antar Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Speos_Artemidos_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Speos_Artemidos_01.JPG/1280px-Speos_Artemidos_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Speos Artemidos 01.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Speos_Artemidos_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Speos_Artemidos_01.JPG/1280px-Speos_Artemidos_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Einsamer Schütze",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Speos_Artemidos_01.JPG",
+     "score": 2
+    },
+    {
+     "file": "Speos Artemidos 02.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Speos_Artemidos_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Speos_Artemidos_02.JPG/1280px-Speos_Artemidos_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Einsamer Schütze",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Speos_Artemidos_02.JPG",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "deir-el-ganadla",
+   "cat": "religious",
+   "name": {
+    "ar": "دير الجنادلة",
+    "en": "Monastery of the Virgin Mary at Deir el-Ganadla"
+   },
+   "city": {
+    "ar": "الغنايم",
+    "en": "Al-Ghanayem"
+   },
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "lat": 26.92694,
+   "lng": 31.28333,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "دير قبطي للسيدة العذراء مريم بُني في القرن السادس الميلادي داخل محاجر فرعونية قديمة عند سفح الجبل الغربي، على بعد نحو 25 كم جنوب أسيوط. تُعد كنيسة الدير المحفورة في الصخر من محطات رحلة العائلة المقدسة في صعيد مصر، وتحتفظ بجداريات قبطية قديمة تعود للقرن السادس.",
+    "en": "A Coptic monastery of the Virgin Mary founded in the 6th century AD inside ancient pharaonic quarries at the foot of the Western Mountain, about 25 km south of Asyut. Its rock-hewn church is one of the Holy Family's stopping places in Upper Egypt and preserves early Coptic wall paintings dating to the 6th century."
+   },
+   "transport": {
+    "ar": "سيارة أو تاكسي من أسيوط جنوباً على طريق الغنايم (نحو 25 كم)، ثم نحو كيلومترين غرب قرية دير الجنادلة.",
+    "en": "By car or taxi south from Asyut on the Ghanayem road (about 25 km), then about 2 km west of Deir el-Ganadla village."
+   },
+   "nearby": {
+    "ar": [
+     "دير المحرق",
+     "دير درنكة"
+    ],
+    "en": [
+     "Monastery of Deir el-Muharraq",
+     "Monastery of the Holy Virgin at Durunka"
+    ]
+   },
+   "source": "Wikipedia (List of Coptic monasteries) / landioustravel.com",
+   "photoQuery": "Deir el-Ganadla monastery Asyut",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ef/DeirGanadlaMonasteryViewToWest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/DeirGanadlaMonasteryViewToWest.jpg/1280px-DeirGanadlaMonasteryViewToWest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "DeirGanadlaMonasteryViewToWest.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/DeirGanadlaMonasteryViewToWest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/DeirGanadlaMonasteryViewToWest.jpg/1280px-DeirGanadlaMonasteryViewToWest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:DeirGanadlaMonasteryViewToWest.jpg",
+     "score": 2
+    },
+    {
+     "file": "Mural at Deir el Ganadla.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Mural_at_Deir_el_Ganadla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Mural_at_Deir_el_Ganadla.jpg/1280px-Mural_at_Deir_el_Ganadla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "松照庵",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mural_at_Deir_el_Ganadla.jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "approximate"
+  },
+  {
+   "id": "hanging-monastery-muallaq",
+   "cat": "religious",
+   "name": {
+    "ar": "الدير المعلق (دير مار مينا)",
+    "en": "The Hanging Monastery (Deir el-Muallaq)"
+   },
+   "city": {
+    "ar": "أبنوب",
+    "en": "Abnoub"
+   },
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "lat": null,
+   "lng": null,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "دير القديس مينا العجائبي، المعروف بالدير المعلق، مبني في القرن الرابع الميلادي داخل كهف على ارتفاع نحو 170 متراً في جبل أبنوب على الضفة الشرقية للنيل. يضم الدير قلعة من ثلاثة طوابق وأربع كنائس، ويقصده الحجاج في عيده السنوي من 8 يوليو إلى 8 أغسطس.",
+    "en": "The Monastery of Saint Mina the Wonderworker, known as the Hanging Monastery, built in the 4th century AD inside a cave about 170 m up Mount Abnoub on the east bank of the Nile. It holds a three-storey keep and four churches, and pilgrims flock to it for its annual feast from 8 July to 8 August."
+   },
+   "transport": {
+    "ar": "عبّارة عبر النيل من أسيوط ثم سيارة إلى قرية المعابدة عند سفح جبل أبنوب، والصعود إلى الدير سيراً على الأقدام.",
+    "en": "Ferry across the Nile from Asyut, then a car to El-Maabda village at the foot of Mount Abnoub; the climb to the monastery is on foot."
+   },
+   "nearby": {
+    "ar": [
+     "دير درنكة",
+     "دير المحرق"
+    ],
+    "en": [
+     "Monastery of the Holy Virgin at Durunka",
+     "Monastery of Deir el-Muharraq"
+    ]
+   },
+   "source": "landioustravel.com / Wikipedia (List of Coptic monasteries)",
+   "photoQuery": "Hanging Monastery Deir el-Muallaq Asyut",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/DeirMuallaqTotal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/9e/DeirMuallaqTotal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "DeirMuallaqTotal.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/DeirMuallaqTotal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9e/DeirMuallaqTotal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:DeirMuallaqTotal.jpg",
+     "score": 2
+    }
+   ],
+   "coordsVerified": "none",
+   "coordsSource": "no reliable coordinates exist anywhere (checked)"
+  },
+  {
+   "id": "beni-suef-museum",
+   "cat": "cultural",
+   "name": {
+    "ar": "متحف بني سويف",
+    "en": "Beni Suef Museum"
+   },
+   "city": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "lat": 29.0840621,
+   "lng": 31.1013032,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف إقليمي افتُتح عام 1997 على طراز هرم ميدوم، ويعرض على طابقين آثار محافظة بني سويف من عصور ما قبل التاريخ والعصر الفرعوني واليوناني الروماني والقبطي والإسلامي، ومعظمها من ميدوم وإهناسيا والمواقع المجاورة.",
+    "en": "A regional museum opened in 1997 in the shape of the Meidum pyramid, displaying finds from Beni Suef Governorate across two floors — prehistoric, pharaonic, Graeco-Roman, Coptic and Islamic objects, mostly from Meidum, Ehnasia and nearby sites."
+   },
+   "transport": {
+    "ar": "تاكسي داخل مدينة بني سويف؛ يقع المتحف قرب مبنى المحافظة.",
+    "en": "By taxi inside Beni Suef city; the museum stands near the governorate building."
+   },
+   "nearby": {
+    "ar": [
+     "هرم ميدوم",
+     "إهناسيا (هيراكليوبوليس)",
+     "كورنيش بني سويف"
+    ],
+    "en": [
+     "Meidum Pyramid",
+     "Ehnasia (Herakleopolis)",
+     "Beni Suef Corniche"
+    ]
+   },
+   "source": "Ask Aladdin / hurghadalovers.com",
+   "photoQuery": "Beni Suef Museum Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b6/BeniSuefMuseumEntrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b6/BeniSuefMuseumEntrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "BeniSuefMuseumEntrance.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/BeniSuefMuseumEntrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b6/BeniSuefMuseumEntrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:BeniSuefMuseumEntrance.jpg",
+     "score": 2
+    },
+    {
+     "file": "BeniSuefMuseumLowerFloor.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/BeniSuefMuseumLowerFloor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ef/BeniSuefMuseumLowerFloor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:BeniSuefMuseumLowerFloor.jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "sohag-national-museum",
+   "cat": "cultural",
+   "name": {
+    "ar": "متحف سوهاج القومي",
+    "en": "Sohag National Museum"
+   },
+   "city": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "lat": 26.56123,
+   "lng": 31.70614,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعة ونصف",
+    "en": "1–1.5 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف إقليمي افتتحه الرئيس السيسي في 12 أغسطس 2018 بعد نحو 25 عاماً من بدء إنشائه، على الضفة الشرقية للنيل قرب كوبري أخميم. يضم نحو ألف قطعة أثرية من محافظة سوهاج من العصور الفرعونية واليونانية الرومانية والقبطية والإسلامية، في مبنى على طراز المعابد المصرية القديمة.",
+    "en": "A regional museum inaugurated by President El-Sisi on 12 August 2018 after some 25 years of construction, on the east bank of the Nile near the Akhmim Bridge. It holds about 1,000 artefacts from Sohag Governorate spanning pharaonic, Graeco-Roman, Coptic and Islamic times, in a building styled after ancient Egyptian temples."
+   },
+   "transport": {
+    "ar": "تاكسي من وسط سوهاج إلى الضفة الشرقية (مدينة ناصر) قرب كوبري أخميم.",
+    "en": "By taxi from central Sohag to the east bank (Nasser City) near the Akhmim Bridge."
+   },
+   "nearby": {
+    "ar": [
+     "كورنيش سوهاج",
+     "أخميم (معبد مين وتمثال ميريت آمون)"
+    ],
+    "en": [
+     "Sohag Corniche",
+     "Akhmim (Temple of Min and Statue of Meritamen)"
+    ]
+   },
+   "source": "State Information Service (sis.gov.eg) / Wikipedia (Sohag National Museum)",
+   "photoQuery": "Sohag National Museum Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b8/SohagNatlMuseumEntrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/SohagNatlMuseumEntrance.jpg/1280px-SohagNatlMuseumEntrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "SohagNatlMuseumEntrance.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/SohagNatlMuseumEntrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/SohagNatlMuseumEntrance.jpg/1280px-SohagNatlMuseumEntrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SohagNatlMuseumEntrance.jpg",
+     "score": 2
+    },
+    {
+     "file": "SohagNatlMuseumMainHall.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/SohagNatlMuseumMainHall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/SohagNatlMuseumMainHall.jpg/1280px-SohagNatlMuseumMainHall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SohagNatlMuseumMainHall.jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "sohag-corniche",
+   "cat": "entertainment",
+   "name": {
+    "ar": "كورنيش سوهاج",
+    "en": "Sohag Corniche"
+   },
+   "city": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "lat": 26.5575,
+   "lng": 31.701,
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": {
+    "ar": "مفتوح دائماً",
+    "en": "Always open"
+   },
+   "duration": {
+    "ar": "نحو 45 دقيقة",
+    "en": "About 45 minutes"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "ممشى نيلي في وسط مدينة سوهاج على الضفة الغربية للنيل، تقصده العائلات في المساء للمشي ومشاهدة المراكب الشراعية وغروب الشمس، وتجاوره المقاهي الشعبية والأسواق. ترسو عنده المراكب النيلية السياحية في وسط المدينة.",
+    "en": "A Nile promenade in the centre of Sohag city on the west bank of the river, where families gather in the evening to stroll, watch the feluccas and the sunset, with traditional coffeehouses and markets nearby. Nile cruise boats dock here in the city centre."
+   },
+   "transport": {
+    "ar": "سيراً من محطة قطار سوهاج أو من وسط المدينة (نحو 5–10 دقائق).",
+    "en": "On foot from Sohag railway station or the city centre (about 5–10 minutes)."
+   },
+   "nearby": {
+    "ar": [
+     "متحف سوهاج القومي"
+    ],
+    "en": [
+     "Sohag National Museum"
+    ]
+   },
+   "source": "takeyourbackpack.com / seascanner.com",
+   "photoQuery": "Sohag Corniche Nile Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%B3%D9%88%D9%87%D8%A7%D8%AC_-_%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AA%D8%AC%D8%AF%D9%8A%D9%81_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%B3%D9%88%D9%87%D8%A7%D8%AC_-_%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AA%D8%AC%D8%AF%D9%8A%D9%81_-_panoramio.jpg/1280px-%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%B3%D9%88%D9%87%D8%A7%D8%AC_-_%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AA%D8%AC%D8%AF%D9%8A%D9%81_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "كورنيش سوهاج - نادي التجديف - panoramio.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%B3%D9%88%D9%87%D8%A7%D8%AC_-_%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AA%D8%AC%D8%AF%D9%8A%D9%81_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%B3%D9%88%D9%87%D8%A7%D8%AC_-_%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AA%D8%AC%D8%AF%D9%8A%D9%81_-_panoramio.jpg/1280px-%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%B3%D9%88%D9%87%D8%A7%D8%AC_-_%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AA%D8%AC%D8%AF%D9%8A%D9%81_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mohamed Sameer",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%B3%D9%88%D9%87%D8%A7%D8%AC_-_%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AA%D8%AC%D8%AF%D9%8A%D9%81_-_panoramio.jpg",
+     "score": 2
+    },
+    {
+     "file": "Nile in Sohag - panoramio.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Nile_in_Sohag_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Nile_in_Sohag_-_panoramio.jpg/1280px-Nile_in_Sohag_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "KaiAbuSir",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nile_in_Sohag_-_panoramio.jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "approximate"
+  },
+  {
+   "id": "naqada-site",
+   "cat": "historical",
+   "name": {
+    "ar": "نقادة — موقع حضارة نقادة",
+    "en": "Naqada — Site of the Naqada Culture"
+   },
+   "city": {
+    "ar": "نقادة",
+    "en": "Naqada"
+   },
+   "gov": {
+    "ar": "قنا",
+    "en": "Qena"
+   },
+   "lat": 25.9,
+   "lng": 32.71666667,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "بلدة على الضفة الغربية للنيل في محافظة قنا، نحو 20 كم شمال الأقصر، وهي الموقع النموذجي الذي سُميت باسمه حضارة نقادة لعصر ما قبل الأسرات (نحو 4000–3000 ق.م). نقّب فيها فلندرز بتري عام 1894 فكشف جبانة تضم نحو ألفي مقبرة، وأرست فخارياتها التسلسل الزمني لعصر ما قبل الأسرات في مصر.",
+    "en": "A town on the west bank of the Nile in Qena Governorate, about 20 km north of Luxor, and the type site that gave its name to the Predynastic Naqada culture (c. 4000–3000 BC). Flinders Petrie excavated here in 1894, uncovering a cemetery of about 2,000 graves whose pottery established the chronology of Predynastic Egypt."
+   },
+   "transport": {
+    "ar": "سيارة من قنا أو الأقصر إلى بلدة نقادة على الضفة الغربية للنيل.",
+    "en": "By car from Qena or Luxor to the town of Naqada on the west bank of the Nile."
+   },
+   "nearby": {
+    "ar": [
+     "دير الملاك ميخائيل في نقادة",
+     "معبد حتحور في دندرة"
+    ],
+    "en": [
+     "Monastery of the Archangel Michael at Naqada",
+     "Temple of Hathor at Dendera"
+    ]
+   },
+   "source": "Wikipedia (Naqada) / Britannica",
+   "photoQuery": "Naqada Qena Egypt predynastic site",
+   "featured": false,
+   "photo": null,
+   "img": null,
+   "photos": [],
+   "coordsVerified": "approximate"
+  },
+  {
+   "id": "luxor-corniche",
+   "cat": "entertainment",
+   "name": {
+    "ar": "كورنيش الأقصر",
+    "en": "Luxor Corniche"
+   },
+   "city": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "lat": 25.7138918,
+   "lng": 32.6484487,
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": {
+    "ar": "مفتوح دائماً",
+    "en": "Always open"
+   },
+   "duration": {
+    "ar": "ساعة ونصف",
+    "en": "1.5 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كورنيش النيل في البر الشرقي بالأقصر، ممشى عام يمتد بمحاذاة النيل بين معبد الأقصر ومعبد الكرنك، بإطلالة على النيل والبر الغربي ومراكب الفلوكة. جُددت أرضياته وإنارته ومساحاته الخضراء ضمن تطوير كورنيش الأقصر، كما يضم البر الغربي ممشى جديداً بمحال ومسرح مكشوف.",
+    "en": "The Nile Corniche on Luxor's East Bank, a public promenade running along the river between Luxor Temple and Karnak Temple, with views of the Nile, the West Bank and the feluccas. Its paving, lighting and greenery were renewed as part of the Luxor Corniche development, and the West Bank has a new promenade with shops and an open-air theatre."
+   },
+   "transport": {
+    "ar": "سيراً من معبد الأقصر أو متحف الأقصر على الكورنيش مباشرة.",
+    "en": "On foot from Luxor Temple or Luxor Museum, right on the Corniche."
+   },
+   "nearby": {
+    "ar": [
+     "معبد الأقصر",
+     "متحف الأقصر",
+     "طريق الكباش"
+    ],
+    "en": [
+     "Luxor Temple",
+     "Luxor Museum",
+     "Avenue of Sphinxes"
+    ]
+   },
+   "source": "State Information Service (sis.gov.eg)",
+   "photoQuery": "Luxor Corniche Nile promenade",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/42/Luxor_Corniche_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Luxor_Corniche_R01.jpg/1280px-Luxor_Corniche_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Luxor Corniche R01.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Luxor_Corniche_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Luxor_Corniche_R01.jpg/1280px-Luxor_Corniche_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Marc Ryckaert",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luxor_Corniche_R01.jpg",
+     "score": 2
+    },
+    {
+     "file": "Luxor, Egypt, Luxor Corniche.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Luxor%2C_Egypt%2C_Luxor_Corniche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Luxor%2C_Egypt%2C_Luxor_Corniche.jpg/1280px-Luxor%2C_Egypt%2C_Luxor_Corniche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luxor,_Egypt,_Luxor_Corniche.jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "approximate"
+  },
+  {
+   "id": "deir-el-shelwit",
+   "cat": "historical",
+   "name": {
+    "ar": "دير الشلويط",
+    "en": "Deir el-Shelwit (Temple of Isis)"
+   },
+   "city": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "lat": 25.6952,
+   "lng": 32.5784,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "معبد صغير للإلهة إيزيس من العصر اليوناني الروماني على الضفة الغربية للنيل، على بعد نحو كيلومتر من قصر الملك أمنحتب الثالث في الملقطة و4 كم جنوب مدينة هابو. بدأ بناؤه نحو بداية القرن الأول الميلادي، وتزين جدرانه خراطيش أباطرة رومان مثل هادريان وأنطونيوس بيوس، وهو المعبد الوحيد في المنطقة المكرس لإيزيس لا لثالوث طيبة.",
+    "en": "A small Graeco-Roman temple of the goddess Isis on the West Bank of the Nile, about 1 km from Amenhotep III’s palace at Malkata and 4 km south of Medinet Habu. Built from around the early 1st century CE, its walls bear cartouches of Roman emperors such as Hadrian and Antoninus Pius; it is the only temple in the area dedicated to Isis rather than the Theban Triad."
+   },
+   "transport": {
+    "ar": "سيارة خاصة من مدينة هابو جنوباً نحو 4 كم في البر الغربي؛ لا توجد مواصلات عامة مباشرة.",
+    "en": "By private car about 4 km south of Medinet Habu on the West Bank; no direct public transport."
+   },
+   "nearby": {
+    "ar": [
+     "معبد مدينة هابو",
+     "قصر الملقطة"
+    ],
+    "en": [
+     "Medinet Habu Temple",
+     "Malkata Palace (Palace of Amenhotep III)"
+    ]
+   },
+   "source": "Wikipedia (Deir el-Shelwit)",
+   "photoQuery": "Deir el-Shelwit temple Luxor Isis",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ec/ShelwitTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ec/ShelwitTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "ShelwitTemple.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/ShelwitTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ec/ShelwitTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ShelwitTemple.jpg",
+     "score": 2
+    },
+    {
+     "file": "Deir el-Shelwit Isis Temple eastern view.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Deir_el-Shelwit_Isis_Temple_eastern_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Deir_el-Shelwit_Isis_Temple_eastern_view.jpg/1280px-Deir_el-Shelwit_Isis_Temple_eastern_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "HoremWeb",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deir_el-Shelwit_Isis_Temple_eastern_view.jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "malkata-palace",
+   "cat": "historical",
+   "name": {
+    "ar": "قصر الملقطة",
+    "en": "Malkata Palace (Palace of Amenhotep III)"
+   },
+   "city": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "lat": 25.71527778,
+   "lng": 32.59111111,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مجمع قصور الملك أمنحتب الثالث من الأسرة الثامنة عشرة (القرن الرابع عشر ق.م) على الضفة الغربية لطيبة، جنوب مدينة هابو، وكان المقر الملكي الرئيسي للملك في أواخر حكمه. يضم قصوراً سكنية وقاعات استقبال ومعبداً لآمون وبحيرة احتفالية ضخمة، وما زالت أساساته من الطوب اللبن ظاهرة في الصحراء على مساحة نحو 50 هكتاراً.",
+    "en": "The palace complex of King Amenhotep III of the 18th Dynasty (14th century BC) on the Theban West Bank, south of Medinet Habu, and the king’s main residence in the later part of his reign. It holds residential palaces, audience halls, a temple of Amun and a huge ceremonial lake; its mud-brick foundations still show in the desert across about 50 hectares."
+   },
+   "transport": {
+    "ar": "سيارة أو تاكسي من البر الغربي بالأقصر جنوب مدينة هابو؛ لا توجد شباك تذاكر أو مركز زوار في الموقع.",
+    "en": "By car or taxi from Luxor’s West Bank, south of Medinet Habu; there is no ticket booth or visitor centre at the site."
+   },
+   "nearby": {
+    "ar": [
+     "معبد مدينة هابو",
+     "دير الشلويط",
+     "تمثالا ممنون"
+    ],
+    "en": [
+     "Medinet Habu Temple",
+     "Deir el-Shelwit (Temple of Isis)",
+     "Colossi of Memnon"
+    ]
+   },
+   "source": "Wikipedia (Malkata)",
+   "photoQuery": "Malkata palace Amenhotep III Luxor",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/58/Malkata_from_the_air.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/58/Malkata_from_the_air.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "Malkata from the air.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Malkata_from_the_air.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/58/Malkata_from_the_air.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "en:User:Markh",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malkata_from_the_air.jpg",
+     "score": 2
+    },
+    {
+     "file": "MalqataSite.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/MalqataSite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c6/MalqataSite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:MalqataSite.jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "temple-of-montu-tod",
+   "cat": "historical",
+   "name": {
+    "ar": "معبد منتو في الطود",
+    "en": "Temple of Montu at El-Tod"
+   },
+   "city": {
+    "ar": "الطود",
+    "en": "El-Tod"
+   },
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "lat": 25.58305556,
+   "lng": 32.53361111,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "30–45 دقيقة",
+    "en": "30–45 minutes"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "معبد الإله منتو، إله الحرب برأس الصقر، في بلدة الطود القديمة (جرتي) على بعد نحو 20 كم جنوب غرب الأقصر. يعود تاريخ الموقع إلى الدولة القديمة، ويضم المعبد الحالي إضافات من سنوسرت الأول وتحتمس الثالث وبطليموس الثامن، واشتهر بكنز الطود الذي عُثر عليه عام 1936 وفيه أوانٍ فضية ولازورد من بلاد ما بين النهرين.",
+    "en": "The temple of Montu, the falcon-headed god of war, at the ancient town of Tod (Djerty), about 20 km southwest of Luxor. The site dates to the Old Kingdom, and the present temple holds additions by Senusret I, Thutmose III and Ptolemy VIII; it is famous for the Tod Treasure found in 1936, with silver vessels and lapis lazuli from Mesopotamia."
+   },
+   "transport": {
+    "ar": "سيارة أو تاكسي من الأقصر جنوباً نحو 20 كم، ويمكن الجمع بينه وبين أرمنت وإسنا في رحلة واحدة.",
+    "en": "By car or taxi about 20 km south of Luxor; it can be combined with Armant and Esna in one trip."
+   },
+   "nearby": {
+    "ar": [
+     "معبد منتو في أرمنت",
+     "معبد منتو في مدامود"
+    ],
+    "en": [
+     "Temple of Montu at Armant (Hermonthis)",
+     "Temple of Montu at Medamud"
+    ]
+   },
+   "source": "Wikipedia (El-Tod)",
+   "photoQuery": "El-Tod temple Montu Luxor",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/99/Tod_Temple_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Tod_Temple_R01.jpg/1280px-Tod_Temple_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Tod Temple R01.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Tod_Temple_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Tod_Temple_R01.jpg/1280px-Tod_Temple_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Marc Ryckaert",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tod_Temple_R01.jpg",
+     "score": 2
+    },
+    {
+     "file": "El-Tod 21.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/El-Tod_21.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/El-Tod_21.JPG/1280px-El-Tod_21.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Olaf Tausch",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:El-Tod_21.JPG",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "armant-montu-temple",
+   "cat": "historical",
+   "name": {
+    "ar": "معبد منتو في أرمنت",
+    "en": "Temple of Montu at Armant (Hermonthis)"
+   },
+   "city": {
+    "ar": "أرمنت",
+    "en": "Armant"
+   },
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "lat": 25.61666667,
+   "lng": 32.53333333,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "نحو 45 دقيقة",
+    "en": "About 45 minutes"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أطلال معبد منتو في أرمنت القديمة (هرمونثيس)، المركز الرئيسي لعبادة إله الحرب منتو وموطن ثيران بوخيس المقدسة، على بعد نحو 19 كم جنوب الأقصر. بقي من المعبد صرح تحتمس الثالث وبقايا متناثرة بعد تفكيك مبنى الولادة الذي أضافته كليوباترا السابعة في القرن التاسع عشر لبناء مصنع للسكر، وتقع مقبرة الثيران (البوخيوم) على حافة الصحراء شمال المدينة.",
+    "en": "The ruins of the Temple of Montu at ancient Armant (Hermonthis), the main cult centre of the war god Montu and home of the sacred Buchis bulls, about 19 km south of Luxor. Only the pylon of Thutmose III and scattered remains survive, after the birth house added by Cleopatra VII was dismantled in the 19th century to build a sugar factory; the bull necropolis (Bucheum) lies on the desert edge north of the town."
+   },
+   "transport": {
+    "ar": "سيارة أو تاكسي من الأقصر على طريق البر الغربي (نحو 30 دقيقة)؛ يُنصح بالتأكد من إمكانية الدخول محلياً قبل الذهاب.",
+    "en": "By car or taxi from Luxor along the West Bank road (about 30 minutes); confirm access locally before going."
+   },
+   "nearby": {
+    "ar": [
+     "معبد منتو في الطود",
+     "معبد خنوم في إسنا"
+    ],
+    "en": [
+     "Temple of Montu at El-Tod",
+     "Temple of Khnum at Esna"
+    ]
+   },
+   "source": "Wikipedia (Armant, Egypt)",
+   "photoQuery": "Armant temple Montu Hermonthis Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Erment_%28Hermonthis%29%2C_Vue_G%C3%A9n%C3%A9rale_des_Ruines_-Temple_et_Mammisi_MET_DP71387.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Erment_%28Hermonthis%29%2C_Vue_G%C3%A9n%C3%A9rale_des_Ruines_-Temple_et_Mammisi_MET_DP71387.jpg/1280px-Erment_%28Hermonthis%29%2C_Vue_G%C3%A9n%C3%A9rale_des_Ruines_-Temple_et_Mammisi_MET_DP71387.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Erment (Hermonthis), Vue Générale des Ruines -Temple et Mammisi MET DP71387.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Erment_%28Hermonthis%29%2C_Vue_G%C3%A9n%C3%A9rale_des_Ruines_-Temple_et_Mammisi_MET_DP71387.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Erment_%28Hermonthis%29%2C_Vue_G%C3%A9n%C3%A9rale_des_Ruines_-Temple_et_Mammisi_MET_DP71387.jpg/1280px-Erment_%28Hermonthis%29%2C_Vue_G%C3%A9n%C3%A9rale_des_Ruines_-Temple_et_Mammisi_MET_DP71387.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Félix Teynard / Imprimerie photographique H. de Fonteny et Cie",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erment_(Hermonthis),_Vue_G%C3%A9n%C3%A9rale_des_Ruines_-Temple_et_Mammisi_MET_DP71387.jpg",
+     "score": 2
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "fatimid-cemetery-aswan",
+   "cat": "historical",
+   "name": {
+    "ar": "الجبانة الفاطمية بأسوان",
+    "en": "Fatimid Cemetery of Aswan"
+   },
+   "city": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "lat": 24.0778139,
+   "lng": 32.8918514,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "45–75 دقيقة",
+    "en": "45–75 minutes"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جبانة إسلامية تاريخية على الطرف الجنوبي الشرقي لأسوان قرب المسلة الناقصة، تضم مئات المقابر والأضرحة المقببة من الطوب اللبن، معظمها من العصر الفاطمي (969–1171م)، واستُخدمت من القرن الثاني الهجري حتى العصر المملوكي. سُجلت عام 1979 ضمن موقع التراث العالمي «آثار النوبة من أبو سمبل إلى فيلة»، وتضم قباباً مثل قبة السبعين ولياً.",
+    "en": "A historic Islamic necropolis on the southeastern edge of Aswan near the Unfinished Obelisk, with hundreds of mud-brick domed tombs and mausolea, mostly Fatimid (969–1171 CE), in use from the 2nd century AH to the Mamluk period. Inscribed in 1979 as part of the UNESCO World Heritage site 'Nubian Monuments from Abu Simbel to Philae', it includes domes such as that of the Seventy-Seven Walis."
+   },
+   "transport": {
+    "ar": "تاكسي من وسط أسوان أو سيراً من المسلة الناقصة (نحو 500 متر جنوباً).",
+    "en": "By taxi from central Aswan, or on foot from the Unfinished Obelisk (about 500 m south)."
+   },
+   "nearby": {
+    "ar": [
+     "المسلة الناقصة",
+     "المتحف النوبي"
+    ],
+    "en": [
+     "Unfinished Obelisk",
+     "Nubian Museum"
+    ]
+   },
+   "source": "UNESCO / turbeh.com (Fatimid Cemetery of Aswan)",
+   "photoQuery": "Fatimid Cemetery Aswan Islamic tombs",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fatimid_Cemetery_at_Aswan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Fatimid_Cemetery_at_Aswan.jpg/1280px-Fatimid_Cemetery_at_Aswan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Fatimid Cemetery at Aswan.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fatimid_Cemetery_at_Aswan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Fatimid_Cemetery_at_Aswan.jpg/1280px-Fatimid_Cemetery_at_Aswan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Hatem Moushir",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fatimid_Cemetery_at_Aswan.jpg",
+     "score": 2
+    },
+    {
+     "file": "Aswan,fatimid cem.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Aswan%2Cfatimid_cem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Aswan%2Cfatimid_cem.jpg/1280px-Aswan%2Cfatimid_cem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Bertramz",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aswan,fatimid_cem.jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "temple-of-amada",
+   "cat": "historical",
+   "name": {
+    "ar": "معبد عمادة",
+    "en": "Temple of Amada"
+   },
+   "city": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "lat": 22.73115,
+   "lng": 32.26261,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أقدم معبد مصري باقٍ في النوبة، بناه تحتمس الثالث وابنه أمنحتب الثاني في الأسرة الثامنة عشرة (القرن الخامس عشر ق.م) وكرّساه لآمون رع ورع حور أختي، وأضاف تحتمس الرابع قاعة الأعمدة. نُقل المعبد عامي 1964–1965 إلى موقع أعلى ضمن الحملة الدولية لإنقاذ آثار النوبة، وسُجل في قائمة اليونسكو عام 1979، ويُزار عادة من رحلات بحيرة ناصر.",
+    "en": "The oldest surviving Egyptian temple in Nubia, built by Thutmose III and his son Amenhotep II in the 18th Dynasty (15th century BC) and dedicated to Amun-Ra and Ra-Horakhty, with a pillared hall added by Thutmose IV. It was moved in 1964–65 to higher ground during the International Campaign to Save the Monuments of Nubia, inscribed by UNESCO in 1979, and is normally visited from Lake Nasser cruises."
+   },
+   "transport": {
+    "ar": "برحلات بحيرة ناصر السياحية بين أسوان وأبو سمبل؛ لا يمكن الوصول إليه براً بسهولة.",
+    "en": "By Lake Nasser cruise between Aswan and Abu Simbel; not easily reached by road."
+   },
+   "nearby": {
+    "ar": [
+     "معبد الدر",
+     "معبدا أبو سمبل"
+    ],
+    "en": [
+     "Temple of Derr",
+     "Abu Simbel Temples"
+    ]
+   },
+   "source": "Wikipedia (Temple of Amada) / UNESCO",
+   "photoQuery": "Temple of Amada Lake Nasser Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b1/AmadaTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b1/AmadaTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "AmadaTemple.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/AmadaTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b1/AmadaTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:AmadaTemple.jpg",
+     "score": 2
+    },
+    {
+     "file": "Tempel Amada 008.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Tempel_Amada_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Tempel_Amada_008.jpg/1280px-Tempel_Amada_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Olaf Tausch",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tempel_Amada_008.jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "temple-of-derr",
+   "cat": "historical",
+   "name": {
+    "ar": "معبد الدر",
+    "en": "Temple of Derr"
+   },
+   "city": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "lat": 22.73115,
+   "lng": 32.26261,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "معبد منحوت في الصخر بناه رمسيس الثاني في الأسرة التاسعة عشرة وكرّسه لرع حور أختي وآمون رع وبتاح، وكان المعبد الوحيد في النوبة على الضفة الشرقية للنيل. نُقل عام 1964 إلى الضفة الغربية مع معبد عمادة ضمن حملة اليونسكو لإنقاذ آثار النوبة، ويقف على بعد أمتار من معبد عمادة في موقع عمادة الجديدة على بحيرة ناصر.",
+    "en": "A rock-cut temple built by Ramesses II in the 19th Dynasty and dedicated to Ra-Horakhty, Amun-Ra and Ptah; it was the only temple in Nubia on the east bank of the Nile. It was moved in 1964 to the west bank together with the Temple of Amada during the UNESCO campaign to save the monuments of Nubia, and stands a few metres from Amada at New Amada on Lake Nasser."
+   },
+   "transport": {
+    "ar": "برحلات بحيرة ناصر السياحية بين أسوان وأبو سمبل، ضمن محطة عمادة الجديدة.",
+    "en": "By Lake Nasser cruise between Aswan and Abu Simbel, at the New Amada stop."
+   },
+   "nearby": {
+    "ar": [
+     "معبد عمادة",
+     "معبدا أبو سمبل"
+    ],
+    "en": [
+     "Temple of Amada",
+     "Abu Simbel Temples"
+    ]
+   },
+   "source": "Wikipedia (New Amada) / World History Encyclopedia",
+   "photoQuery": "Temple of Derr Nubia Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Templo_de_Derr-Egipto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Templo_de_Derr-Egipto.jpg/1280px-Templo_de_Derr-Egipto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Templo de Derr-Egipto.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Templo_de_Derr-Egipto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Templo_de_Derr-Egipto.jpg/1280px-Templo_de_Derr-Egipto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Alberto-g-rovi",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Templo_de_Derr-Egipto.jpg",
+     "score": 2
+    },
+    {
+     "file": "Temple Al-derr - panoramio.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Temple_Al-derr_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Temple_Al-derr_-_panoramio.jpg/1280px-Temple_Al-derr_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "youssef_alam",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_Al-derr_-_panoramio.jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "approximate"
+  },
+  {
+   "id": "temple-of-dakka",
+   "cat": "historical",
+   "name": {
+    "ar": "معبد الدكة",
+    "en": "Temple of Dakka"
+   },
+   "city": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "lat": 22.80099722,
+   "lng": 32.54574722,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "معبد الإله تحوت، إله الحكمة والكتابة، في النوبة السفلى، بدأه الملك النوبي أرقماني في القرن الثالث ق.م وأكمله البطالمة والأباطرة الرومان، ويتميز بصرحه البالغ ارتفاعه 12 متراً. فُكك المعبد في الستينيات وأُعيد بناؤه في موقع وادي السبوع الجديد على الضفة الغربية لبحيرة ناصر بجانب معبدي وادي السبوع والمحارقة، وسُجل ضمن آثار النوبة باليونسكو عام 1979.",
+    "en": "A temple of Thoth, god of wisdom and writing, in Lower Nubia, begun by the Nubian king Arqamani in the 3rd century BC and completed by the Ptolemies and Roman emperors, noted for its 12-metre pylon. It was dismantled in the 1960s and rebuilt at New Wadi es-Sebua on the west bank of Lake Nasser beside the temples of Wadi es-Sebua and Maharraqa, and inscribed with the Nubian Monuments by UNESCO in 1979."
+   },
+   "transport": {
+    "ar": "برحلات بحيرة ناصر السياحية بين أسوان وأبو سمبل، ضمن محطة وادي السبوع الجديد.",
+    "en": "By Lake Nasser cruise between Aswan and Abu Simbel, at the New Wadi es-Sebua stop."
+   },
+   "nearby": {
+    "ar": [
+     "معبد وادي السبوع",
+     "معبد كلابشة"
+    ],
+    "en": [
+     "Temple of Wadi es-Sebua",
+     "Temple of Kalabsha"
+    ]
+   },
+   "source": "Wikipedia (Temple of Dakka) / World History Encyclopedia",
+   "photoQuery": "Temple of Dakka Lake Nasser Thoth",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/80/Tempel_Dakka_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Tempel_Dakka_02.jpg/1280px-Tempel_Dakka_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Tempel Dakka 02.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Tempel_Dakka_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Tempel_Dakka_02.jpg/1280px-Tempel_Dakka_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Olaf Tausch",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tempel_Dakka_02.jpg",
+     "score": 2
+    },
+    {
+     "file": "Templo de dakka-lago nasser-2007 (2).JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Templo_de_dakka-lago_nasser-2007_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Templo_de_dakka-lago_nasser-2007_%282%29.JPG/1280px-Templo_de_dakka-lago_nasser-2007_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Alberto-g-rovi",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Templo_de_dakka-lago_nasser-2007_(2).JPG",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "el-gouna",
+   "cat": "entertainment",
+   "name": {
+    "ar": "الجونة",
+    "en": "El Gouna"
+   },
+   "city": {
+    "ar": "الجونة",
+    "en": "El Gouna"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 27.385,
+   "lng": 33.67916667,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "يوم كامل",
+    "en": "Full day"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدينة سياحية على البحر الأحمر على بعد 20 كم شمال الغردقة، بُنيت حول بحيرات وشواطئ صناعية، وتشتهر بالمارينا وملاعب الجولف ورياضة الكايت سيرف، وتستضيف مهرجان الجونة السينمائي.",
+    "en": "A resort town on the Red Sea 20 km north of Hurghada, built around lagoons and beaches, known for its marinas, golf courses and kitesurfing, and host of the El Gouna Film Festival."
+   },
+   "transport": {
+    "ar": "على بعد 20 كم شمال الغردقة؛ تاكسي أو أوبر من الغردقة.",
+    "en": "20 km north of Hurghada; taxi or Uber from Hurghada."
+   },
+   "nearby": {
+    "ar": [
+     "الغردقة — شواطئ البحر الأحمر",
+     "جزيرة الجفتون",
+     "سهل حشيش"
+    ],
+    "en": [
+     "Hurghada — Red Sea Beaches",
+     "Giftun Island",
+     "Sahl Hasheesh"
+    ]
+   },
+   "source": "Wikipedia (El Gouna)",
+   "photoQuery": "El Gouna Egypt lagoon",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/51/El_Gouna_-_Lagoon_from_a_footbridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/El_Gouna_-_Lagoon_from_a_footbridge.jpg/1280px-El_Gouna_-_Lagoon_from_a_footbridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "El Gouna - Lagoon from a footbridge.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/El_Gouna_-_Lagoon_from_a_footbridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/El_Gouna_-_Lagoon_from_a_footbridge.jpg/1280px-El_Gouna_-_Lagoon_from_a_footbridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Alena Belova for Exhibo",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Gouna_-_Lagoon_from_a_footbridge.jpg",
+     "score": 2
+    },
+    {
+     "file": "El Gouna - Lagoon by the golf course.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/El_Gouna_-_Lagoon_by_the_golf_course.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/El_Gouna_-_Lagoon_by_the_golf_course.jpg/1280px-El_Gouna_-_Lagoon_by_the_golf_course.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Alena Belova for Exhibo",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Gouna_-_Lagoon_by_the_golf_course.jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "marsa-alam",
+   "cat": "entertainment",
+   "name": {
+    "ar": "مرسى علم",
+    "en": "Marsa Alam"
+   },
+   "city": {
+    "ar": "مرسى علم",
+    "en": "Marsa Alam"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 25.06666667,
+   "lng": 34.9,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "يوم كامل",
+    "en": "Full day"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدينة سياحية في جنوب شرق مصر على الشاطئ الغربي للبحر الأحمر، وبوابة الوصول إلى أشهر مواقع الغوص في الجنوب مثل شعاب إلفنستون وسطايح وخليج أبو دباب.",
+    "en": "A tourist town in south-eastern Egypt on the western shore of the Red Sea, and the gateway to the south's best-known dive sites such as Elphinstone Reef, Sataya Reef and Abu Dabbab Bay."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "بورتو غالب",
+     "خليج أبو دباب",
+     "شرم اللولي"
+    ],
+    "en": [
+     "Port Ghalib",
+     "Abu Dabbab Bay",
+     "Sharm El Luli"
+    ]
+   },
+   "source": "Wikipedia (Marsa Alam)",
+   "photoQuery": "Marsa Alam Egypt beach",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Marsa_Alam_R02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Marsa_Alam_R02.jpg/1280px-Marsa_Alam_R02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Marsa Alam R02.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Marsa_Alam_R02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Marsa_Alam_R02.jpg/1280px-Marsa_Alam_R02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Marc Ryckaert (MJJR)",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marsa_Alam_R02.jpg",
+     "score": 2
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "st-anthony-monastery",
+   "cat": "religious",
+   "name": {
+    "ar": "دير الأنبا أنطونيوس",
+    "en": "Monastery of Saint Anthony"
+   },
+   "city": {
+    "ar": "الزعفرانة",
+    "en": "Zaafarana"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 28.923833,
+   "lng": 32.3504237,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعتان إلى 3 ساعات",
+    "en": "2–3 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "دير قبطي أرثوذكسي في واحة بالصحراء الشرقية شمال محافظة البحر الأحمر، على بعد نحو 334 كم جنوب شرق القاهرة. أسسه أتباع الأنبا أنطونيوس في القرن الرابع، وهو من أقدم الأديرة المسيحية في العالم، ويضم كنائس ومكتبة وحصناً قديماً.",
+    "en": "A Coptic Orthodox monastery in an oasis in the Eastern Desert in the northern Red Sea Governorate, about 334 km south-east of Cairo. Founded by followers of Saint Anthony in the 4th century, it is among the oldest Christian monasteries in the world, with churches, a library and an old keep."
+   },
+   "transport": {
+    "ar": "من طريق القاهرة – الغردقة عبر الزعفرانة، ثم طريق جبلي إلى الدير؛ يُفضل سيارة خاصة أو رحلة منظمة.",
+    "en": "From the Cairo–Hurghada road via Zaafarana, then a mountain road to the monastery; a private car or organised trip is best."
+   },
+   "nearby": {
+    "ar": [
+     "دير الأنبا بولا"
+    ],
+    "en": [
+     "Monastery of Saint Paul"
+    ]
+   },
+   "source": "Wikipedia (Monastery of Saint Anthony)",
+   "photoQuery": "Monastery of Saint Anthony Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/de/St._Anthony%27s_Monastery_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/St._Anthony%27s_Monastery_2006.jpg/1280px-St._Anthony%27s_Monastery_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "St. Anthony's Monastery 2006.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/St._Anthony%27s_Monastery_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/St._Anthony%27s_Monastery_2006.jpg/1280px-St._Anthony%27s_Monastery_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Tentoila (talk)",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Anthony%27s_Monastery_2006.jpg",
+     "score": 2
+    },
+    {
+     "file": "Monastery of Saint Anthony - Keep.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Monastery_of_Saint_Anthony_-_Keep.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Monastery_of_Saint_Anthony_-_Keep.jpg/1280px-Monastery_of_Saint_Anthony_-_Keep.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Alena Belova for Exhibo",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Keep.jpg",
+     "score": 1
+    },
+    {
+     "file": "Monastery of Saint Anthony - Courtyard.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Monastery_of_Saint_Anthony_-_Courtyard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Monastery_of_Saint_Anthony_-_Courtyard.jpg/1280px-Monastery_of_Saint_Anthony_-_Courtyard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Alena Belova for Exhibo",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Courtyard.jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "st-paul-monastery",
+   "cat": "religious",
+   "name": {
+    "ar": "دير الأنبا بولا",
+    "en": "Monastery of Saint Paul the Anchorite"
+   },
+   "city": {
+    "ar": "الزعفرانة",
+    "en": "Zaafarana"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 28.84666667,
+   "lng": 32.55166667,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعتان إلى 3 ساعات",
+    "en": "2–3 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "دير قبطي أرثوذكسي في الصحراء الشرقية قرب جبال البحر الأحمر، على بعد نحو 405 كم جنوب شرق القاهرة، ويُعرف أيضاً بدير النمور. بُني حول المغارة التي عاش فيها الأنبا بولا الناسك، وفيه كنيسة المغارة الشهيرة.",
+    "en": "A Coptic Orthodox monastery in the Eastern Desert near the Red Sea Mountains, about 405 km south-east of Cairo, also known as the Monastery of the Tigers. It was built around the cave where Saint Paul the Anchorite lived, and holds the famous Cave Church."
+   },
+   "transport": {
+    "ar": "من طريق القاهرة – الغردقة عبر الزعفرانة، ثم طريق جبلي إلى الدير؛ يُفضل سيارة خاصة أو رحلة منظمة.",
+    "en": "From the Cairo–Hurghada road via Zaafarana, then a mountain road to the monastery; a private car or organised trip is best."
+   },
+   "nearby": {
+    "ar": [
+     "دير الأنبا أنطونيوس"
+    ],
+    "en": [
+     "Monastery of Saint Anthony"
+    ]
+   },
+   "source": "Wikipedia (Monastery of Saint Paul the Anchorite)",
+   "photoQuery": "Monastery of Saint Paul Egypt Red Sea",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/80/Monastery_Of_St_Paul_The_Anchorite_%2C_The_Cave_Church%2C_Red_Sea_%2C_Egypt_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Monastery_Of_St_Paul_The_Anchorite_%2C_The_Cave_Church%2C_Red_Sea_%2C_Egypt_.jpg/1280px-Monastery_Of_St_Paul_The_Anchorite_%2C_The_Cave_Church%2C_Red_Sea_%2C_Egypt_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Monastery Of St Paul The Anchorite , The Cave Church, Red Sea , Egypt .jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Monastery_Of_St_Paul_The_Anchorite_%2C_The_Cave_Church%2C_Red_Sea_%2C_Egypt_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Monastery_Of_St_Paul_The_Anchorite_%2C_The_Cave_Church%2C_Red_Sea_%2C_Egypt_.jpg/1280px-Monastery_Of_St_Paul_The_Anchorite_%2C_The_Cave_Church%2C_Red_Sea_%2C_Egypt_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Theophorus.Ig",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monastery_Of_St_Paul_The_Anchorite_,_The_Cave_Church,_Red_Sea_,_Egypt_.jpg",
+     "score": 2
+    },
+    {
+     "file": "A Path in Saint Paul Monastery, Egypt (HDR) (3687207090).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/A_Path_in_Saint_Paul_Monastery%2C_Egypt_%28HDR%29_%283687207090%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/dc/A_Path_in_Saint_Paul_Monastery%2C_Egypt_%28HDR%29_%283687207090%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Andrew A. Shenouda from Riyadh, Saudi Arabia",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Path_in_Saint_Paul_Monastery,_Egypt_(HDR)_(3687207090).jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "nuweiba",
+   "cat": "entertainment",
+   "name": {
+    "ar": "نويبع",
+    "en": "Nuweiba"
+   },
+   "city": {
+    "ar": "نويبع",
+    "en": "Nuweiba"
+   },
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "lat": 29.035,
+   "lng": 34.661667,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "يوم كامل",
+    "en": "Full day"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدينة ساحلية في شرق شبه جزيرة سيناء على خليج العقبة، تشتهر بشواطئها الهادئة ومخيماتها البدوية وشعابها المرجانية، وهي ميناء العبّارة إلى العقبة وبوابة رحلات الوادي الملون والوادي الأبيض.",
+    "en": "A coastal town in the eastern Sinai Peninsula on the Gulf of Aqaba, known for its quiet beaches, Bedouin camps and coral reefs; it is the ferry port to Aqaba and the gateway to the Coloured Canyon and White Canyon trips."
+   },
+   "transport": {
+    "ar": "على الطريق الساحلي بين طابا ودهب على خليج العقبة.",
+    "en": "On the coastal road between Taba and Dahab on the Gulf of Aqaba."
+   },
+   "nearby": {
+    "ar": [
+     "الوادي الملون",
+     "الوادي الأبيض",
+     "جزيرة فرعون"
+    ],
+    "en": [
+     "Coloured Canyon",
+     "White Canyon",
+     "Pharaoh's Island"
+    ]
+   },
+   "source": "Wikipedia (Nuweiba)",
+   "photoQuery": "Nuweiba Egypt beach",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nuweiba%2C_Beach%2C_Red_Sea%2C_Sinai%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Nuweiba%2C_Beach%2C_Red_Sea%2C_Sinai%2C_Egypt.jpg/1280px-Nuweiba%2C_Beach%2C_Red_Sea%2C_Sinai%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Nuweiba, Beach, Red Sea, Sinai, Egypt.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nuweiba%2C_Beach%2C_Red_Sea%2C_Sinai%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Nuweiba%2C_Beach%2C_Red_Sea%2C_Sinai%2C_Egypt.jpg/1280px-Nuweiba%2C_Beach%2C_Red_Sea%2C_Sinai%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nuweiba,_Beach,_Red_Sea,_Sinai,_Egypt.jpg",
+     "score": 2
+    },
+    {
+     "file": "Nuweiba, Beach, Sinai, Egypt.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Nuweiba%2C_Beach%2C_Sinai%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Nuweiba%2C_Beach%2C_Sinai%2C_Egypt.jpg/1280px-Nuweiba%2C_Beach%2C_Sinai%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nuweiba,_Beach,_Sinai,_Egypt.jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "wadi-feiran",
+   "cat": "safari",
+   "name": {
+    "ar": "وادي فيران",
+    "en": "Wadi Feiran"
+   },
+   "city": {
+    "ar": "سانت كاترين",
+    "en": "Saint Catherine"
+   },
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "lat": 28.7187,
+   "lng": 33.6202,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "نصف يوم",
+    "en": "Half day"
+   },
+   "season": {
+    "ar": "أكتوبر – أبريل",
+    "en": "October – April"
+   },
+   "desc": {
+    "ar": "أكبر وأوسع أودية جنوب سيناء، ينبع من الجبال حول دير سانت كاترين على ارتفاع 2500 متر، وفيه واحة نخيل كبيرة. يُعد من المواقع المرجحة لرفيديم، محطة الخروج التي ضرب فيها موسى الصخرة.",
+    "en": "The largest and widest wadi in southern Sinai, rising from the mountains around Saint Catherine's Monastery at 2,500 m, with a large palm oasis. It is one of the alleged sites of Rephidim, the Exodus station where Moses struck the rock."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "دير سانت كاترين",
+     "جبل كاترين"
+    ],
+    "en": [
+     "Saint Catherine's Monastery",
+     "Mount Catherine"
+    ]
+   },
+   "source": "Wikipedia (Wadi Feiran)",
+   "photoQuery": "Wadi Feiran Sinai oasis",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Sinai._Oasis_in_Wady_Feiran%2C_and_Jebel_Serbal._LOC_matpc.07237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sinai._Oasis_in_Wady_Feiran%2C_and_Jebel_Serbal._LOC_matpc.07237.jpg/1280px-Sinai._Oasis_in_Wady_Feiran%2C_and_Jebel_Serbal._LOC_matpc.07237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Sinai. Oasis in Wady Feiran, and Jebel Serbal. LOC matpc.07237.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Sinai._Oasis_in_Wady_Feiran%2C_and_Jebel_Serbal._LOC_matpc.07237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sinai._Oasis_in_Wady_Feiran%2C_and_Jebel_Serbal._LOC_matpc.07237.jpg/1280px-Sinai._Oasis_in_Wady_Feiran%2C_and_Jebel_Serbal._LOC_matpc.07237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Matson Collection",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sinai._Oasis_in_Wady_Feiran,_and_Jebel_Serbal._LOC_matpc.07237.jpg",
+     "score": 2
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "white-canyon-sinai",
+   "cat": "safari",
+   "name": {
+    "ar": "الوادي الأبيض",
+    "en": "White Canyon"
+   },
+   "city": {
+    "ar": "نويبع",
+    "en": "Nuweiba"
+   },
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "lat": 28.8866884,
+   "lng": 34.4262732,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "يوم كامل",
+    "en": "Full day"
+   },
+   "season": {
+    "ar": "أكتوبر – أبريل",
+    "en": "October – April"
+   },
+   "desc": {
+    "ar": "وادٍ رملي أبيض من الحجر الرملي المتآكل قرب نويبع، أرضيته رمل أبيض ناعم وجدرانه منحوتة بأشكال ملساء. يُزار في رحلات اليوم الكامل بسيارات الدفع الرباعي من دهب وطابا ونويبع، والمشي فيه نحو ساعة حتى واحة عين خضرة.",
+    "en": "A white sandstone canyon near Nuweiba, its floor covered in fine white sand and its walls carved into smooth curves. It is visited on full-day 4x4 trips from Dahab, Taba and Nuweiba, with about an hour's walk through it to the Ain Khudra oasis."
+   },
+   "transport": {
+    "ar": "رحلة يوم كامل بسيارة دفع رباعي مع مرشد من دهب أو طابا أو نويبع.",
+    "en": "Full-day 4x4 trip with a guide from Dahab, Taba or Nuweiba."
+   },
+   "nearby": {
+    "ar": [
+     "الوادي الملون",
+     "نويبع"
+    ],
+    "en": [
+     "Coloured Canyon",
+     "Nuweiba"
+    ]
+   },
+   "source": "Dahab Safari (dahabsafari.com)",
+   "photoQuery": "White Canyon Sinai",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e2/White_canyon%2C_Sinai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/White_canyon%2C_Sinai.jpg/1280px-White_canyon%2C_Sinai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "White canyon, Sinai.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/White_canyon%2C_Sinai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/White_canyon%2C_Sinai.jpg/1280px-White_canyon%2C_Sinai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Tommy from Arad",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_canyon,_Sinai.jpg",
+     "score": 2
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "balat-dakhla",
+   "cat": "historical",
+   "name": {
+    "ar": "بلاط",
+    "en": "Balat"
+   },
+   "city": {
+    "ar": "بلاط",
+    "en": "Balat"
+   },
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "lat": 25.564031,
+   "lng": 29.265819,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "بلدة صغيرة في الطرف الشرقي لواحة الداخلة، ومركزها القديم قرية إسلامية من العصور الوسطى ببيوت من الطوب اللبن وشوارع مسقوفة ضيقة لم تتغير كثيراً منذ القرن الرابع عشر. قريباً منها مستوطنة عين أصيل من الدولة القديمة ومقابر قلة الضبعة.",
+    "en": "A small town at the eastern end of Dakhla Oasis whose old centre is a medieval Islamic village of mud-brick houses and covered lanes, little changed since the 14th century. Nearby are the Old Kingdom settlement of Ain Asil and the mastaba tombs of Qila el-Dabba."
+   },
+   "transport": {
+    "ar": "شرق مدينة موط في واحة الداخلة؛ تُزار بسيارة خاصة مع سائق.",
+    "en": "East of Mut town in Dakhla Oasis; visit by private car with a driver."
+   },
+   "nearby": {
+    "ar": [
+     "قرية القصر الإسلامية",
+     "معبد دير الحجر"
+    ],
+    "en": [
+     "Al-Qasr Islamic Village",
+     "Deir el-Hagar Temple"
+    ]
+   },
+   "source": "Wikipedia (Balat, Egypt)",
+   "photoQuery": "Balat Dakhla Oasis old village",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/1a/BalatOldVillage4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1a/BalatOldVillage4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "BalatOldVillage4.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/BalatOldVillage4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1a/BalatOldVillage4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:BalatOldVillage4.jpg",
+     "score": 2
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "kharga-museum",
+   "cat": "cultural",
+   "name": {
+    "ar": "متحف آثار الوادي الجديد",
+    "en": "New Valley Museum (Kharga Museum)"
+   },
+   "city": {
+    "ar": "الخارجة",
+    "en": "Kharga"
+   },
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "lat": 25.456678,
+   "lng": 30.545879,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف آثار من طابقين في مدينة الخارجة، بُني من الطوب اللبن على طراز مقابر البجوات القريبة، ويعرض آثاراً عُثر عليها في واحتي الخارجة والداخلة من عصور ما قبل التاريخ حتى العصر الإسلامي. تذكر الوزارة أنه يضم 4087 قطعة بين العرض والمخازن.",
+    "en": "A two-storey antiquities museum in Kharga town, built of mud-brick in the style of the nearby Bagawat necropolis, displaying finds from the Kharga and Dakhla oases from prehistory to the Islamic era. The Ministry notes it holds 4,087 artefacts between display and storage."
+   },
+   "transport": {
+    "ar": "في وسط مدينة الخارجة؛ والمواقع الأثرية حولها تحتاج سيارة خاصة مع سائق.",
+    "en": "In central Kharga town; the archaeological sites around it need a private car with a driver."
+   },
+   "nearby": {
+    "ar": [
+     "معبد هيبس",
+     "جبانة البجوات",
+     "قصر الغويطة"
+    ],
+    "en": [
+     "Temple of Hibis",
+     "Bagawat Necropolis",
+     "Qasr el-Ghweita Temple"
+    ]
+   },
+   "source": "Ministry of Tourism and Antiquities (egymonuments.gov.eg)",
+   "photoQuery": "Kharga Museum Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2d/KhargaMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/KhargaMuseum.jpg/1280px-KhargaMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "KhargaMuseum.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/KhargaMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/KhargaMuseum.jpg/1280px-KhargaMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:KhargaMuseum.jpg",
+     "score": 2
+    },
+    {
+     "file": "ChargaMuseum.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/ChargaMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bc/ChargaMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ChargaMuseum.jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "badr-museum-farafra",
+   "cat": "cultural",
+   "name": {
+    "ar": "متحف بدر",
+    "en": "Badr Museum"
+   },
+   "city": {
+    "ar": "الفرافرة",
+    "en": "Farafra"
+   },
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "lat": 27.0619204,
+   "lng": 27.9684299,
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "30–45 دقيقة",
+    "en": "30–45 minutes"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف ومعرض الفنان بدر عبد المغني (مواليد 1958) في قصر الفرافرة، فنان علّم نفسه بنفسه وحوّل بيته المبني من الطوب اللبن إلى متحف عام 1990. منحوتاته ولوحاته من الرمل والطين والحجر المحلي توثّق الحياة اليومية في الواحة، والدخول دون تذكرة مع تبرع طوعي.",
+    "en": "The museum and gallery of self-taught artist Badr Abdel Moghny (born 1958) in Qasr al-Farafra; he turned his mud-brick house into a museum in 1990. His sculptures and paintings, made from local sand, mud and stone, record daily life in the oasis. Entry is free, with a voluntary contribution."
+   },
+   "transport": {
+    "ar": "في الحي القديم بقصر الفرافرة خلف المدرسة، على مسافة مشي من الفنادق الرئيسية.",
+    "en": "In the old quarter of Qasr al-Farafra behind the school, within walking distance of the main hotels."
+   },
+   "nearby": {
+    "ar": [
+     "القصور القديمة بالفرافرة",
+     "الصحراء البيضاء",
+     "بئر ستة"
+    ],
+    "en": [
+     "Old Town of Farafra",
+     "White Desert",
+     "Bir Sitta Hot Spring"
+    ]
+   },
+   "source": "Travel2Egypt (travel2egypt.org)",
+   "photoQuery": "Badr Museum Farafra oasis",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Badr_Museum_-_Farafra_oasis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Badr_Museum_-_Farafra_oasis.jpg/1280px-Badr_Museum_-_Farafra_oasis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Badr Museum - Farafra oasis.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Badr_Museum_-_Farafra_oasis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Badr_Museum_-_Farafra_oasis.jpg/1280px-Badr_Museum_-_Farafra_oasis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Ahmed Yousry Mahfouz",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badr_Museum_-_Farafra_oasis.jpg",
+     "score": 2
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "dush-temple",
+   "cat": "historical",
+   "name": {
+    "ar": "معبد دوش",
+    "en": "Temple of Dush"
+   },
+   "city": {
+    "ar": "الخارجة",
+    "en": "Kharga"
+   },
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "lat": 24.5784305,
+   "lng": 30.715438,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة",
+    "en": "1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدينة محصنة ومعبد من العصرين البطلمي والروماني في جنوب واحة الخارجة، عُرفت قديماً باسم كيسيس، وبُنيت في عهد البطالمة ثم الأباطرة دوميتيان وتراجان وهادريان. تدرجها الوزارة ضمن المواقع المفتوحة للزيارة في الخارجة.",
+    "en": "A Ptolemaic and Roman fortified temple town in the southern Kharga Oasis, known in antiquity as Kysis, built under the Ptolemies and then the emperors Domitian, Trajan and Hadrian. The Ministry lists it among the sites open to visit in Kharga."
+   },
+   "transport": {
+    "ar": "جنوب مدينة الخارجة؛ تُزار بسيارة خاصة مع سائق ضمن جولة مواقع الخارجة.",
+    "en": "South of Kharga town; visit by private car with a driver as part of a Kharga sites tour."
+   },
+   "nearby": {
+    "ar": [
+     "معبد هيبس",
+     "قصر الزيان",
+     "معبد الناضورة"
+    ],
+    "en": [
+     "Temple of Hibis",
+     "Qasr el-Zayyan",
+     "Temple of Nadura"
+    ]
+   },
+   "source": "Wikipedia (Dush, Egypt) / Ministry of Tourism and Antiquities",
+   "photoQuery": "Dush temple Kharga Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Dush_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Dush_%28I%29.jpg/1280px-Dush_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Dush (I).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Dush_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Dush_%28I%29.jpg/1280px-Dush_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "isawnyu",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dush_(I).jpg",
+     "score": 2
+    },
+    {
+     "file": "Dush (IV).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Dush_%28IV%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dush_%28IV%29.jpg/1280px-Dush_%28IV%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "isawnyu",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dush_(IV).jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "nadura-temple",
+   "cat": "historical",
+   "name": {
+    "ar": "معبد الناضورة",
+    "en": "Temple of Nadura"
+   },
+   "city": {
+    "ar": "الخارجة",
+    "en": "Kharga"
+   },
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "lat": 25.4567,
+   "lng": 30.5459,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة",
+    "en": "1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "معبد روماني صغير من الحجر على تلة شمال مدينة الخارجة قرب معبد هيبس، تدرجه الوزارة ضمن المواقع الستة المفتوحة للزيارة في الخارجة.",
+    "en": "A small Roman stone temple on a hill north of Kharga town, near the Temple of Hibis; the Ministry lists it among the six sites open to visit in Kharga."
+   },
+   "transport": {
+    "ar": "شمال مدينة الخارجة؛ تُزار بسيارة خاصة مع سائق ضمن جولة مواقع الخارجة.",
+    "en": "North of Kharga town; visit by private car with a driver as part of a Kharga sites tour."
+   },
+   "nearby": {
+    "ar": [
+     "معبد هيبس",
+     "جبانة البجوات",
+     "متحف آثار الوادي الجديد"
+    ],
+    "en": [
+     "Temple of Hibis",
+     "Bagawat Necropolis",
+     "New Valley Museum"
+    ]
+   },
+   "source": "Ministry of Tourism and Antiquities (egymonuments.gov.eg)",
+   "photoQuery": "Nadura temple Kharga Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a9/NaduraTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a9/NaduraTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "NaduraTemple.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/NaduraTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a9/NaduraTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:NaduraTemple.jpg",
+     "score": 2
+    },
+    {
+     "file": "NaduraViewToWest.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/NaduraViewToWest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9d/NaduraViewToWest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:NaduraViewToWest.jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "approximate"
+  },
+  {
+   "id": "zayyan-temple",
+   "cat": "historical",
+   "name": {
+    "ar": "معبد قصر الزيان",
+    "en": "Qasr el-Zayyan Temple"
+   },
+   "city": {
+    "ar": "الخارجة",
+    "en": "Kharga"
+   },
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "lat": 25.25145,
+   "lng": 30.5709,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة",
+    "en": "1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "معبد وقلعة من العصر الروماني جنوب مدينة الخارجة، مبني من الطوب اللبن مع محراب حجري، وتدرجه الوزارة ضمن المواقع المفتوحة للزيارة في الخارجة.",
+    "en": "A Roman-era temple and fortress south of Kharga town, built of mud-brick with a stone sanctuary; the Ministry lists it among the sites open to visit in Kharga."
+   },
+   "transport": {
+    "ar": "جنوب مدينة الخارجة؛ تُزار بسيارة خاصة مع سائق ضمن جولة مواقع الخارجة.",
+    "en": "South of Kharga town; visit by private car with a driver as part of a Kharga sites tour."
+   },
+   "nearby": {
+    "ar": [
+     "معبد هيبس",
+     "معبد دوش",
+     "قصر الغويطة"
+    ],
+    "en": [
+     "Temple of Hibis",
+     "Temple of Dush",
+     "Qasr el-Ghweita Temple"
+    ]
+   },
+   "source": "Wikidata (Qasr el-Zayyan) / Ministry of Tourism and Antiquities",
+   "photoQuery": "Qasr el-Zayyan temple Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/44/ZaiyanTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/44/ZaiyanTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "ZaiyanTemple.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/ZaiyanTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/44/ZaiyanTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZaiyanTemple.jpg",
+     "score": 2
+    },
+    {
+     "file": "Qasr el-Zayyan (I) (4929971165).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Qasr_el-Zayyan_%28I%29_%284929971165%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Qasr_el-Zayyan_%28I%29_%284929971165%29.jpg/1280px-Qasr_el-Zayyan_%28I%29_%284929971165%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Institute for the Study of the Ancient World from New York, United States of America",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qasr_el-Zayyan_(I)_(4929971165).jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "verified"
+  },
+  {
+   "id": "mut-el-kharab",
+   "cat": "historical",
+   "name": {
+    "ar": "معبد موت بالخراب",
+    "en": "Temple of Mut at Mut el-Kharab"
+   },
+   "city": {
+    "ar": "موط",
+    "en": "Mut"
+   },
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "lat": 25.4875,
+   "lng": 28.983333,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة",
+    "en": "1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "بقايا معبد الإلهة موت من الطوب اللبن على تل أثري عند طرف مدينة موط، عاصمة واحة الداخلة، وتظهر منه جدران منخفضة وسط بساتين النخيل.",
+    "en": "The remains of a mud-brick temple of the goddess Mut on an archaeological mound at the edge of Mut, the capital of Dakhla Oasis, with low ruined walls among the palm groves."
+   },
+   "transport": {
+    "ar": "عند طرف مدينة موط في واحة الداخلة؛ تُزار سيراً أو بسيارة خاصة.",
+    "en": "At the edge of Mut town in Dakhla Oasis; visit on foot or by private car."
+   },
+   "nearby": {
+    "ar": [
+     "واحة الداخلة — الينابيع الساخنة",
+     "قرية القصر الإسلامية"
+    ],
+    "en": [
+     "Dakhla Oasis — Hot Springs",
+     "Al-Qasr Islamic Village"
+    ]
+   },
+   "source": "Wikidata (Mut el-Kharab)",
+   "photoQuery": "Temple at Mut el-Kharab Dakhla",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b9/MutKharab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b9/MutKharab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "MutKharab.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/MutKharab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b9/MutKharab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:MutKharab.jpg",
+     "score": 2
+    },
+    {
+     "file": "Temple at Mut el-Kharab (I).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Temple_at_Mut_el-Kharab_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Temple_at_Mut_el-Kharab_%28I%29.jpg/1280px-Temple_at_Mut_el-Kharab_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "isawnyu",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_at_Mut_el-Kharab_(I).jpg",
+     "score": 1
+    }
+   ],
+   "coordsVerified": "approximate"
+  },
+  {
+   "id": "pelusium",
+   "cat": "historical",
+   "name": {
+    "ar": "الفرما (بيلوزيوم)",
+    "en": "Pelusium (Tell el-Farama)"
+   },
+   "city": {
+    "ar": "بئر العبد",
+    "en": "Bir al-Abd"
+   },
+   "gov": {
+    "ar": "شمال سيناء",
+    "en": "North Sinai"
+   },
+   "lat": 31.04166667,
+   "lng": 32.545,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدينة قديمة مهمة عند الطرف الشرقي لدلتا النيل، وتقع أطلالها اليوم على تل الفرما قرب بئر العبد. كانت مدينة حدودية وميناءً على الطريق إلى الشام، وبقيت منها مبانٍ رومانية وبيزنطية منقّبة.",
+    "en": "An important ancient city at the eastern edge of the Nile Delta, its ruins now the mound of Tell el-Farama near Bir al-Abd. It was a frontier city and port on the road to the Levant, with excavated Roman and Byzantine buildings."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "بحيرة البردويل",
+     "محمية الزرانيق",
+     "شاطئ العريش"
+    ],
+    "en": [
+     "Lake Bardawil",
+     "Zaranik Protectorate",
+     "Al-Arish Beach"
+    ]
+   },
+   "source": "Wikipedia (Pelusium)",
+   "photoQuery": "Pelusium Tell el-Farama Egypt",
+   "featured": false,
+   "photo": null,
+   "img": null,
+   "photos": [],
+   "coordsVerified": "verified"
   }
  ],
  "services": [
