@@ -24770,6 +24770,1179 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/e/e2/AthribisViewToNW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "id": "mamsha-ahl-misr",
+   "cat": "entertainment",
+   "name": {
+    "ar": "ممشى أهل مصر",
+    "en": "Mamsha Ahl Misr"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.07734,
+   "lng": 31.23042,
+   "rating": null,
+   "reviews": null,
+   "priceEg": 20,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": {
+    "ar": "يومياً 9 ص – 1 ص (الجزء السفلي)؛ الجزء العلوي 24 ساعة",
+    "en": "Daily 9 AM – 1 AM (lower level); upper level 24 hours"
+   },
+   "duration": {
+    "ar": "ساعتان إلى 3 ساعات",
+    "en": "2–3 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أطول ممشى على كورنيش النيل في القاهرة، افتُتحت مرحلته الأولى في 18 مارس 2022 بين كوبري إمبابة وكوبري 15 مايو. مستويان للمشي والجلوس بإطلالة مباشرة على النيل، مع مطاعم وكافيهات ومسرح مفتوح ونوافير راقصة على الماء. الدخول إلى الجزء العلوي مجاني.",
+    "en": "The longest promenade on the Nile Corniche in Cairo; phase 1 opened on 18 March 2022 between Imbaba Bridge and 15 May Bridge. Two levels for walking and sitting right on the Nile, with restaurants, cafés, an open-air theatre and dancing fountains on the water. The upper level is free."
+   },
+   "transport": {
+    "ar": "مترو ماسبيرو (الخط الثالث) ثم مشي 5 دقائق إلى الكورنيش، أو أوبر إلى ممشى أهل مصر.",
+    "en": "Metro to Maspero (Line 3), then a 5-minute walk to the Corniche, or Uber to Mamsha Ahl Misr."
+   },
+   "nearby": {
+    "ar": [
+     "كوبري قصر النيل",
+     "برج القاهرة",
+     "المتحف المصري بالتحرير"
+    ],
+    "en": [
+     "Qasr El Nil Bridge",
+     "Cairo Tower",
+     "Egyptian Museum"
+    ]
+   },
+   "source": "Wikipedia / Cairo Governorate (cairo.gov.eg)",
+   "photoQuery": "Mamsha Ahl Misr",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%D9%85%D9%85%D8%B4%D9%89_%D8%A3%D9%87%D9%84_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/%D9%85%D9%85%D8%B4%D9%89_%D8%A3%D9%87%D9%84_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg/1280px-%D9%85%D9%85%D8%B4%D9%89_%D8%A3%D9%87%D9%84_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "ممشى أهل مصر القاهرة.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%D9%85%D9%85%D8%B4%D9%89_%D8%A3%D9%87%D9%84_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/%D9%85%D9%85%D8%B4%D9%89_%D8%A3%D9%87%D9%84_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg/1280px-%D9%85%D9%85%D8%B4%D9%89_%D8%A3%D9%87%D9%84_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Alshasani",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%85%D8%B4%D9%89_%D8%A3%D9%87%D9%84_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg",
+     "score": 2
+    },
+    {
+     "file": "النيل ممشى أهل مصر.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/%D8%A7%D9%84%D9%86%D9%8A%D9%84_%D9%85%D9%85%D8%B4%D9%89_%D8%A3%D9%87%D9%84_%D9%85%D8%B5%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/%D8%A7%D9%84%D9%86%D9%8A%D9%84_%D9%85%D9%85%D8%B4%D9%89_%D8%A3%D9%87%D9%84_%D9%85%D8%B5%D8%B1.jpg/1280px-%D8%A7%D9%84%D9%86%D9%8A%D9%84_%D9%85%D9%85%D8%B4%D9%89_%D8%A3%D9%87%D9%84_%D9%85%D8%B5%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Alshasani",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%86%D9%8A%D9%84_%D9%85%D9%85%D8%B4%D9%89_%D8%A3%D9%87%D9%84_%D9%85%D8%B5%D8%B1.jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "zamalek-walkway",
+   "cat": "entertainment",
+   "name": {
+    "ar": "ممشى الزمالك",
+    "en": "Zamalek Walkway"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.07097,
+   "lng": 31.2198,
+   "rating": null,
+   "reviews": null,
+   "priceEg": 25,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "المرحلة الرابعة من ممشى أهل مصر على كورنيش الجزيرة بالزمالك، افتُتحت عام 2026 من كوبري قصر النيل باتجاه إمبابة. ممشى هادئ على النيل بمقاعد ومطاعم وكافيهات وإطلالة على أفق القاهرة.",
+    "en": "Phase 4 of Mamsha Ahl Misr on the Gezira Corniche in Zamalek, opened in 2026 from Qasr El Nil Bridge towards Imbaba. A quiet Nile-side promenade with seating, restaurants and cafés overlooking the Cairo skyline."
+   },
+   "transport": {
+    "ar": "مترو الأوبرا ثم مشي إلى كورنيش الزمالك، أو أوبر.",
+    "en": "Metro to Opera station, then walk to the Zamalek Corniche, or Uber."
+   },
+   "nearby": {
+    "ar": [
+     "برج القاهرة",
+     "دار الأوبرا المصرية",
+     "حديقة الأسماك"
+    ],
+    "en": [
+     "Cairo Tower",
+     "Cairo Opera House",
+     "Aquarium Grotto Garden"
+    ]
+   },
+   "source": "Wikipedia (Mamsha Ahl Misr)",
+   "photoQuery": "Zamalek Corniche Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Zamalek_corniche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Zamalek_corniche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "Zamalek corniche.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Zamalek_corniche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Zamalek_corniche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Shivani Singh04",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zamalek_corniche.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "arts-culture-city-nac",
+   "cat": "cultural",
+   "name": {
+    "ar": "مدينة الفنون والثقافة",
+    "en": "City of Arts and Culture"
+   },
+   "city": {
+    "ar": "العاصمة الإدارية الجديدة",
+    "en": "New Administrative Capital"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.01785,
+   "lng": 31.72128,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "3–4 ساعات",
+    "en": "3–4 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدينة ثقافية متكاملة على مساحة 127 فداناً في العاصمة الإدارية الجديدة، افتُتحت قاعة الحفلات بها في 20 نوفمبر 2021. تضم دار أوبرا جديدة (من أكبر دور الأوبرا في الشرق الأوسط) ومسارح للموسيقى والدراما ومكتبة العاصمة ومتحف عواصم مصر وقاعات عرض ومساحات خضراء. الدخول حسب الفعاليات والعروض.",
+    "en": "A 127-feddan cultural city in the New Administrative Capital; its concert hall opened on 20 November 2021. It holds a new opera house (among the largest in the Middle East), music and drama theatres, the Capital Library, the Museum of Egyptian Capitals, exhibition halls and gardens. Entry depends on events and performances."
+   },
+   "transport": {
+    "ar": "المونوريل (الخط الشرقي) إلى العاصمة الإدارية ثم تاكسي، أو سيارة عبر طريق السويس.",
+    "en": "East Nile Monorail to the New Administrative Capital, then a taxi, or by car via the Suez Road."
+   },
+   "nearby": {
+    "ar": [
+     "النهر الأخضر",
+     "كاتدرائية ميلاد المسيح",
+     "مسجد الفتاح العليم"
+    ],
+    "en": [
+     "Green River Park",
+     "Cathedral of the Nativity",
+     "Al-Fattah Al-Aleem Mosque"
+    ]
+   },
+   "source": "State Information Service (sis.gov.eg)",
+   "photoQuery": "City of Arts and Culture New Administrative Capital",
+   "featured": false,
+   "photo": null,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "green-river-nac",
+   "cat": "entertainment",
+   "name": {
+    "ar": "حديقة النهر الأخضر",
+    "en": "Green River Park"
+   },
+   "city": {
+    "ar": "العاصمة الإدارية الجديدة",
+    "en": "New Administrative Capital"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.01389,
+   "lng": 31.65639,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعتان إلى 3 ساعات",
+    "en": "2–3 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "حديقة مركزية ضخمة تمتد بطول العاصمة الإدارية الجديدة (35 كم عند اكتمالها)، افتتح الرئيس السيسي منطقة النهر الأخضر في مارس 2026. مساحات خضراء وبحيرات ومسارات للمشي وركوب الدراجات وحدائق نباتية، وتُستكمل أجزاء من الحديقة على مراحل.",
+    "en": "A huge central park running the length of the New Administrative Capital (35 km when complete); President El-Sisi inaugurated the Green River area in March 2026. Lawns, lakes, walking and cycling paths and botanical gardens; parts of the park are still being completed in phases."
+   },
+   "transport": {
+    "ar": "المونوريل (الخط الشرقي) إلى العاصمة الإدارية ثم تاكسي، أو سيارة عبر طريق السويس.",
+    "en": "East Nile Monorail to the New Administrative Capital, then a taxi, or by car via the Suez Road."
+   },
+   "nearby": {
+    "ar": [
+     "مدينة الفنون والثقافة",
+     "مسجد مصر",
+     "كاتدرائية ميلاد المسيح"
+    ],
+    "en": [
+     "City of Arts and Culture",
+     "Masjid Misr",
+     "Cathedral of the Nativity"
+    ]
+   },
+   "source": "Presidency of Egypt / Wikipedia (Green River Park)",
+   "photoQuery": "Green River Park New Administrative Capital",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Green_River_Park%2C_New_Administrative_Capital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Green_River_Park%2C_New_Administrative_Capital.jpg/1280px-Green_River_Park%2C_New_Administrative_Capital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Green River Park, New Administrative Capital.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Green_River_Park%2C_New_Administrative_Capital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Green_River_Park%2C_New_Administrative_Capital.jpg/1280px-Green_River_Park%2C_New_Administrative_Capital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Abdelrhman 1990",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_River_Park,_New_Administrative_Capital.jpg",
+     "score": 2
+    },
+    {
+     "file": "Green River Park 1, New Administrative Capital.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Green_River_Park_1%2C_New_Administrative_Capital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Green_River_Park_1%2C_New_Administrative_Capital.jpg/1280px-Green_River_Park_1%2C_New_Administrative_Capital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Abdelrhman 1990",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_River_Park_1,_New_Administrative_Capital.jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "nativity-cathedral-nac",
+   "cat": "religious",
+   "name": {
+    "ar": "كاتدرائية ميلاد المسيح",
+    "en": "Cathedral of the Nativity of Christ"
+   },
+   "city": {
+    "ar": "العاصمة الإدارية الجديدة",
+    "en": "New Administrative Capital"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 29.98119,
+   "lng": 31.72086,
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": 0,
+   "priceChild": 0,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أكبر كنيسة في الشرق الأوسط وأكبر كنيسة أرثوذكسية شرقية في العالم من حيث المساحة، افتُتحت في 6 يناير 2019. تتسع لنحو 8200 مصلٍّ وتتميز بعمارتها القبطية وقبابها وأيقوناتها.",
+    "en": "The largest church in the Middle East and the largest Oriental Orthodox church in the world by area, inaugurated on 6 January 2019. It seats about 8,200 worshippers and is noted for its Coptic architecture, domes and icons."
+   },
+   "transport": {
+    "ar": "المونوريل (الخط الشرقي) إلى العاصمة الإدارية ثم تاكسي، أو سيارة عبر طريق السويس.",
+    "en": "East Nile Monorail to the New Administrative Capital, then a taxi, or by car via the Suez Road."
+   },
+   "nearby": {
+    "ar": [
+     "مسجد الفتاح العليم",
+     "مدينة الفنون والثقافة",
+     "النهر الأخضر"
+    ],
+    "en": [
+     "Al-Fattah Al-Aleem Mosque",
+     "City of Arts and Culture",
+     "Green River Park"
+    ]
+   },
+   "source": "Presidency of Egypt (presidency.eg)",
+   "photoQuery": "Cathedral of the Nativity Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Cathedral_of_the_Nativity_of_Christ%2C_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Cathedral_of_the_Nativity_of_Christ%2C_Cairo.jpg/1280px-Cathedral_of_the_Nativity_of_Christ%2C_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Cathedral of the Nativity of Christ, Cairo.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Cathedral_of_the_Nativity_of_Christ%2C_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Cathedral_of_the_Nativity_of_Christ%2C_Cairo.jpg/1280px-Cathedral_of_the_Nativity_of_Christ%2C_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "U.S. Department of State from United States (changes by Rabanus Flavus)",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cathedral_of_the_Nativity_of_Christ,_Cairo.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "al-fattah-al-aleem-mosque",
+   "cat": "religious",
+   "name": {
+    "ar": "مسجد الفتاح العليم",
+    "en": "Al-Fattah Al-Aleem Mosque"
+   },
+   "city": {
+    "ar": "العاصمة الإدارية الجديدة",
+    "en": "New Administrative Capital"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.02059,
+   "lng": 31.60118,
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": 0,
+   "priceChild": 0,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة",
+    "en": "1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "من أكبر مساجد الشرق الأوسط، افتُتح في 6 يناير 2019 ويتسع لنحو 17000 مصلٍّ. يقع على الطريق الدائري الأوسط في العاصمة الإدارية الجديدة، ويُزار خارج أوقات الصلاة.",
+    "en": "Among the largest mosques in the Middle East, inaugurated on 6 January 2019 with room for about 17,000 worshippers. It stands on the Middle Ring Road in the New Administrative Capital and can be visited outside prayer times."
+   },
+   "transport": {
+    "ar": "المونوريل (الخط الشرقي) إلى العاصمة الإدارية ثم تاكسي، أو سيارة عبر طريق السويس.",
+    "en": "East Nile Monorail to the New Administrative Capital, then a taxi, or by car via the Suez Road."
+   },
+   "nearby": {
+    "ar": [
+     "كاتدرائية ميلاد المسيح",
+     "مدينة الفنون والثقافة",
+     "النهر الأخضر"
+    ],
+    "en": [
+     "Cathedral of the Nativity",
+     "City of Arts and Culture",
+     "Green River Park"
+    ]
+   },
+   "source": "State Information Service (sis.gov.eg)",
+   "photoQuery": "Al-Fattah Al-Aleem Mosque",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D8%AD_%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D9%85_%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2b/%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D8%AD_%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D9%85_%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "الفتاح العليم رئيسي 1.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D8%AD_%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D9%85_%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2b/%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D8%AD_%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D9%85_%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Tarek Wageh",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D8%AD_%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D9%85_%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A_1.jpg",
+     "score": 2
+    },
+    {
+     "file": "Secretary Pompeo Visits Al Fattah Al Alim Mosque in Cairo, Egypt (32819208128).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Secretary_Pompeo_Visits_Al_Fattah_Al_Alim_Mosque_in_Cairo%2C_Egypt_%2832819208128%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Secretary_Pompeo_Visits_Al_Fattah_Al_Alim_Mosque_in_Cairo%2C_Egypt_%2832819208128%29.jpg/1280px-Secretary_Pompeo_Visits_Al_Fattah_Al_Alim_Mosque_in_Cairo%2C_Egypt_%2832819208128%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "U.S. Department of State from United States",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretary_Pompeo_Visits_Al_Fattah_Al_Alim_Mosque_in_Cairo,_Egypt_(32819208128).jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "masjid-misr-nac",
+   "cat": "religious",
+   "name": {
+    "ar": "المركز الثقافي الإسلامي (مسجد مصر)",
+    "en": "Egypt's Islamic Cultural Center (Masjid Misr)"
+   },
+   "city": {
+    "ar": "العاصمة الإدارية الجديدة",
+    "en": "New Administrative Capital"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0017,
+   "lng": 31.7547,
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": 0,
+   "priceChild": 0,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أكبر مسجد في مصر وأفريقيا وثالث أكبر مسجد في العالم، افتُتح في مارس 2023. يضم مسجد مصر الكبير ومكتبة ومتحفاً إسلامياً وقاعات مؤتمرات على مساحة نحو 476 ألف متر مربع، ويتسع لأكثر من 100 ألف مصلٍّ. أقيمت أول صلاة جمعة فيه في 17 يناير 2025.",
+    "en": "The largest mosque in Egypt and Africa and the third largest in the world, opened in March 2023. It includes the Grand Mosque (Masjid Misr), a library, an Islamic museum and conference halls on about 476,000 m², with room for over 100,000 worshippers. Its first Friday prayer was held on 17 January 2025."
+   },
+   "transport": {
+    "ar": "المونوريل (الخط الشرقي) إلى العاصمة الإدارية ثم تاكسي، أو سيارة عبر طريق السويس.",
+    "en": "East Nile Monorail to the New Administrative Capital, then a taxi, or by car via the Suez Road."
+   },
+   "nearby": {
+    "ar": [
+     "النهر الأخضر",
+     "مدينة الفنون والثقافة",
+     "كاتدرائية ميلاد المسيح"
+    ],
+    "en": [
+     "Green River Park",
+     "City of Arts and Culture",
+     "Cathedral of the Nativity"
+    ]
+   },
+   "source": "State Information Service (sis.gov.eg) / Wikipedia",
+   "photoQuery": "Masjid Misr New Administrative Capital",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/67/Egypt%27s_Islamic_Cultural_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Egypt%27s_Islamic_Cultural_Center.jpg/1280px-Egypt%27s_Islamic_Cultural_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Egypt's Islamic Cultural Center.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Egypt%27s_Islamic_Cultural_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Egypt%27s_Islamic_Cultural_Center.jpg/1280px-Egypt%27s_Islamic_Cultural_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Abdelrhman 1990",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egypt%27s_Islamic_Cultural_Center.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "al-moez-street",
+   "cat": "historical",
+   "name": {
+    "ar": "شارع المعز / القاهرة الفاطمية",
+    "en": "Al-Moez Street / Fatimid Cairo"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0485,
+   "lng": 31.2612,
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": {
+    "ar": "مفتوح دائماً",
+    "en": "Always open"
+   },
+   "duration": {
+    "ar": "ساعتان إلى 3 ساعات",
+    "en": "2–3 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أشهر شوارع القاهرة الفاطمية وأحد مواقع التراث العالمي لليونسكو (القاهرة التاريخية، 1979). شارع أثري مفتوح للمشاة يمتد من باب الفتوح إلى باب زويلة، تصطف على جانبيه مساجد ومدارس وأسبلة وقصور من العصور الفاطمية والمملوكية والعثمانية. المشي في الشارع مجاني؛ وتذكرة موحدة (20 جنيهاً للمصريين / 220 للأجانب) لدخول المعالم الأثرية، وتفتح المعالم من 9 ص إلى 5 م.",
+    "en": "The most famous street of Fatimid Cairo and part of the UNESCO World Heritage site of Historic Cairo (1979). A pedestrian historic street running from Bab El-Futuh to Bab Zuweila, lined with mosques, madrasas, sabils and palaces from the Fatimid, Mamluk and Ottoman eras. Walking the street is free; a combined ticket (20 EGP for Egyptians / 220 for foreigners) covers entry to the monuments, open 9 AM – 5 PM."
+   },
+   "transport": {
+    "ar": "مترو باب الشعرية أو العتبة ثم مشي إلى باب الفتوح.",
+    "en": "Metro to Bab El-Shaaria or Attaba, then walk to Bab El-Futuh."
+   },
+   "nearby": {
+    "ar": [
+     "الجامع الأزهر",
+     "خان الخليلي",
+     "الجامع الحاكم بأمر الله"
+    ],
+    "en": [
+     "Al-Azhar Mosque",
+     "Khan El-Khalili",
+     "Al-Hakim Mosque"
+    ]
+   },
+   "source": "UNESCO / Ministry of Tourism and Antiquities",
+   "photoQuery": "Al-Muizz Street Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/El_moez_street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/El_moez_street.jpg/1280px-El_moez_street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "El moez street.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/El_moez_street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/El_moez_street.jpg/1280px-El_moez_street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mohammed Moussa",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_moez_street.jpg",
+     "score": 2
+    },
+    {
+     "file": "Bab al-Nasr seen from Sharia al-Muizz.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Bab_al-Nasr_seen_from_Sharia_al-Muizz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/db/Bab_al-Nasr_seen_from_Sharia_al-Muizz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "K. A. C. Creswell",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bab_al-Nasr_seen_from_Sharia_al-Muizz.jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "tahrir-square",
+   "cat": "historical",
+   "name": {
+    "ar": "ميدان التحرير",
+    "en": "Tahrir Square"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.04403,
+   "lng": 31.23563,
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": 0,
+   "priceChild": 0,
+   "hours": {
+    "ar": "مفتوح دائماً",
+    "en": "Always open"
+   },
+   "duration": {
+    "ar": "ساعة",
+    "en": "1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أشهر ميادين مصر وقلب القاهرة الحديثة. أعيد تطويره عام 2020 فأصبح معلماً سياحياً بمسلّة الملك رمسيس الثاني (نحو 19 متراً) وأربعة تماثيل للكباش، تحيط به مبانٍ تاريخية أشهرها المتحف المصري.",
+    "en": "Egypt's most famous square and the heart of modern Cairo. Redeveloped in 2020 into a tourist landmark with the obelisk of King Ramses II (about 19 m) and four ram statues, surrounded by historic buildings including the Egyptian Museum."
+   },
+   "transport": {
+    "ar": "مترو السادات (الخط الأول والثاني) — الميدان فوق المحطة مباشرة.",
+    "en": "Metro to Sadat (Lines 1 & 2) — the square is right above the station."
+   },
+   "nearby": {
+    "ar": [
+     "المتحف المصري بالتحرير",
+     "كوبري قصر النيل",
+     "وسط البلد"
+    ],
+    "en": [
+     "Egyptian Museum",
+     "Qasr El Nil Bridge",
+     "Downtown Cairo"
+    ]
+   },
+   "source": "Egyptian Cabinet (cabinet.gov.eg)",
+   "photoQuery": "Tahrir Square Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Tahrir_Square_Obelisk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Tahrir_Square_Obelisk.jpg/1280px-Tahrir_Square_Obelisk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Tahrir Square Obelisk.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Tahrir_Square_Obelisk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Tahrir_Square_Obelisk.jpg/1280px-Tahrir_Square_Obelisk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Oooways",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tahrir_Square_Obelisk.jpg",
+     "score": 2
+    },
+    {
+     "file": "TahrirSQ-2020(1).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/TahrirSQ-2020%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/TahrirSQ-2020%281%29.jpg/1280px-TahrirSQ-2020%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Faris El-Gwely",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:TahrirSQ-2020(1).jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "downtown-cairo",
+   "cat": "historical",
+   "name": {
+    "ar": "وسط البلد — القاهرة الخديوية",
+    "en": "Downtown Cairo – Khedivial Cairo"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.04634,
+   "lng": 31.23757,
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": 0,
+   "priceChild": 0,
+   "hours": {
+    "ar": "مفتوح دائماً",
+    "en": "Always open"
+   },
+   "duration": {
+    "ar": "ساعتان إلى 3 ساعات",
+    "en": "2–3 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "حي القاهرة الخديوية الذي أسسه الخديوي إسماعيل في النصف الثاني من القرن التاسع عشر على طراز «باريس الشرق». شوارع ومبانٍ تراثية (طلعت حرب وقصر النيل و26 يوليو) ومقاهٍ ومحال عريقة، ويجري تطويره ضمن مشروع إحياء القاهرة الخديوية على مراحل.",
+    "en": "The Khedivial Cairo district founded by Khedive Ismail in the second half of the 19th century as the \"Paris of the East\". Heritage streets and buildings (Talaat Harb, Qasr El Nil, 26 July), historic cafés and shops; it is being restored in phases under the Khedivial Cairo revival project."
+   },
+   "transport": {
+    "ar": "مترو السادات أو العتبة أو جمال عبد الناصر.",
+    "en": "Metro to Sadat, Attaba or Gamal Abdel Nasser."
+   },
+   "nearby": {
+    "ar": [
+     "ميدان التحرير",
+     "خان الخليلي",
+     "دار الأوبرا المصرية"
+    ],
+    "en": [
+     "Tahrir Square",
+     "Khan El-Khalili",
+     "Cairo Opera House"
+    ]
+   },
+   "source": "Egyptian Cabinet (cabinet.gov.eg)",
+   "photoQuery": "Downtown Cairo Egypt",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/28/26_July_Street_in_Cairo_in_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/28/26_July_Street_in_Cairo_in_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "26 July Street in Cairo in 2010.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/26_July_Street_in_Cairo_in_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/28/26_July_Street_in_Cairo_in_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Maher27777",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:26_July_Street_in_Cairo_in_2010.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "religions-complex",
+   "cat": "historical",
+   "name": {
+    "ar": "مجمع الأديان",
+    "en": "Religions Complex"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.00628,
+   "lng": 31.22907,
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعتان",
+    "en": "2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "منطقة أثرية في مصر القديمة تجمع في مساحة صغيرة آثار الأديان الثلاثة: الكنيسة المعلقة وكنيسة أبو سرجة والمتحف القبطي وكنيس بن عزرا ومسجد عمرو بن العاص وحصن بابليون. التجول في المنطقة مجاني؛ ولكل موقع تذكرته ومواعيده الخاصة (للمتحف القبطي تذكرة مستقلة).",
+    "en": "A heritage area in Old Cairo where the monuments of the three religions stand within a small area: the Hanging Church, Abu Serga Church, the Coptic Museum, Ben Ezra Synagogue, Amr Ibn Al-As Mosque and Babylon Fortress. Walking the area is free; each site has its own ticket and hours (the Coptic Museum has a separate ticket)."
+   },
+   "transport": {
+    "ar": "مترو مار جرجس (الخط الأول) — المنطقة عند المحطة مباشرة.",
+    "en": "Metro to Mar Girgis (Line 1) — the complex is right at the station."
+   },
+   "nearby": {
+    "ar": [
+     "الكنيسة المعلقة",
+     "المتحف القبطي",
+     "مسجد عمرو بن العاص"
+    ],
+    "en": [
+     "Hanging Church",
+     "Coptic Museum",
+     "Amr Ibn Al-As Mosque"
+    ]
+   },
+   "source": "Cairo Governorate (cairo.gov.eg)",
+   "photoQuery": "Coptic Cairo Mar Girgis",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D8%B1_%D8%AC%D8%B1%D8%AC%D8%B3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D8%B1_%D8%AC%D8%B1%D8%AC%D8%B3.JPG/1280px-%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D8%B1_%D8%AC%D8%B1%D8%AC%D8%B3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "كنيسة المار جرجس.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D8%B1_%D8%AC%D8%B1%D8%AC%D8%B3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D8%B1_%D8%AC%D8%B1%D8%AC%D8%B3.JPG/1280px-%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D8%B1_%D8%AC%D8%B1%D8%AC%D8%B3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Gomaa.zahra",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%A7%D8%B1_%D8%AC%D8%B1%D8%AC%D8%B3.JPG",
+     "score": 2
+    },
+    {
+     "file": "Coptic Cairo 2022 03.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Coptic_Cairo_2022_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Coptic_Cairo_2022_03.jpg/1280px-Coptic_Cairo_2022_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Onceinawhile",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coptic_Cairo_2022_03.jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "islamic-ceramics-museum",
+   "cat": "cultural",
+   "name": {
+    "ar": "متحف الخزف الإسلامي",
+    "en": "Museum of Islamic Ceramics"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.05632,
+   "lng": 31.22306,
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": {
+    "ar": "يومياً 9 ص – 4 م عدا الجمعة",
+    "en": "Daily 9 AM – 4 PM except Friday"
+   },
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف للخزف الإسلامي في قصر الأمير عمرو إبراهيم بالجزيرة (الزمالك)، أعيد افتتاحه في 15 أكتوبر 2024 بعد إغلاق دام 14 عاماً للترميم. يضم مجموعة نادرة من الخزف الإسلامي من مصر والعالم الإسلامي عبر العصور، والدخول مجاني.",
+    "en": "A museum of Islamic ceramics in the palace of Prince Amr Ibrahim on Gezira Island (Zamalek), reopened on 15 October 2024 after a 14-year closure for restoration. It holds a rare collection of Islamic ceramics from Egypt and the Islamic world across the centuries; entry is free."
+   },
+   "transport": {
+    "ar": "مترو الأوبرا ثم مشي 10 دقائق، أو أوبر إلى الجزيرة بالزمالك.",
+    "en": "Metro to Opera station, then a 10-minute walk, or Uber to Gezira, Zamalek."
+   },
+   "nearby": {
+    "ar": [
+     "متحف الفن المصري الحديث",
+     "دار الأوبرا المصرية",
+     "قصر عائشة فهمي"
+    ],
+    "en": [
+     "Museum of Modern Egyptian Art",
+     "Cairo Opera House",
+     "Aisha Fahmy Palace"
+    ]
+   },
+   "source": "State Information Service (sis.gov.eg)",
+   "photoQuery": "Museum of Islamic Ceramics Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/69/Museum_of_Islamic_Ceramics_and_Gezira_Art_Center_Garden%2C_Zamalek%2C_Cairo._02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Museum_of_Islamic_Ceramics_and_Gezira_Art_Center_Garden%2C_Zamalek%2C_Cairo._02.jpg/1280px-Museum_of_Islamic_Ceramics_and_Gezira_Art_Center_Garden%2C_Zamalek%2C_Cairo._02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Museum of Islamic Ceramics and Gezira Art Center Garden, Zamalek, Cairo. 02.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Museum_of_Islamic_Ceramics_and_Gezira_Art_Center_Garden%2C_Zamalek%2C_Cairo._02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Museum_of_Islamic_Ceramics_and_Gezira_Art_Center_Garden%2C_Zamalek%2C_Cairo._02.jpg/1280px-Museum_of_Islamic_Ceramics_and_Gezira_Art_Center_Garden%2C_Zamalek%2C_Cairo._02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Hassan Hamdy wahidy",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_of_Islamic_Ceramics_and_Gezira_Art_Center_Garden,_Zamalek,_Cairo._02.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "aisha-fahmy-palace",
+   "cat": "historical",
+   "name": {
+    "ar": "قصر عائشة فهمي",
+    "en": "Aisha Fahmy Palace"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.05911,
+   "lng": 31.2249,
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قصر أثري على كورنيش النيل بالزمالك، بناه علي فهمي عام 1907 على الطراز الإيطالي لابنته عائشة. فُتح للجمهور كمركز للفنون والمعارض، والدخول مجاني؛ وتتغير المواعيد حسب المعارض المقامة.",
+    "en": "A historic palace on the Nile Corniche in Zamalek, built by Ali Fahmy in 1907 in Italian style for his daughter Aisha. Open to the public as an arts and exhibitions centre; entry is free and hours vary with the exhibitions on show."
+   },
+   "transport": {
+    "ar": "مترو الأوبرا ثم مشي، أو أوبر إلى كورنيش الزمالك.",
+    "en": "Metro to Opera station, then walk, or Uber to the Zamalek Corniche."
+   },
+   "nearby": {
+    "ar": [
+     "متحف الخزف الإسلامي",
+     "برج القاهرة",
+     "ممشى الزمالك"
+    ],
+    "en": [
+     "Museum of Islamic Ceramics",
+     "Cairo Tower",
+     "Zamalek Walkway"
+    ]
+   },
+   "source": "Ministry of Culture / Cairo360",
+   "photoQuery": "Aisha Fahmy Palace Zamalek",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/54/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A6%D8%B4%D8%A9_%D9%81%D9%87%D9%85%D9%8A_%28%D9%85%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86%29-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A6%D8%B4%D8%A9_%D9%81%D9%87%D9%85%D9%8A_%28%D9%85%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86%29-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC.jpg/1280px-%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A6%D8%B4%D8%A9_%D9%81%D9%87%D9%85%D9%8A_%28%D9%85%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86%29-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "قصر عائشة فهمي (مجمع الفنون)-الخارج.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A6%D8%B4%D8%A9_%D9%81%D9%87%D9%85%D9%8A_%28%D9%85%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86%29-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A6%D8%B4%D8%A9_%D9%81%D9%87%D9%85%D9%8A_%28%D9%85%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86%29-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC.jpg/1280px-%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A6%D8%B4%D8%A9_%D9%81%D9%87%D9%85%D9%8A_%28%D9%85%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86%29-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Faris El-Gwely",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A6%D8%B4%D8%A9_%D9%81%D9%87%D9%85%D9%8A_(%D9%85%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86)-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "modern-egyptian-art-museum",
+   "cat": "cultural",
+   "name": {
+    "ar": "متحف الفن المصري الحديث",
+    "en": "Museum of Modern Egyptian Art"
+   },
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.04373,
+   "lng": 31.22359,
+   "rating": null,
+   "reviews": null,
+   "priceEg": 10,
+   "priceForeign": 20,
+   "priceStudent": 5,
+   "priceChild": null,
+   "hours": {
+    "ar": "يومياً 10 ص – 4 م، مغلق الإثنين والجمعة",
+    "en": "Daily 10 AM – 4 PM, closed Monday and Friday"
+   },
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أهم متحف للفن التشكيلي المصري الحديث في الشرق الأوسط، داخل حرم دار الأوبرا المصرية بالجزيرة. يروي تاريخ الحركة التشكيلية المصرية منذ مطلع القرن العشرين في 10 قاعات على ثلاثة طوابق، وأعيد افتتاحه في مارس 2026 بعد تطوير شامل.",
+    "en": "The leading museum of modern Egyptian art in the Middle East, inside the Cairo Opera House grounds on Gezira Island. It traces the Egyptian fine-art movement from the early 20th century across 10 halls on three floors, and reopened in March 2026 after a full renovation."
+   },
+   "transport": {
+    "ar": "مترو الأوبرا ثم مشي 3 دقائق داخل حرم دار الأوبرا.",
+    "en": "Metro to Opera station, then a 3-minute walk inside the Opera House grounds."
+   },
+   "nearby": {
+    "ar": [
+     "دار الأوبرا المصرية",
+     "قصر عائشة فهمي",
+     "متحف الخزف الإسلامي"
+    ],
+    "en": [
+     "Cairo Opera House",
+     "Aisha Fahmy Palace",
+     "Museum of Islamic Ceramics"
+    ]
+   },
+   "source": "Ministry of Culture (Fine Arts Sector)",
+   "photoQuery": "Museum of Modern Egyptian Art Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d5/EMAM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d5/EMAM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "EMAM.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/EMAM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d5/EMAM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "O hossam",
+     "license": "CC BY 2.5",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:EMAM.jpg",
+     "score": 2
+    },
+    {
+     "file": "ModernArtMuseum Cairo.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/ModernArtMuseum_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/63/ModernArtMuseum_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "No machine-readable author provided. O hossam assumed (based on copyright claims).",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ModernArtMuseum_Cairo.jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "family-park-new-cairo",
+   "cat": "entertainment",
+   "name": {
+    "ar": "حديقة الأسرة",
+    "en": "Family Park"
+   },
+   "city": {
+    "ar": "القاهرة الجديدة",
+    "en": "New Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.08479,
+   "lng": 31.50055,
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": {
+    "ar": "يومياً 9 ص – 12 منتصف الليل",
+    "en": "Daily 9 AM – midnight"
+   },
+   "duration": {
+    "ar": "نصف يوم",
+    "en": "Half a day"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "حديقة عائلية كبيرة في القاهرة الجديدة (الرحاب، طريق السويس) افتُتحت عام 2015 على مساحة 70 فداناً. مساحات خضراء وبحيرات وحديقة حيوانات وسفاري صغير ومتحف مفتوح ومسارح وسينما وقطارات داخلية ومناطق ألعاب ومطاعم.",
+    "en": "A large family park in New Cairo (Rehab, Suez Road), opened in 2015 on 70 feddans. Lawns, lakes, a zoo and mini-safari, an open-air museum, theatres, a cinema, internal trains, play areas and restaurants."
+   },
+   "transport": {
+    "ar": "سيارة أو أوبر عبر طريق السويس (مدخل الرحاب 2).",
+    "en": "By car or Uber via the Suez Road (Rehab entrance 2)."
+   },
+   "nearby": {
+    "ar": [
+     "الرحاب",
+     "مدينتي",
+     "القاهرة الجديدة"
+    ],
+    "en": [
+     "Rehab City",
+     "Madinaty",
+     "New Cairo"
+    ]
+   },
+   "source": "Wikipedia / Cairo360",
+   "photoQuery": "Family Park New Cairo",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/65/Family_park_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Family_park_2.jpg/1280px-Family_park_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Family park 2.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Family_park_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Family_park_2.jpg/1280px-Family_park_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Ashashyou",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Family_park_2.jpg",
+     "score": 2
+    },
+    {
+     "file": "Landscape, Family Park, Cairo, Egypt.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Landscape%2C_Family_Park%2C_Cairo%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Landscape%2C_Family_Park%2C_Cairo%2C_Egypt.jpg/1280px-Landscape%2C_Family_Park%2C_Cairo%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Menna.Hassan100",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape,_Family_Park,_Cairo,_Egypt.jpg",
+     "score": 1
+    },
+    {
+     "file": "Family park.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Family_park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Family_park.jpg/1280px-Family_park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Ashashyou",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Family_park.jpg",
+     "score": 1
+    }
+   ]
   }
  ],
  "services": [
