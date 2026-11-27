@@ -388,7 +388,7 @@ window.MG_SEED = {
   {
    "id": "giza-pyramids",
    "photo": "https://images.unsplash.com/photo-1539768943523-d0aebe4490c6?auto=format&fit=crop&w=1200&q=80",
-   "cat": "cultural",
+   "cat": "historical",
    "featured": true,
    "rating": 4.9,
    "reviews": 45200,
@@ -627,7 +627,7 @@ window.MG_SEED = {
   {
    "id": "karnak",
    "photo": "https://images.unsplash.com/photo-1568322445389-f64ac2515020?auto=format&fit=crop&w=1200&q=80",
-   "cat": "cultural",
+   "cat": "historical",
    "featured": true,
    "rating": 4.9,
    "reviews": 21400,
@@ -710,7 +710,7 @@ window.MG_SEED = {
   {
    "id": "valley-kings",
    "photo": "https://images.unsplash.com/photo-1568322445389-f64ac2515020?auto=format&fit=crop&w=1200&q=80",
-   "cat": "cultural",
+   "cat": "historical",
    "rating": 4.8,
    "reviews": 18900,
    "priceEg": 300,
@@ -803,7 +803,7 @@ window.MG_SEED = {
   {
    "id": "abu-simbel",
    "photo": "https://images.unsplash.com/photo-1568322445389-f64ac2515020?auto=format&fit=crop&w=1200&q=80",
-   "cat": "cultural",
+   "cat": "historical",
    "rating": 4.9,
    "reviews": 16700,
    "priceEg": 300,
@@ -876,7 +876,7 @@ window.MG_SEED = {
   {
    "id": "saladin-citadel",
    "photo": "https://images.unsplash.com/photo-1572252009286-268acec5ca0a?auto=format&fit=crop&w=1200&q=80",
-   "cat": "cultural",
+   "cat": "historical",
    "rating": 4.7,
    "reviews": 14300,
    "priceEg": 300,
@@ -969,7 +969,7 @@ window.MG_SEED = {
   {
    "id": "qaitbay",
    "photo": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=80",
-   "cat": "cultural",
+   "cat": "historical",
    "rating": 4.7,
    "reviews": 11200,
    "priceEg": 100,
@@ -2944,7 +2944,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/7/76/Coptic_museum3crop.jpg"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "القاهرة",
     "en": "Cairo"
@@ -3016,7 +3016,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/7/77/Abdeenpalace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "القاهرة",
     "en": "Cairo"
@@ -3088,7 +3088,7 @@ window.MG_SEED = {
    "img": "https://live.staticflickr.com/65535/47859629452_78dafb1026_b.jpg"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "القاهرة",
     "en": "Cairo"
@@ -3356,7 +3356,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Gayer-Anderson_Museum%2C_Cairo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "البدرشين",
     "en": "Badrashin"
@@ -3428,7 +3428,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Saqqara%2C_Pyramid_of_Djoser_and_nearby_tombs%2C_Pictures%2C_photo_6_of_8_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV87_002.jpg/1280px-Saqqara%2C_Pyramid_of_Djoser_and_nearby_tombs%2C_Pictures%2C_photo_6_of_8_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV87_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "البدرشين",
     "en": "Badrashin"
@@ -3512,7 +3512,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Memphis%2C_Ramses_II%2C_Ancient_Egypt.jpg/1280px-Memphis%2C_Ramses_II%2C_Ancient_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "البدرشين",
     "en": "Badrashin"
@@ -3584,7 +3584,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Miscellanea%2C_Dahshur%2C_The_Bent_Pyramid%2C_1870%2C_photo_1_of_1_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_009.jpg/1280px-Miscellanea%2C_Dahshur%2C_The_Bent_Pyramid%2C_1870%2C_photo_1_of_1_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "مصر الجديدة",
     "en": "Heliopolis"
@@ -3892,7 +3892,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Umm_Kulthum_Museum%2C_World_Heritage_Day%2C_Cairo_01.jpg/1280px-Umm_Kulthum_Museum%2C_World_Heritage_Day%2C_Cairo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "القاهرة",
     "en": "Cairo"
@@ -6016,7 +6016,7 @@ window.MG_SEED = {
   },
   {
    "id": "luxor-temple",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6088,7 +6088,7 @@ window.MG_SEED = {
   },
   {
    "id": "hatshepsut-temple",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6183,7 +6183,7 @@ window.MG_SEED = {
   },
   {
    "id": "medinet-habu",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6275,7 +6275,7 @@ window.MG_SEED = {
   },
   {
    "id": "ramesseum",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6370,7 +6370,7 @@ window.MG_SEED = {
   },
   {
    "id": "colossi-memnon",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6465,7 +6465,7 @@ window.MG_SEED = {
   },
   {
    "id": "deir-el-medina",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6557,7 +6557,7 @@ window.MG_SEED = {
   },
   {
    "id": "tombs-of-the-nobles",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6806,7 +6806,7 @@ window.MG_SEED = {
   },
   {
    "id": "valley-of-the-queens",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6898,7 +6898,7 @@ window.MG_SEED = {
   },
   {
    "id": "seti-i-temple-qurna",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6970,7 +6970,7 @@ window.MG_SEED = {
   },
   {
    "id": "howard-carter-house",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -7065,7 +7065,7 @@ window.MG_SEED = {
   },
   {
    "id": "avenue-of-sphinxes",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -7137,7 +7137,7 @@ window.MG_SEED = {
   },
   {
    "id": "esna-temple-khnum",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -7229,7 +7229,7 @@ window.MG_SEED = {
   },
   {
    "id": "temple-of-montu-medamud",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -7393,7 +7393,7 @@ window.MG_SEED = {
   },
   {
    "id": "philae-temple",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -7488,7 +7488,7 @@ window.MG_SEED = {
   },
   {
    "id": "edfu-temple",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -7560,7 +7560,7 @@ window.MG_SEED = {
   },
   {
    "id": "kom-ombo-temple",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -7632,7 +7632,7 @@ window.MG_SEED = {
   },
   {
    "id": "high-dam",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -7727,7 +7727,7 @@ window.MG_SEED = {
   },
   {
    "id": "unfinished-obelisk",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -7871,7 +7871,7 @@ window.MG_SEED = {
   },
   {
    "id": "elephantine-island",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -8180,7 +8180,7 @@ window.MG_SEED = {
   },
   {
    "id": "temple-of-kalabsha",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -8272,7 +8272,7 @@ window.MG_SEED = {
   },
   {
    "id": "tombs-nobles-aswan",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -8508,7 +8508,7 @@ window.MG_SEED = {
   },
   {
    "id": "temple-of-beit-el-wali",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -8603,7 +8603,7 @@ window.MG_SEED = {
   },
   {
    "id": "sehel-island",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -8782,7 +8782,7 @@ window.MG_SEED = {
   },
   {
    "id": "wadi-es-sebua-temple",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -8854,7 +8854,7 @@ window.MG_SEED = {
   },
   {
    "id": "dendera-temple",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "قنا",
     "en": "Qena"
@@ -8949,7 +8949,7 @@ window.MG_SEED = {
   },
   {
    "id": "qift-temple-min",
-   "cat": "cultural",
+   "cat": "historical",
    "gov": {
     "ar": "قنا",
     "en": "Qena"
@@ -9609,7 +9609,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/EWUG_visit_to_Alexandria_National_Museum%2C_April_2025_-_004.jpg/1280px-EWUG_visit_to_Alexandria_National_Museum%2C_April_2025_-_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "الإسكندرية",
     "en": "Alexandria"
@@ -9704,7 +9704,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Agathosdaimon_Catacombs_of_Kom_El_Shoqafa%2C_Alexandria%2C_Egypt.jpg/1280px-Agathosdaimon_Catacombs_of_Kom_El_Shoqafa%2C_Alexandria%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "الإسكندرية",
     "en": "Alexandria"
@@ -9786,7 +9786,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Alexandria%2C_Pompey%27s_pillar%2C_19th_century_pictures%2C_1870%2C_photo_1_of_2_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_050.jpg/1280px-Alexandria%2C_Pompey%27s_pillar%2C_19th_century_pictures%2C_1870%2C_photo_1_of_2_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "الإسكندرية",
     "en": "Alexandria"
@@ -11354,7 +11354,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/El_Alamein_1942_-_British_infantry.jpg/1280px-El_Alamein_1942_-_British_infantry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "العلمين",
     "en": "El Alamein"
@@ -12239,7 +12239,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Wadi_El_Natrun._Deir_el-Baramus._Drie_figuren_bij_portierswoning%2C_GDE000645.jpg/1280px-Wadi_El_Natrun._Deir_el-Baramus._Drie_figuren_bij_portierswoning%2C_GDE000645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "رشيد",
     "en": "Rosetta"
@@ -14164,7 +14164,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/29/PortGhalibMarina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "القصير",
     "en": "El Quseir"
@@ -14259,7 +14259,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Al-Quseir_Fort_001.jpg/1280px-Al-Quseir_Fort_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "مرسى علم",
     "en": "Marsa Alam"
@@ -15534,7 +15534,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Sinai_Coloured_Canyon_-_panoramio.jpg/1280px-Sinai_Coloured_Canyon_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "طابا",
     "en": "Taba"
@@ -15713,7 +15713,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Taba_Heights_Hyatt_R01.jpg/1280px-Taba_Heights_Hyatt_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "سانت كاترين",
     "en": "Saint Catherine"
@@ -16139,7 +16139,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Wadi_Al_Rayan_Protected_Area.jpg/1280px-Wadi_Al_Rayan_Protected_Area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "الفيوم",
     "en": "Fayoum"
@@ -16234,7 +16234,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ceramic_bowl_Fayoum_ware_Fatimid_12th_AD_Egypt.jpg/1280px-Ceramic_bowl_Fayoum_ware_Fatimid_12th_AD_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "الفيوم",
     "en": "Fayoum"
@@ -16329,7 +16329,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Hawara_Pyramid_03.JPG/1280px-Hawara_Pyramid_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "الفيوم",
     "en": "Fayoum"
@@ -16424,7 +16424,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/El_Lahun_Pyramid_01.JPG/1280px-El_Lahun_Pyramid_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "الفيوم",
     "en": "Fayoum"
@@ -16519,7 +16519,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Medinet_Madi_01.JPG/1280px-Medinet_Madi_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "الفيوم",
     "en": "Fayoum"
@@ -16769,7 +16769,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Wooden_Church_Ceiling_of_Deir_el_Naqlun.jpg/1280px-Wooden_Church_Ceiling_of_Deir_el_Naqlun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "الفيوم",
     "en": "Fayoum"
@@ -17175,7 +17175,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/The_Pharaohs%27_golden_parade_stamps_04.jpg/1280px-The_Pharaohs%27_golden_parade_stamps_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "الباويطي",
     "en": "Bawiti"
@@ -17270,7 +17270,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Temple_of_Alexander_the_Great%2C_Bahariya_Oasis%2C_Egypt%2C_01.jpg/1280px-Temple_of_Alexander_the_Great%2C_Bahariya_Oasis%2C_Egypt%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "الفرافرة",
     "en": "Farafra"
@@ -17460,7 +17460,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Badr%27s_Heritage_Museum_in_Farafra_Oasis.jpg/1280px-Badr%27s_Heritage_Museum_in_Farafra_Oasis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "موط",
     "en": "Mut"
@@ -17552,7 +17552,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/3/34/Al-Qasr%2COttomanVillage_2007jan15_nearDakhlaOasisEgypt38_byDanielCsorfoly.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "موط",
     "en": "Mut"
@@ -17647,7 +17647,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/2d/DeirHagarGateway1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "الخارجة",
     "en": "Kharga"
@@ -17742,7 +17742,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flickr_-_isawnyu_-_Hibis%2C_Temple_%28I%29.jpg/1280px-Flickr_-_isawnyu_-_Hibis%2C_Temple_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "الخارجة",
     "en": "Kharga"
@@ -17834,7 +17834,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Facsimile_of_Painting_in_the_Chapel_of_Peace%2C_Bagawat_Necropolis%2C_Kharga_Oasis_MET_sf30-4-229s1.jpg/1280px-Facsimile_of_Painting_in_the_Chapel_of_Peace%2C_Bagawat_Necropolis%2C_Kharga_Oasis_MET_sf30-4-229s1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "الخارجة",
     "en": "Kharga"
@@ -17929,7 +17929,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/f/f4/GhweitaPM4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "المنيا",
     "en": "Minya"
@@ -18001,7 +18001,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fragment_of_a_painted_floor_%28cornflowers%29%2C_Tell_el-Amarna%2C_Maru_Aten%2C_New_Kingdom%2C_Dynasty_18%2C_reign_of_Akhenaten%2C_c._1352-1336_BC%2C_plaster%2C_pigment_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07916.JPG"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "المنيا",
     "en": "Minya"
@@ -18073,7 +18073,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/0/09/Beni_Hassan_tomb_15_wrestling_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "المنيا",
     "en": "Minya"
@@ -18165,7 +18165,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Tuna_el-Gebel._Kanaal_Bahr_Yusef%2C_GDE000630.jpg/1280px-Tuna_el-Gebel._Kanaal_Bahr_Yusef%2C_GDE000630.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "المنيا",
     "en": "Minya"
@@ -18424,7 +18424,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Two-handed_pottery_vase_of_Amenhotep_MET_MMA60.38.jpg/1280px-Two-handed_pottery_vase_of_Amenhotep_MET_MMA60.38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "المنيا",
     "en": "Minya"
@@ -18519,7 +18519,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/DeirBershaAnbaBishoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "المنيا",
     "en": "Minya"
@@ -18793,7 +18793,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/DeirMuharraqGeneralGate.jpg/1280px-DeirMuharraqGeneralGate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "أسيوط",
     "en": "Asyut"
@@ -18877,7 +18877,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/6/69/MeirTombB2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "أسيوط",
     "en": "Asyut"
@@ -18950,7 +18950,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ibi_6th_dynasty_relief.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "أسيوط",
     "en": "Asyut"
@@ -19042,7 +19042,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Assuit_Barrage_across_River_Nile-Egyptian_Effendi_at_entrance_of_Barage_Flickr.jpg/1280px-Assuit_Barrage_across_River_Nile-Egyptian_Effendi_at_entrance_of_Barage_Flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "بني سويف",
     "en": "Beni Suef"
@@ -19187,7 +19187,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Wadi_sannur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "بني سويف",
     "en": "Beni Suef"
@@ -19428,7 +19428,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/0/0d/MansuraLuqmanHall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "المنصورة",
     "en": "Mansoura"
@@ -19523,7 +19523,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mansoura-Egypt-2013-%282%29.JPG/1280px-Mansoura-Egypt-2013-%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "تمي الأمديد",
     "en": "Timay al-Imdid"
@@ -19618,7 +19618,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/1/15/Egipto%2C_1882_%22Moneda_del_Nomo_de_Mendes%22_%2821409781596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "شربين",
     "en": "Shirbin"
@@ -19836,7 +19836,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Sheet_15_Belqas_%28IA_dr_sheet-15-belqas-10285024%29.jpg/1280px-Sheet_15_Belqas_%28IA_dr_sheet-15-belqas-10285024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "ميت غمر",
     "en": "Mit Ghamr"
@@ -20099,7 +20099,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Tanta_Museum_122.jpg/1280px-Tanta_Museum_122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "سمنود",
     "en": "Samanoud"
@@ -20194,7 +20194,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/A_King_and_a_Ram-headed_God%2C_from_the_Temple_of_Isis_at_Behbeit_el-Hagar%2C_Ny_Carlsberg_Glyptotek%2C_285-221_BC%2C_20220618_1028_6988.jpg/1280px-A_King_and_a_Ram-headed_God%2C_from_the_Temple_of_Isis_at_Behbeit_el-Hagar%2C_Ny_Carlsberg_Glyptotek%2C_285-221_BC%2C_20220618_1028_6988.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "سمنود",
     "en": "Samanoud"
@@ -20289,7 +20289,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/City_Layout_of_the_Ancient_Wiang_Phang_Kham.jpg/1280px-City_Layout_of_the_Ancient_Wiang_Phang_Kham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "سمنود",
     "en": "Samanoud"
@@ -20433,7 +20433,7 @@ window.MG_SEED = {
    "photos": []
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "الزقازيق",
     "en": "Zagazig"
@@ -20528,7 +20528,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/a/a2/TellBastaSphinx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "صان الحجر",
     "en": "San el-Hagar"
@@ -20756,7 +20756,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Urabi_revolt_1881.jpg/1280px-Urabi_revolt_1881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "فاقوس",
     "en": "Faqus"
@@ -21019,7 +21019,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ras_Elbar_El-Lisan.jpg/1280px-Ras_Elbar_El-Lisan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "دمياط",
     "en": "Damietta"
@@ -22005,7 +22005,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Carte_de_la_Province_du_Qelioubeh_%C3%A0_l%27%C3%A9chelle_d%27un_millim%C3%A8tre_pour_cent_m%C3%A8tres_-_btv1b84945846.jpg/1280px-Carte_de_la_Province_du_Qelioubeh_%C3%A0_l%27%C3%A9chelle_d%27un_millim%C3%A8tre_pour_cent_m%C3%A8tres_-_btv1b84945846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "بنها",
     "en": "Benha"
@@ -22100,7 +22100,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Female_mask%2C_architectural_decoration%2C_1_of_4%2C_Athribis%2C_Tell_Atrib_at_Benha%2C_Egypt%2C_100-150_AD%2C_marble_-_Hessisches_Landesmuseum_Darmstadt_-_Darmstadt%2C_Germany_-_DSC09999.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "شبرا الخيمة",
     "en": "Shubra El-Kheima"
@@ -22340,7 +22340,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Port_Said_submachine-gun_N_171752%2C_Egyptian_National_Military_Museum_%281%29.jpg/1280px-Port_Said_submachine-gun_N_171752%2C_Egyptian_National_Military_Museum_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "بورسعيد",
     "en": "Port Said"
@@ -22432,7 +22432,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gezicht_op_de_haven_van_Port_Said_met_schepen_en_vuurtoren_Phare_de_Port-Said_%28titel_op_object%29%2C_RP-F-F01161-S.jpg/1280px-Gezicht_op_de_haven_van_Port_Said_met_schepen_en_vuurtoren_Phare_de_Port-Said_%28titel_op_object%29%2C_RP-F-F01161-S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "بورسعيد",
     "en": "Port Said"
@@ -23340,7 +23340,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Great_Bitter_Lake%2C_Egypt.jpg/1280px-Great_Bitter_Lake%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "الإسماعيلية",
     "en": "Ismailia"
@@ -23747,7 +23747,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Suez_Bay%2C_Egypt_%28Justus_Perthes%27_Geographische_Anstalt%2C_1856%29.jpg/1280px-Suez_Bay%2C_Egypt_%28Justus_Perthes%27_Geographische_Anstalt%2C_1856%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "السويس",
     "en": "Suez"
@@ -23964,7 +23964,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/3/31/ElArish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "العريش",
     "en": "Al-Arish"
@@ -24224,7 +24224,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Sinai_Peninsula_-_Sabkhet_El_Bardawil_-_War_Office_-_btv1b101042951.jpg/1280px-Sinai_Peninsula_-_Sabkhet_El_Bardawil_-_War_Office_-_btv1b101042951.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "نخل",
     "en": "Nakhl"
@@ -24297,7 +24297,7 @@ window.MG_SEED = {
    "img": "https://live.staticflickr.com/164/350577158_fe58fc58e3_b.jpg"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "أبيدوس",
     "en": "Abydos"
@@ -24582,7 +24582,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Red_Monastery_Sohag_Egypt_Sanctuary_North_apse.jpg/1280px-Red_Monastery_Sohag_Egypt_Sanctuary_North_apse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "أخميم",
     "en": "Akhmim"
@@ -24677,7 +24677,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/21/AkhmimOpenAirMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "cultural",
+   "cat": "historical",
    "city": {
     "ar": "أتريب",
     "en": "Athribis"
@@ -26246,58 +26246,109 @@ window.MG_SEED = {
  ],
  "categories": [
   {
+   "id": "historical",
+   "icon": "🏛️",
+   "color": "#7c2d12",
+   "name": {
+    "ar": "تاريخية",
+    "en": "Historical"
+   },
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/The_Great_Sphinx%2C_Pyramids_of_Gizeh-1839%29_by_David_Roberts%2C_RA.jpg/1280px-The_Great_Sphinx%2C_Pyramids_of_Gizeh-1839%29_by_David_Roberts%2C_RA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageAuthor": "David Roberts",
+   "imageLicense": "Public domain",
+   "imageLicenseUrl": "",
+   "imageSource": "Wikimedia Commons",
+   "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Sphinx,_Pyramids_of_Gizeh-1839)_by_David_Roberts,_RA.jpg"
+  },
+  {
    "id": "religious",
    "icon": "🕌",
    "color": "#0e7490",
    "name": {
-    "ar": "سياحة دينية",
-    "en": "Religious Tourism"
-   }
+    "ar": "دينية",
+    "en": "Religious"
+   },
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Mosque_of_Muhammad_Ali_and_Cairo_Citadel_from_Sayyida_Aisha_Square.jpg/1280px-Mosque_of_Muhammad_Ali_and_Cairo_Citadel_from_Sayyida_Aisha_Square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageAuthor": "Hassan Hamdy wahidy",
+   "imageLicense": "Public domain",
+   "imageLicenseUrl": "",
+   "imageSource": "Wikimedia Commons",
+   "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mosque_of_Muhammad_Ali_and_Cairo_Citadel_from_Sayyida_Aisha_Square.jpg"
   },
   {
    "id": "cultural",
-   "icon": "🏛️",
+   "icon": "🎭",
    "color": "#b45309",
    "name": {
-    "ar": "سياحة ثقافية",
-    "en": "Cultural Tourism"
-   }
-  },
-  {
-   "id": "entertainment",
-   "icon": "🎡",
-   "color": "#db2777",
-   "name": {
-    "ar": "سياحة ترفيهية",
-    "en": "Entertainment"
-   }
-  },
-  {
-   "id": "therapeutic",
-   "icon": "♨️",
-   "color": "#059669",
-   "name": {
-    "ar": "سياحة علاجية",
-    "en": "Therapeutic Tourism"
-   }
-  },
-  {
-   "id": "sports",
-   "icon": "🤿",
-   "color": "#2563eb",
-   "name": {
-    "ar": "سياحة رياضية",
-    "en": "Sports Tourism"
-   }
+    "ar": "ثقافية",
+    "en": "Cultural"
+   },
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Statues_and_Amulets_of_Ancient_Egyptian_Gods_at_Egyptian_Museum_Cairo.jpg/1280px-Statues_and_Amulets_of_Ancient_Egyptian_Gods_at_Egyptian_Museum_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageAuthor": "Ywpark2003",
+   "imageLicense": "CC0",
+   "imageLicenseUrl": "",
+   "imageSource": "Wikimedia Commons",
+   "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Statues_and_Amulets_of_Ancient_Egyptian_Gods_at_Egyptian_Museum_Cairo.jpg"
   },
   {
    "id": "safari",
    "icon": "🏜️",
    "color": "#ca8a04",
    "name": {
-    "ar": "سفاري",
-    "en": "Safari"
-   }
+    "ar": "سفاري ومغامرات",
+    "en": "Safari & Adventures"
+   },
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Great_Sand_Sea_-_Siwa_%2810259%29.jpg/1280px-Great_Sand_Sea_-_Siwa_%2810259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageAuthor": "Amr F.Nagy",
+   "imageLicense": "Public domain",
+   "imageLicenseUrl": "",
+   "imageSource": "Wikimedia Commons",
+   "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Sand_Sea_-_Siwa_(10259).jpg"
+  },
+  {
+   "id": "entertainment",
+   "icon": "🎡",
+   "color": "#db2777",
+   "name": {
+    "ar": "ترفيهية",
+    "en": "Entertainment"
+   },
+   "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Agiba_Beach_-_Marsa_Matrouh_-_Egypt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imageAuthor": "Ahmed elkastawy",
+   "imageLicense": "CC BY-SA 3.0",
+   "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "imageSource": "Wikimedia Commons",
+   "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Agiba_Beach_-_Marsa_Matrouh_-_Egypt.JPG"
+  },
+  {
+   "id": "therapeutic",
+   "icon": "♨️",
+   "color": "#059669",
+   "name": {
+    "ar": "طبية",
+    "en": "Therapeutic"
+   },
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Siwa_Oasis%2C_Cleopatra%27s_Bath%2C_Egypt.jpg/1280px-Siwa_Oasis%2C_Cleopatra%27s_Bath%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imageAuthor": "Vyacheslav Argenberg",
+   "imageLicense": "CC BY 4.0",
+   "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "imageSource": "Wikimedia Commons",
+   "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Siwa_Oasis,_Cleopatra%27s_Bath,_Egypt.jpg"
+  },
+  {
+   "id": "sports",
+   "icon": "🤿",
+   "color": "#2563eb",
+   "name": {
+    "ar": "رياضية",
+    "en": "Sports"
+   },
+   "image": "https://live.staticflickr.com/6032/6377766829_f3e708826b_b.jpg",
+   "imageAuthor": "Derek Keats",
+   "imageLicense": "CC BY 2.0",
+   "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "imageSource": "Openverse / Flickr",
+   "imageSourceUrl": "https://www.flickr.com/photos/93242958@N00/6377766829"
   }
  ],
  "translations": {
@@ -27051,6 +27102,10 @@ window.MG_SEED = {
     },
     "botDays": {
      "text": "أيام",
+     "status": "approved"
+    },
+    "mapLoading": {
+     "text": "جارٍ تحميل الخريطة الحقيقية…",
      "status": "approved"
     },
     "navExplore": {
@@ -27935,6 +27990,10 @@ window.MG_SEED = {
      "text": "days",
      "status": "approved"
     },
+    "mapLoading": {
+     "text": "Loading the real map…",
+     "status": "approved"
+    },
     "navExplore": {
      "text": "Explore",
      "status": "approved"
@@ -28815,6 +28874,10 @@ window.MG_SEED = {
     },
     "botDays": {
      "text": "jours",
+     "status": "approved"
+    },
+    "mapLoading": {
+     "text": "Chargement de la carte réelle…",
      "status": "approved"
     },
     "navExplore": {
@@ -29699,6 +29762,10 @@ window.MG_SEED = {
      "text": "Tage",
      "status": "approved"
     },
+    "mapLoading": {
+     "text": "Echte Karte wird geladen…",
+     "status": "approved"
+    },
     "navExplore": {
      "text": "Entdecken",
      "status": "approved"
@@ -30579,6 +30646,10 @@ window.MG_SEED = {
     },
     "botDays": {
      "text": "días",
+     "status": "approved"
+    },
+    "mapLoading": {
+     "text": "Cargando el mapa real…",
      "status": "approved"
     },
     "navExplore": {
@@ -31463,6 +31534,10 @@ window.MG_SEED = {
      "text": "giorni",
      "status": "approved"
     },
+    "mapLoading": {
+     "text": "Caricamento della mappa reale…",
+     "status": "approved"
+    },
     "navExplore": {
      "text": "Esplora",
      "status": "approved"
@@ -32343,6 +32418,10 @@ window.MG_SEED = {
     },
     "botDays": {
      "text": "дней",
+     "status": "approved"
+    },
+    "mapLoading": {
+     "text": "Загрузка настоящей карты…",
      "status": "approved"
     },
     "navExplore": {
@@ -33227,6 +33306,10 @@ window.MG_SEED = {
      "text": "天",
      "status": "approved"
     },
+    "mapLoading": {
+     "text": "正在加载真实地图…",
+     "status": "approved"
+    },
     "navExplore": {
      "text": "探索",
      "status": "approved"
@@ -34107,6 +34190,10 @@ window.MG_SEED = {
     },
     "botDays": {
      "text": "日間",
+     "status": "approved"
+    },
+    "mapLoading": {
+     "text": "実際の地図を読み込み中…",
      "status": "approved"
     },
     "navExplore": {
@@ -34991,6 +35078,10 @@ window.MG_SEED = {
      "text": "gün",
      "status": "approved"
     },
+    "mapLoading": {
+     "text": "Gerçek harita yükleniyor…",
+     "status": "approved"
+    },
     "navExplore": {
      "text": "Keşfet",
      "status": "approved"
@@ -35873,6 +35964,10 @@ window.MG_SEED = {
      "text": "dias",
      "status": "approved"
     },
+    "mapLoading": {
+     "text": "A carregar o mapa real…",
+     "status": "approved"
+    },
     "navExplore": {
      "text": "Explorar",
      "status": "approved"
@@ -36247,6 +36342,7 @@ window.MG_SEED = {
     "interestWeights": {
      "religious": 1,
      "cultural": 1,
+     "historical": 1,
      "entertainment": 1,
      "therapeutic": 1,
      "sports": 1,
@@ -36266,6 +36362,24 @@ window.MG_SEED = {
     }
    },
    "packing": {
+    "historical": {
+     "ar": [
+      "حذاء مريح للمشي الطويل",
+      "كتاب أو دليل عن الآثار",
+      "نظارة شمس",
+      "قبعة شمس",
+      "زجاجة ماء",
+      "كاميرا"
+     ],
+     "en": [
+      "Comfortable walking shoes",
+      "A guidebook about the monuments",
+      "Sunglasses",
+      "Sun hat",
+      "Water bottle",
+      "Camera"
+     ]
+    },
     "religious": {
      "ar": [
       "ملابس محتشمة",
@@ -36565,7 +36679,8 @@ window.MG_SEED = {
     "subtitle": {
      "ar": "أماكن تستحق الزيارة، وتجارب لا تُنسى.",
      "en": "Places worth visiting, experiences never to forget."
-    }
+    },
+    "image": "https://images.unsplash.com/photo-1707665472964-dc28345c5eb8?q=80&w=1200&auto=format&fit=crop"
    }
   },
   "theme": {
@@ -36598,7 +36713,7 @@ window.MG_SEED = {
        "ar": "أماكن تستحق الزيارة، وتجارب لا تُنسى.",
        "en": "Places worth visiting, experiences never to forget."
       },
-      "image": "",
+      "image": "https://images.unsplash.com/photo-1707665472964-dc28345c5eb8?q=80&w=1200&auto=format&fit=crop",
       "bg": "",
       "color": "",
       "link": "#/planner",

@@ -1661,12 +1661,15 @@ function renderCategories(){
     columns: [
       {label: T('placeId'), render: function(c){ return '<span dir="ltr">'+esc(c.id)+'</span>'; }},
       {label: T('name'), render: function(c){ return esc(L(c.name)); }},
+      {label: 'image', render: function(c){ return c.image ? '<img src="'+esc(c.image)+'" style="width:64px;height:40px;object-fit:cover;border-radius:8px" alt="">' : '—'; }},
       {label: 'icon', render: function(c){ return esc(c.icon||''); }},
       {label: 'color', render: function(c){ return esc(c.color||''); }}
     ],
     fields: [
       {k:'id', label:T('placeId')}, {k:'icon', label:'icon', ph:'🕌'}, {k:'color', label:'color', type:'color'},
-      {k:'name', label:T('name'), type:'bi'}, {k:'order', label:T('order'), type:'number'}
+      {k:'name', label:T('name'), type:'bi'}, {k:'order', label:T('order'), type:'number'},
+      /* v2.2: curated category photo (shown on the home category cards) */
+      {k:'image', label:'image', type:'url', ph:'https://…'}
     ],
     onSave: function(data, obj){
       // a new category automatically gets a default editable packing list

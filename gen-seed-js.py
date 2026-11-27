@@ -99,12 +99,13 @@ fs.writeFileSync('/tmp/i18n-extract.json', JSON.stringify({
             'tooExpensive': {'ar': 'التكلفة التقديرية أعلى من ميزانيتك — قلّلت عدد الأماكن المدفوعة واخترت بدائل مجانية.', 'en': 'The estimated cost is above your budget — I reduced paid places and picked free alternatives.', 'fr': 'Le coût estimé dépasse votre budget — j’ai réduit les lieux payants et choisi des alternatives gratuites.', 'de': 'Die geschätzten Kosten liegen über deinem Budget — ich habe kostenpflichtige Orte reduziert und kostenlose Alternativen gewählt.', 'es': 'El costo estimado supera tu presupuesto: reduje los lugares de pago y elegí alternativas gratuitas.', 'it': 'Il costo stimato supera il tuo budget: ho ridotto i luoghi a pagamento e scelto alternative gratuite.', 'ru': 'Примерная стоимость превышает бюджет — я сократил платные места и выбрал бесплатные альтернативы.', 'zh': '预估费用超出你的预算——我减少了付费景点并选择了免费替代方案。', 'ja': '概算費用が予算を超えています。有料スポットを減らし、無料の代替案を選びました。', 'tr': 'Tahmini maliyet bütçenizi aşıyor — ücretli yerleri azalttım ve ücretsiz alternatifler seçtim.', 'pt': 'O custo estimado está acima do seu orçamento — reduzi os lugares pagos e escolhi alternativas gratuitas.'},
         },
         'rules': {
-            'interestWeights': {'religious': 1, 'cultural': 1, 'entertainment': 1, 'therapeutic': 1, 'sports': 1, 'safari': 1},
+            'interestWeights': {'religious': 1, 'cultural': 1, 'historical': 1, 'entertainment': 1, 'therapeutic': 1, 'sports': 1, 'safari': 1},
             'budgetCaps': {'economical': 500, 'medium': 2000, 'luxury': 10000},
             'placesPerDay': 3,
             'pace': {'solo': 'fast', 'couple': 'medium', 'family': 'slow', 'friends': 'medium'},
         },
         'packing': {
+            'historical': {'ar': ['حذاء مريح للمشي الطويل', 'كتاب أو دليل عن الآثار', 'نظارة شمس', 'قبعة شمس', 'زجاجة ماء', 'كاميرا'], 'en': ['Comfortable walking shoes', 'A guidebook about the monuments', 'Sunglasses', 'Sun hat', 'Water bottle', 'Camera']},
             'religious': {'ar': ['ملابس محتشمة', 'غطاء رأس للزيارة', 'حذاء مريح للمشي', 'زجاجة ماء', 'كاميرا'], 'en': ['Modest clothing', 'Head covering for visits', 'Comfortable walking shoes', 'Water bottle', 'Camera']},
             'cultural': {'ar': ['حذاء مريح', 'كاميرا', 'دليل سياحي أو تطبيق', 'قبعة شمس', 'زجاجة ماء'], 'en': ['Comfortable shoes', 'Camera', 'Guidebook or app', 'Sun hat', 'Water bottle']},
             'entertainment': {'ar': ['ملابس مريحة', 'نظارة شمس', 'واقي شمس', 'كاميرا', 'نقود للتذاكر'], 'en': ['Comfortable clothes', 'Sunglasses', 'Sunscreen', 'Camera', 'Cash for tickets']},
@@ -159,6 +160,8 @@ fs.writeFileSync('/tmp/i18n-extract.json', JSON.stringify({
                           'en': 'Discover Egypt your own way'},
                 'subtitle': {'ar': 'أماكن تستحق الزيارة، وتجارب لا تُنسى.',
                              'en': 'Places worth visiting, experiences never to forget.'},
+                # v2.2 hero photo: Giza pyramids + camel (Unsplash, no attribution).
+                'image': 'https://images.unsplash.com/photo-1707665472964-dc28345c5eb8?q=80&w=1200&auto=format&fit=crop',
             },
         },
         'theme': {'primary': '#0e7490', 'accent': '#b45309', 'logo': ''},
@@ -177,7 +180,7 @@ fs.writeFileSync('/tmp/i18n-extract.json', JSON.stringify({
             {'id': 'b-hero', 'type': 'hero', 'props': {
                 'title': {'ar': 'اكتشف مصر بطريقتك الخاصة', 'en': 'Discover Egypt your own way'},
                 'subtitle': {'ar': 'أماكن تستحق الزيارة، وتجارب لا تُنسى.', 'en': 'Places worth visiting, experiences never to forget.'},
-                'image': '', 'bg': '', 'color': '', 'link': '#/planner', 'linkText': {'ar': 'خطط رحلتك', 'en': 'Plan your trip'}}},
+                'image': 'https://images.unsplash.com/photo-1707665472964-dc28345c5eb8?q=80&w=1200&auto=format&fit=crop', 'bg': '', 'color': '', 'link': '#/planner', 'linkText': {'ar': 'خطط رحلتك', 'en': 'Plan your trip'}}},
             {'id': 'b-cats', 'type': 'categoriesGrid', 'props': {
                 'title': {'ar': 'استكشف حسب النوع', 'en': 'Explore by type'}}},
             {'id': 'b-feat', 'type': 'featuredPlaces', 'props': {
