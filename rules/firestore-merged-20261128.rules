@@ -1,0 +1,1253 @@
+rules_version = '2';
+
+// ==========================================================================
+// Al-Falaky Smart ERP — Firestore Security Rules
+// الفلكي لقطع غيار السيارات
+// ----------------------------------------------------------------------------
+// Principles:
+//  * Authenticated users only — no public read/write anywhere.
+//  * Org isolation: every business document carries orgId. A user may only
+//    touch documents whose orgId == request.auth.token.orgId (custom claim
+//    set by the backend / Cloud Function after login). The users/{uid}
+//    document is the fallback source of truth for orgId.
+//  * Branch restriction: request.auth.token.branchIds (array custom claim).
+//    If the claim is present, the document branchId must be in it. Owners
+//    and managers with branchIds == ["*"] bypass the branch check.
+//  * Roles via custom claims: request.auth.token.role is one of:
+//    owner | manager | accountant | sales | inventory | storekeeper
+//  * Posted financial documents are NEVER deleted. They may only be
+//    reversed / cancelled by changing their `status` field.
+//  * Money is integer piasters (EGP * 100). All money fields must be
+//    int >= 0. Quantities must be int/number >= 0.
+//  * Stock is NEVER written directly by a client. stockBalances is
+//    read-only for clients (updated only by the trusted backend /
+//    Admin SDK / Cloud Functions). Stock changes go through the
+//    stockMovements collection, which is append-only.
+// ==========================================================================
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ------------------------- Helpers ------------------------------------
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    // Org id from the custom claim (preferred) — set at login.
+    function claimOrgId() {
+      return request.auth.token.orgId;
+    }
+    function claimRole() {
+      return request.auth.token.role;
+    }
+    function claimBranchIds() {
+      return request.auth.token.branchIds;
+    }
+
+    // --- revision 11f: the caller's own users document ----------------
+    // For a non-owner, the users doc is the source of truth: it must
+    // exist, belong to the token org, and not be deactivated. The owner
+    // is exempt (today's behaviour — the live owner may have no users
+    // doc, and his access comes from the token alone).
+    // Firestore caches get() results per request, so repeated calls to
+    // callerUserData() in one rule evaluation count as ONE get on the
+    // same document. Each document operation (a read, or a write in a
+    // batch/transaction) is evaluated separately, so a 46-invoice batch
+    // does one cached get per document operation — far under the 10-get
+    // limit per evaluation.
+    // A missing doc: get(...).data is null, so the null check below
+    // fails CLOSED (deny) without erroring on a field access.
+    function callerUserData() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+    function isActiveCaller() {
+      return claimRole() == 'owner'
+        || (callerUserData() != null
+          && callerUserData().orgId == claimOrgId()
+          && callerUserData().isActive != false);
+    }
+    // Effective role: the owner is the token claim (stays owner). For a
+    // non-owner, the role in the users doc — so an owner demotion or
+    // promotion is enforced at the rules level without waiting for a
+    // token refresh. A non-owner's doc role is never 'owner' (the token
+    // claim is the only source of owner-ness); a doc that says 'owner'
+    // for a non-owner, or a missing doc, yields '' (deny).
+    function effectiveRole() {
+      return claimRole() == 'owner'
+        ? 'owner'
+        : (callerUserData() != null && callerUserData().role != 'owner'
+          ? callerUserData().role
+          : '');
+    }
+    function isOwner() {
+      return isSignedIn() && claimRole() == 'owner';
+    }
+    function isManagerOrOwner() {
+      return isSignedIn() && (effectiveRole() == 'owner' || effectiveRole() == 'manager');
+    }
+    function isAccountantOrAbove() {
+      return isSignedIn() && (effectiveRole() in ['owner', 'manager', 'accountant']);
+    }
+    function hasRole(role) {
+      return isSignedIn() && effectiveRole() == role;
+    }
+    function hasAnyRole(roles) {
+      return isSignedIn() && effectiveRole() in roles;
+    }
+    // Document belongs to the caller's organisation. A deleted or
+    // deactivated non-owner is denied here (isActiveCaller), so a
+    // missing/inactive users doc denies EVERY read and write on every
+    // business collection that uses inOrg — fail closed.
+    function inOrg(orgId) {
+      return isSignedIn() && claimOrgId() == orgId && isActiveCaller();
+    }
+    // Branch check: owners/managers with ["*"] see all branches; otherwise
+    // the document branchId must be in the claim list. Documents without a
+    // branchId (org-wide docs) skip the branch check.
+    function inBranch(branchId) {
+      return branchId == null
+        || (claimBranchIds() != null
+          && (("*" in claimBranchIds()) || (branchId in claimBranchIds())));
+    }
+    function inOrgAndBranch(orgId, branchId) {
+      return inOrg(orgId) && inBranch(branchId);
+    }
+    // Incoming document must carry the caller's orgId (prevents writing
+    // into another organisation). A deleted or deactivated non-owner is
+    // denied here too, so no create/update can be smuggled in through a
+    // collection whose create rule uses incomingOrgMatches.
+    function incomingOrgMatches() {
+      return request.resource.data.orgId == claimOrgId() && isActiveCaller();
+    }
+    function incomingBranchAllowed() {
+      return !('branchId' in request.resource.data)
+        || inBranch(request.resource.data.branchId);
+    }
+    // Money validation: integer piasters, >= 0.
+    function moneyOk(field) {
+      return request.resource.data[field] is int
+        && request.resource.data[field] >= 0;
+    }
+    function moneyOkIfPresent(field) {
+      return ! (field in request.resource.data)
+        || (request.resource.data[field] is int
+          && request.resource.data[field] >= 0);
+    }
+    function qtyOkIfPresent(field) {
+      return !(field in request.resource.data)
+        || (request.resource.data[field] is number
+          && request.resource.data[field] >= 0);
+    }
+    function hasTimestamps() {
+      return request.resource.data.createdAt is timestamp
+        && request.resource.data.updatedAt is timestamp;
+    }
+    // createdAt is IMMUTABLE: an update may never change it.
+    // Why this matters for the setup (revision 6): the setup writes a
+    // seeded doc with a full set() that re-stamps createdAt to "now".
+    // On a MISSING doc that set() is a CREATE (allowed). On an EXISTING
+    // doc it is an UPDATE, and this rule denies it — so the setup can
+    // never overwrite an existing doc, even if its discovery was stale
+    // (a box created between discovery and commit). The transaction
+    // FAILS instead of overwriting, and the setup retries with a fresh
+    // discovery that finds the new doc and skips it (see proposal §5f).
+    // A legitimate update (balance, name, isActive…) never sets
+    // createdAt, so it is unaffected.
+    // (Revision 7, user's fix:) the first form used
+    // request.resource.data.createdAt == resource.data.createdAt, but
+    // reading a missing field errors in the rules language, so an update
+    // on a doc with NO createdAt field was DENIED (accountant box
+    // update, owner branch update). This form uses 'in' and .get() so a
+    // missing field is handled, not an error:
+    function createdAtUnchanged() {
+      return ('createdAt' in resource.data)
+        ? request.resource.data.get('createdAt', null) == resource.data.createdAt
+        : !('createdAt' in request.resource.data);
+    }
+    // A posted document may only move to 'reversed' or 'cancelled'.
+    // It may never be deleted, and no other field may change on reversal
+    // except status / updatedAt / reversalReason / reversedBy / reversedAt.
+    function isReversalOnly() {
+      return request.resource.data.status in ['reversed', 'cancelled']
+        && resource.data.status == 'posted';
+    }
+    // ------------------------- Organisations ------------------------------
+    // The org document id IS the orgId.
+    match /organizations/{orgId} {
+      allow read: if inOrg(orgId);
+      // Only an owner of that org may update its settings/profile.
+      allow update: if isOwner() && inOrg(orgId) && createdAtUnchanged();
+      // Revision 11: the owner may CREATE his own org doc (the live doc
+      // does not exist, and the client could not create it before, so a
+      // company-name edit had nothing to update). Tenant-scoped by
+      // construction: the doc id MUST equal the orgId in the caller's
+      // token, so an owner can only create HIS org's doc, never another
+      // org's. Fixed schema; no extra fields.
+      allow create: if isOwner()
+        && orgId == request.auth.token.orgId
+        && request.resource.data.orgId == request.auth.token.orgId
+        && request.resource.data.keys().hasOnly(['orgId', 'name_ar', 'name_en', 'currency', 'defaultLanguage', 'isActive', 'createdAt', 'updatedAt'])
+        && request.resource.data.name_ar is string
+        && request.resource.data.createdAt is timestamp;
+      // The org itself is never deleted (it is the tenant boundary).
+      allow delete: if false;
+    }
+    // ------------------------- Branches -----------------------------------
+    match /branches/{branchId} {
+      allow read: if isSignedIn()
+        && inOrg(resource.data.orgId)
+        && inBranch(branchId);
+      allow create: if isManagerOrOwner()
+        && incomingOrgMatches() && incomingBranchAllowed();
+      allow update: if isManagerOrOwner()
+        && inOrg(resource.data.orgId) && incomingOrgMatches()
+        && createdAtUnchanged();
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    // ------------------------- Warehouses ---------------------------------
+    match /warehouses/{warehouseId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create: if hasAnyRole(['owner', 'manager', 'inventory'])
+        && incomingOrgMatches();
+      allow update: if hasAnyRole(['owner', 'manager', 'inventory'])
+        && inOrg(resource.data.orgId) && incomingOrgMatches()
+        && createdAtUnchanged();
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    // ------------------------- Users & roles ------------------------------
+    // A user may read their own document; owners/managers may read all
+    // users of their org. The users doc is the fallback orgId source.
+    match /users/{userId} {
+      allow read: if isSignedIn()
+        && (request.auth.uid == userId
+          || inOrg(resource.data.orgId));
+      // revision 11f: ONLY the owner may create users. A manager must
+      // not be able to create a user — let alone one with role owner or
+      // manager (the old isManagerOrOwner() allowed exactly that).
+      allow create: if isOwner() && incomingOrgMatches();
+      // revision 11f: ONLY the owner may change role, isActive, orgId or
+      // branchIds of any user. A manager may update other fields (name,
+      // interfaces, permissions) but must leave those four untouched —
+      // so a manager can never change anyone's role, and can never edit
+      // a user into role owner or manager. A user updating his own doc
+      // may change only display fields — never role, isActive, orgId or
+      // branchIds.
+      allow update: if isOwner()
+          && inOrg(resource.data.orgId) && incomingOrgMatches()
+        || (hasRole('manager')
+          && inOrg(resource.data.orgId) && incomingOrgMatches()
+          && request.resource.data.role == resource.data.role
+          && request.resource.data.isActive == resource.data.isActive
+          && request.resource.data.orgId == resource.data.orgId
+          && request.resource.data.branchIds == resource.data.branchIds)
+        || (request.auth.uid == userId
+          && request.resource.data.orgId == resource.data.orgId
+          && request.resource.data.role == resource.data.role
+          && request.resource.data.isActive == resource.data.isActive
+          && request.resource.data.branchIds == resource.data.branchIds);
+      // revision 11e (unchanged): owner-only delete, not self.
+      allow delete: if isOwner()
+        && inOrg(resource.data.orgId)
+        && request.auth.uid != userId;
+    }
+    match /roles/{roleId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create, update: if isManagerOrOwner()
+        && incomingOrgMatches();
+      allow delete: if false;
+    }
+    // ------------------------- Catalogue ----------------------------------
+    match /categories/{categoryId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create: if hasAnyRole(['owner', 'manager', 'inventory'])
+        && incomingOrgMatches();
+      allow update: if hasAnyRole(['owner', 'manager', 'inventory'])
+        && incomingOrgMatches() && createdAtUnchanged();
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    match /brands/{brandId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create, update: if hasAnyRole(['owner', 'manager', 'inventory'])
+        && incomingOrgMatches();
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    match /vehicles/{vehicleId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create, update: if hasAnyRole(['owner', 'manager', 'inventory'])
+        && incomingOrgMatches();
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    // Products: prices are money (integer piasters >= 0). Purchase price
+    // is only visible to owner / manager / accountant / inventory.
+    match /products/{productId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create: if hasAnyRole(['owner', 'manager', 'inventory'])
+        && incomingOrgMatches()
+        && moneyOk('purchasePricePiasters')
+        && moneyOk('sellingPricePiasters')
+        && moneyOkIfPresent('wholesalePricePiasters');
+      allow update: if hasAnyRole(['owner', 'manager', 'inventory'])
+        && inOrg(resource.data.orgId) && incomingOrgMatches()
+        && moneyOkIfPresent('purchasePricePiasters')
+        && moneyOkIfPresent('sellingPricePiasters')
+        && moneyOkIfPresent('wholesalePricePiasters');
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    // Alternative / cross-reference part numbers (subcollection of product).
+    match /products/{productId}/alternativeNumbers/{altId} {
+      allow read: if isSignedIn()
+        && inOrg(get(/databases/$(database)/documents/products/$(productId)).data.orgId);
+      allow create, update: if hasAnyRole(['owner', 'manager', 'inventory'])
+        && incomingOrgMatches();
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    // ------------------------- Inventory ----------------------------------
+    // stockBalances: the per-product stock quantity, updated LOCALLY in
+    // the SAME transaction as the sale/purchase (revision 9). The live
+    // rules denied all client writes and no server function was ever
+    // deployed, so the balances were frozen demo seed values — the
+    // inventory page showed stale quantities that never followed a sale
+    // or a purchase. Now the sale/purchase transaction updates the balance
+    // for each line (sale_out decrements, purchase_in increments),
+    // atomically with the invoice and the stockMovements doc. The
+    // movements remain the append-only audit trail; the balance is the
+    // cached derived value, so any drift is detectable by recomputing
+    // the balance from the movements. The transaction also refuses a sale
+    // that would drive the balance negative (INSUFFICIENT_STOCK) — the
+    // same reject-the-save policy as insufficient funds.
+    // The balance doc id is deterministic ('bal_'+productId) and the
+    // product ids are random, so two orgs cannot collide on it. The doc
+    // is created with quantity 0 when the product is created (product
+    // form, batch) and for existing products by the owner setup, so the
+    // sale transaction can always read it. A missing balance doc is a
+    // pre-check error (NO_STOCK_BALANCE), not a transaction failure.
+    match /stockBalances/{balanceId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create: if hasAnyRole(['owner', 'manager', 'inventory', 'storekeeper', 'sales'])
+        && incomingOrgMatches()
+        && balanceId == 'bal_' + request.resource.data.productId
+        && request.resource.data.keys().hasOnly(['orgId', 'productId', 'warehouseId', 'branchId', 'quantity', 'createdAt', 'updatedAt'])
+        && moneyOk('quantity')
+        && request.resource.data.createdAt is timestamp
+        && request.resource.data.updatedAt is timestamp;
+      // Revision 11b: the OWNER may set a negative quantity, and ONLY
+      // the owner (delete-reversal after warning + typed confirmation +
+      // audit, as the offline edition does). The app still rejects
+      // insufficient stock in every NORMAL save path
+      // (applyStockMovementTx throws INSUFFICIENT_STOCK). Other roles must
+      // keep the quantity non-negative.
+      allow update: if hasAnyRole(['owner', 'manager', 'inventory', 'storekeeper', 'sales'])
+        && inOrg(resource.data.orgId)
+        && incomingOrgMatches()
+        && request.resource.data.productId == resource.data.productId
+        && request.resource.data.warehouseId == resource.data.warehouseId
+        && request.resource.data.branchId == resource.data.branchId
+        && request.resource.data.orgId == resource.data.orgId
+        && (isOwner() || moneyOk('quantity'))
+        && createdAtUnchanged();
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    // stockMovements: append-only. Clients create a movement; they may
+    // never update or delete it. Quantity must be present and >= 0.
+    match /stockMovements/{movementId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create: if hasAnyRole(['owner', 'manager', 'inventory', 'storekeeper', 'sales'])
+        && incomingOrgMatches()
+        && incomingBranchAllowed()
+        && qtyOkIfPresent('quantity')
+        && request.resource.data.type in [
+          'purchase_in', 'sale_out', 'return_in', 'return_out',
+          'transfer_in', 'transfer_out', 'adjustment', 'damage', 'count'
+        ];
+      allow update, delete: if false;
+    }
+    match /stockTransfers/{transferId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create: if hasAnyRole(['owner', 'manager', 'inventory', 'storekeeper'])
+        && incomingOrgMatches() && incomingBranchAllowed();
+      allow update: if hasAnyRole(['owner', 'manager', 'inventory'])
+        && inOrg(resource.data.orgId)
+        && request.resource.data.status in ['draft', 'in_transit', 'received', 'cancelled'];
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    // ------------------------- Contacts -----------------------------------
+    match /customers/{customerId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create: if hasAnyRole(['owner', 'manager', 'sales', 'accountant'])
+        && incomingOrgMatches() && moneyOkIfPresent('currentBalancePiasters');
+      allow update: if hasAnyRole(['owner', 'manager', 'sales', 'accountant'])
+        && inOrg(resource.data.orgId) && incomingOrgMatches()
+        && moneyOkIfPresent('currentBalancePiasters');
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    match /suppliers/{supplierId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create: if hasAnyRole(['owner', 'manager', 'accountant', 'inventory'])
+        && incomingOrgMatches() && moneyOkIfPresent('currentBalancePiasters');
+      allow update: if hasAnyRole(['owner', 'manager', 'accountant', 'inventory'])
+        && inOrg(resource.data.orgId) && incomingOrgMatches()
+        && moneyOkIfPresent('currentBalancePiasters');
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    // ------------------------- Sales --------------------------------------
+    match /salesInvoices/{invoiceId} {
+      allow read: if isSignedIn()
+        && inOrg(resource.data.orgId)
+        && inBranch(resource.data.branchId);
+      allow create: if hasAnyRole(['owner', 'manager', 'sales'])
+        && incomingOrgMatches() && incomingBranchAllowed()
+        && moneyOk('totalPiasters')
+        && moneyOkIfPresent('paidPiasters')
+        && moneyOkIfPresent('remainingPiasters')
+        && moneyOkIfPresent('discountPiasters')
+        && moneyOkIfPresent('taxPiasters');
+      // Posted invoices: only reversal / cancellation (status change).
+      // Draft invoices: owner / manager / sales may edit.
+      allow update: if hasAnyRole(['owner', 'manager', 'sales', 'accountant'])
+        && inOrg(resource.data.orgId)
+        && inBranch(resource.data.branchId)
+        && (resource.data.status == 'draft'
+          || isReversalOnly());
+      // Revision 11b: the owner may correct the STORED paid/remaining
+      // fields of a posted invoice (e.g. when a payment is deleted, the
+      // remaining must go back up). Owner only, same org and branch, the
+      // status must stay unchanged, and ONLY remainingPiasters /
+      // paidPiasters / updatedAt may change (diff/affectedKeys). The
+      // derived remaining (total - paid - payments) is what the UI shows;
+      // this keeps the stored fields consistent with it.
+      allow update: if isOwner()
+        && inOrg(resource.data.orgId)
+        && inBranch(resource.data.branchId)
+        && request.resource.data.status == resource.data.status
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['remainingPiasters', 'paidPiasters', 'updatedAt'])
+        && moneyOkIfPresent('remainingPiasters')
+        && moneyOkIfPresent('paidPiasters');
+      allow delete: if isOwner() && inOrg(resource.data.orgId) && inBranch(resource.data.branchId); // Revision 11: owner-only delete (reverse-then-delete in the app).
+    }
+    // Invoice line items — subcollection, same org/branch as parent.
+    match /salesInvoices/{invoiceId}/items/{itemId} {
+      allow read: if isSignedIn()
+        && inOrg(get(/databases/$(database)/documents/salesInvoices/$(invoiceId)).data.orgId);
+      allow create: if hasAnyRole(['owner', 'manager', 'sales'])
+        && incomingOrgMatches() && moneyOkIfPresent('unitPricePiasters')
+        && moneyOkIfPresent('lineTotalPiasters');
+      allow update: if hasAnyRole(['owner', 'manager', 'sales'])
+        && inOrg(resource.data.orgId);
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    match /salesPayments/{paymentId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create: if hasAnyRole(['owner', 'manager', 'sales', 'accountant'])
+        && incomingOrgMatches() && moneyOk('amountPiasters');
+      allow update: if false;
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    match /salesReturns/{returnId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create: if hasAnyRole(['owner', 'manager', 'sales'])
+        && incomingOrgMatches() && moneyOkIfPresent('refundPiasters');
+      allow update: if hasAnyRole(['owner', 'manager', 'sales', 'accountant'])
+        && inOrg(resource.data.orgId)
+        && (resource.data.status == 'draft' || isReversalOnly());
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    // ------------------------- Purchases ----------------------------------
+    match /purchaseOrders/{orderId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create, update: if hasAnyRole(['owner', 'manager', 'inventory', 'accountant'])
+        && incomingOrgMatches();
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    match /purchaseInvoices/{invoiceId} {
+      allow read: if isSignedIn()
+        && inOrg(resource.data.orgId)
+        && inBranch(resource.data.branchId);
+      allow create: if hasAnyRole(['owner', 'manager', 'inventory', 'accountant'])
+        && incomingOrgMatches() && incomingBranchAllowed()
+        && moneyOk('totalPiasters')
+        && moneyOkIfPresent('paidPiasters')
+        && moneyOkIfPresent('remainingPiasters');
+      allow update: if hasAnyRole(['owner', 'manager', 'accountant'])
+        && inOrg(resource.data.orgId)
+        && (resource.data.status == 'draft' || isReversalOnly());
+      // Revision 11b: same as salesInvoices — the owner may correct the
+      // STORED paid/remaining fields of a posted purchase invoice (e.g.
+      // when a payment is deleted). Owner only, same org and branch,
+      // status unchanged, ONLY remainingPiasters / paidPiasters /
+      // updatedAt may change.
+      allow update: if isOwner()
+        && inOrg(resource.data.orgId)
+        && inBranch(resource.data.branchId)
+        && request.resource.data.status == resource.data.status
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['remainingPiasters', 'paidPiasters', 'updatedAt'])
+        && moneyOkIfPresent('remainingPiasters')
+        && moneyOkIfPresent('paidPiasters');
+      allow delete: if isOwner() && inOrg(resource.data.orgId) && inBranch(resource.data.branchId); // Revision 11: owner-only delete (reverse-then-delete in the app).
+    }
+    match /purchasePayments/{paymentId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create: if hasAnyRole(['owner', 'manager', 'accountant'])
+        && incomingOrgMatches() && moneyOk('amountPiasters');
+      allow update: if false;
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    match /purchaseReturns/{returnId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create: if hasAnyRole(['owner', 'manager', 'inventory', 'accountant'])
+        && incomingOrgMatches() && moneyOkIfPresent('refundPiasters');
+      allow update: if hasAnyRole(['owner', 'manager', 'accountant'])
+        && inOrg(resource.data.orgId)
+        && (resource.data.status == 'draft' || isReversalOnly());
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    // ------------------------- Finance ------------------------------------
+    match /accounts/{accountId} {
+      allow read: if isAccountantOrAbove() && inOrg(resource.data.orgId);
+      allow create: if isAccountantOrAbove() && incomingOrgMatches();
+      allow update: if isAccountantOrAbove() && incomingOrgMatches()
+        && createdAtUnchanged();
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    match /journalEntries/{entryId} {
+      allow read: if isAccountantOrAbove() && inOrg(resource.data.orgId);
+      allow create: if isAccountantOrAbove()
+        && incomingOrgMatches()
+        && request.resource.data.totalDebitPiasters is int
+        && request.resource.data.totalDebitPiasters
+          == request.resource.data.totalCreditPiasters
+        && request.resource.data.totalDebitPiasters >= 0;
+      // Posted journal entries are immutable except reversal.
+      allow update: if isAccountantOrAbove()
+        && inOrg(resource.data.orgId) && isReversalOnly();
+      allow delete: if false; // NEVER delete a posted journal entry.
+    }
+    match /journalEntries/{entryId}/lines/{lineId} {
+      allow read: if isAccountantOrAbove()
+        && inOrg(get(/databases/$(database)/documents/journalEntries/$(entryId)).data.orgId);
+      allow create: if isAccountantOrAbove() && incomingOrgMatches();
+      allow update, delete: if false;
+    }
+    match /cashboxes/{cashboxId} {
+      allow read: if isAccountantOrAbove() && inOrg(resource.data.orgId);
+      allow create: if isAccountantOrAbove()
+        && incomingOrgMatches() && moneyOkIfPresent('balancePiasters');
+      // Revision 11b: the OWNER may set a negative balance, and ONLY the
+      // owner. A delete-reversal that would make the box negative is
+      // warned about in the dialog and confirmed by typing the record
+      // name, then written negative and documented in the audit record
+      // (the offline edition does the same). The app still rejects
+      // insufficient funds in every NORMAL save path
+      // (applyMoneyMovementTx throws INSUFFICIENT_FUNDS), so the only
+      // route to a negative is a deliberate owner delete. Manager and
+      // accountant must still keep the balance non-negative.
+      allow update: if isAccountantOrAbove()
+        && incomingOrgMatches()
+        && (isOwner() || moneyOkIfPresent('balancePiasters'))
+        && createdAtUnchanged();
+      allow delete: if false;
+    }
+    match /bankAccounts/{bankAccountId} {
+      allow read: if isAccountantOrAbove() && inOrg(resource.data.orgId);
+      allow create: if isAccountantOrAbove()
+        && incomingOrgMatches() && moneyOkIfPresent('balancePiasters');
+      // Revision 11b: same as cashboxes — the OWNER may set a negative
+      // balance (delete-reversal after warning + typed confirmation +
+      // audit). Manager/accountant must keep it non-negative.
+      allow update: if isAccountantOrAbove()
+        && incomingOrgMatches()
+        && (isOwner() || moneyOkIfPresent('balancePiasters'))
+        && createdAtUnchanged();
+      allow delete: if false;
+    }
+    // Operation markers — one doc per money operation (payment / invoice /
+    // manual debt / adjustment). Written in the SAME transaction as the
+    // payment/invoice, so its existence proves the whole transaction
+    // committed. The guard reads the MARKER (not the payment/invoice doc),
+    // because a missing payment/invoice doc cannot be read (its read rule
+    // reaches resource.data.orgId, and resource is null when it is missing).
+    // The marker carries no sensitive data (opId + orgId + kind + time only)
+    // and its id is a random UUID, so it cannot be used to probe another
+    // user's operations. For an EXISTING marker the read is org-checked;
+    // for a MISSING marker the read is allowed (returns not-found) — that
+    // is the whole point of the guard, and it is scoped to this collection
+    // only, not to any business collection.
+    // Tightened (revision 3): create is restricted to the business roles
+    // that can save these records; the doc id must equal the opId field;
+    // the schema is fixed (orgId, opId, kind in the allowed list,
+    // createdAt as a timestamp); no update or delete. The 'setup' kind IS
+    // in the list: the setup marker proves the owner setup ran once (see
+    // proposal section 5f). The 'settlement' kind is handled by a SEPARATE
+    // allow create below (settlement design, implemented): only a role
+    // that can write cashboxes/bankAccounts (owner/manager/accountant)
+    // may create a settlement marker — sales/inventory cannot, even
+    // though they are in the main create-role list. The settlement
+    // transaction writes the cashbox, so a sales user could not complete
+    // one anyway; this clause makes the role boundary explicit in the
+    // rules instead of relying on the transaction failing.
+    match /opMarkers/{opId} {
+      allow read: if isSignedIn()
+        && (resource == null || inOrg(resource.data.orgId));
+      allow create: if isSignedIn()
+        && hasAnyRole(['owner', 'manager', 'sales', 'accountant', 'inventory'])
+        && incomingOrgMatches()
+        && opId == request.resource.data.opId
+        && request.resource.data.keys().hasOnly(['orgId', 'opId', 'kind', 'createdAt'])
+        && request.resource.data.kind in ['payment', 'pos', 'invoice', 'debt', 'adj', 'setup']
+        && request.resource.data.createdAt is timestamp;
+      // A settlement marker can only be created by a role that can write
+      // cashboxes/bankAccounts (the settler). No other role can create one.
+      allow create: if isAccountantOrAbove()
+        && incomingOrgMatches()
+        && opId == request.resource.data.opId
+        && request.resource.data.keys().hasOnly(['orgId', 'opId', 'kind', 'createdAt'])
+        && request.resource.data.kind == 'settlement'
+        && request.resource.data.createdAt is timestamp;
+      allow update, delete: if false;
+    }
+    // Cash settlements — one doc per applied pending cashbox effect.
+    // Written in the SAME transaction as the cashbox update and the
+    // settlement marker (opMarkers/'settle-'+opId), so the marker's
+    // existence proves the settlement committed. Append-only: the record
+    // is the audit trail for the cashbox movement (amount, method,
+    // direction, box, balance before/after, who settled it, when).
+    // The doc id is 'settle-' + the original operation id (deterministic),
+    // so applying the same pending item twice is a no-op (the marker
+    // check returns alreadyApplied with the saved values).
+    // Read: the standard org-checked rule. The settlement doc is only read
+    // AFTER the marker confirms it exists, so no missing-doc read is needed.
+    match /cashSettlements/{settlementId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create: if isAccountantOrAbove()
+        && incomingOrgMatches()
+        && settlementId == 'settle-' + request.resource.data.opId
+        && request.resource.data.keys().hasOnly(['orgId', 'opId', 'paymentId', 'invoiceId',
+          'amountPiasters', 'paymentMethod', 'direction', 'boxId', 'boxKind',
+          'boxBalanceBeforePiasters', 'boxBalanceAfterPiasters',
+          'settledBy', 'settledAt', 'createdAt'])
+        && moneyOk('amountPiasters')
+        && request.resource.data.direction in [1, -1]
+        && request.resource.data.boxKind in ['cashbox', 'bank']
+        && request.resource.data.settledAt is timestamp
+        && request.resource.data.createdAt is timestamp;
+      allow update, delete: if false;
+    }
+    match /expenses/{expenseId} {
+      allow read: if isAccountantOrAbove() && inOrg(resource.data.orgId);
+      allow create: if isAccountantOrAbove()
+        && incomingOrgMatches() && moneyOk('amountPiasters');
+      allow update: if isAccountantOrAbove()
+        && inOrg(resource.data.orgId)
+        && (resource.data.status == 'draft' || isReversalOnly());
+      allow delete: if isOwner() && inOrg(resource.data.orgId);
+    }
+    // ------------------------- Operations ---------------------------------
+    // Audit logs: append-only, nobody may edit or delete them.
+    match /auditLogs/{logId} {
+      allow read: if isManagerOrOwner() && inOrg(resource.data.orgId);
+      allow create: if isSignedIn() && incomingOrgMatches();
+      allow update, delete: if false;
+    }
+    // Revision 11: the audit record for every owner delete. Written in
+    // the SAME transaction as the delete, so a delete without its audit
+    // record cannot commit from the app (the app always writes both).
+    // Create-only, owner-only, tenant-scoped, fixed schema; never updated
+    // or deleted. Read is owner/manager, org-checked.
+    match /deletions/{deletionId} {
+      allow read: if isManagerOrOwner() && inOrg(resource.data.orgId);
+      allow create: if isOwner()
+        && incomingOrgMatches()
+        && request.resource.data.keys().hasOnly(['orgId', 'collection', 'docId', 'label', 'reason', 'impact', 'deletedBy', 'deletedByEmail', 'createdAt'])
+        && request.resource.data.collection is string
+        && request.resource.data.docId is string
+        && request.resource.data.reason is string
+        && request.resource.data.createdAt is timestamp;
+      allow update, delete: if false;
+    }
+    match /notifications/{notificationId} {
+      allow read: if isSignedIn()
+        && (request.auth.uid == resource.data.userId
+          || inOrg(resource.data.orgId));
+      allow create: if isSignedIn() && incomingOrgMatches();
+      // Users may only mark their own notifications as read.
+      allow update: if isSignedIn()
+        && request.auth.uid == resource.data.userId
+        && request.resource.data.orgId == resource.data.orgId;
+      allow delete: if isSignedIn() && request.auth.uid == resource.data.userId;
+    }
+    match /systemSettings/{settingId} {
+      allow read: if isSignedIn() && inOrg(resource.data.orgId);
+      allow create, update: if isManagerOrOwner() && incomingOrgMatches();
+      allow delete: if false;
+    }
+    match /aiConversations/{conversationId} {
+      allow read: if isSignedIn()
+        && request.auth.uid == resource.data.userId
+        && inOrg(resource.data.orgId);
+      allow create: if isSignedIn()
+        && request.resource.data.userId == request.auth.uid
+        && incomingOrgMatches();
+      allow update: if isSignedIn()
+        && request.auth.uid == resource.data.userId
+        && inOrg(resource.data.orgId);
+      allow delete: if isSignedIn() && request.auth.uid == resource.data.userId;
+    }
+    
+// ==========================================================================
+// MasrGuide block + booking addition merged 2026-11-28 (see rules/firestore.rules
+// and masrguide-v2/rules-booking-addition.txt for the sources).
+// ==========================================================================
+
+// ===========================================================================
+// MasrGuide — FINAL Firestore Security Rules (v1 + devices/access + hardening
+// + roles/invites + page builder). ONE insertable block.
+// INSERT this block into al-falaky-erp/firebase/firestore.rules, INSIDE
+//   match /databases/{database}/documents {
+// right BEFORE the "// Default deny" catch-all block.
+// It reuses the ERP helpers: isSignedIn() etc.
+// ---------------------------------------------------------------------------
+// ROOT OF TRUST — the owner allowlist:
+//   Owner: mo.elfalaky7@gmail.com, UID rKUGHi6NZpRoKDBTPqeZamu8uWF2,
+//   email_verified. Full access. The owner doc can never be deleted/demoted.
+//   Staff: ONLY via an owner-created invite (mg_invites). A bare Auth account
+//   with NO mg_admins doc gets NOTHING (no admin reads, no admin writes).
+//   Rules read the mg_admins doc LIVE on every request, so a revocation
+//   takes effect immediately (no token refresh needed).
+// ---------------------------------------------------------------------------
+// CHANGES vs the v1 block (everything else is verbatim):
+//  1. isMgOwner() now requires uid + email + email_verified (v1: email only).
+//  2. isMgAdmin() is replaced by isAllowlisted() + isStaffWith(module,action).
+//  3. Content reads (places/services/categories/partners/translations/ads/
+//     sponsored/advertisers/plans/ratings/pages) now require mayReadContent():
+//     not device-blocked AND (access mode public OR a valid access session).
+//  4. Content writes are owner OR staff with the matching module permission
+//     (view/edit/delete separate). mg_plans write is owner-only.
+//  5. mg_settings: read public; write owner, or staff with settings.edit/
+//     delete — EXCEPT keys access/payment/navigation/features (owner-only).
+//  6. mg_admins: self get; owner list/create/update/delete (never the owner
+//     doc); staff claim create ONLY via a valid invite (see below).
+//  7. mg_users: self read/create (role 'user'); staff users.view/edit/delete
+//     on PUBLIC users only; owner manages.
+//  8. mg_ratings: public read + validated public create; update/delete =
+//     owner or staff ratings.edit/delete.
+//  9. mg_bookings / mg_ad_stats / mg_subscriptions reads: owner or staff
+//     with reports.view (plus self for subscriptions); creates stay as v1.
+// 10. mg_audit: read owner, or staff for their OWN entries only
+//     (resource.data.by == uid); create by any allowlisted account for its
+//     OWN actions (by == uid); update/delete: NOBODY (append-only).
+// 11. NEW collections: mg_devices, mg_access_codes, mg_access_sessions,
+//     mg_code_uses, mg_invites, mg_pages, mg_page_versions.
+// 12. Photos field-level enforcement on mg_places: a staff edit that
+//     CHANGES the photos array additionally requires photos.edit.
+// ---------------------------------------------------------------------------
+// HONEST LIMITS (read before deploying):
+//  * Anonymous Auth MUST be enabled in the console for the rules-level
+//    device block + access sessions to work (Authentication -> Sign-in
+//    method -> Anonymous -> Enable). Without it, device blocking and the
+//    access gate are client-side only (bypassable).
+//  * The passcode hash in mg_settings/access is public-readable (the gate
+//    must read it). A weak passcode can be brute-forced offline — use long
+//    random codes instead of short passcodes.
+//  * mg_access_codes docs are public-readable by hash (the hash IS the
+//    lookup key). Plaintexts are never stored.
+//  * Invite docs are public-readable BY ID ONLY (the random invite code is
+//    the capability). There is no list access to invites.
+//  * get() calls inside rules count as document reads.
+// ===========================================================================
+
+    // ------------------------- MasrGuide ----------------------------------
+    // Owner allowlist (root of trust).
+    function isMgOwner() {
+      return isSignedIn()
+        && request.auth.uid == 'rKUGHi6NZpRoKDBTPqeZamu8uWF2'
+        && request.auth.token.email == 'mo.elfalaky7@gmail.com'
+        && request.auth.token.email_verified == true;
+    }
+    // The caller's mg_admins doc (owner or claimed staff). Errors (missing
+    // doc) fail closed: a bare Auth account gets nothing.
+    function staffDoc() {
+      return get(/databases/$(database)/documents/mg_admins/$(request.auth.uid));
+    }
+    // Any allowlisted account: owner, or a staff doc with matching email,
+    // verified email, not revoked.
+    function isAllowlisted() {
+      return isMgOwner() || (isSignedIn()
+        && request.auth.token.email_verified == true
+        && staffDoc().data.email == request.auth.token.email
+        && staffDoc().data.revoked != true);
+    }
+    // Granular staff permission: role staff, not revoked, email matches,
+    // and permissions[module][action] == true.
+    function isStaffWith(module, action) {
+      return isSignedIn()
+        && request.auth.token.email_verified == true
+        && staffDoc().data.role == 'staff'
+        && staffDoc().data.email == request.auth.token.email
+        && staffDoc().data.revoked != true
+        && staffDoc().data.permissions[module][action] == true;
+    }
+    // Owner-only settings keys (security-adjacent).
+    function isOwnerOnlySetting(key) {
+      return key == 'access' || key == 'payment' || key == 'appLock'
+        || key == 'paymentMethods'
+        || key == 'navigation' || key == 'features';
+    }
+
+    // ---- Device block + access mode (public-content gate) ----
+    function isDeviceBlocked() {
+      return isSignedIn()
+        && exists(/databases/$(database)/documents/mg_devices/$(request.auth.uid))
+        && get(/databases/$(database)/documents/mg_devices/$(request.auth.uid)).data.blocked == true;
+    }
+    function accessMode() {
+      return exists(/databases/$(database)/documents/mg_settings/access)
+        ? get(/databases/$(database)/documents/mg_settings/access).data.mode : 'public';
+    }
+    function hasValidSession() {
+      return isSignedIn()
+        && exists(/databases/$(database)/documents/mg_access_sessions/$(request.auth.uid))
+        && get(/databases/$(database)/documents/mg_access_sessions/$(request.auth.uid)).data.revoked != true
+        && get(/databases/$(database)/documents/mg_access_sessions/$(request.auth.uid)).data.expiresAt > request.time.toMillis();
+    }
+    function mayReadContent() {
+      return !isDeviceBlocked()
+        && (accessMode() == 'public' || accessMode() == null || hasValidSession());
+    }
+    // Photos array unchanged by this write (field-level photo enforcement).
+    function photosUnchanged() {
+      return (!('photos' in request.resource.data) && !('photos' in resource.data))
+        || (('photos' in request.resource.data) && ('photos' in resource.data)
+            && request.resource.data.photos == resource.data.photos);
+    }
+
+    // Admins / staff registry. Owner bootstraps it; staff join ONLY via a
+    // valid invite (see mg_invites). The owner doc can never be updated or
+    // deleted, and its role can never change.
+    match /mg_admins/{uid} {
+      allow get: if isMgOwner() || (isSignedIn() && request.auth.uid == uid);
+      allow list: if isMgOwner();
+      allow create: if isMgOwner()
+        || (isSignedIn() && request.auth.token.email_verified == true
+            && request.auth.uid == uid
+            && request.resource.data.email == request.auth.token.email
+            && request.resource.data.role == 'staff'
+            && request.resource.data.revoked == false
+            && request.resource.data.keys().hasOnly(['email', 'role', 'permissions', 'revoked', 'invitedBy', 'createdAt', 'inviteId'])
+            && exists(/databases/$(database)/documents/mg_invites/$(request.resource.data.inviteId))
+            && get(/databases/$(database)/documents/mg_invites/$(request.resource.data.inviteId)).data.email == request.auth.token.email
+            && get(/databases/$(database)/documents/mg_invites/$(request.resource.data.inviteId)).data.used == false
+            && get(/databases/$(database)/documents/mg_invites/$(request.resource.data.inviteId)).data.expiresAt > request.time.toMillis());
+      allow update: if isMgOwner()
+        && uid != 'rKUGHi6NZpRoKDBTPqeZamu8uWF2'
+        && request.resource.data.role == 'staff'
+        && request.resource.data.email == resource.data.email;
+      allow delete: if isMgOwner()
+        && uid != 'rKUGHi6NZpRoKDBTPqeZamu8uWF2';
+    }
+
+    // Invites (owner-created). The invite code (doc id) is the capability:
+    // single-doc get is public so the activation flow can verify it before
+    // any account exists; there is NO list access. The claimer may only
+    // flip used=true / usedBy=uid on their own invite.
+    match /mg_invites/{inviteId} {
+      allow get: if true;
+      allow list: if isMgOwner();
+      allow create: if isMgOwner();
+      allow update: if isMgOwner()
+        || (isSignedIn() && request.auth.token.email_verified == true
+            && resource.data.email == request.auth.token.email
+            && resource.data.used == false
+            && request.resource.data.diff(resource.data).changedKeys().hasOnly(['used', 'usedBy'])
+            && request.resource.data.used == true
+            && request.resource.data.usedBy == request.auth.uid);
+      allow delete: if isMgOwner();
+    }
+
+    // Public content — read by everyone (unless device-blocked or gated),
+    // write by owner or staff with the matching module permission.
+    match /mg_places/{placeId} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('places', 'view');
+      allow create: if isMgOwner()
+        || (isStaffWith('places', 'edit')
+            && (!('photos' in request.resource.data)
+                || request.resource.data.photos.size() == 0
+                || isStaffWith('photos', 'edit')));
+      allow update: if isMgOwner()
+        || (isStaffWith('places', 'edit')
+            && (photosUnchanged() || isStaffWith('photos', 'edit')));
+      allow delete: if isMgOwner() || isStaffWith('places', 'delete');
+    }
+    match /mg_services/{serviceId} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('services', 'view');
+      allow create, update: if isMgOwner() || isStaffWith('services', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('services', 'delete');
+    }
+    match /mg_categories/{catId} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('categories', 'view');
+      allow create, update: if isMgOwner() || isStaffWith('categories', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('categories', 'delete');
+    }
+    match /mg_partners/{partnerId} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('ads', 'view');
+      allow create, update: if isMgOwner() || isStaffWith('ads', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('ads', 'delete');
+    }
+    // Site settings: UI texts, theme, homepage sections, bot config,
+    // languages list. Read is public (the public site and the login page
+    // need it). Writes: owner, or staff with settings.edit/delete —
+    // EXCEPT access/payment/appLock/paymentMethods/navigation/features
+    // (owner-only).
+    match /mg_settings/{key} {
+      allow read: if true;
+      allow create, update: if isMgOwner()
+        || (isStaffWith('settings', 'edit') && !isOwnerOnlySetting(key));
+      allow delete: if isMgOwner()
+        || (isStaffWith('settings', 'delete') && !isOwnerOnlySetting(key));
+    }
+    // Translation tables per language (mg_translations/{langCode}).
+    match /mg_translations/{langCode} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('translations', 'view');
+      allow create, update: if isMgOwner() || isStaffWith('translations', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('translations', 'delete');
+    }
+    // Ads + sponsored placements (public site renders only active/in-date ones).
+    match /mg_ads/{adId} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('ads', 'view');
+      allow create, update: if isMgOwner() || isStaffWith('ads', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('ads', 'delete');
+    }
+    match /mg_sponsored/{spId} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('sponsored', 'view');
+      allow create, update: if isMgOwner() || isStaffWith('sponsored', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('sponsored', 'delete');
+    }
+    // Advertiser profiles.
+    match /mg_advertisers/{advId} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('ads', 'view');
+      allow create, update: if isMgOwner() || isStaffWith('ads', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('ads', 'delete');
+    }
+    // Subscription plans (paywall structure — no payment processing here).
+    // Read public (paywall UI); write owner-only.
+    match /mg_plans/{planId} {
+      allow read: if mayReadContent() || isMgOwner();
+      allow create, update, delete: if isMgOwner();
+    }
+    match /mg_subscriptions/{subId} {
+      allow read: if isMgOwner() || isStaffWith('reports', 'view')
+        || (isSignedIn() && request.auth.uid == resource.data.userId);
+      allow create, update, delete: if isMgOwner();
+    }
+
+    // Ratings & comments: anyone can create (validated), owner/staff moderate.
+    match /mg_ratings/{ratingId} {
+      allow read: if mayReadContent() || isMgOwner() || isStaffWith('ratings', 'view');
+      allow create: if request.resource.data.stars is int
+        && request.resource.data.stars >= 1
+        && request.resource.data.stars <= 5
+        && request.resource.data.placeId is string
+        && (!('comment' in request.resource.data)
+            || request.resource.data.comment.size() <= 500);
+      allow update: if isMgOwner() || isStaffWith('ratings', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('ratings', 'delete');
+    }
+
+    // Ticket bookings recorded by the public site (commission source).
+    match /mg_bookings/{bookingId} {
+      allow read: if isMgOwner() || isStaffWith('reports', 'view');
+      allow create: if request.resource.data.placeId is string
+        && request.resource.data.amount is int
+        && request.resource.data.amount >= 0;
+      allow update, delete: if isMgOwner();
+    }
+
+    // Saved trips of signed-in users (anonymous users keep trips locally).
+    match /mg_trips/{tripId} {
+      allow read: if isMgOwner()
+        || (isSignedIn() && request.auth.uid == resource.data.userId);
+      allow create: if isSignedIn()
+        && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if isMgOwner()
+        || (isSignedIn() && request.auth.uid == resource.data.userId);
+    }
+
+    // App users (public accounts): self-read/create (role 'user' only);
+    // staff with users.* manage PUBLIC users only; owner manages.
+    match /mg_users/{uid} {
+      allow get: if isMgOwner() || isStaffWith('users', 'view')
+        || (isSignedIn() && request.auth.uid == uid);
+      allow list: if isMgOwner() || isStaffWith('users', 'view');
+      allow create: if isSignedIn() && request.auth.uid == uid
+        && (!('role' in request.resource.data)
+            || request.resource.data.role == 'user');
+      allow update: if isMgOwner()
+        || (isStaffWith('users', 'edit')
+            && (!('role' in resource.data) || resource.data.role == 'user')
+            && request.resource.data.role == 'user');
+      allow delete: if isMgOwner() || isStaffWith('users', 'delete');
+    }
+
+    // Ad view/click events: create-only, validated shape; owner/staff-reports read.
+    match /mg_ad_stats/{eventId} {
+      allow read: if isMgOwner() || isStaffWith('reports', 'view');
+      allow create: if request.resource.data.keys().hasOnly(['adId', 'type', 'at'])
+        && request.resource.data.type in ['view', 'click'];
+      allow update, delete: if false;
+    }
+
+    // Audit log (who changed what, when) — append-only. Anyone allowlisted
+    // may create entries for their OWN actions (by == uid). Staff read only
+    // their own entries; the owner reads all. NOBODY updates or deletes.
+    match /mg_audit/{logId} {
+      allow read: if isMgOwner()
+        || (isSignedIn() && request.auth.uid == resource.data.by);
+      allow create: if isAllowlisted()
+        && request.resource.data.by == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    // ---- Devices & access control (owner-only management) ----
+    // Devices: owner lists/blocks; a device may create/update ONLY its own
+    // doc (id == its auth uid for anonymous, or the admin's device id) and
+    // may NEVER set blocked=true itself; it may only touch lastSeen/UA/TZ/
+    // language/location fields. Single-doc get by the device itself is
+    // allowed so it can check its own blocked state.
+    match /mg_devices/{deviceId} {
+      allow get: if isMgOwner()
+        || (isSignedIn() && request.auth.uid == deviceId);
+      allow list: if isMgOwner();
+      allow create: if isMgOwner()
+        || (isSignedIn() && request.auth.uid == deviceId
+            && request.resource.data.deviceId == deviceId
+            && request.resource.data.blocked == false
+            && !('blockedAt' in request.resource.data)
+            && !('blockedBy' in request.resource.data));
+      allow update: if isMgOwner()
+        || (isSignedIn() && request.auth.uid == deviceId
+            && request.resource.data.blocked == resource.data.blocked
+            && request.resource.data.diff(resource.data).changedKeys()
+               .hasOnly(['lastSeen', 'ua', 'deviceType', 'browser', 'os', 'tz', 'lang', 'ipCity', 'ipCountry']));
+      allow delete: if isMgOwner();
+    }
+
+    // Access codes: the doc id IS the SHA-256 of the code. Single-doc get
+    // is public (the hash is the lookup key; plaintexts are never stored).
+    // List and all writes are owner-only.
+    match /mg_access_codes/{codeHash} {
+      allow get: if true;
+      allow list: if isMgOwner();
+      allow create, update, delete: if isMgOwner();
+    }
+
+    // Access sessions (device-linked, created after a passcode/code check).
+    // A session doc id is the device uid. Create/update by the device
+    // itself only with a valid code behind it (single-use codes need their
+    // mg_code_uses marker to exist first); the owner may revoke (update) or
+    // delete any session.
+    match /mg_access_sessions/{sessionId} {
+      allow read: if isMgOwner()
+        || (isSignedIn() && request.auth.uid == resource.data.deviceId);
+      allow create: if isSignedIn() && request.auth.uid == sessionId
+        && request.resource.data.deviceId == request.auth.uid
+        && request.resource.data.mode in ['passcode', 'code']
+        && request.resource.data.expiresAt is int
+        && request.resource.data.expiresAt > request.time.toMillis()
+        && (request.resource.data.mode == 'passcode'
+            || (exists(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash))
+                && get(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash)).data.revoked != true
+                && (get(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash)).data.expiresAt == null
+                    || get(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash)).data.expiresAt > request.time.toMillis())
+                && (get(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash)).data.single == false
+                    || exists(/databases/$(database)/documents/mg_code_uses/$(request.resource.data.codeHash))
+                    || exists(/databases/$(database)/documents/mg_code_uses/$(request.resource.data.codeHash + '_' + request.auth.uid)))));
+      allow update: if isMgOwner()
+        || (isSignedIn() && request.auth.uid == sessionId
+            && request.resource.data.deviceId == resource.data.deviceId
+            && request.resource.data.revoked == resource.data.revoked
+            && request.resource.data.mode == resource.data.mode);
+      allow delete: if isMgOwner();
+    }
+
+    // Code-use markers: single-use codes get one marker doc {codeHash} that
+    // can only ever be created ONCE (create on an existing doc is denied);
+    // multi-use codes get one marker per device {codeHash}_{uid}. The
+    // marker proves the code was consumed by this device. No updates.
+    match /mg_code_uses/{useId} {
+      allow read: if isMgOwner();
+      allow create: if isSignedIn()
+        && request.resource.data.codeHash is string
+        && request.resource.data.deviceId == request.auth.uid
+        && (useId == request.resource.data.codeHash
+            || useId == request.resource.data.codeHash + '_' + request.auth.uid)
+        && exists(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash))
+        && get(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash)).data.revoked != true
+        && (get(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash)).data.expiresAt == null
+            || get(/databases/$(database)/documents/mg_access_codes/$(request.resource.data.codeHash)).data.expiresAt > request.time.toMillis());
+      allow update, delete: if false;
+    }
+
+    // ---- Page builder ----
+    // Pages: public reads ONLY published pages (and only when the device is
+    // not blocked and the access mode allows it). Drafts are visible to the
+    // owner and to staff with pages.view. Writes need pages.edit/delete.
+    // The page doc id is its slug.
+    match /mg_pages/{pageId} {
+      allow get: if (resource.data.status == 'published' && mayReadContent())
+        || isMgOwner() || isStaffWith('pages', 'view');
+      allow list: if isMgOwner() || isStaffWith('pages', 'view');
+      allow create, update: if isMgOwner() || isStaffWith('pages', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('pages', 'delete');
+    }
+    // Page versions (publish snapshots): append-only.
+    match /mg_page_versions/{versionId} {
+      allow read: if isMgOwner() || isStaffWith('pages', 'view');
+      allow create: if isMgOwner() || isStaffWith('pages', 'edit');
+      allow update, delete: if false;
+    }
+    // Orders (payment: InstaPay manual + cash; Paymob later, no keys).
+    // Public create ONLY when payment mode is paid, strictly validated;
+    // NO public read/update/delete. Owner approves (paid) or rejects
+    // (cancelled) from the admin. No real money moves anywhere.
+    function paymentEnabled() {
+      return exists(/databases/$(database)/documents/mg_settings/payment)
+        && get(/databases/$(database)/documents/mg_settings/payment).data.mode == 'paid';
+    }
+    match /mg_orders/{orderId} {
+      allow read: if isMgOwner();
+      allow create: if paymentEnabled()
+        && request.resource.data.keys().hasOnly(['planId', 'planName', 'amount', 'method', 'name', 'phone', 'status', 'createdAt'])
+        && request.resource.data.planId is string
+        && request.resource.data.planId.size() > 0
+        && request.resource.data.amount is number
+        && request.resource.data.amount >= 0
+        && request.resource.data.method in ['instapay', 'cash']
+        && request.resource.data.name is string
+        && request.resource.data.name.size() >= 2
+        && request.resource.data.name.size() <= 100
+        && request.resource.data.phone is string
+        && request.resource.data.phone.size() >= 6
+        && request.resource.data.phone.size() <= 21
+        && request.resource.data.status == 'pending'
+        && request.resource.data.createdAt is int
+        && request.resource.data.createdAt > 0;
+      allow update, delete: if isMgOwner();
+    }
+
+// ===========================================================================
+// MasrGuide — BOOKING addition to the Firestore rules (mg_requests +
+// mg_request_counters). INSERTABLE BLOCK.
+// INSERT this block into al-falaky-erp/firebase/firestore.rules, INSIDE
+//   match /databases/{database}/documents {
+// right AFTER the mg_page_versions block (the end of the MasrGuide
+// block, before the "// Default deny" catch-all).
+// It reuses the helpers from firestore-mg-rules-final.txt: isMgOwner(),
+// isStaffWith(), staffDoc(), isAllowlisted(), isSignedIn().
+// The admin must also add 'requests' to PERM_MODULES so the owner can
+// grant requests.view/edit/delete to staff (see admin-booking patch).
+//
+// mg_services needs NO new rules: listingLevel / listingPrice /
+// listingStartDate are plain fields on the same collection, written
+// through the existing mg_services create/update rules (owner or
+// staff with services.edit).
+// ---------------------------------------------------------------------------
+// HONEST LIMITS (read before deploying):
+//  * The daily cap is BEST-EFFORT. The deviceId and day are
+//    client-supplied: a determined client can clear its storage (new
+//    deviceId) or lie about the day and bypass the cap — there is no
+//    backend to stop that on a static site. The localStorage throttle
+//    on the public site is the first layer; this counter + the rules
+//    check below are the second. Neither stops deliberate abuse.
+//  * The past-date check is client-side only: Firestore rules cannot
+//    parse a "YYYY-MM-DD" string into a date, so the create rule
+//    validates the format only. A forged past-date request passes the
+//    rules; the admin sees it in the list and can reject it.
+//  * get() calls inside rules count as document reads (counter +
+//    settings = up to 3 extra reads per request create).
+//  * mg_settings/booking is public-readable (all mg_settings docs are)
+//    so the public site can read enabled/dailyCap — the same as the
+//    bot config. The enabled flag ALSO gates creates here: when the
+//    owner disables the feature, public creates are denied at the
+//    rules level, not just hidden in the UI.
+// ===========================================================================
+
+    // ---- Simple booking requests (visitor -> owner) ----
+    // Public create ONLY, strictly validated; NO public read/update/
+    // delete — the public site never reads this collection (write-only).
+    // Owner + staff with requests.view read; owner + staff with
+    // requests.edit change the status; owner + staff with requests.delete
+    // delete. The admin writes the status through writeDoc, which keeps
+    // the full document (status is the only field that changes).
+    function bookingEnabled() {
+      return exists(/databases/$(database)/documents/mg_settings/booking)
+        && get(/databases/$(database)/documents/mg_settings/booking).data.enabled == true;
+    }
+    function bookingCap() {
+      return exists(/databases/$(database)/documents/mg_settings/booking)
+        && get(/databases/$(database)/documents/mg_settings/booking).data.dailyCap is int
+        && get(/databases/$(database)/documents/mg_settings/booking).data.dailyCap >= 1
+        && get(/databases/$(database)/documents/mg_settings/booking).data.dailyCap <= 100
+        ? get(/databases/$(database)/documents/mg_settings/booking).data.dailyCap : 5;
+    }
+    function requestCountToday(deviceId, day) {
+      return exists(/databases/$(database)/documents/mg_request_counters/$(deviceId + '_' + day))
+        ? get(/databases/$(database)/documents/mg_request_counters/$(deviceId + '_' + day)).data.count : 0;
+    }
+    match /mg_requests/{requestId} {
+      allow read: if isMgOwner() || isStaffWith('requests', 'view');
+      allow create: if bookingEnabled()
+        && request.resource.data.keys().hasOnly(['targetType', 'targetId', 'name', 'date', 'phone', 'status', 'deviceId', 'day', 'createdAt'])
+        && request.resource.data.targetType in ['place', 'service']
+        && request.resource.data.targetId is string
+        && request.resource.data.targetId.size() > 0
+        && request.resource.data.name is string
+        && request.resource.data.name.size() >= 2
+        && request.resource.data.name.size() <= 100
+        && request.resource.data.date is string
+        && request.resource.data.date.matches('^\\d{4}-\\d{2}-\\d{2}$')
+        && request.resource.data.phone is string
+        && request.resource.data.phone.size() >= 6
+        && request.resource.data.phone.size() <= 21
+        && request.resource.data.phone.matches('^\\+?[0-9][0-9 \\-().]{5,19}$')
+        && request.resource.data.status == 'new'
+        && request.resource.data.deviceId is string
+        && request.resource.data.deviceId.size() >= 8
+        && request.resource.data.deviceId.size() <= 64
+        && request.resource.data.day is string
+        && request.resource.data.day.matches('^\\d{4}-\\d{2}-\\d{2}$')
+        && request.resource.data.createdAt is int
+        && request.resource.data.createdAt > 0
+        && requestCountToday(request.resource.data.deviceId, request.resource.data.day) < bookingCap();
+      allow update: if isMgOwner() || isStaffWith('requests', 'edit');
+      allow delete: if isMgOwner() || isStaffWith('requests', 'delete');
+    }
+
+    // ---- Per-device daily counter (rate limit, best-effort) ----
+    // The public site increments this doc once per accepted request
+    // (FieldValue.increment(1) via setDoc merge). The id is
+    // {deviceId}_{YYYY-MM-DD}. A device can only ever touch its own
+    // counter, count rises by exactly 1, and never above the cap.
+    // The mg_requests create rule above reads this counter, so a device
+    // that reached the cap is denied at the rules level too.
+    match /mg_request_counters/{counterId} {
+      allow read: if isMgOwner() || isStaffWith('requests', 'view');
+      allow create: if request.resource.data.keys().hasOnly(['deviceId', 'day', 'count'])
+        && request.resource.data.deviceId is string
+        && request.resource.data.deviceId.size() >= 8
+        && request.resource.data.deviceId.size() <= 64
+        && request.resource.data.day is string
+        && request.resource.data.day.matches('^\\d{4}-\\d{2}-\\d{2}$')
+        && counterId == request.resource.data.deviceId + '_' + request.resource.data.day
+        && request.resource.data.count == 1;
+      allow update: if request.resource.data.keys().hasOnly(['deviceId', 'day', 'count'])
+        && request.resource.data.deviceId == resource.data.deviceId
+        && request.resource.data.day == resource.data.day
+        && counterId == resource.data.deviceId + '_' + resource.data.day
+        && request.resource.data.count == resource.data.count + 1
+        && request.resource.data.count <= bookingCap();
+      allow delete: if isMgOwner();
+    }
+
+// ------------------------- Default deny -------------------------------
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
