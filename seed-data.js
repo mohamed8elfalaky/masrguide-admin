@@ -566,10 +566,10 @@ window.MG_SEED = {
    "featured": true,
    "rating": 4.9,
    "reviews": 15800,
-   "priceEg": 350,
-   "priceForeign": 1450,
-   "priceStudent": 175,
-   "priceChild": 0,
+   "priceEg": 220,
+   "priceForeign": 1830,
+   "priceStudent": 920,
+   "priceChild": 920,
    "name": {
     "ar": "المتحف المصري الكبير",
     "en": "Grand Egyptian Museum (GEM)"
