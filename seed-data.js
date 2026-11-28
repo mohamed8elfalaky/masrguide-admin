@@ -2884,8 +2884,8 @@ window.MG_SEED = {
     "en": "Cairo"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م، والجمعة مساءً 6 – 9 م",
-    "en": "Daily 9 AM – 5 PM, Friday evening 6 – 9 PM"
+    "ar": "يومياً 9 ص – 5 م، والجمعة 6 – 9 م",
+    "en": "Daily 9 AM – 5 PM, Friday 6 – 9 PM"
    },
    "id": "nmec",
    "lat": 30.0081,
@@ -3129,8 +3129,8 @@ window.MG_SEED = {
     "en": "Cairo"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM – 5 PM"
+    "ar": "يومياً من 9:00 صباحاً، آخر دخول 4:00 مساءً (رمضان: آخر دخول 3:00 مساءً)",
+    "en": "Daily from 9:00 AM, last entry 4:00 PM (Ramadan: last entry 3:00 PM)"
    },
    "id": "manial-palace",
    "lat": 30.0274248,
@@ -3152,10 +3152,10 @@ window.MG_SEED = {
     ]
    },
    "photoQuery": "Manial Palace Cairo",
-   "priceChild": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceChild": 0,
+   "priceEg": 60,
+   "priceForeign": 220,
+   "priceStudent": 110,
    "rating": 4.6,
    "reviews": null,
    "season": {
@@ -3203,8 +3203,8 @@ window.MG_SEED = {
     "en": "Cairo"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM – 5 PM"
+    "ar": "يومياً من 9:00 صباحاً، آخر دخول 4:00 مساءً (رمضان: آخر دخول 3:00 مساءً)",
+    "en": "Daily from 9:00 AM, last entry 4:00 PM (Ramadan: last entry 3:00 PM)"
    },
    "id": "bayt-suhaymi",
    "lat": 30.0523622,
@@ -3226,10 +3226,10 @@ window.MG_SEED = {
     ]
    },
    "photoQuery": "Bayt al-Suhaymi Cairo",
-   "priceChild": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceChild": 0,
+   "priceEg": 10,
+   "priceForeign": 220,
+   "priceStudent": 110,
    "rating": 4.6,
    "reviews": null,
    "season": {
@@ -3313,9 +3313,9 @@ window.MG_SEED = {
    },
    "photoQuery": "Museum of Islamic Art Cairo",
    "priceChild": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 20,
+   "priceForeign": 340,
+   "priceStudent": 170,
    "rating": 4.7,
    "reviews": null,
    "season": {
@@ -3406,10 +3406,10 @@ window.MG_SEED = {
     ]
    },
    "photoQuery": "Gayer-Anderson Museum Cairo",
-   "priceChild": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceChild": 0,
+   "priceEg": 10,
+   "priceForeign": 100,
+   "priceStudent": 50,
    "rating": 4.7,
    "reviews": null,
    "season": {
@@ -3551,8 +3551,8 @@ window.MG_SEED = {
     "en": "Giza"
    },
    "hours": {
-    "ar": "يومياً 8 ص – 4 م",
-    "en": "Daily 8 AM – 4 PM"
+    "ar": "يومياً 8 ص – 4 م (آخر دخول 4 م)؛ رمضان 9 ص – 3 م",
+    "en": "Daily 8 AM – 4 PM (last entry 4 PM); Ramadan 9 AM – 3 PM"
    },
    "id": "memphis-mit-rahina",
    "lat": 29.8486,
@@ -3574,7 +3574,7 @@ window.MG_SEED = {
     ]
    },
    "photoQuery": "Memphis Mit Rahina Ramses colossus",
-   "priceChild": null,
+   "priceChild": 0,
    "priceEg": 10,
    "priceForeign": 200,
    "priceStudent": 100,
@@ -3661,7 +3661,7 @@ window.MG_SEED = {
    },
    "photoQuery": "Bent Pyramid Dahshur",
    "priceChild": null,
-   "priceEg": null,
+   "priceEg": 10,
    "priceForeign": 200,
    "priceStudent": 100,
    "rating": 4.7,
@@ -3711,8 +3711,8 @@ window.MG_SEED = {
     "en": "Cairo"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM – 5 PM"
+    "ar": "يومياً 9 ص – 6 م",
+    "en": "Daily 9 AM – 6 PM"
    },
    "id": "baron-palace",
    "lat": 30.0867,
@@ -3735,9 +3735,9 @@ window.MG_SEED = {
    },
    "photoQuery": "Baron Empain Palace Cairo",
    "priceChild": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 60,
+   "priceForeign": 220,
+   "priceStudent": 110,
    "rating": 4.5,
    "reviews": null,
    "season": {
@@ -3883,9 +3883,9 @@ window.MG_SEED = {
    },
    "photoQuery": "Royal Carriages Museum Cairo",
    "priceChild": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 30,
+   "priceForeign": 300,
+   "priceStudent": 150,
    "rating": 4.6,
    "reviews": null,
    "season": {
@@ -4027,8 +4027,8 @@ window.MG_SEED = {
     "en": "Cairo"
    },
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "يومياً 9 ص – 5 م",
+    "en": "Daily 9 AM – 5 PM"
    },
    "id": "wikalat-al-ghuri",
    "lat": 30.0468,
@@ -4051,9 +4051,9 @@ window.MG_SEED = {
    },
    "photoQuery": "Wekala al-Ghuri Cairo",
    "priceChild": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 10,
+   "priceForeign": 100,
+   "priceStudent": 50,
    "rating": 4.6,
    "reviews": null,
    "season": {
@@ -4616,8 +4616,8 @@ window.MG_SEED = {
     "en": "Cairo"
    },
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "يومياً 9 ص – 4 م",
+    "en": "Daily 9 AM – 4 PM"
    },
    "id": "amr-ibn-al-as-mosque",
    "lat": 30.0117,
@@ -4807,8 +4807,8 @@ window.MG_SEED = {
     "en": "Cairo"
    },
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "يومياً 9 ص – 4 م",
+    "en": "Daily 9 AM – 4 PM"
    },
    "id": "ben-ezra-synagogue",
    "lat": 30.0058,
@@ -5580,8 +5580,8 @@ window.MG_SEED = {
     "en": "Cairo"
    },
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "يومياً 8 ص – 11 م شتاءً، حتى 12 ص صيفاً",
+    "en": "Daily 8 AM – 11 PM in winter, until midnight in summer"
    },
    "id": "el-sawy-culturewheel",
    "lat": 30.0620392,
@@ -6463,7 +6463,7 @@ window.MG_SEED = {
    },
    "rating": 4.7,
    "reviews": null,
-   "priceEg": null,
+   "priceEg": 20,
    "priceForeign": 220,
    "priceStudent": 110,
    "priceChild": 0,
@@ -6565,8 +6565,8 @@ window.MG_SEED = {
    "priceStudent": 0,
    "priceChild": 0,
    "hours": {
-    "ar": "طوال اليوم",
-    "en": "All day"
+    "ar": "يومياً 6 ص – 5 م",
+    "en": "Daily 6 AM – 5 PM"
    },
    "duration": {
     "ar": "نصف ساعة",
@@ -6657,9 +6657,9 @@ window.MG_SEED = {
    },
    "rating": 4.7,
    "reviews": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 10,
+   "priceForeign": 220,
+   "priceStudent": 110,
    "priceChild": null,
    "hours": {
     "ar": "يومياً 6 ص – 5 م",
@@ -6825,9 +6825,9 @@ window.MG_SEED = {
    },
    "rating": 4.7,
    "reviews": null,
-   "priceEg": null,
-   "priceForeign": 300,
-   "priceStudent": 150,
+   "priceEg": 30,
+   "priceForeign": 400,
+   "priceStudent": 200,
    "priceChild": 0,
    "hours": {
     "ar": "يومياً 9 ص – 1 م و 5 م – 10 م",
@@ -6909,13 +6909,13 @@ window.MG_SEED = {
    },
    "rating": 4.6,
    "reviews": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 20,
+   "priceForeign": 220,
+   "priceStudent": 110,
    "priceChild": null,
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "يومياً 9 ص – 2 م و 5 م – 9 م",
+    "en": "Daily 9 AM – 2 PM & 5 PM – 9 PM"
    },
    "duration": {
     "ar": "ساعة",
@@ -7006,13 +7006,13 @@ window.MG_SEED = {
    },
    "rating": 4.7,
    "reviews": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
-   "priceChild": null,
+   "priceEg": 30,
+   "priceForeign": 220,
+   "priceStudent": 110,
+   "priceChild": 0,
    "hours": {
-    "ar": "يومياً 6 ص – 5 م",
-    "en": "Daily 6 AM – 5 PM"
+    "ar": "يومياً من 6:00 صباحاً، آخر دخول 5:00 مساءً صيفاً و4:00 مساءً شتاءً",
+    "en": "Daily from 6:00 AM, last entry 5:00 PM in summer, 4:00 PM in winter"
    },
    "duration": {
     "ar": "ساعتان",
@@ -7100,9 +7100,9 @@ window.MG_SEED = {
    },
    "rating": 4.6,
    "reviews": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 10,
+   "priceForeign": 200,
+   "priceStudent": 100,
    "priceChild": null,
    "hours": {
     "ar": "يومياً 6 ص – 5 م",
@@ -7174,13 +7174,13 @@ window.MG_SEED = {
    },
    "rating": 4.6,
    "reviews": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
-   "priceChild": null,
+   "priceEg": 10,
+   "priceForeign": 220,
+   "priceStudent": 110,
+   "priceChild": 0,
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "يومياً من 6:00 صباحاً، آخر دخول 5:00 مساءً صيفاً و4:00 مساءً شتاءً",
+    "en": "Daily from 6:00 AM, last entry 5:00 PM in summer, 4:00 PM in winter"
    },
    "duration": {
     "ar": "ساعة",
@@ -7345,13 +7345,13 @@ window.MG_SEED = {
    },
    "rating": 4.6,
    "reviews": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 20,
+   "priceForeign": 200,
+   "priceStudent": 100,
    "priceChild": null,
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "السبت والاثنين والأربعاء والخميس من 7:00 صباحاً، آخر دخول 4:00 مساءً؛ الأحد والثلاثاء والجمعة 7:00 صباحاً – 6:00 مساءً",
+    "en": "Saturday, Monday, Wednesday, Thursday from 7:00 AM, last entry 4:00 PM; Sunday, Tuesday, Friday 7:00 AM – 6:00 PM"
    },
    "duration": {
     "ar": "ساعة",
@@ -7783,8 +7783,8 @@ window.MG_SEED = {
    "priceStudent": 225,
    "priceChild": 0,
    "hours": {
-    "ar": "يومياً 7 ص – 8 م",
-    "en": "Daily 7 AM – 8 PM"
+    "ar": "يومياً 7 ص – 9 م",
+    "en": "Daily 7 AM – 9 PM"
    },
    "duration": {
     "ar": "ساعتان",
@@ -7949,13 +7949,13 @@ window.MG_SEED = {
    },
    "rating": 4.5,
    "reviews": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
-   "priceChild": null,
+   "priceEg": 20,
+   "priceForeign": 220,
+   "priceStudent": 110,
+   "priceChild": 0,
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "يومياً 7 ص – 4 م (آخر دخول 3 م)",
+    "en": "Daily 7 AM – 4 PM (last entry 3 PM)"
    },
    "duration": {
     "ar": "ساعة",
@@ -8023,13 +8023,13 @@ window.MG_SEED = {
    },
    "rating": 4.7,
    "reviews": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
-   "priceChild": null,
+   "priceEg": 30,
+   "priceForeign": 400,
+   "priceStudent": 200,
+   "priceChild": 0,
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "يومياً 9 ص – 5 م، والخميس والجمعة 6 – 9 م",
+    "en": "Daily 9 AM – 5 PM, Thu & Fri also 6 – 9 PM"
    },
    "duration": {
     "ar": "ساعتان",
@@ -8097,13 +8097,13 @@ window.MG_SEED = {
    },
    "rating": 4.6,
    "reviews": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
-   "priceChild": null,
+   "priceEg": 20,
+   "priceForeign": 200,
+   "priceStudent": 100,
+   "priceChild": 0,
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "يومياً من 8:00 صباحاً، آخر دخول 4:00 مساءً",
+    "en": "Daily from 8:00 AM, last entry 4:00 PM"
    },
    "duration": {
     "ar": "ساعتان",
@@ -8340,13 +8340,13 @@ window.MG_SEED = {
    },
    "rating": 4.6,
    "reviews": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 10,
+   "priceForeign": 100,
+   "priceStudent": 50,
    "priceChild": null,
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "يومياً 7 ص – 5 م",
+    "en": "Daily 7 AM – 5 PM"
    },
    "duration": {
     "ar": "ساعة إلى ساعتين",
@@ -8414,13 +8414,13 @@ window.MG_SEED = {
    },
    "rating": 4.6,
    "reviews": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 10,
+   "priceForeign": 200,
+   "priceStudent": 100,
    "priceChild": null,
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "يومياً 7 ص – 4 م",
+    "en": "Daily 7 AM – 4 PM"
    },
    "duration": {
     "ar": "ساعتان",
@@ -8508,13 +8508,13 @@ window.MG_SEED = {
    },
    "rating": 4.6,
    "reviews": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 20,
+   "priceForeign": 200,
+   "priceStudent": 100,
    "priceChild": null,
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "يومياً 7 ص – 4 م",
+    "en": "Daily 7 AM – 4 PM"
    },
    "duration": {
     "ar": "ساعتان",
@@ -8847,13 +8847,13 @@ window.MG_SEED = {
    },
    "rating": 4.6,
    "reviews": null,
-   "priceEg": 0,
-   "priceForeign": 0,
-   "priceStudent": 0,
+   "priceEg": 10,
+   "priceForeign": 100,
+   "priceStudent": 50,
    "priceChild": 0,
    "hours": {
-    "ar": "طوال اليوم",
-    "en": "All day"
+    "ar": "يومياً 7 ص – 4 م",
+    "en": "Daily 7 AM – 4 PM"
    },
    "duration": {
     "ar": "ساعة إلى ساعتين",
@@ -8944,13 +8944,13 @@ window.MG_SEED = {
    },
    "rating": 4.5,
    "reviews": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
-   "priceChild": null,
+   "priceEg": 20,
+   "priceForeign": 200,
+   "priceStudent": 100,
+   "priceChild": 0,
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "يومياً 8 ص – 4 م (آخر دخول 4 م)",
+    "en": "Daily 8 AM – 4 PM (last entry 4 PM)"
    },
    "duration": {
     "ar": "ساعة",
@@ -9030,13 +9030,13 @@ window.MG_SEED = {
    },
    "rating": 4.6,
    "reviews": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 10,
+   "priceForeign": 150,
+   "priceStudent": 75,
    "priceChild": null,
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "يومياً 7 ص – 4 م",
+    "en": "Daily 7 AM – 4 PM"
    },
    "duration": {
     "ar": "نصف يوم",
@@ -13359,9 +13359,9 @@ window.MG_SEED = {
     ]
    },
    "photoQuery": "Hurghada Grand Aquarium",
-   "priceChild": 910,
+   "priceChild": null,
    "priceEg": null,
-   "priceForeign": 1820,
+   "priceForeign": null,
    "priceStudent": null,
    "rating": 4.5,
    "reviews": null,
@@ -14539,8 +14539,8 @@ window.MG_SEED = {
     "en": "Red Sea"
    },
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "يومياً 9 ص – 5 م",
+    "en": "Daily 9 AM – 5 PM"
    },
    "id": "quseir-fort",
    "lat": 26.1051907,
@@ -14563,9 +14563,9 @@ window.MG_SEED = {
    },
    "photoQuery": "Quseir Fort Red Sea Egypt",
    "priceChild": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 10,
+   "priceForeign": 100,
+   "priceStudent": 50,
    "rating": 4.5,
    "reviews": null,
    "season": {
@@ -15159,8 +15159,8 @@ window.MG_SEED = {
     "en": "South Sinai"
    },
    "hours": {
-    "ar": "يومياً 12 م – 2 ص",
-    "en": "Daily 12 PM – 2 AM"
+    "ar": "لا موعد موحد للساحة؛ النافورة الراقصة 8 م – 12 ص، التزلج والبولينغ وألعاب الأطفال 4 م – 12 ص، التنس والاسكواش 7 ص – 10 م",
+    "en": "No single square time; dancing fountain 8 PM–midnight, ice skating, bowling & kids' arcade 4 PM–midnight, tennis & squash 7 AM–10 PM"
    },
    "id": "soho-square",
    "lat": 27.9627279,
@@ -15941,8 +15941,8 @@ window.MG_SEED = {
     "en": "South Sinai"
    },
    "hours": {
-    "ar": "رحلات القوارب نهاراً",
-    "en": "Daytime boat trips"
+    "ar": "يومياً 9 ص – 5 م",
+    "en": "Daily 9 AM – 5 PM"
    },
    "id": "pharaohs-island",
    "lat": 29.4628946,
@@ -15965,9 +15965,9 @@ window.MG_SEED = {
    },
    "photoQuery": "Pharaoh's Island Taba Salah El Din Citadel",
    "priceChild": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 20,
+   "priceForeign": 400,
+   "priceStudent": 200,
    "rating": 4.7,
    "reviews": null,
    "season": {
@@ -25211,8 +25211,8 @@ window.MG_SEED = {
     "en": "Sohag"
    },
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "يومياً من 7:00 صباحاً، آخر دخول 4:00 مساءً (رمضان: 9:00 صباحاً، آخر دخول 3:00 مساءً)",
+    "en": "Daily from 7:00 AM, last entry 4:00 PM (Ramadan: 9:00 AM, last entry 3:00 PM)"
    },
    "id": "akhmim",
    "lat": 26.5617,
@@ -25234,10 +25234,10 @@ window.MG_SEED = {
     ]
    },
    "photoQuery": "Akhmim Sohag Egypt Meritamen statue",
-   "priceChild": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceChild": 0,
+   "priceEg": 10,
+   "priceForeign": 120,
+   "priceStudent": 60,
    "rating": 4.6,
    "reviews": null,
    "season": {
@@ -25308,8 +25308,8 @@ window.MG_SEED = {
     "en": "Sohag"
    },
    "hours": {
-    "ar": "طوال اليوم",
-    "en": "All day"
+    "ar": "يومياً من 7:00 صباحاً، آخر دخول 4:00 مساءً (رمضان: 9:00 صباحاً، آخر دخول 3:00 مساءً)",
+    "en": "Daily from 7:00 AM, last entry 4:00 PM (Ramadan: 9:00 AM, last entry 3:00 PM)"
    },
    "id": "athribis-sohag",
    "lat": 26.5083,
@@ -25332,9 +25332,9 @@ window.MG_SEED = {
    },
    "photoQuery": "Athribis Wannina Sohag Egypt temple",
    "priceChild": 0,
-   "priceEg": 0,
-   "priceForeign": 0,
-   "priceStudent": 0,
+   "priceEg": 10,
+   "priceForeign": 150,
+   "priceStudent": 75,
    "rating": 4.6,
    "reviews": null,
    "season": {
@@ -59373,6 +59373,94 @@ window.MG_SEED = {
     "tdTotal": {
      "text": "الإجمالي",
      "status": "approved"
+    },
+    "foTitle": {
+     "text": "عايز أخرج مع صحابي",
+     "status": "approved"
+    },
+    "foSub": {
+     "text": "٣ أسئلة بس وهنرشحلك أحسن ٣ أماكن تخرجوا فيها مع صحابك",
+     "status": "approved"
+    },
+    "foStart": {
+     "text": "يلا نخرج مع صحابنا",
+     "status": "approved"
+    },
+    "foQGroup": {
+     "text": "خارجين كام واحد؟",
+     "status": "approved"
+    },
+    "foG2": {
+     "text": "اتنين",
+     "status": "approved"
+    },
+    "foG35": {
+     "text": "٣ – ٥",
+     "status": "approved"
+    },
+    "foG610": {
+     "text": "٦ – ١٠",
+     "status": "approved"
+    },
+    "foG10": {
+     "text": "أكتر من ١٠",
+     "status": "approved"
+    },
+    "foQBudget": {
+     "text": "الميزانية المشتركة للتذاكر كام؟",
+     "status": "approved"
+    },
+    "foBudgetFree": {
+     "text": "مجاني بس",
+     "status": "approved"
+    },
+    "foBudget500": {
+     "text": "أقل من 500 جنيه",
+     "status": "approved"
+    },
+    "foBudget1500": {
+     "text": "500 – 1500 جنيه",
+     "status": "approved"
+    },
+    "foBudget5000": {
+     "text": "1500 – 5000 جنيه",
+     "status": "approved"
+    },
+    "foBudgetAny": {
+     "text": "أي ميزانية",
+     "status": "approved"
+    },
+    "foQInterests": {
+     "text": "إيه أنواع الخروجات اللي بتحبوها؟ (ممكن تختاروا أكتر من نوع)",
+     "status": "approved"
+    },
+    "foInterestsAll": {
+     "text": "كل الأنواع",
+     "status": "approved"
+    },
+    "foResults": {
+     "text": "ترشيحات الخروجة مع صحابك",
+     "status": "approved"
+    },
+    "foPerPerson": {
+     "text": "للفرد",
+     "status": "approved"
+    },
+    "foNoMatch": {
+     "text": "مفيش أماكن مطابقة — جرّب توسّع الميزانية أو غيّر الاهتمامات أو المحافظة",
+     "status": "approved"
+    },
+    "foWhyPrice": {
+     "text": "تذكرته {p} جنيه للفرد وتناسب ميزانيتكم",
+     "status": "approved"
+    },
+    "foWhyInterest": {
+     "text": "نوع السياحة: {cat}",
+     "status": "approved"
+    },
+    "foTransport": {
+     "text": "المواصلات",
+     "status": "approved"
     }
    }
   },
@@ -60530,6 +60618,94 @@ window.MG_SEED = {
     },
     "tdTotal": {
      "text": "Total",
+     "status": "approved"
+    },
+    "foTitle": {
+     "text": "Going out with friends?",
+     "status": "approved"
+    },
+    "foSub": {
+     "text": "Just 3 questions and we'll suggest the best 3 places for you and your friends",
+     "status": "approved"
+    },
+    "foStart": {
+     "text": "Let's go out with friends",
+     "status": "approved"
+    },
+    "foQGroup": {
+     "text": "How many friends are going?",
+     "status": "approved"
+    },
+    "foG2": {
+     "text": "Two of us",
+     "status": "approved"
+    },
+    "foG35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "foG610": {
+     "text": "6 – 10",
+     "status": "approved"
+    },
+    "foG10": {
+     "text": "More than 10",
+     "status": "approved"
+    },
+    "foQBudget": {
+     "text": "What is the shared ticket budget?",
+     "status": "approved"
+    },
+    "foBudgetFree": {
+     "text": "Free only",
+     "status": "approved"
+    },
+    "foBudget500": {
+     "text": "Under 500 EGP",
+     "status": "approved"
+    },
+    "foBudget1500": {
+     "text": "500 – 1500 EGP",
+     "status": "approved"
+    },
+    "foBudget5000": {
+     "text": "1500 – 5000 EGP",
+     "status": "approved"
+    },
+    "foBudgetAny": {
+     "text": "Any budget",
+     "status": "approved"
+    },
+    "foQInterests": {
+     "text": "What kinds of outings do you like? (you can choose more than one)",
+     "status": "approved"
+    },
+    "foInterestsAll": {
+     "text": "All types",
+     "status": "approved"
+    },
+    "foResults": {
+     "text": "Picks for your friends outing",
+     "status": "approved"
+    },
+    "foPerPerson": {
+     "text": "per person",
+     "status": "approved"
+    },
+    "foNoMatch": {
+     "text": "No matching places — try a bigger budget, other interests or another governorate",
+     "status": "approved"
+    },
+    "foWhyPrice": {
+     "text": "its ticket is {p} EGP per person and fits your shared budget",
+     "status": "approved"
+    },
+    "foWhyInterest": {
+     "text": "tourism type: {cat}",
+     "status": "approved"
+    },
+    "foTransport": {
+     "text": "Transport",
      "status": "approved"
     }
    }
@@ -61689,6 +61865,94 @@ window.MG_SEED = {
     "tdTotal": {
      "text": "Total",
      "status": "approved"
+    },
+    "foTitle": {
+     "text": "Sortir entre amis ?",
+     "status": "approved"
+    },
+    "foSub": {
+     "text": "3 questions seulement et nous vous proposerons les 3 meilleurs endroits pour sortir entre amis",
+     "status": "approved"
+    },
+    "foStart": {
+     "text": "Sortons entre amis !",
+     "status": "approved"
+    },
+    "foQGroup": {
+     "text": "Vous êtes combien d'amis ?",
+     "status": "approved"
+    },
+    "foG2": {
+     "text": "Deux",
+     "status": "approved"
+    },
+    "foG35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "foG610": {
+     "text": "6 – 10",
+     "status": "approved"
+    },
+    "foG10": {
+     "text": "Plus de 10",
+     "status": "approved"
+    },
+    "foQBudget": {
+     "text": "Quel est le budget commun pour les billets ?",
+     "status": "approved"
+    },
+    "foBudgetFree": {
+     "text": "Gratuit seulement",
+     "status": "approved"
+    },
+    "foBudget500": {
+     "text": "Moins de 500 EGP",
+     "status": "approved"
+    },
+    "foBudget1500": {
+     "text": "500 – 1500 EGP",
+     "status": "approved"
+    },
+    "foBudget5000": {
+     "text": "1500 – 5000 EGP",
+     "status": "approved"
+    },
+    "foBudgetAny": {
+     "text": "N'importe quel budget",
+     "status": "approved"
+    },
+    "foQInterests": {
+     "text": "Quels types de sorties aimez-vous ? (plusieurs choix possibles)",
+     "status": "approved"
+    },
+    "foInterestsAll": {
+     "text": "Tous les types",
+     "status": "approved"
+    },
+    "foResults": {
+     "text": "Nos suggestions pour votre sortie entre amis",
+     "status": "approved"
+    },
+    "foPerPerson": {
+     "text": "par personne",
+     "status": "approved"
+    },
+    "foNoMatch": {
+     "text": "Aucun lieu correspondant — essayez un budget plus large, d'autres centres d'intérêt ou un autre gouvernorat",
+     "status": "approved"
+    },
+    "foWhyPrice": {
+     "text": "son billet coûte {p} EGP par personne et correspond à votre budget commun",
+     "status": "approved"
+    },
+    "foWhyInterest": {
+     "text": "type de tourisme : {cat}",
+     "status": "approved"
+    },
+    "foTransport": {
+     "text": "Transport",
+     "status": "approved"
     }
    }
   },
@@ -62846,6 +63110,94 @@ window.MG_SEED = {
     },
     "tdTotal": {
      "text": "Gesamt",
+     "status": "approved"
+    },
+    "foTitle": {
+     "text": "Mit Freunden raus?",
+     "status": "approved"
+    },
+    "foSub": {
+     "text": "Nur 3 Fragen — wir schlagen dir die 3 besten Orte für einen Ausflug mit Freunden vor",
+     "status": "approved"
+    },
+    "foStart": {
+     "text": "Los geht's mit Freunden!",
+     "status": "approved"
+    },
+    "foQGroup": {
+     "text": "Wie viele Freunde seid ihr?",
+     "status": "approved"
+    },
+    "foG2": {
+     "text": "Zwei",
+     "status": "approved"
+    },
+    "foG35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "foG610": {
+     "text": "6 – 10",
+     "status": "approved"
+    },
+    "foG10": {
+     "text": "Mehr als 10",
+     "status": "approved"
+    },
+    "foQBudget": {
+     "text": "Wie hoch ist das gemeinsame Ticketbudget?",
+     "status": "approved"
+    },
+    "foBudgetFree": {
+     "text": "Nur kostenlos",
+     "status": "approved"
+    },
+    "foBudget500": {
+     "text": "Unter 500 EGP",
+     "status": "approved"
+    },
+    "foBudget1500": {
+     "text": "500 – 1500 EGP",
+     "status": "approved"
+    },
+    "foBudget5000": {
+     "text": "1500 – 5000 EGP",
+     "status": "approved"
+    },
+    "foBudgetAny": {
+     "text": "Jedes Budget",
+     "status": "approved"
+    },
+    "foQInterests": {
+     "text": "Welche Arten von Ausflügen mögt ihr? (Mehrfachauswahl möglich)",
+     "status": "approved"
+    },
+    "foInterestsAll": {
+     "text": "Alle Arten",
+     "status": "approved"
+    },
+    "foResults": {
+     "text": "Unsere Tipps für euren Ausflug mit Freunden",
+     "status": "approved"
+    },
+    "foPerPerson": {
+     "text": "pro Person",
+     "status": "approved"
+    },
+    "foNoMatch": {
+     "text": "Keine passenden Orte — versuche ein höheres Budget, andere Interessen oder ein anderes Gouvernement",
+     "status": "approved"
+    },
+    "foWhyPrice": {
+     "text": "das Ticket kostet {p} EGP pro Person und passt zu eurem gemeinsamen Budget",
+     "status": "approved"
+    },
+    "foWhyInterest": {
+     "text": "Tourismusart: {cat}",
+     "status": "approved"
+    },
+    "foTransport": {
+     "text": "Anfahrt",
      "status": "approved"
     }
    }
@@ -64005,6 +64357,94 @@ window.MG_SEED = {
     "tdTotal": {
      "text": "Total",
      "status": "approved"
+    },
+    "foTitle": {
+     "text": "¿Salir con amigos?",
+     "status": "approved"
+    },
+    "foSub": {
+     "text": "Solo 3 preguntas y te sugeriremos los 3 mejores lugares para salir con tus amigos",
+     "status": "approved"
+    },
+    "foStart": {
+     "text": "¡Vamos con amigos!",
+     "status": "approved"
+    },
+    "foQGroup": {
+     "text": "¿Cuántos amigos van?",
+     "status": "approved"
+    },
+    "foG2": {
+     "text": "Dos",
+     "status": "approved"
+    },
+    "foG35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "foG610": {
+     "text": "6 – 10",
+     "status": "approved"
+    },
+    "foG10": {
+     "text": "Más de 10",
+     "status": "approved"
+    },
+    "foQBudget": {
+     "text": "¿Cuál es el presupuesto común para las entradas?",
+     "status": "approved"
+    },
+    "foBudgetFree": {
+     "text": "Solo gratis",
+     "status": "approved"
+    },
+    "foBudget500": {
+     "text": "Menos de 500 EGP",
+     "status": "approved"
+    },
+    "foBudget1500": {
+     "text": "500 – 1500 EGP",
+     "status": "approved"
+    },
+    "foBudget5000": {
+     "text": "1500 – 5000 EGP",
+     "status": "approved"
+    },
+    "foBudgetAny": {
+     "text": "Cualquier presupuesto",
+     "status": "approved"
+    },
+    "foQInterests": {
+     "text": "¿Qué tipos de salidas les gustan? (pueden elegir más de uno)",
+     "status": "approved"
+    },
+    "foInterestsAll": {
+     "text": "Todos los tipos",
+     "status": "approved"
+    },
+    "foResults": {
+     "text": "Sugerencias para tu salida con amigos",
+     "status": "approved"
+    },
+    "foPerPerson": {
+     "text": "por persona",
+     "status": "approved"
+    },
+    "foNoMatch": {
+     "text": "No hay lugares que coincidan: prueba con un presupuesto mayor, otros intereses u otra gobernación",
+     "status": "approved"
+    },
+    "foWhyPrice": {
+     "text": "su entrada cuesta {p} EGP por persona y se ajusta a su presupuesto común",
+     "status": "approved"
+    },
+    "foWhyInterest": {
+     "text": "tipo de turismo: {cat}",
+     "status": "approved"
+    },
+    "foTransport": {
+     "text": "Transporte",
+     "status": "approved"
     }
    }
   },
@@ -65162,6 +65602,94 @@ window.MG_SEED = {
     },
     "tdTotal": {
      "text": "Totale",
+     "status": "approved"
+    },
+    "foTitle": {
+     "text": "Uscire con gli amici?",
+     "status": "approved"
+    },
+    "foSub": {
+     "text": "Solo 3 domande e ti suggeriremo i 3 posti migliori per uscire con i tuoi amici",
+     "status": "approved"
+    },
+    "foStart": {
+     "text": "Usciamo con gli amici!",
+     "status": "approved"
+    },
+    "foQGroup": {
+     "text": "Quanti amici siete?",
+     "status": "approved"
+    },
+    "foG2": {
+     "text": "Due",
+     "status": "approved"
+    },
+    "foG35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "foG610": {
+     "text": "6 – 10",
+     "status": "approved"
+    },
+    "foG10": {
+     "text": "Più di 10",
+     "status": "approved"
+    },
+    "foQBudget": {
+     "text": "Qual è il budget comune per i biglietti?",
+     "status": "approved"
+    },
+    "foBudgetFree": {
+     "text": "Solo gratis",
+     "status": "approved"
+    },
+    "foBudget500": {
+     "text": "Meno di 500 EGP",
+     "status": "approved"
+    },
+    "foBudget1500": {
+     "text": "500 – 1500 EGP",
+     "status": "approved"
+    },
+    "foBudget5000": {
+     "text": "1500 – 5000 EGP",
+     "status": "approved"
+    },
+    "foBudgetAny": {
+     "text": "Qualsiasi budget",
+     "status": "approved"
+    },
+    "foQInterests": {
+     "text": "Che tipi di uscite vi piacciono? (potete sceglierne più di uno)",
+     "status": "approved"
+    },
+    "foInterestsAll": {
+     "text": "Tutti i tipi",
+     "status": "approved"
+    },
+    "foResults": {
+     "text": "I nostri suggerimenti per l'uscita con gli amici",
+     "status": "approved"
+    },
+    "foPerPerson": {
+     "text": "a persona",
+     "status": "approved"
+    },
+    "foNoMatch": {
+     "text": "Nessun luogo corrispondente: prova un budget più alto, altri interessi o un altro governatorato",
+     "status": "approved"
+    },
+    "foWhyPrice": {
+     "text": "il biglietto costa {p} EGP a persona ed è adatto al vostro budget comune",
+     "status": "approved"
+    },
+    "foWhyInterest": {
+     "text": "tipo di turismo: {cat}",
+     "status": "approved"
+    },
+    "foTransport": {
+     "text": "Trasporti",
      "status": "approved"
     }
    }
@@ -66321,6 +66849,94 @@ window.MG_SEED = {
     "tdTotal": {
      "text": "Итого",
      "status": "approved"
+    },
+    "foTitle": {
+     "text": "Выйти с друзьями?",
+     "status": "approved"
+    },
+    "foSub": {
+     "text": "Всего 3 вопроса — и мы предложим 3 лучших места для прогулки с друзьями",
+     "status": "approved"
+    },
+    "foStart": {
+     "text": "Поехали с друзьями!",
+     "status": "approved"
+    },
+    "foQGroup": {
+     "text": "Сколько вас друзей?",
+     "status": "approved"
+    },
+    "foG2": {
+     "text": "Двое",
+     "status": "approved"
+    },
+    "foG35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "foG610": {
+     "text": "6 – 10",
+     "status": "approved"
+    },
+    "foG10": {
+     "text": "Больше 10",
+     "status": "approved"
+    },
+    "foQBudget": {
+     "text": "Какой общий бюджет на билеты?",
+     "status": "approved"
+    },
+    "foBudgetFree": {
+     "text": "Только бесплатно",
+     "status": "approved"
+    },
+    "foBudget500": {
+     "text": "Меньше 500 EGP",
+     "status": "approved"
+    },
+    "foBudget1500": {
+     "text": "500 – 1500 EGP",
+     "status": "approved"
+    },
+    "foBudget5000": {
+     "text": "1500 – 5000 EGP",
+     "status": "approved"
+    },
+    "foBudgetAny": {
+     "text": "Любой бюджет",
+     "status": "approved"
+    },
+    "foQInterests": {
+     "text": "Какие виды прогулок вам нравятся? (можно выбрать несколько)",
+     "status": "approved"
+    },
+    "foInterestsAll": {
+     "text": "Все типы",
+     "status": "approved"
+    },
+    "foResults": {
+     "text": "Наши рекомендации для прогулки с друзьями",
+     "status": "approved"
+    },
+    "foPerPerson": {
+     "text": "с человека",
+     "status": "approved"
+    },
+    "foNoMatch": {
+     "text": "Подходящих мест не найдено — попробуйте увеличить бюджет, выбрать другие интересы или другой мухафаз",
+     "status": "approved"
+    },
+    "foWhyPrice": {
+     "text": "билет стоит {p} EGP с человека и укладывается в ваш общий бюджет",
+     "status": "approved"
+    },
+    "foWhyInterest": {
+     "text": "вид туризма: {cat}",
+     "status": "approved"
+    },
+    "foTransport": {
+     "text": "Транспорт",
+     "status": "approved"
     }
    }
   },
@@ -67478,6 +68094,94 @@ window.MG_SEED = {
     },
     "tdTotal": {
      "text": "总计",
+     "status": "approved"
+    },
+    "foTitle": {
+     "text": "和朋友一起出门？",
+     "status": "approved"
+    },
+    "foSub": {
+     "text": "只需回答 3 个问题，我们就为你和朋友推荐最好的 3 个地方",
+     "status": "approved"
+    },
+    "foStart": {
+     "text": "和朋友一起出发吧",
+     "status": "approved"
+    },
+    "foQGroup": {
+     "text": "一共几个朋友去？",
+     "status": "approved"
+    },
+    "foG2": {
+     "text": "两个人",
+     "status": "approved"
+    },
+    "foG35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "foG610": {
+     "text": "6 – 10",
+     "status": "approved"
+    },
+    "foG10": {
+     "text": "10 人以上",
+     "status": "approved"
+    },
+    "foQBudget": {
+     "text": "大家共同的门票预算是多少？",
+     "status": "approved"
+    },
+    "foBudgetFree": {
+     "text": "仅免费",
+     "status": "approved"
+    },
+    "foBudget500": {
+     "text": "500 埃镑以下",
+     "status": "approved"
+    },
+    "foBudget1500": {
+     "text": "500 – 1500 埃镑",
+     "status": "approved"
+    },
+    "foBudget5000": {
+     "text": "1500 – 5000 埃镑",
+     "status": "approved"
+    },
+    "foBudgetAny": {
+     "text": "任何预算",
+     "status": "approved"
+    },
+    "foQInterests": {
+     "text": "你们喜欢什么样的出游？（可多选）",
+     "status": "approved"
+    },
+    "foInterestsAll": {
+     "text": "所有类型",
+     "status": "approved"
+    },
+    "foResults": {
+     "text": "为你和朋友出游的推荐",
+     "status": "approved"
+    },
+    "foPerPerson": {
+     "text": "每人",
+     "status": "approved"
+    },
+    "foNoMatch": {
+     "text": "没有符合条件的地方——请尝试提高预算、选择其他兴趣或省份",
+     "status": "approved"
+    },
+    "foWhyPrice": {
+     "text": "门票每人 {p} 埃镑，符合你们的共同预算",
+     "status": "approved"
+    },
+    "foWhyInterest": {
+     "text": "旅游类型：{cat}",
+     "status": "approved"
+    },
+    "foTransport": {
+     "text": "交通",
      "status": "approved"
     }
    }
@@ -68637,6 +69341,94 @@ window.MG_SEED = {
     "tdTotal": {
      "text": "合計",
      "status": "approved"
+    },
+    "foTitle": {
+     "text": "友達と出かけよう？",
+     "status": "approved"
+    },
+    "foSub": {
+     "text": "3つの質問に答えるだけで、友達とのお出かけにおすすめの3スポットをご提案します",
+     "status": "approved"
+    },
+    "foStart": {
+     "text": "友達と出かけよう！",
+     "status": "approved"
+    },
+    "foQGroup": {
+     "text": "友達は何人ですか？",
+     "status": "approved"
+    },
+    "foG2": {
+     "text": "2人",
+     "status": "approved"
+    },
+    "foG35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "foG610": {
+     "text": "6 – 10",
+     "status": "approved"
+    },
+    "foG10": {
+     "text": "10人以上",
+     "status": "approved"
+    },
+    "foQBudget": {
+     "text": "チケットの共通予算はいくらですか？",
+     "status": "approved"
+    },
+    "foBudgetFree": {
+     "text": "無料のみ",
+     "status": "approved"
+    },
+    "foBudget500": {
+     "text": "500 EGP未満",
+     "status": "approved"
+    },
+    "foBudget1500": {
+     "text": "500 – 1500 EGP",
+     "status": "approved"
+    },
+    "foBudget5000": {
+     "text": "1500 – 5000 EGP",
+     "status": "approved"
+    },
+    "foBudgetAny": {
+     "text": "予算は問わない",
+     "status": "approved"
+    },
+    "foQInterests": {
+     "text": "どんなお出かけが好きですか？（複数選択可）",
+     "status": "approved"
+    },
+    "foInterestsAll": {
+     "text": "すべて",
+     "status": "approved"
+    },
+    "foResults": {
+     "text": "友達とのお出かけのおすすめ",
+     "status": "approved"
+    },
+    "foPerPerson": {
+     "text": "1人あたり",
+     "status": "approved"
+    },
+    "foNoMatch": {
+     "text": "条件に合う場所が見つかりませんでした。予算を上げるか、別の興味や県をお試しください",
+     "status": "approved"
+    },
+    "foWhyPrice": {
+     "text": "チケットは1人あたり{p} EGPで、共通予算に合います",
+     "status": "approved"
+    },
+    "foWhyInterest": {
+     "text": "観光タイプ：{cat}",
+     "status": "approved"
+    },
+    "foTransport": {
+     "text": "交通",
+     "status": "approved"
     }
    }
   },
@@ -69795,6 +70587,94 @@ window.MG_SEED = {
     "tdTotal": {
      "text": "Toplam",
      "status": "approved"
+    },
+    "foTitle": {
+     "text": "Arkadaşlarla çıkmak mı?",
+     "status": "approved"
+    },
+    "foSub": {
+     "text": "Sadece 3 soru ve arkadaşlarınla çıkmak için en iyi 3 yeri önereceğiz",
+     "status": "approved"
+    },
+    "foStart": {
+     "text": "Arkadaşlarla çıkalım!",
+     "status": "approved"
+    },
+    "foQGroup": {
+     "text": "Kaç arkadaşsınız?",
+     "status": "approved"
+    },
+    "foG2": {
+     "text": "İki kişi",
+     "status": "approved"
+    },
+    "foG35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "foG610": {
+     "text": "6 – 10",
+     "status": "approved"
+    },
+    "foG10": {
+     "text": "10'dan fazla",
+     "status": "approved"
+    },
+    "foQBudget": {
+     "text": "Ortak bilet bütçesi ne kadar?",
+     "status": "approved"
+    },
+    "foBudgetFree": {
+     "text": "Sadece ücretsiz",
+     "status": "approved"
+    },
+    "foBudget500": {
+     "text": "500 EGP altı",
+     "status": "approved"
+    },
+    "foBudget1500": {
+     "text": "500 – 1500 EGP",
+     "status": "approved"
+    },
+    "foBudget5000": {
+     "text": "1500 – 5000 EGP",
+     "status": "approved"
+    },
+    "foBudgetAny": {
+     "text": "Herhangi bir bütçe",
+     "status": "approved"
+    },
+    "foQInterests": {
+     "text": "Ne tür geziler seviyorsunuz? (birden fazla seçebilirsiniz)",
+     "status": "approved"
+    },
+    "foInterestsAll": {
+     "text": "Tüm türler",
+     "status": "approved"
+    },
+    "foResults": {
+     "text": "Arkadaşlarla gezinti için önerilerimiz",
+     "status": "approved"
+    },
+    "foPerPerson": {
+     "text": "kişi başı",
+     "status": "approved"
+    },
+    "foNoMatch": {
+     "text": "Uygun yer bulunamadı — daha büyük bir bütçe, başka ilgi alanları veya başka bir il deneyin",
+     "status": "approved"
+    },
+    "foWhyPrice": {
+     "text": "bileti kişi başı {p} EGP ve ortak bütçenize uyuyor",
+     "status": "approved"
+    },
+    "foWhyInterest": {
+     "text": "turizm türü: {cat}",
+     "status": "approved"
+    },
+    "foTransport": {
+     "text": "Ulaşım",
+     "status": "approved"
     }
    }
   },
@@ -70952,6 +71832,94 @@ window.MG_SEED = {
     },
     "tdTotal": {
      "text": "Total",
+     "status": "approved"
+    },
+    "foTitle": {
+     "text": "Sair com amigos?",
+     "status": "approved"
+    },
+    "foSub": {
+     "text": "Apenas 3 perguntas e sugeriremos os 3 melhores locais para sair com os teus amigos",
+     "status": "approved"
+    },
+    "foStart": {
+     "text": "Vamos sair com amigos!",
+     "status": "approved"
+    },
+    "foQGroup": {
+     "text": "Quantos amigos vão?",
+     "status": "approved"
+    },
+    "foG2": {
+     "text": "Dois",
+     "status": "approved"
+    },
+    "foG35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "foG610": {
+     "text": "6 – 10",
+     "status": "approved"
+    },
+    "foG10": {
+     "text": "Mais de 10",
+     "status": "approved"
+    },
+    "foQBudget": {
+     "text": "Qual é o orçamento comum para os bilhetes?",
+     "status": "approved"
+    },
+    "foBudgetFree": {
+     "text": "Só grátis",
+     "status": "approved"
+    },
+    "foBudget500": {
+     "text": "Menos de 500 EGP",
+     "status": "approved"
+    },
+    "foBudget1500": {
+     "text": "500 – 1500 EGP",
+     "status": "approved"
+    },
+    "foBudget5000": {
+     "text": "1500 – 5000 EGP",
+     "status": "approved"
+    },
+    "foBudgetAny": {
+     "text": "Qualquer orçamento",
+     "status": "approved"
+    },
+    "foQInterests": {
+     "text": "Que tipos de saídas gostam? (podem escolher mais de um)",
+     "status": "approved"
+    },
+    "foInterestsAll": {
+     "text": "Todos os tipos",
+     "status": "approved"
+    },
+    "foResults": {
+     "text": "Sugestões para a tua saída com amigos",
+     "status": "approved"
+    },
+    "foPerPerson": {
+     "text": "por pessoa",
+     "status": "approved"
+    },
+    "foNoMatch": {
+     "text": "Nenhum local correspondente — tenta um orçamento maior, outros interesses ou outra província",
+     "status": "approved"
+    },
+    "foWhyPrice": {
+     "text": "o bilhete custa {p} EGP por pessoa e cabe no vosso orçamento comum",
+     "status": "approved"
+    },
+    "foWhyInterest": {
+     "text": "tipo de turismo: {cat}",
+     "status": "approved"
+    },
+    "foTransport": {
+     "text": "Transporte",
      "status": "approved"
     }
    }
