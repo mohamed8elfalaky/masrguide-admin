@@ -20283,8 +20283,8 @@ window.MG_SEED = {
   {
    "cat": "cultural",
    "city": {
-    "ar": "سمنود",
-    "en": "Samanoud"
+    "ar": "بسيون",
+    "en": "Basyoun"
    },
    "desc": {
     "ar": "مدينة سايس القديمة (صا الحجر) في الغربية، عاصمة مصر في الأسرة السادسة والعشرين، وموطن الإلهة نيت.",
@@ -31631,6 +31631,7519 @@ window.MG_SEED = {
    "img": null,
    "photos": [],
    "coordsVerified": "verified"
+  },
+  {
+   "id": "al-habashi-mosque",
+   "name": {
+    "ar": "مسجد الحبشي",
+    "en": "Al-Habashi Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "دمنهور",
+    "en": "Damanhur"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.04611,
+   "lng": 30.46944,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12242720 + Wikipedia (https://en.wikipedia.org/wiki/Al-Habashi_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد الحبشي — مكان ديني في محافظة البحيرة.",
+    "en": "Al-Habashi Mosque (Arabic: المسجد الحبشي, romanized: Masjid Al-Habashi) is a mosque in Damanhur, in the Beheira Governorate of Egypt. It is named after Mahmoud Pasha Al-Habashi, a noble who lived in Damanhur during the 20th century."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "DamanhurHabashiMosque.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/DamanhurHabashiMosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7a/DamanhurHabashiMosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:DamanhurHabashiMosque.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/7a/DamanhurHabashiMosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7a/DamanhurHabashiMosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "Al-Habashi Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Al-Habashi_Mosque"
+  },
+  {
+   "id": "farouk-corner-museum",
+   "name": {
+    "ar": "متحف ركن فاروق",
+    "en": "Farouk Corner Museum"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 29.84704,
+   "lng": 31.29467,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q122689047 + Wikipedia (https://en.wikipedia.org/wiki/Farouk_Corner_Museum)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف ركن فاروق — مكان ثقافي في محافظة القاهرة.",
+    "en": "The Farouk Corner Museum or the Royal Rest House of King Farouk is located in Helwan, about 30 km from Cairo, Egypt. The total area of the building and garden is approximately 11,600 square meters."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Garden_of_King_Farouk_Corner_Museum,_Helwan_Egypt.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Garden_of_King_Farouk_Corner_Museum%2C_Helwan_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Garden_of_King_Farouk_Corner_Museum%2C_Helwan_Egypt.jpg/960px-Garden_of_King_Farouk_Corner_Museum%2C_Helwan_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Sarah Kamal Abdelaziz",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garden_of_King_Farouk_Corner_Museum,_Helwan_Egypt.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Garden_of_King_Farouk_Corner_Museum%2C_Helwan_Egypt.jpg/960px-Garden_of_King_Farouk_Corner_Museum%2C_Helwan_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Garden_of_King_Farouk_Corner_Museum%2C_Helwan_Egypt.jpg/960px-Garden_of_King_Farouk_Corner_Museum%2C_Helwan_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Farouk Corner Museum",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Farouk_Corner_Museum"
+  },
+  {
+   "id": "africa-safari-park",
+   "name": {
+    "ar": "أفريكانو بارك",
+    "en": "Africa Safari Park"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "النوبارية الجديدة",
+    "en": "Al Nubaria"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 30.7648,
+   "lng": 29.9805,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q125496518 + Wikipedia (https://en.wikipedia.org/wiki/Africa_Safari_Park)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أفريكانو بارك — مكان ترفيهي في محافظة البحيرة.",
+    "en": "Africa Safari Park (Arabic: أفريكانو بارك, romanized: Afrīkānō Bārk), is a privately owned safari park located on the Cairo–Alexandria desert road in Beheira Governorate, Egypt. It opened to visitors in 2004, and was founded by the Egyptian businessman Tarek A."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "بحيرة_الطيور_في_حديقة_أفريكانو_بارك.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D9%8A%D9%88%D8%B1_%D9%81%D9%8A_%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A3%D9%81%D8%B1%D9%8A%D9%83%D8%A7%D9%86%D9%88_%D8%A8%D8%A7%D8%B1%D9%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D9%8A%D9%88%D8%B1_%D9%81%D9%8A_%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A3%D9%81%D8%B1%D9%8A%D9%83%D8%A7%D9%86%D9%88_%D8%A8%D8%A7%D8%B1%D9%83.jpg/960px-%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D9%8A%D9%88%D8%B1_%D9%81%D9%8A_%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A3%D9%81%D8%B1%D9%8A%D9%83%D8%A7%D9%86%D9%88_%D8%A8%D8%A7%D8%B1%D9%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "شروق حسين",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D9%8A%D9%88%D8%B1_%D9%81%D9%8A_%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A3%D9%81%D8%B1%D9%8A%D9%83%D8%A7%D9%86%D9%88_%D8%A8%D8%A7%D8%B1%D9%83.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D9%8A%D9%88%D8%B1_%D9%81%D9%8A_%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A3%D9%81%D8%B1%D9%8A%D9%83%D8%A7%D9%86%D9%88_%D8%A8%D8%A7%D8%B1%D9%83.jpg/960px-%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D9%8A%D9%88%D8%B1_%D9%81%D9%8A_%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A3%D9%81%D8%B1%D9%8A%D9%83%D8%A7%D9%86%D9%88_%D8%A8%D8%A7%D8%B1%D9%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D9%8A%D9%88%D8%B1_%D9%81%D9%8A_%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A3%D9%81%D8%B1%D9%8A%D9%83%D8%A7%D9%86%D9%88_%D8%A8%D8%A7%D8%B1%D9%83.jpg/960px-%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B7%D9%8A%D9%88%D8%B1_%D9%81%D9%8A_%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A3%D9%81%D8%B1%D9%8A%D9%83%D8%A7%D9%86%D9%88_%D8%A8%D8%A7%D8%B1%D9%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Africa Safari Park",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Africa_Safari_Park"
+  },
+  {
+   "id": "cultural-park-for-children",
+   "name": {
+    "ar": "الحديقة الثقافية للأطفال",
+    "en": "Cultural Park for Children"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.03125,
+   "lng": 31.24694,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q5193234 + Wikipedia (https://en.wikipedia.org/wiki/Cultural_Park_for_Children)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "الحديقة الثقافية للأطفال — مكان ترفيهي في محافظة القاهرة.",
+    "en": "The Cultural Park for Children (Arabic: الحديقة الثقافية للأطفال) is a public park in Sayeda Zeinab, Cairo, Egypt. The park was completed in 1990 on 2.5 acres (0.010 km2) of land owned by the Ministry of Culture (Egypt)."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [],
+   "img": "",
+   "photo": "",
+   "photoQuery": "Cultural Park for Children",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Cultural_Park_for_Children"
+  },
+  {
+   "id": "mall-of-egypt",
+   "name": {
+    "ar": "مول مصر",
+    "en": "Mall of Egypt"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "السادس من أكتوبر",
+    "en": "6th of October"
+   },
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "lat": 29.9717,
+   "lng": 31.01713,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q28936439 + Wikipedia (https://en.wikipedia.org/wiki/Mall_of_Egypt)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مول مصر — مكان ترفيهي في محافظة الجيزة.",
+    "en": "Mall of Egypt (Arabic: مول مصر) is a shopping mall in 6th of October, Giza Governorate, Egypt, about 32 km west of central Cairo. It is the first shopping destination of its kind in Egypt."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "مول_مصر.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/%D9%85%D9%88%D9%84_%D9%85%D8%B5%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/df/%D9%85%D9%88%D9%84_%D9%85%D8%B5%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Mohamedhelal93",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%88%D9%84_%D9%85%D8%B5%D8%B1.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/df/%D9%85%D9%88%D9%84_%D9%85%D8%B5%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/df/%D9%85%D9%88%D9%84_%D9%85%D8%B5%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "Mall of Egypt",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Mall_of_Egypt"
+  },
+  {
+   "id": "tiba-outlet-mall",
+   "name": {
+    "ar": "طيبة أوتليت مول",
+    "en": "Tiba Outlet Mall"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.06664,
+   "lng": 31.31975,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q23782679 + Wikipedia (https://en.wikipedia.org/wiki/Tiba_Outlet_Mall)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "طيبة أوتليت مول — مكان ترفيهي في محافظة القاهرة.",
+    "en": "Tiba Outlet Mall is  the first outlet mall built in Egypt as part of Nasr City in Cairo. It was opened in 2011."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Tiba_Outlet_Mall.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tiba_Outlet_Mall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Tiba_Outlet_Mall.jpg/960px-Tiba_Outlet_Mall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Ahmamoussa",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiba_Outlet_Mall.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Tiba_Outlet_Mall.jpg/960px-Tiba_Outlet_Mall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Tiba_Outlet_Mall.jpg/960px-Tiba_Outlet_Mall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Tiba Outlet Mall",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Tiba_Outlet_Mall"
+  },
+  {
+   "id": "alexan-pasha-palace",
+   "name": {
+    "ar": "قصر ألكسان باشا",
+    "en": "Alexan Pasha Palace"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "lat": 27.189,
+   "lng": 31.1921,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q29514123 + Wikipedia (https://en.wikipedia.org/wiki/Alexan_Pasha_Palace)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قصر ألكسان باشا — مكان ثقافي في محافظة أسيوط.",
+    "en": "Alexan Pasha Palace was a residence of the Alexan family, a prominent lawyer and politician, in Asyut, Egypt. It was built in 1910."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "قصر_ألكسان_باشا.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/%D9%82%D8%B5%D8%B1_%D8%A3%D9%84%D9%83%D8%B3%D8%A7%D9%86_%D8%A8%D8%A7%D8%B4%D8%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/%D9%82%D8%B5%D8%B1_%D8%A3%D9%84%D9%83%D8%B3%D8%A7%D9%86_%D8%A8%D8%A7%D8%B4%D8%A7.jpg/960px-%D9%82%D8%B5%D8%B1_%D8%A3%D9%84%D9%83%D8%B3%D8%A7%D9%86_%D8%A8%D8%A7%D8%B4%D8%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Al3alamey",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%A3%D9%84%D9%83%D8%B3%D8%A7%D9%86_%D8%A8%D8%A7%D8%B4%D8%A7.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/%D9%82%D8%B5%D8%B1_%D8%A3%D9%84%D9%83%D8%B3%D8%A7%D9%86_%D8%A8%D8%A7%D8%B4%D8%A7.jpg/960px-%D9%82%D8%B5%D8%B1_%D8%A3%D9%84%D9%83%D8%B3%D8%A7%D9%86_%D8%A8%D8%A7%D8%B4%D8%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/%D9%82%D8%B5%D8%B1_%D8%A3%D9%84%D9%83%D8%B3%D8%A7%D9%86_%D8%A8%D8%A7%D8%B4%D8%A7.jpg/960px-%D9%82%D8%B5%D8%B1_%D8%A3%D9%84%D9%83%D8%B3%D8%A7%D9%86_%D8%A8%D8%A7%D8%B4%D8%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Alexan Pasha Palace",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Alexan_Pasha_Palace"
+  },
+  {
+   "id": "mohamed-mahmoud-khalil-museum",
+   "name": {
+    "ar": "متحف محمد محمود خليل وحرمه",
+    "en": "Mohamed Mahmoud Khalil Museum"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "lat": 30.03556,
+   "lng": 31.21972,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q4115728 + Wikipedia (https://en.wikipedia.org/wiki/Mohamed_Mahmoud_Khalil_Museum)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف محمد محمود خليل وحرمه هو متحف مصري يقع في حي الجيزة بالقاهرة. أسسه محمد محمود خليل وجمع فيه مقتنيات فنية عالية القيمة.",
+    "en": "The Mohamed Mahmoud Khalil Museum is a museum in Giza, Egypt. It is located in a palace built in the early 20th century."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Entrance_Mahmoud-Khalil-Museum.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Entrance_Mahmoud-Khalil-Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Entrance_Mahmoud-Khalil-Museum.JPG/960px-Entrance_Mahmoud-Khalil-Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Willyman",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_Mahmoud-Khalil-Museum.JPG",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Entrance_Mahmoud-Khalil-Museum.JPG/960px-Entrance_Mahmoud-Khalil-Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Entrance_Mahmoud-Khalil-Museum.JPG/960px-Entrance_Mahmoud-Khalil-Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Mohamed Mahmoud Khalil Museum",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Mohamed_Mahmoud_Khalil_Museum"
+  },
+  {
+   "id": "northern-palace-amarna",
+   "name": {
+    "ar": "القصر الشمالي",
+    "en": "Northern Palace (Amarna)"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "lat": 27.67,
+   "lng": 30.90333,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q1471223 + Wikipedia (https://en.wikipedia.org/wiki/Northern_Palace_(Amarna))",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كان القصر الشمالي عبارة عن مبنى في الجزء الشمالي من مدينة أخت آتون المصرية القديمة، وقد أسسه الملك المصري أخناتون. بناءً على النقوش الموجودة هنا، يبدو أنه كان مسكنًا لإحدى الملكات (نفرتيتي أو كيا)، ثم تم تحويله لاحقًا إلى ابنة أخناتون ونفرتيتي الكبرى، ميريت آتون.",
+    "en": "The Northern Palace, also called the North Palace, is located in the abandoned Northern Suburbs of the city of Ahketaten (modern Amarna, in Egypt). This palace should not be confused with the North Riverside Palace further north in Amarna."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Amarna_North_Palace_02.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Amarna_North_Palace_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Amarna_North_Palace_02.JPG/960px-Amarna_North_Palace_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Einsamer Schütze",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amarna_North_Palace_02.JPG",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Amarna_North_Palace_02.JPG/960px-Amarna_North_Palace_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Amarna_North_Palace_02.JPG/960px-Amarna_North_Palace_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Northern Palace (Amarna)",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Northern_Palace_(Amarna)"
+  },
+  {
+   "id": "el-gendi-fortress",
+   "name": {
+    "ar": "قلعة الجندي",
+    "en": "El-Gendi Fortress"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "الطور",
+    "en": "El Tor"
+   },
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "lat": 29.85126,
+   "lng": 33.13,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q11832815 + Wikipedia (https://en.wikipedia.org/wiki/El-Gendi_Fortress)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قلعة الجندي وتعرف أيضاً باسم قلعة سدر وقلعة الباشا هي قلعة تقع في محافظة جنوب سيناء على بعد 70 كم من مدينة رأس سدر. بناها صلاح الدين الأيوبي، وتقع علي تل رأس الجندي الذي يصل ارتفاعه إلي 2150 قدماً فوق سطح البحر، ويرتفع 500 قدم فوق السهل المنبسط المتسع حوله من كل الجهات، والتل له شكل فريد، و موقع حاكم يجعلانه هيئة طبيعية ظاهرة بالعين المجردة من علي…",
+    "en": "The El-Gendi Fortress (Arabic: قلعة الجندي) is located in the southern portion of the Sinai Peninsula, Egypt. Originally constructed at the behest of Saladin in 1183 AD, the large fortress includes defensive towers, mosques, residential structures, and the additional defensive fortification of ditches surrounding the site."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Sinai_(997009158229405171.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Sinai_%28997009158229405171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Sinai_%28997009158229405171.jpg/960px-Sinai_%28997009158229405171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Benno Rothenberg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sinai_(997009158229405171.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Sinai_%28997009158229405171.jpg/960px-Sinai_%28997009158229405171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Sinai_%28997009158229405171.jpg/960px-Sinai_%28997009158229405171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "El-Gendi Fortress",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/El-Gendi_Fortress"
+  },
+  {
+   "id": "bab-al-nasr-cairo",
+   "name": {
+    "ar": "باب النصر",
+    "en": "Bab al-Nasr (Cairo)"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.05417,
+   "lng": 31.26472,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q4119350 + Wikipedia (https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo))",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "باب النصر في القاهرة الإسلامية: هو بوابة حجرية ضخمة محصنة بنيت في الجنوب من باب الفتوح، شيدها القائد العسكري الفاطمي جوهر الصقلي . وقد أطلق الوزير بدر الجمالي عليه لاحقاً اسم باب العز، وبرغم ذلك؛ فضل سكان القاهرة الاسم الأصلي 'بوابة النصر'، والتي ظلت مستخدمة حتى يومنا هذا.",
+    "en": "Bab al-Nasr (Arabic: باب النصر, lit. 'Gate of Victory'), is one of three remaining gates in the historic city wall of Cairo, the capital of Egypt."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Bab_al-Nasr_DSCF9983.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Bab_al-Nasr_DSCF9983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Bab_al-Nasr_DSCF9983.jpg/960px-Bab_al-Nasr_DSCF9983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "R Prazeres",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bab_al-Nasr_DSCF9983.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Bab_al-Nasr_DSCF9983.jpg/960px-Bab_al-Nasr_DSCF9983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Bab_al-Nasr_DSCF9983.jpg/960px-Bab_al-Nasr_DSCF9983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Bab al-Nasr (Cairo)",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Cairo)"
+  },
+  {
+   "id": "emir-qurqumas-complex",
+   "name": {
+    "ar": "مجموعة الأمير قرقماس",
+    "en": "Emir Qurqumas Complex"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.05184,
+   "lng": 31.27882,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q16835182 + Wikipedia (https://en.wikipedia.org/wiki/Emir_Qurqumas_Complex)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدرسة الأمير قرقماس، تقع في منطقة قرافة المماليك، على يمنة السالك من منطقة السيدة عائشة، إلى منطقة مصر الجديدة عن طريق صلاح سالم. أنشئت بين عام (1505 - 1507).",
+    "en": "The Emir Qurqumas Complex is located in Medieval Cairo, Egypt, in the City of the dead."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Emir_Qurqumas_complex,_Northern_Cemetery,_Cairo.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Emir_Qurqumas_complex%2C_Northern_Cemetery%2C_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Emir_Qurqumas_complex%2C_Northern_Cemetery%2C_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "ThutmoseIII at English Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emir_Qurqumas_complex,_Northern_Cemetery,_Cairo.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Emir_Qurqumas_complex%2C_Northern_Cemetery%2C_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Emir_Qurqumas_complex%2C_Northern_Cemetery%2C_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "Emir Qurqumas Complex",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Emir_Qurqumas_Complex"
+  },
+  {
+   "id": "koubbeh-palace",
+   "name": {
+    "ar": "قصر القبة",
+    "en": "Koubbeh Palace"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0987,
+   "lng": 31.303,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q4165397 + Wikipedia (https://en.wikipedia.org/wiki/Koubbeh_Palace)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قصر القبة يقع بمنطقة سراي القبة بالقاهرة، وهو أكبر القصور في مصر، وأحد أهم القصور الملكية في عصر أسرة محمد علي باشا وهو يستخدم حالياً كمقر لنزول الضيوف الأجانب من رؤساء وغيرهم. بناه الخديوي إسماعيل على أطلال منزل قديم لوالده إبراهيم باشا واستمر البناء 6 سنوات، حيث بدأ العمل في إنشائه عام 1867 وانتهى أواخر عام 1872 .",
+    "en": "Koubbeh Palace or Qubbah Palace (Arabic قصر القبة) is one of the various Egyptian palaces which serve as the country's official guest house for visiting dignitaries. The palace was most likely originally built in the mid-19th century and sold to Khedive Ismail in 1866 by his brother Mustafa Fazl Pasha."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "ModernEgypt,_Farouk_&_Farida_Marriage,_DHP13655-21-4_01.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/ModernEgypt%2C_Farouk_%26_Farida_Marriage%2C_DHP13655-21-4_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/ModernEgypt%2C_Farouk_%26_Farida_Marriage%2C_DHP13655-21-4_01.jpg/960px-ModernEgypt%2C_Farouk_%26_Farida_Marriage%2C_DHP13655-21-4_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Riad Shehata",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ModernEgypt,_Farouk_%26_Farida_Marriage,_DHP13655-21-4_01.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/ModernEgypt%2C_Farouk_%26_Farida_Marriage%2C_DHP13655-21-4_01.jpg/960px-ModernEgypt%2C_Farouk_%26_Farida_Marriage%2C_DHP13655-21-4_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/ModernEgypt%2C_Farouk_%26_Farida_Marriage%2C_DHP13655-21-4_01.jpg/960px-ModernEgypt%2C_Farouk_%26_Farida_Marriage%2C_DHP13655-21-4_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Koubbeh Palace",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Koubbeh_Palace"
+  },
+  {
+   "id": "tomb-of-salar-and-sangar-al-gawli",
+   "name": {
+    "ar": "مسجد ومدرسة سنجر الجاولي",
+    "en": "Tomb of Salar and Sangar al-Gawli"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.05806,
+   "lng": 31.22889,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q7818638 + Wikipedia (https://en.wikipedia.org/wiki/Tomb_of_Salar_and_Sangar_al-Gawli)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدرسة ومسجد سنجر الجاولي، تقع على هضبة تعرف بقلعة الكبش، في القاهرة. أنشئت المجموعة في 703هـ - 1303م.",
+    "en": "The Tomb of Salar and Sangar al-Gawli is a historic funerary and religious complex located in Cairo, Egypt. It was built on the slopes of the hill called Gabal Yashkur (Jabal Yashkur) and overlooks the historic Saliba Street."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Mausoleum_of_Salar_and_Sanjar_(1303)_DSCF4043.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Mausoleum_of_Salar_and_Sanjar_%281303%29_DSCF4043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Mausoleum_of_Salar_and_Sanjar_%281303%29_DSCF4043.jpg/960px-Mausoleum_of_Salar_and_Sanjar_%281303%29_DSCF4043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "R Prazeres",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Salar_and_Sanjar_(1303)_DSCF4043.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Mausoleum_of_Salar_and_Sanjar_%281303%29_DSCF4043.jpg/960px-Mausoleum_of_Salar_and_Sanjar_%281303%29_DSCF4043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Mausoleum_of_Salar_and_Sanjar_%281303%29_DSCF4043.jpg/960px-Mausoleum_of_Salar_and_Sanjar_%281303%29_DSCF4043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Tomb of Salar and Sangar al-Gawli",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Tomb_of_Salar_and_Sangar_al-Gawli"
+  },
+  {
+   "id": "unknown-soldier-memorial-egypt",
+   "name": {
+    "ar": "النصب التذكاري للجندي المجهول بمدينة نصر",
+    "en": "Unknown Soldier Memorial (Egypt)"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.065,
+   "lng": 31.31389,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q2919312 + Wikipedia (https://en.wikipedia.org/wiki/Unknown_Soldier_Memorial_(Egypt))",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قبر الجندي المجهول أو النصب التذكاري للجندي المجهول بمدينة نصر هو نصب تذكاري شيد على شكل هرم في القاهرة في مصر. يقع النصب في ضاحية مدينة نصر.",
+    "en": "The Unknown Soldier Memorial in Cairo is a pyramid-shaped monument in Nasr City. Its construction was ordered by president Anwar Sadat in 1974 in honor of Egyptians and Arabs who lost their lives in the 1973 October War."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "By_ovedc_-_Tomb_of_Unknown_Soldier_in_Cairo_-_06.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/By_ovedc_-_Tomb_of_Unknown_Soldier_in_Cairo_-_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/By_ovedc_-_Tomb_of_Unknown_Soldier_in_Cairo_-_06.jpg/960px-By_ovedc_-_Tomb_of_Unknown_Soldier_in_Cairo_-_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Ovedc",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Tomb_of_Unknown_Soldier_in_Cairo_-_06.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/By_ovedc_-_Tomb_of_Unknown_Soldier_in_Cairo_-_06.jpg/960px-By_ovedc_-_Tomb_of_Unknown_Soldier_in_Cairo_-_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/By_ovedc_-_Tomb_of_Unknown_Soldier_in_Cairo_-_06.jpg/960px-By_ovedc_-_Tomb_of_Unknown_Soldier_in_Cairo_-_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Unknown Soldier Memorial (Egypt)",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Unknown_Soldier_Memorial_(Egypt)"
+  },
+  {
+   "id": "amir-khayrbak-funerary-complex",
+   "name": {
+    "ar": "مسجد ومدرسة الأمير خاير بك",
+    "en": "Amir Khayrbak Funerary Complex"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0355,
+   "lng": 31.2604,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12241680 + Wikipedia (https://en.wikipedia.org/wiki/Amir_Khayrbak_Funerary_Complex)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد ومدرسة الأمير خاير بك — مكان ثقافي في محافظة القاهرة.",
+    "en": "The Amir Khayrbak Funerary Complex (Arabic: مسجد ومدرسة الأمير خاير بك), also known as the Mosque-Madrasa of Al-Amir Khair Bak, and as the Khayrbak Mosque, is an Islamic religious funerary complex located at Bab al-Wazir street, in the Darb al-Ahmar district of Islamic Cairo, Egypt. The complex originally consisted of a mausoleum established by…"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Complesso_di_khayer_bek,_xvi_secolo_02.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Complesso_di_khayer_bek%2C_xvi_secolo_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Complesso_di_khayer_bek%2C_xvi_secolo_02.JPG/960px-Complesso_di_khayer_bek%2C_xvi_secolo_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Sailko",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Complesso_di_khayer_bek,_xvi_secolo_02.JPG",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Complesso_di_khayer_bek%2C_xvi_secolo_02.JPG/960px-Complesso_di_khayer_bek%2C_xvi_secolo_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Complesso_di_khayer_bek%2C_xvi_secolo_02.JPG/960px-Complesso_di_khayer_bek%2C_xvi_secolo_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Amir Khayrbak Funerary Complex",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Amir_Khayrbak_Funerary_Complex"
+  },
+  {
+   "id": "la-femme-beach",
+   "name": {
+    "ar": "لا فام",
+    "en": "La Femme (beach)"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "العلمين",
+    "en": "El Alamein"
+   },
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "lat": 30.83735,
+   "lng": 28.99019,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q6462456 + Wikipedia (https://en.wikipedia.org/wiki/La_Femme_(beach))",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "لا فام هو شاطئ مخصص للنساء فقط في مارينا، مصر، ويلبي احتياجات المسلمات اللواتي يرغبن في السباحة براحة بعيدًا عن الرجال والكاميرات. تأسس \"لا فام\" عام 2005، وهو ملك محمد السعدني، وقامت بديكوراته لمياء يحيى، وتديره كاميليا السعدني.",
+    "en": "La Femme (Arabic: شاطئ لافام) is a women-only beach in Marina, Egypt that mainly caters to Muslims who want to swim in comfort away from men and cameras. La femme started in 2005 (2005)."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [],
+   "img": "",
+   "photo": "",
+   "photoQuery": "La Femme (beach)",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/La_Femme_(beach)"
+  },
+  {
+   "id": "ahmed-shawki-museum",
+   "name": {
+    "ar": "متحف أحمد شوقي",
+    "en": "Ahmed Shawki Museum"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "lat": 30.02139,
+   "lng": 31.2175,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q372088 + Wikipedia (https://en.wikipedia.org/wiki/Ahmed_Shawki_Museum)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "يقع متحف أحمد شوقي على كورنيش النيل في الجيزة بمصر. كرّس هذا المتحف تكريما «لأمير الشعراء» الشاعر المصري كردي الأصل أحمد شوقي.",
+    "en": "Ahmed Shawki Museum is a writer's house museum dedicated to Egyptian poet and dramatist Ahmed Shawki (1869–1932)."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Ahmed_Shawki_Museum,_Egypt.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ahmed_Shawki_Museum%2C_Egypt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ahmed_Shawki_Museum%2C_Egypt.JPG/960px-Ahmed_Shawki_Museum%2C_Egypt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Essam Sharaf",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ahmed_Shawki_Museum,_Egypt.JPG",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ahmed_Shawki_Museum%2C_Egypt.JPG/960px-Ahmed_Shawki_Museum%2C_Egypt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ahmed_Shawki_Museum%2C_Egypt.JPG/960px-Ahmed_Shawki_Museum%2C_Egypt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Ahmed Shawki Museum",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Ahmed_Shawki_Museum"
+  },
+  {
+   "id": "saluga-and-ghazal-protectorate",
+   "name": {
+    "ar": "محمية سالوجا وغزال",
+    "en": "Saluga and Ghazal Protectorate"
+   },
+   "cat": "safari",
+   "city": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "lat": 24.07,
+   "lng": 32.8725,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12241391 + Wikipedia (https://en.wikipedia.org/wiki/Saluga_and_Ghazal_Protectorate)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "محمية سالوجا وغزال — مكان طبيعي ومغامرات في محافظة أسوان.",
+    "en": "Salouga and Ghazal Protected Area is one of the smallest protectorates in Egypt. It contains two main islands named Salouga and Ghazal managed by the Egyptian Environmental Affairs Authority (EEAA) The name Salouga means waterfall in the ancient Nubian language."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Saluga_and_ghazal.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Saluga_and_ghazal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Saluga_and_ghazal.jpg/960px-Saluga_and_ghazal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "1boosh",
+     "license": "CC0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saluga_and_ghazal.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Saluga_and_ghazal.jpg/960px-Saluga_and_ghazal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Saluga_and_ghazal.jpg/960px-Saluga_and_ghazal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Saluga and Ghazal Protectorate",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Saluga_and_Ghazal_Protectorate"
+  },
+  {
+   "id": "lake-el-rayan",
+   "name": {
+    "ar": "بحيرة الريان",
+    "en": "Lake El Rayan"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الفيوم",
+    "en": "Fayoum"
+   },
+   "gov": {
+    "ar": "الفيوم",
+    "en": "Fayoum"
+   },
+   "lat": 29.19722,
+   "lng": 30.40833,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q20383619 + Wikipedia (https://en.wikipedia.org/wiki/Lake_El_Rayan)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "بحيرة الريان — مكان ترفيهي في محافظة الفيوم.",
+    "en": "Lake El Rayan is a lake located within the Wadi El Rayan Protected Area in Egypt. It covers an area of 52.9 square kilometers and consists of two lakes connected by a waterfall area."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Wadi_El_Rayan_Lake.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Wadi_El_Rayan_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Wadi_El_Rayan_Lake.jpg/960px-Wadi_El_Rayan_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mohammed Moussa",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_El_Rayan_Lake.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Wadi_El_Rayan_Lake.jpg/960px-Wadi_El_Rayan_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Wadi_El_Rayan_Lake.jpg/960px-Wadi_El_Rayan_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Lake El Rayan",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Lake_El_Rayan"
+  },
+  {
+   "id": "lake-mariout",
+   "name": {
+    "ar": "بحيرة مريوط",
+    "en": "Lake Mariout"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.15306,
+   "lng": 29.89861,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q2082231 + Wikipedia (https://en.wikipedia.org/wiki/Lake_Mariout)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "بحيرة مريوط أحد البحيرات المالحة في شمال مصر، تقع جنوب الإسكندرية. وهي أصغر بحيرات الدلتا الشمالية.",
+    "en": "Lake Mariout (Arabic: بحيرة مريوط Boḥēret Maryūṭ, IPA: [boˈħeːɾet mɑɾˤˈjuːtˤ], also spelled Maryut or Mariut), is a brackish lake in northern Egypt near the city of Alexandria. The lake area covered 200 square kilometres (77 sq mi) and had a navigable canal at the beginning of the 20th century, but at the beginning of the 21st century, it covers…"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "بحيرة_مريوط_(Mariout_lake).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%85%D8%B1%D9%8A%D9%88%D8%B7_%28Mariout_lake%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%85%D8%B1%D9%8A%D9%88%D8%B7_%28Mariout_lake%29.jpg/960px-%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%85%D8%B1%D9%8A%D9%88%D8%B7_%28Mariout_lake%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "عباد ديرانية",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%85%D8%B1%D9%8A%D9%88%D8%B7_(Mariout_lake).jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%85%D8%B1%D9%8A%D9%88%D8%B7_%28Mariout_lake%29.jpg/960px-%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%85%D8%B1%D9%8A%D9%88%D8%B7_%28Mariout_lake%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%85%D8%B1%D9%8A%D9%88%D8%B7_%28Mariout_lake%29.jpg/960px-%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9_%D9%85%D8%B1%D9%8A%D9%88%D8%B7_%28Mariout_lake%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Lake Mariout",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Lake_Mariout"
+  },
+  {
+   "id": "solar-lake",
+   "name": {
+    "ar": "بركة الشمس",
+    "en": "Solar Lake"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الطور",
+    "en": "El Tor"
+   },
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "lat": 29.42245,
+   "lng": 34.82995,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q2298375 + Wikipedia (https://en.wikipedia.org/wiki/Solar_Lake)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "بحيرة الشمس هي بحيرة ملحية تقع في منطقة صحراوية على أطراف البحر الأحمر، على مسافة تقارب 18 كيلومترًا إلى الجنوب من إيلات، وبالقرب من الحدود دولة الفلسطين المحتلة. وتتميز هذه البحيرة الصغيرة بارتفاع نسبة ملوحتها، كما تُعرف بحدوث تفاعلات كيميائية حيوية معقدة ترتبط بعمليات التبخر وتسرّب المياه.",
+    "en": "Solar Lake (Arabic: بركة الشمس Birkat aš-Šams) is a saline desert lake located on the edge of the Red Sea, about 18 km south of Eilat in the Sinai Peninsula, Taba, Egypt, close to its borders with Israel. A small lake of high salinity, it is the site of complex biochemical phenomena, linked to cycles of evaporation and of infiltration of waters."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [],
+   "img": "",
+   "photo": "",
+   "photoQuery": "Solar Lake",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Solar_Lake"
+  },
+  {
+   "id": "toshka-lakes",
+   "name": {
+    "ar": "منخفض توشكى",
+    "en": "Toshka Lakes"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الخارجة",
+    "en": "Kharga"
+   },
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "lat": 23.1,
+   "lng": 30.9,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q2601819 + Wikipedia (https://en.wikipedia.org/wiki/Toshka_Lakes)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "منخفض توشكى هو منخفض طبيعي جنوب الصحراء الغربية في مصر استُغل لتصريف المياه الزائدة ببحيرة ناصر بهدف حماية السد العالي من الفيضانات العالية وذلك عن طريق قناة المفيض التي حُفرت بداية من خور توشكى المتفرع من بحيرة ناصر ومروراً بوادي توشكى بالصحراء الغربية حتى تتصل بالمنخفض في نقطة اتصال تسمى هدارات أو شلالات أو مفيض توشكى وهو ما أدى تبعا إلى تشكل ما…",
+    "en": "Toshka Lakes (Arabic: بحيرات توشكى, Egyptian Arabic pronunciation: [boħeˈɾæːt ˈtoʃkæ]) is the name given to recently formed endorheic lakes in the Sahara Desert of Egypt. Their presence is caused by periodic overflow from Lake Nasser."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "ISS066-E-91633_-_View_of_Egypt.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/ISS066-E-91633_-_View_of_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/ISS066-E-91633_-_View_of_Egypt.jpg/960px-ISS066-E-91633_-_View_of_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS066-E-91633_-_View_of_Egypt.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/ISS066-E-91633_-_View_of_Egypt.jpg/960px-ISS066-E-91633_-_View_of_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/ISS066-E-91633_-_View_of_Egypt.jpg/960px-ISS066-E-91633_-_View_of_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Toshka Lakes",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Toshka_Lakes"
+  },
+  {
+   "id": "el-ikhwa-islands",
+   "name": {
+    "ar": "جزر الإخوة",
+    "en": "El Ikhwa Islands"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الغردقة",
+    "en": "Hurghada"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 26.30694,
+   "lng": 34.85556,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q990780 + Wikipedia (https://en.wikipedia.org/wiki/El_Ikhwa_Islands)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جزر الإخوة — مكان ترفيهي في محافظة البحر الأحمر.",
+    "en": "El Ikhwa Islands (Arabic: جزر الإخوة lit. islands of brotherhood), commonly known as Brothers Islands, are two small Red Sea islands in the Red Sea Governorate of Egypt."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Small_Brother_island_in_the_Red_Sea_surrounded_by_dive_safari_boats.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Small_Brother_island_in_the_Red_Sea_surrounded_by_dive_safari_boats.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Small_Brother_island_in_the_Red_Sea_surrounded_by_dive_safari_boats.JPG/960px-Small_Brother_island_in_the_Red_Sea_surrounded_by_dive_safari_boats.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Alexander Vasenin",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Small_Brother_island_in_the_Red_Sea_surrounded_by_dive_safari_boats.JPG",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Small_Brother_island_in_the_Red_Sea_surrounded_by_dive_safari_boats.JPG/960px-Small_Brother_island_in_the_Red_Sea_surrounded_by_dive_safari_boats.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Small_Brother_island_in_the_Red_Sea_surrounded_by_dive_safari_boats.JPG/960px-Small_Brother_island_in_the_Red_Sea_surrounded_by_dive_safari_boats.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "El Ikhwa Islands",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/El_Ikhwa_Islands"
+  },
+  {
+   "id": "green-island-egypt",
+   "name": {
+    "ar": "الجزيرة الخضراء",
+    "en": "Green Island (Egypt)"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "lat": 29.9118,
+   "lng": 32.5299,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q5602706 + Wikipedia (https://en.wikipedia.org/wiki/Green_Island_(Egypt))",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "الجزيرة الخضراء هي جزيرة صخرية صغيرة (145 م طول × 50 م) تقع في البحر الأحمر جنوب قناة السويس على بعد ثلاثة كيلومترات جنوب بور إبراهيم وأربعة كيلومترات جنوب مدينة السويس وتبعد عن ميناء الأدبية بحوالى ستة كيلومترات.",
+    "en": "Green Island (Arabic: الجزيرة الخضراء) is a small (145 m long x 50 m) artificial island in the Red Sea at the southern mouth of the Suez Canal."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "AlJazirahAlKhadraa.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/AlJazirahAlKhadraa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/37/AlJazirahAlKhadraa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "maxvonschtirlitz",
+     "license": "CC BY",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/File:AlJazirahAlKhadraa.jpg",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:AlJazirahAlKhadraa.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/37/AlJazirahAlKhadraa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/37/AlJazirahAlKhadraa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "Green Island (Egypt)",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Green_Island_(Egypt)"
+  },
+  {
+   "id": "mukawwa-island",
+   "name": {
+    "ar": "جزيرة مكوع",
+    "en": "Mukawwa Island"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الغردقة",
+    "en": "Hurghada"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 23.835,
+   "lng": 35.80861,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q3437556 + Wikipedia (https://en.wikipedia.org/wiki/Mukawwa_Island)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جزيرة مُكَوَّع هي جزيرة صغيرة على البحر الأحمر، عند المدخل الشمالي لخليج فول في محافظة البحر الأحمر في مصر. إنها واحدة من مجموعة صغيرة من الجزر التي تقع في خليج برنيس، بما في ذلك جزيرة روكي وجزيرة سانت جون.",
+    "en": "Mukawwa Island (Arabic: جزيرة مكوع) is a small shore island of the Red Sea, at the northern entrance to Foul Bay in the Red Sea Governorate of Egypt. It is one of a small group of islands which in Foul Bay, including Rocky Island and St."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [],
+   "img": "",
+   "photo": "",
+   "photoQuery": "Mukawwa Island",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Mukawwa_Island"
+  },
+  {
+   "id": "rocky-island-egypt",
+   "name": {
+    "ar": "جزيرة روكي",
+    "en": "Rocky Island (Egypt)"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الغردقة",
+    "en": "Hurghada"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 23.56389,
+   "lng": 36.24528,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12049567 + Wikipedia (https://en.wikipedia.org/wiki/Rocky_Island_(Egypt))",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جزيرة روكي — مكان ترفيهي في محافظة البحر الأحمر.",
+    "en": "Rocky Island (Arabic: جزيرة روكي) is a small off-shore island of the Red Sea, lying 60–70 kilometres (37–43 mi) from the coast, out  in the Red Sea Governorate of Egypt. This tiny uninhabited island gets some shelter from Zabargad Island (6 km [3.7 mi] to the northwest), but also gets fed from north–south currents, which attract lots of pelagic…"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "طائر_الخرشنه_-_محميات_جنوب_البحر_الاحمر.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/%D8%B7%D8%A7%D8%A6%D8%B1_%D8%A7%D9%84%D8%AE%D8%B1%D8%B4%D9%86%D9%87_-_%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA_%D8%AC%D9%86%D9%88%D8%A8_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%D8%B7%D8%A7%D8%A6%D8%B1_%D8%A7%D9%84%D8%AE%D8%B1%D8%B4%D9%86%D9%87_-_%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA_%D8%AC%D9%86%D9%88%D8%A8_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1.jpg/960px-%D8%B7%D8%A7%D8%A6%D8%B1_%D8%A7%D9%84%D8%AE%D8%B1%D8%B4%D9%86%D9%87_-_%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA_%D8%AC%D9%86%D9%88%D8%A8_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Heshamsamir",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B7%D8%A7%D8%A6%D8%B1_%D8%A7%D9%84%D8%AE%D8%B1%D8%B4%D9%86%D9%87_-_%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA_%D8%AC%D9%86%D9%88%D8%A8_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%D8%B7%D8%A7%D8%A6%D8%B1_%D8%A7%D9%84%D8%AE%D8%B1%D8%B4%D9%86%D9%87_-_%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA_%D8%AC%D9%86%D9%88%D8%A8_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1.jpg/960px-%D8%B7%D8%A7%D8%A6%D8%B1_%D8%A7%D9%84%D8%AE%D8%B1%D8%B4%D9%86%D9%87_-_%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA_%D8%AC%D9%86%D9%88%D8%A8_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%D8%B7%D8%A7%D8%A6%D8%B1_%D8%A7%D9%84%D8%AE%D8%B1%D8%B4%D9%86%D9%87_-_%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA_%D8%AC%D9%86%D9%88%D8%A8_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1.jpg/960px-%D8%B7%D8%A7%D8%A6%D8%B1_%D8%A7%D9%84%D8%AE%D8%B1%D8%B4%D9%86%D9%87_-_%D9%85%D8%AD%D9%85%D9%8A%D8%A7%D8%AA_%D8%AC%D9%86%D9%88%D8%A8_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Rocky Island (Egypt)",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Rocky_Island_(Egypt)"
+  },
+  {
+   "id": "sha-b-abu-nu-as",
+   "name": {
+    "ar": "شعب أبو النحاس",
+    "en": "Shaʽb Abu Nuħas"
+   },
+   "cat": "safari",
+   "city": {
+    "ar": "الغردقة",
+    "en": "Hurghada"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 27.567,
+   "lng": 33.917,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q335216 + Wikipedia (https://en.wikipedia.org/wiki/Shaʽb_Abu_Nuħas)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "شعب أبو النحاس هو شعاب مرجانية على شكل مثلث، تقع شمال غرب جزيرة شدوان في شمال البحر الأحمر قبالة الغردقة. الشعاب المرجانية تشكل خطرا على سلامة الملاحة لأنها تتواجد على ممرات السفن، ويوجد في الموقع (على الأقل) سبعة من حطام السفن.",
+    "en": "Shaab Abu Nuhas, or Shaʽb Abu Nuħas (Arabic: شعب أبو النحاس, romanized: Shaʿb Abū an-Nuḥās), is a triangular-shaped coral reef northwest of Shadwan Island in the northern Red Sea off Hurghada. The reef is a navigation hazard because it projects into the shipping channel, as evidenced by (at least) seven shipwrecks."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Abu_Nuhas_parts_of_Kimon_M.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Abu_Nuhas_parts_of_Kimon_M.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Abu_Nuhas_parts_of_Kimon_M.JPG/960px-Abu_Nuhas_parts_of_Kimon_M.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Wusel007",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abu_Nuhas_parts_of_Kimon_M.JPG",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Abu_Nuhas_parts_of_Kimon_M.JPG/960px-Abu_Nuhas_parts_of_Kimon_M.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Abu_Nuhas_parts_of_Kimon_M.JPG/960px-Abu_Nuhas_parts_of_Kimon_M.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Shaʽb Abu Nuħas",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Shaʽb_Abu_Nuħas"
+  },
+  {
+   "id": "shadwan-island",
+   "name": {
+    "ar": "شدوان",
+    "en": "Shadwan Island"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الغردقة",
+    "en": "Hurghada"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 27.50523,
+   "lng": 33.98209,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q2915166 + Wikipedia (https://en.wikipedia.org/wiki/Shadwan_Island)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جزيرة شدوان تقع بالقرب من مدخل خليج السويس وخليج العقبة بالبحر الأحمر وتبعد عن الغردقة 35 كم وعن السويس 325 كم. تشتهر الجزيرة بسياحة وممارسة رياضة الغوص والغطس والصيد ولكن لا يسمح فيها بالسباحة وهي جزيرة صخرية منعزلة لا تزيد مساحتها على 70 كيلو متر يبلغ طولها 16 كم ويتراوح عرضها بين 35كم.",
+    "en": "Shadwan (Egyptian Arabic: جزيرة شدوان) is a barren rocky island 30 miles southwest of the Egyptian city of Sharm el-Sheikh on the Sinai Peninsula and 20 miles northeast of El Gouna. It is the largest of a group of islands in the mouth of the Gulf of Suez in the northern Red Sea and measures 16 kilometres (9.9 mi) in length, and between 3 and 5…"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Shadwan_Island.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Shadwan_Island.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Shadwan_Island.JPG/960px-Shadwan_Island.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Wusel007",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shadwan_Island.JPG",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Shadwan_Island.JPG/960px-Shadwan_Island.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Shadwan_Island.JPG/960px-Shadwan_Island.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Shadwan Island",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Shadwan_Island"
+  },
+  {
+   "id": "siyal-islands",
+   "name": {
+    "ar": "جزر سيال",
+    "en": "Siyal Islands"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الغردقة",
+    "en": "Hurghada"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 22.79016,
+   "lng": 36.21331,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q7533329 + Wikipedia (https://en.wikipedia.org/wiki/Siyal_Islands)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جزر سيال — مكان ترفيهي في محافظة البحر الأحمر.",
+    "en": "The Siyal Islands are a group of islands off the coast of northeastern Africa, located in the Red Sea. The islands are located in the Halaib Triangle, which is claimed by both Sudan and Egypt, as part of an ongoing border dispute."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Siyal.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Siyal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Siyal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "NASA",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siyal.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Siyal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Siyal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "Siyal Islands",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Siyal_Islands"
+  },
+  {
+   "id": "zabargad-island",
+   "name": {
+    "ar": "جزيرة الزبرجد",
+    "en": "Zabargad Island"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الغردقة",
+    "en": "Hurghada"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 23.60972,
+   "lng": 36.19583,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q389131 + Wikipedia (https://en.wikipedia.org/wiki/Zabargad_Island)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جزيرة الزبرجد أو جزيرة سانت جونز، هي أكبر مجموعة جزر خليج الفول، البحر الأحمر في جنوب مصر. تغطي 4.50 كم² تقريباً.",
+    "en": "Zabargad Island (Egyptian Arabic: جزيرة الزبرجد Geziret El Zabargad, also known as St. John's Island in English, identified as Topazos during Antiquity, in Ancient Greek Topazos = Τόπαζος, in Latin Topazos), is the largest of a group of islands in Foul Bay, Egypt, in the Red Sea."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Zabargad.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Zabargad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Zabargad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Kocourek Aleš at Czech Wikipedia",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zabargad.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Zabargad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Zabargad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "Zabargad Island",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Zabargad_Island"
+  },
+  {
+   "id": "egyptian-national-library-and-archives",
+   "name": {
+    "ar": "دار الكتب والوثائق القومية",
+    "en": "Egyptian National Library and Archives"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.06639,
+   "lng": 31.2275,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q2778411 + Wikipedia (https://en.wikipedia.org/wiki/Egyptian_National_Library_and_Archives)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "الهيئة العامة لدار الكتب والوثائق القومية هي هيئة حكومية مصرية، تابعة لوزارة الثقافة، وإحدى المراكز الثقافية التي أُنشأت للمحافظة على ثروة مصر الثقافية، والعلمية؛ وهي بمثابة مكتبة عامة متاحة للجمهور. أنشأت سنة 1870 على يد الخديوي إسماعيل.",
+    "en": "The Egyptian National Library and Archives (Egyptian Arabic: دار الكتب والوثائق القومية; \"Dar el-Kotob\") is located in Nile Corniche, Cairo and is the largest library in Egypt, followed by Al-Azhar University and the Bibliotheca Alexandrina (New Library of Alexandria). The Egyptian National Library and Archives are a non-profit government…"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "National_Library_Egypt.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/National_Library_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d1/National_Library_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "دار الكتب والوثائق القومية (National Library and Documents)",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Library_Egypt.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d1/National_Library_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d1/National_Library_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "Egyptian National Library and Archives",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Egyptian_National_Library_and_Archives"
+  },
+  {
+   "id": "auc-libraries-and-learning-technologies",
+   "name": {
+    "ar": "مكتبات الجامعة وتقنيات التعلم",
+    "en": "AUC Libraries and Learning Technologies"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.02012,
+   "lng": 31.50018,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q22935810 + Wikipedia (https://en.wikipedia.org/wiki/AUC_Libraries_and_Learning_Technologies)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مكتبات الجامعة وتقنيات التعلم — مكان ثقافي في محافظة القاهرة.",
+    "en": "AUC Libraries and Learning Technologies (LLT) is the main library of the American University in Cairo. It is located on the University’s New Campus, in New Cairo, Egypt."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "AUC_New_Library_garden.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/AUC_New_Library_garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/AUC_New_Library_garden.jpg/960px-AUC_New_Library_garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Ahmad El-Nemr",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:AUC_New_Library_garden.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/AUC_New_Library_garden.jpg/960px-AUC_New_Library_garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/AUC_New_Library_garden.jpg/960px-AUC_New_Library_garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "AUC Libraries and Learning Technologies",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/AUC_Libraries_and_Learning_Technologies"
+  },
+  {
+   "id": "mosque-and-mausoleum-of-amir-ahmad-al-mihmandar",
+   "name": {
+    "ar": "مسجد وضريح الأمير أحمد المحمندار",
+    "en": "Mosque and Mausoleum of Amir Ahmad al-Mihmandar"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.04067,
+   "lng": 31.25964,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q106633162 + Wikipedia (https://en.wikipedia.org/wiki/Mosque_and_Mausoleum_of_Amir_Ahmad_al-Mihmandar)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد وضريح الأمير أحمد المحمندار — مكان ديني في محافظة القاهرة.",
+    "en": "The Mosque and Mausoleum of Amir Ahmad al-Mihmandar which is also referred to as the al-Mihmandariyya college (madrasa) (Arabic: المدرسة المهمندارية, romanized: al-Madrasa al-Mihmandārīya)was founded during the third reign of al-Nasir Muhammad in the area of Darb al-Ahmar in Cairo, Egypt."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Mosque_of_Ahmad_al-Mihmandar_DSCF1108.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Mosque_of_Ahmad_al-Mihmandar_DSCF1108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mosque_of_Ahmad_al-Mihmandar_DSCF1108.jpg/960px-Mosque_of_Ahmad_al-Mihmandar_DSCF1108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "R Prazeres",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosque_of_Ahmad_al-Mihmandar_DSCF1108.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mosque_of_Ahmad_al-Mihmandar_DSCF1108.jpg/960px-Mosque_of_Ahmad_al-Mihmandar_DSCF1108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mosque_of_Ahmad_al-Mihmandar_DSCF1108.jpg/960px-Mosque_of_Ahmad_al-Mihmandar_DSCF1108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Mosque and Mausoleum of Amir Ahmad al-Mihmandar",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Mosque_and_Mausoleum_of_Amir_Ahmad_al-Mihmandar"
+  },
+  {
+   "id": "mosque-of-amir-al-maridani",
+   "name": {
+    "ar": "مسجد الطنبغا المارداني",
+    "en": "Mosque of Amir al-Maridani"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.03974,
+   "lng": 31.25922,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q441410 + Wikipedia (https://en.wikipedia.org/wiki/Mosque_of_Amir_al-Maridani)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد الطنبغا المارداني — مكان ديني في محافظة القاهرة.",
+    "en": "The Mosque of Amir al-Maridani, also known as the Mosque of Amir Altinbugha al-Maridani, is a mosque located south of Bab Zuweila, in the Darb al-Ahmar neighbourhood of Islamic Cairo, Egypt. The mosque dates from 1340, during the Mamluk Sultanate era."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Al-Maridani_Mosque_20260529_150314.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Al-Maridani_Mosque_20260529_150314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Al-Maridani_Mosque_20260529_150314.jpg/960px-Al-Maridani_Mosque_20260529_150314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "R Prazeres",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al-Maridani_Mosque_20260529_150314.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Al-Maridani_Mosque_20260529_150314.jpg/960px-Al-Maridani_Mosque_20260529_150314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Al-Maridani_Mosque_20260529_150314.jpg/960px-Al-Maridani_Mosque_20260529_150314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Mosque of Amir al-Maridani",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Mosque_of_Amir_al-Maridani"
+  },
+  {
+   "id": "aqsunqur-mosque",
+   "name": {
+    "ar": "مسجد إبراهيم أغا مستحفظان",
+    "en": "Aqsunqur Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.036,
+   "lng": 31.26,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q622784 + Wikipedia (https://en.wikipedia.org/wiki/Aqsunqur_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جامع إبراهيم أغا مستحفظان ويشتهر أيضاً بـ (جامع آق سنقر - الجامع الأزرق - مسجد إبراهيم أغا), هو مسجد أنشأه الأمير / آق سنقر السلاري. ويقع في حي الدرب الأحمر، شارع باب الوزير، القاهرة، مصر.",
+    "en": "The Aqsunqur Mosque (Arabic: مسجد آق سنقر), also known as the Blue Mosque (Arabic: الجامع الأزرق), or the Mosque of Ibrahim Agha (Arabic: مسجد إبراهيم أغا مستحفظان), is a mosque located in Islamic Cairo, Egypt. The mosque is situated in the Tabbana Quarter of Darb al-Ahmar district, between Bab Zuweila and the Citadel of Cairo."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Bluemosque1.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Bluemosque1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bluemosque1.jpg/960px-Bluemosque1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bluemosque1.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bluemosque1.jpg/960px-Bluemosque1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bluemosque1.jpg/960px-Bluemosque1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Aqsunqur Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Aqsunqur_Mosque"
+  },
+  {
+   "id": "khanqah-mausoleum-of-sultan-barsbay",
+   "name": {
+    "ar": "مسجد وخانقاه الأشرف برسباي",
+    "en": "Khanqah-Mausoleum of Sultan Barsbay"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0475,
+   "lng": 31.27722,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q75263097 + Wikipedia (https://en.wikipedia.org/wiki/Khanqah-Mausoleum_of_Sultan_Barsbay)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد وخانقاه الأشرف برسباي — مكان ديني في محافظة القاهرة.",
+    "en": "The Khanqah and Mausoleum of Sultan Barsbay (Arabic: خانقاه الأشرف برسباي), also known as the Complex of Sultan Barsbay, is an Islamic funerary complex located in the historic Northern Cemetery of Cairo, Egypt. Built by Sultan al-Ashraf Barsbay in 1432, in addition to its overall layout and decoration, it is notable for the first stone domes in…"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Barsbay_complex_main_mausoleum_(adjusted).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Barsbay_complex_main_mausoleum_%28adjusted%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Barsbay_complex_main_mausoleum_%28adjusted%29.jpg/960px-Barsbay_complex_main_mausoleum_%28adjusted%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Robert Prazeres",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barsbay_complex_main_mausoleum_(adjusted).jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Barsbay_complex_main_mausoleum_%28adjusted%29.jpg/960px-Barsbay_complex_main_mausoleum_%28adjusted%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Barsbay_complex_main_mausoleum_%28adjusted%29.jpg/960px-Barsbay_complex_main_mausoleum_%28adjusted%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Khanqah-Mausoleum of Sultan Barsbay",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Khanqah-Mausoleum_of_Sultan_Barsbay"
+  },
+  {
+   "id": "al-burdayni-mosque",
+   "name": {
+    "ar": "مسجد البرديني",
+    "en": "Al-Burdayni Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.02597,
+   "lng": 31.25379,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12242706 + Wikipedia (https://en.wikipedia.org/wiki/Al-Burdayni_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد البرديني — مكان ديني في محافظة القاهرة.",
+    "en": "The Al-Burdayni Mosque (Arabic: مسجد البرديني) is a mosque located in Al-Dawoudia, in Islamic Cairo, Egypt, near the Mosque of al-Malika Safiyya. The mosque was completed in 1616 CE during the Ottoman rule, funded by a wealthy merchant, Kareem al-din al-Bardayni."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Mosque_Cairo.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Mosque_Cairo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Mosque_Cairo.JPG/960px-Mosque_Cairo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Effeietsanders",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosque_Cairo.JPG",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Mosque_Cairo.JPG/960px-Mosque_Cairo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Mosque_Cairo.JPG/960px-Mosque_Cairo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Al-Burdayni Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Al-Burdayni_Mosque"
+  },
+  {
+   "id": "demerdash-mosque",
+   "name": {
+    "ar": "مسجد الدمرداش",
+    "en": "Demerdash Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.07517,
+   "lng": 31.27729,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12242854 + Wikipedia (https://en.wikipedia.org/wiki/Demerdash_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد الدمرداش — مكان ديني في محافظة القاهرة.",
+    "en": "The Demerdash Mosque (Arabic: مسجد الدمرداش) is a mosque and mausoleum located in the Al-Wayli district of Cairo, Egypt. Completed in 1523 CE, during the Mamluk era, it is situated in Abbassia, next to the Demerdash Hospital, and forms part of the Ain Shams University."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Demerdash_Mosque_from_outside.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Demerdash_Mosque_from_outside.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Demerdash_Mosque_from_outside.JPG/960px-Demerdash_Mosque_from_outside.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Ashashyou",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Demerdash_Mosque_from_outside.JPG",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Demerdash_Mosque_from_outside.JPG/960px-Demerdash_Mosque_from_outside.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Demerdash_Mosque_from_outside.JPG/960px-Demerdash_Mosque_from_outside.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Demerdash Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Demerdash_Mosque"
+  },
+  {
+   "id": "khanqah-of-faraj-ibn-barquq",
+   "name": {
+    "ar": "مجموعة السلطان الناصر فرج بن برقوق",
+    "en": "Khanqah of Faraj ibn Barquq"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0491,
+   "lng": 31.2788,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q56284343 + Wikipedia (https://en.wikipedia.org/wiki/Khanqah_of_Faraj_ibn_Barquq)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مجموعة السلطان الناصر فرج بن برقوق — مكان ديني في محافظة القاهرة.",
+    "en": "The Khanqah of Faraj ibn Barquq (Arabic: خانقاه فرج ابن برقوق) is an Islamic funerary complex that comprises a mosque (originally a khanqah) and two mausoleums, located in the Northern Cemetery of Cairo, Egypt. The complex was completed in 1410–1411 by the Mamluk sultan Faraj ibn Barquq."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Khanqah_of_Farag_ibn_Barquq,_photo_by_Hatem_Moushir_3.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Khanqah_of_Farag_ibn_Barquq%2C_photo_by_Hatem_Moushir_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Khanqah_of_Farag_ibn_Barquq%2C_photo_by_Hatem_Moushir_3.jpg/960px-Khanqah_of_Farag_ibn_Barquq%2C_photo_by_Hatem_Moushir_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Hatem Moushir",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khanqah_of_Farag_ibn_Barquq,_photo_by_Hatem_Moushir_3.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Khanqah_of_Farag_ibn_Barquq%2C_photo_by_Hatem_Moushir_3.jpg/960px-Khanqah_of_Farag_ibn_Barquq%2C_photo_by_Hatem_Moushir_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Khanqah_of_Farag_ibn_Barquq%2C_photo_by_Hatem_Moushir_3.jpg/960px-Khanqah_of_Farag_ibn_Barquq%2C_photo_by_Hatem_Moushir_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Khanqah of Faraj ibn Barquq",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Khanqah_of_Faraj_ibn_Barquq"
+  },
+  {
+   "id": "al-fath-mosque",
+   "name": {
+    "ar": "مسجد الفتح",
+    "en": "Al-Fath Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.05985,
+   "lng": 31.24606,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12242770 + Wikipedia (https://en.wikipedia.org/wiki/Al-Fath_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد الفتح هو أحد المساجد الكبرى بوسط مدينة القاهرة، وهو من أهم معالم ميدان رمسيس. تم غلقه بعد أحداث رمسيس الثانية التي وقعت في16 أغسطس 2013.",
+    "en": "The Al-Fath Mosque (Arabic: مسجد الفتح) is a mosque located in the Ramses Square of  Downtown Cairo, Egypt. Completed in 1990, it is one of the largest mosques in the city."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "مسجد_الفتح_بميدان_رمسيس.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%A8%D9%85%D9%8A%D8%AF%D8%A7%D9%86_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%A8%D9%85%D9%8A%D8%AF%D8%A7%D9%86_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3.jpg/960px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%A8%D9%85%D9%8A%D8%AF%D8%A7%D9%86_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Sara Nabih",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%A8%D9%85%D9%8A%D8%AF%D8%A7%D9%86_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%A8%D9%85%D9%8A%D8%AF%D8%A7%D9%86_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3.jpg/960px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%A8%D9%85%D9%8A%D8%AF%D8%A7%D9%86_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%A8%D9%85%D9%8A%D8%AF%D8%A7%D9%86_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3.jpg/960px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%81%D8%AA%D8%AD_%D8%A8%D9%85%D9%8A%D8%AF%D8%A7%D9%86_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Al-Fath Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Al-Fath_Mosque"
+  },
+  {
+   "id": "gamal-abdel-nasser-mosque",
+   "name": {
+    "ar": "مسجد جمال عبد الناصر",
+    "en": "Gamal Abdel Nasser Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.08341,
+   "lng": 31.29441,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q40377967 + Wikipedia (https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد جمال عبد الناصر أو مسجد كوبري القبة الخيري هو أحد مساجد مدينة القاهرة الحديثة الشهيرة، يقع المسجد بمنطقة كوبري القبة بالقرب من مبنى وزارة الدفاع المصرية وجامعة عين شمس، وبه يقع ضريح الرئيس المصري الراحل جمال عبد الناصر. بدأ العمل في المسجد عام 1962، وكانت أرضه مهداة من الدولة لجمعية كوبري القبة الخيرية بإيجار رمزي قدره جنيه واحد سنوياً.",
+    "en": "The Gamal Abdel Nasser Mosque (Arabic: مسجد جمال عبد الناصر, romanized: Masjid Jamāl ʻAbd al-Nāṣir) is a mosque in Cairo, Egypt. The mosque is known for containing the mausoleum of Gamal Abdel Nasser."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Gamal_Abdel_Nasser_Mosque1.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Gamal_Abdel_Nasser_Mosque1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Gamal_Abdel_Nasser_Mosque1.jpg/960px-Gamal_Abdel_Nasser_Mosque1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Nableezy",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gamal_Abdel_Nasser_Mosque1.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Gamal_Abdel_Nasser_Mosque1.jpg/960px-Gamal_Abdel_Nasser_Mosque1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Gamal_Abdel_Nasser_Mosque1.jpg/960px-Gamal_Abdel_Nasser_Mosque1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Gamal Abdel Nasser Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser_Mosque"
+  },
+  {
+   "id": "juyushi-mosque",
+   "name": {
+    "ar": "مسجد زاوية الجيوشى",
+    "en": "Juyushi Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.02199,
+   "lng": 31.2685,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q4022325 + Wikipedia (https://en.wikipedia.org/wiki/Juyushi_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد زاوية الجيوشي تقع الزاوية على قمة قلعة صلاح الدين وفوق جامع أخيه يوسف مباشرة. ويعد أول المساجد التي شيدت بالحجر في القاهرة، وتعود أهميته المعمارية لمئذنته التي تعتبر أقدم المآذن الفاطمية القائمة بمصر، ويحمل رقم 304 في عداد الأثار الإسلامية.",
+    "en": "The Juyushi Mosque (Arabic: الجامع الجيوشى, lit. 'Mosque of the Armies') is a historic monument in Cairo, Egypt."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Juyushi_Mosque,Cairo_(1).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Juyushi_Mosque%2CCairo_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Juyushi_Mosque%2CCairo_%281%29.jpg/960px-Juyushi_Mosque%2CCairo_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Md iet ( talk)",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juyushi_Mosque,Cairo_(1).jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Juyushi_Mosque%2CCairo_%281%29.jpg/960px-Juyushi_Mosque%2CCairo_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Juyushi_Mosque%2CCairo_%281%29.jpg/960px-Juyushi_Mosque%2CCairo_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Juyushi Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Juyushi_Mosque"
+  },
+  {
+   "id": "lulua-mosque",
+   "name": {
+    "ar": "مسجد اللؤلؤة",
+    "en": "Lulua Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.01986,
+   "lng": 31.26819,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q6702951 + Wikipedia (https://en.wikipedia.org/wiki/Lulua_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد اللؤلؤة هو مسجد بني من قبل الحاكم بأمر الله الخليفة الفاطمي على الطراز الفاطمي. يقع في منطقة سيدي عمر أسفل جبل المقطم، القاهرة.",
+    "en": "The Lulua Mosque or al-Lu'lu'a Mosque (Arabic: مسجد اللؤلؤة, romanized: Masjid al-Lu'lu'a, lit. 'Mosque of the Pearl') is a mosque in the Muqattam Hills that surround Cairo, Egypt."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Lulua_Mosque.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Lulua_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Lulua_Mosque.jpg/960px-Lulua_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Md iet ( talk)",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lulua_Mosque.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Lulua_Mosque.jpg/960px-Lulua_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Lulua_Mosque.jpg/960px-Lulua_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Lulua Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Lulua_Mosque"
+  },
+  {
+   "id": "al-nour-mosque-cairo",
+   "name": {
+    "ar": "مسجد النور",
+    "en": "Al-Nour Mosque (Cairo)"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.07529,
+   "lng": 31.28294,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12242788 + Wikipedia (https://en.wikipedia.org/wiki/Al-Nour_Mosque_(Cairo))",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجدالنور بميدان العباسية، القاهرة. هو أحد أشهر مساجد القاهرة وتصلى فيه الشخصيات الهامة في المناسبات وبه حوالي أربع قاعات للمناسبات وهناك نشاطات مختلفة في المسجد مثل المكتبة.",
+    "en": "The Al-Nour Mosque (Arabic: مسجد النور) is a mosque in Abbassia, Cairo, Egypt. It is among the landmarks of the neighborhood and the largest mosques in the city with several different halls for multi-purposes."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Game3_El_Nour.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Game3_El_Nour.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Game3_El_Nour.JPG/960px-Game3_El_Nour.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mo7amedsalim",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Game3_El_Nour.JPG",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Game3_El_Nour.JPG/960px-Game3_El_Nour.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Game3_El_Nour.JPG/960px-Game3_El_Nour.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Al-Nour Mosque (Cairo)",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Al-Nour_Mosque_(Cairo)"
+  },
+  {
+   "id": "mosque-of-qaytbay-qal-at-al-kabsh",
+   "name": {
+    "ar": "مسجد ومدرسة قايتباي (قلعة الكبش)",
+    "en": "Mosque of Qaytbay (Qal'at al-Kabsh)"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.02917,
+   "lng": 31.24611,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q107299303 + Wikipedia (https://en.wikipedia.org/wiki/Mosque_of_Qaytbay_(Qal'at_al-Kabsh))",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد ومدرسة قايتباي (قلعة الكبش) — مكان ديني في محافظة القاهرة.",
+    "en": "The Mosque of Qaytbay, also known as the Madrasa of Qaytbay, is a historic religious structure in the Qal'at al-Kabsh neighbourhood of Cairo, Egypt. Completed in 1475, it is one of multiple monuments sponsored by the Mamluk sultan al-Ashraf Qaytbay."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Madrasa-Mosque_of_Qaytbay_(at_Qal'at_al-Kabsh)_DSCF3446.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Madrasa-Mosque_of_Qaytbay_%28at_Qal%27at_al-Kabsh%29_DSCF3446.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Madrasa-Mosque_of_Qaytbay_%28at_Qal%27at_al-Kabsh%29_DSCF3446.jpg/960px-Madrasa-Mosque_of_Qaytbay_%28at_Qal%27at_al-Kabsh%29_DSCF3446.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "R Prazeres",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madrasa-Mosque_of_Qaytbay_(at_Qal%27at_al-Kabsh)_DSCF3446.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Madrasa-Mosque_of_Qaytbay_%28at_Qal%27at_al-Kabsh%29_DSCF3446.jpg/960px-Madrasa-Mosque_of_Qaytbay_%28at_Qal%27at_al-Kabsh%29_DSCF3446.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Madrasa-Mosque_of_Qaytbay_%28at_Qal%27at_al-Kabsh%29_DSCF3446.jpg/960px-Madrasa-Mosque_of_Qaytbay_%28at_Qal%27at_al-Kabsh%29_DSCF3446.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Mosque of Qaytbay (Qal'at al-Kabsh)",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Mosque_of_Qaytbay_(Qal'at_al-Kabsh)"
+  },
+  {
+   "id": "qubba-al-fadawiyya-mosque",
+   "name": {
+    "ar": "مسجد القبة الفداوية",
+    "en": "Qubba al-Fadawiyya Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.06972,
+   "lng": 31.28,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q138136097 + Wikipedia (https://en.wikipedia.org/wiki/Qubba_al-Fadawiyya_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد القبة الفداوية — مكان ديني في محافظة القاهرة.",
+    "en": "Qubba Al-Fadawiyya Mosque or Qubba Al-Fidawiyya Mosque (Arabic: مسجد القبة الفِدَاوِيَّة, romanized: Masjid al-Qubba al-Fidāwiyya) is a mosque located in the Abbassia district of  Cairo, Egypt. The mosque was completed in c."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Qubba_Fadawiya_DSCF4260.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Qubba_Fadawiya_DSCF4260.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Qubba_Fadawiya_DSCF4260.jpg/960px-Qubba_Fadawiya_DSCF4260.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "R Prazeres",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qubba_Fadawiya_DSCF4260.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Qubba_Fadawiya_DSCF4260.jpg/960px-Qubba_Fadawiya_DSCF4260.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Qubba_Fadawiya_DSCF4260.jpg/960px-Qubba_Fadawiya_DSCF4260.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Qubba al-Fadawiyya Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Qubba_al-Fadawiyya_Mosque"
+  },
+  {
+   "id": "rabaa-al-adawiya-mosque",
+   "name": {
+    "ar": "مسجد رابعة العدوية",
+    "en": "Rabaa al-Adawiya Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0668,
+   "lng": 31.3258,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12242806 + Wikipedia (https://en.wikipedia.org/wiki/Rabaa_al-Adawiya_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد رابعة العدوية هو أحد أشهر مساجد القاهرة، يقع المسجد بحي مدينة نصر بشرق القاهرة عند تقاطع طريق الأوتوستراد مع شارع الطيران، وترجع شهرة المسجد الكبرى لخروج جنازات المشاهير منه وذلك لقربه من مقابر شرق القاهرة. اشتهر أكثر عندما اعتصم حوله أنصار الرئيس محمد مرسي قبيل الانقلاب العسكري ضده.",
+    "en": "The Rabaa al-Adawiya Mosque (Arabic: مسجد رابعة العدوية, Egyptian Arabic: [ˈɾɑbʕɑ l.ʕædæˈwejjæ]), also transliterated Rabi'a al-Adawiya, Rabaa el-Adawia or Rabaa el-Adaweya, is a mosque located on the northern edge of Nasr City district in eastern Cairo, Egypt. Completed in the c."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Rabaa_Al_Adawya_mosque_(2).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Rabaa_Al_Adawya_mosque_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Rabaa_Al_Adawya_mosque_%282%29.jpg/960px-Rabaa_Al_Adawya_mosque_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mohamed Ouda",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rabaa_Al_Adawya_mosque_(2).jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Rabaa_Al_Adawya_mosque_%282%29.jpg/960px-Rabaa_Al_Adawya_mosque_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Rabaa_Al_Adawya_mosque_%282%29.jpg/960px-Rabaa_Al_Adawya_mosque_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Rabaa al-Adawiya Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Rabaa_al-Adawiya_Mosque"
+  },
+  {
+   "id": "al-rahman-al-rahim-mosque",
+   "name": {
+    "ar": "مسجد الرحمن الرحيم",
+    "en": "Al-Rahman al-Rahim Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.06152,
+   "lng": 31.28299,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q25463100 + Wikipedia (https://en.wikipedia.org/wiki/Al-Rahman_al-Rahim_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد الرحمن الرحيم هو أحد مساجد مدينة القاهرة الشهيرة, ويقع بطريق صلاح سالم بالعباسية, واقترن اسم المسجد بعزاء وجنازات الشخصيات الشهيرة في مصر. قام ببنائه الحاج محمود العربي مؤسس شركات العربي جروب لذا يطلق عليه أحياناً مسجد العربي وهو تابع لمؤسسة العربي لتنمية المجتمع .",
+    "en": "The Al-Rahman al-Rahim Mosque, also known as the el-Rahman el-Raheem Mosque (Arabic: مسجد الرحمن الرحيم) is a mosque located in the Abbassiya neighbourhood, on Salah Salem Street, in Cairo, Egypt."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "مسجد_الرحمن_الرحيم_في_صلاح_سالم.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D9%81%D9%8A_%D8%B5%D9%84%D8%A7%D8%AD_%D8%B3%D8%A7%D9%84%D9%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D9%81%D9%8A_%D8%B5%D9%84%D8%A7%D8%AD_%D8%B3%D8%A7%D9%84%D9%85.jpg/960px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D9%81%D9%8A_%D8%B5%D9%84%D8%A7%D8%AD_%D8%B3%D8%A7%D9%84%D9%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Hossametsh20",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D9%81%D9%8A_%D8%B5%D9%84%D8%A7%D8%AD_%D8%B3%D8%A7%D9%84%D9%85.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D9%81%D9%8A_%D8%B5%D9%84%D8%A7%D8%AD_%D8%B3%D8%A7%D9%84%D9%85.jpg/960px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D9%81%D9%8A_%D8%B5%D9%84%D8%A7%D8%AD_%D8%B3%D8%A7%D9%84%D9%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D9%81%D9%8A_%D8%B5%D9%84%D8%A7%D8%AD_%D8%B3%D8%A7%D9%84%D9%85.jpg/960px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D9%81%D9%8A_%D8%B5%D9%84%D8%A7%D8%AD_%D8%B3%D8%A7%D9%84%D9%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Al-Rahman al-Rahim Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Al-Rahman_al-Rahim_Mosque"
+  },
+  {
+   "id": "sayeda-aisha-mosque",
+   "name": {
+    "ar": "مسجد السيدة عائشة",
+    "en": "Sayeda Aisha Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.02467,
+   "lng": 31.25678,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12204252 + Wikipedia (https://en.wikipedia.org/wiki/Sayeda_Aisha_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد السيدة عائشة هو مسجد في شارع السيدة عائشة بالقاهرة، وقد سُمي بهذا الاسم نسبةً إلى السيدة عائشة بنت جعفر الصادق بن محمد الباقر بن علي زين العابدين بن الحسين بن علي بن أبي طالب.",
+    "en": "The Sayyida Aisha Mosque (Arabic: مسجد السيدة عائشة) is a mosque and mausoleum, located near Salah ad-din Square on a similarly named street in Islamic Cairo, Egypt. The mosque contains the tomb of Aisha bint Ja'far al-Sadiq, a female scholar who was one of the daughters of Ja'far al-Sadiq, and the mosque was named in her honour."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Sayyida_Aisha_Mosque2.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Sayyida_Aisha_Mosque2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Sayyida_Aisha_Mosque2.jpg/960px-Sayyida_Aisha_Mosque2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Casual Builder",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sayyida_Aisha_Mosque2.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Sayyida_Aisha_Mosque2.jpg/960px-Sayyida_Aisha_Mosque2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Sayyida_Aisha_Mosque2.jpg/960px-Sayyida_Aisha_Mosque2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Sayeda Aisha Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Sayeda_Aisha_Mosque"
+  },
+  {
+   "id": "al-sayyida-nafisa-mosque",
+   "name": {
+    "ar": "جامع السيدة نفيسة",
+    "en": "Al-Sayyida Nafisa Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0225,
+   "lng": 31.25214,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12204253 + Wikipedia (https://en.wikipedia.org/wiki/Al-Sayyida_Nafisa_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مشهد السيدة نفيسة أو مسجد السيدة نفيسة هو مسجد يقع في حي السيدة نفيسة (أو درب السباع)، وهو جزء من مقبرة تاريخية أكبر تسمى القرافة (أو مدينة الموتى) في القاهرة، مصر. بُني المسجد لإحياء ذكرى السيدة نفيسة وهي عالمة إسلامية معروفة من نسل النبي محمد ويقع ضريحها داخل المسجد.",
+    "en": "Al-Sayyida Nafisa Mosque is a mosque located in the al-Sayyida Nafisa district (or Sebaa Valley), a section of the larger historic necropolis called al-Qarafa (or Northern Cemetery) in Islamic Cairo, Egypt. It was built in the 9th century CE by the then emir Ubaydallah to commemorate Sayyida Nafisa, an Islamic saint and member of the family of the…"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Sayidah_Nafisah_Mosque_in_Egypt.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Sayidah_Nafisah_Mosque_in_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sayidah_Nafisah_Mosque_in_Egypt.jpg/960px-Sayidah_Nafisah_Mosque_in_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "KhaledYousry1",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sayidah_Nafisah_Mosque_in_Egypt.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sayidah_Nafisah_Mosque_in_Egypt.jpg/960px-Sayidah_Nafisah_Mosque_in_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sayidah_Nafisah_Mosque_in_Egypt.jpg/960px-Sayidah_Nafisah_Mosque_in_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Al-Sayyida Nafisa Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Al-Sayyida_Nafisa_Mosque"
+  },
+  {
+   "id": "sinan-pasha-mosque-cairo",
+   "name": {
+    "ar": "جامع سنان باشا",
+    "en": "Sinan Pasha Mosque (Cairo)"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.06211,
+   "lng": 31.2294,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12204334 + Wikipedia (https://en.wikipedia.org/wiki/Sinan_Pasha_Mosque_(Cairo))",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جامع سنان باشا — مكان ديني في محافظة القاهرة.",
+    "en": "The Sinan Pasha Mosque (Arabic: مسجد سنان باشا) is a mosque in the Boulaq district of Downtown Cairo, Egypt. It was established by the governor of Cairo Koca Sinan Pasha in c."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "BulaqSinanPashaOutside1_(cropped_and_retouched).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/BulaqSinanPashaOutside1_%28cropped_and_retouched%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/BulaqSinanPashaOutside1_%28cropped_and_retouched%29.jpg/960px-BulaqSinanPashaOutside1_%28cropped_and_retouched%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:BulaqSinanPashaOutside1_(cropped_and_retouched).jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/BulaqSinanPashaOutside1_%28cropped_and_retouched%29.jpg/960px-BulaqSinanPashaOutside1_%28cropped_and_retouched%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/BulaqSinanPashaOutside1_%28cropped_and_retouched%29.jpg/960px-BulaqSinanPashaOutside1_%28cropped_and_retouched%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Sinan Pasha Mosque (Cairo)",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Sinan_Pasha_Mosque_(Cairo)"
+  },
+  {
+   "id": "sulayman-pasha-mosque",
+   "name": {
+    "ar": "مسجد سليمان باشا الخادم",
+    "en": "Sulayman Pasha Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.05806,
+   "lng": 31.22889,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q11936598 + Wikipedia (https://en.wikipedia.org/wiki/Sulayman_Pasha_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد سليمان باشا الخادم ويعرف باسم جامع سارية الجبل، تم انشاءه عام 1528م. ويقع داخل قلعة صلاح الدين الأيوبي أو قلعة الجبل، في أعلى جبل المقطم.",
+    "en": "The Sulayman Pasha Mosque, also known as the Sulayman Pasha al-Khadem Mosque (Arabic: مسجد سليمان باشا الخادم), and as the Sariat al-Jabal Mosque, is a mosque, mausoleum and shrine, located inside the Citadel at the top of Mount Mokattam, in Islamic Cairo, Egypt. The mosque was completed in 1528 CE by Suleiman Pasha Al-Khadem, one of the…"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "قلعة_صلاح_الدين_بالقاهره.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D9%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D9%87.jpg/960px-%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D9%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Houssam_Daowd_102",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D9%87.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D9%87.jpg/960px-%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D9%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D9%87.jpg/960px-%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D9%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Sulayman Pasha Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Sulayman_Pasha_Mosque"
+  },
+  {
+   "id": "sultaniyya-mausoleum",
+   "name": {
+    "ar": "تربة السلطانية",
+    "en": "Sultaniyya Mausoleum"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.02389,
+   "lng": 31.25944,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q23976389 + Wikipedia (https://en.wikipedia.org/wiki/Sultaniyya_Mausoleum)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "تربة السلطانية — مكان ديني في محافظة القاهرة.",
+    "en": "The Sultaniyya Mausoleum is a Mamluk-era funerary complex located in the Southern Cemetery of the Qarafa (or City of the Dead), the necropolis of Cairo, Egypt. It is believed to have been built in the 1350s and dedicated to the mother of Sultan Hasan."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Sultaniya_mausoleum.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Sultaniya_mausoleum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Sultaniya_mausoleum.jpg/960px-Sultaniya_mausoleum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Casual Builder",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sultaniya_mausoleum.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Sultaniya_mausoleum.jpg/960px-Sultaniya_mausoleum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Sultaniya_mausoleum.jpg/960px-Sultaniya_mausoleum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Sultaniyya Mausoleum",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Sultaniyya_Mausoleum"
+  },
+  {
+   "id": "mosque-of-ulmas-al-hajib",
+   "name": {
+    "ar": "مسجد ألماس الحاجب",
+    "en": "Mosque of Ulmas al-Hajib"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.03528,
+   "lng": 31.25472,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q25454207 + Wikipedia (https://en.wikipedia.org/wiki/Mosque_of_Ulmas_al-Hajib)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد ألماس الحاجب — مكان ديني في محافظة القاهرة.",
+    "en": "The Mosque of Ulmas al-Hajib or funerary mosque of Amir Ulmas al-Hajib is a historic mosque and mausoleum in Cairo, Egypt. It was commissioned by a Mamluk official named Sayf al-Din Ulmas and its construction was completed in 1329–1330 CE."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Mosque_of_Ulmas_DSCF7177.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Mosque_of_Ulmas_DSCF7177.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Mosque_of_Ulmas_DSCF7177.jpg/960px-Mosque_of_Ulmas_DSCF7177.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "R Prazeres",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosque_of_Ulmas_DSCF7177.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Mosque_of_Ulmas_DSCF7177.jpg/960px-Mosque_of_Ulmas_DSCF7177.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Mosque_of_Ulmas_DSCF7177.jpg/960px-Mosque_of_Ulmas_DSCF7177.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Mosque of Ulmas al-Hajib",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Mosque_of_Ulmas_al-Hajib"
+  },
+  {
+   "id": "madrasa-of-umm-al-sultan-sha-ban",
+   "name": {
+    "ar": "مدرسة أم السلطان شعبان",
+    "en": "Madrasa of Umm al-Sultan Sha'ban"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.03722,
+   "lng": 31.25944,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q23975604 + Wikipedia (https://en.wikipedia.org/wiki/Madrasa_of_Umm_al-Sultan_Sha'ban)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدرسة أم السلطان شعبان — مكان ديني في محافظة القاهرة.",
+    "en": "The Madrasa of Umm al-Sultan Sha'ban (Arabic: مدرسة أم السلطان شعبان, romanized: Madrasa Umm al-Sulṭān Shaʿbān) is an Islamic madrasa, mausoleum, and mosque complex, located in the Al-Darb al-Ahmar area of Islamic Cairo, Egypt. The complex was completed in 770 AH (1368/1369 CE) during the Mamluk-era on the order of Sultan al-Ashraf Sha'ban in…"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Madrasa_umm_shaban_portal.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Madrasa_umm_shaban_portal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Madrasa_umm_shaban_portal.jpg/960px-Madrasa_umm_shaban_portal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Robert Prazeres",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madrasa_umm_shaban_portal.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Madrasa_umm_shaban_portal.jpg/960px-Madrasa_umm_shaban_portal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Madrasa_umm_shaban_portal.jpg/960px-Madrasa_umm_shaban_portal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Madrasa of Umm al-Sultan Sha'ban",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Madrasa_of_Umm_al-Sultan_Sha'ban"
+  },
+  {
+   "id": "al-qaed-ibrahim-mosque",
+   "name": {
+    "ar": "مسجد القائد إبراهيم",
+    "en": "Al-Qaed Ibrahim Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.20324,
+   "lng": 29.90393,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q10997672 + Wikipedia (https://en.wikipedia.org/wiki/Al-Qaed_Ibrahim_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد القائد إبراهيم — مكان ديني في محافظة الإسكندرية.",
+    "en": "Al-Qaed Ibrahim Mosque (Arabic: مسجد القائد إبراهيم, romanized: Masjid ālqāed Ibrāhym, lit. 'Commander Ibrahim Mosque') is a mosque  located in the Raml Station area of Alexandria, on the north coast of Egypt."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "015_fhdrمسجد_القائد_ابراهيم.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/015_fhdr%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D8%AF_%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/015_fhdr%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D8%AF_%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85.jpg/960px-015_fhdr%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D8%AF_%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Kareem mamduh Ismail",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:015_fhdr%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D8%AF_%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/015_fhdr%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D8%AF_%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85.jpg/960px-015_fhdr%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D8%AF_%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/015_fhdr%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D8%AF_%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85.jpg/960px-015_fhdr%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D8%AF_%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Al-Qaed Ibrahim Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Al-Qaed_Ibrahim_Mosque"
+  },
+  {
+   "id": "attarine-mosque",
+   "name": {
+    "ar": "مسجد العطارين",
+    "en": "Attarine Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.1949,
+   "lng": 29.8979,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12204272 + Wikipedia (https://en.wikipedia.org/wiki/Attarine_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد العطارين — مكان ديني في محافظة الإسكندرية.",
+    "en": "The Attarine Mosque (Arabic: مسجد العطارين), also known as the Al-Juyushi Mosque (Arabic: الجامع الجيوشى) is a mosque located in Alexandria, on the north coast of Egypt. The mosque was built on the site of a former church that was dedicated to Athanasius of Alexandria, and subsequently re-dedicated to Saint Sabbas."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "AlexAttarinOutside.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/AlexAttarinOutside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5c/AlexAttarinOutside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:AlexAttarinOutside.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5c/AlexAttarinOutside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5c/AlexAttarinOutside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "Attarine Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Attarine_Mosque"
+  },
+  {
+   "id": "al-busiri-mosque",
+   "name": {
+    "ar": "مسجد البوصيري",
+    "en": "Al-Busiri Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.20556,
+   "lng": 29.88333,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q131736105 + Wikipedia (https://en.wikipedia.org/wiki/Al-Busiri_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد البوصيري — مكان ديني في محافظة الإسكندرية.",
+    "en": "Al-Busiri Mosque (Arabic: مسجد الإمام البوصيري, romanized: Masjid Al-Imam Al-Busiri, also Masjid wa-Qubbat Sharaf al-Din al-Busiri), also known as Imam Al Busiri Mosque, is a mosque located in the Anfoushi neighbourhood of Alexandria, on the north coast of Egypt. The mosque is named in honour of Al-Busiri, a Sanhaji Sufi Imam who lived in…"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Imam_Al-Busiri_Mosque_03.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Imam_Al-Busiri_Mosque_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Imam_Al-Busiri_Mosque_03.jpg/960px-Imam_Al-Busiri_Mosque_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Saleh Abdelrazeq",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Imam_Al-Busiri_Mosque_03.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Imam_Al-Busiri_Mosque_03.jpg/960px-Imam_Al-Busiri_Mosque_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Imam_Al-Busiri_Mosque_03.jpg/960px-Imam_Al-Busiri_Mosque_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Al-Busiri Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Al-Busiri_Mosque"
+  },
+  {
+   "id": "nabi-daniel-mosque",
+   "name": {
+    "ar": "جامع النبي دانيال",
+    "en": "Nabi Daniel Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.19482,
+   "lng": 29.90183,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12204300 + Wikipedia (https://en.wikipedia.org/wiki/Nabi_Daniel_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جامع النبي دانيال — مكان ديني في محافظة الإسكندرية.",
+    "en": "The Nabi Daniel Mosque (Arabic: مسجد النبي دانيال), is a mosque and mausoleum, located in Alexandria, on the north coast of Egypt. The mosque was named in honour of  Muhammad Daniyal al-Mawsili, a Kurdish Muslim scholar of the Shafi'i school who was buried in the mosque."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Nebi_Daniel_Mosque_1.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Nebi_Daniel_Mosque_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Nebi_Daniel_Mosque_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nebi_Daniel_Mosque_1.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Nebi_Daniel_Mosque_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Nebi_Daniel_Mosque_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "Nabi Daniel Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Nabi_Daniel_Mosque"
+  },
+  {
+   "id": "sidi-bishr-mosque",
+   "name": {
+    "ar": "مسجد سيدي بشر",
+    "en": "Sidi Bishr Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.2616,
+   "lng": 29.9853,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q6856901 + Wikipedia (https://en.wikipedia.org/wiki/Sidi_Bishr_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد سيدي بشر — مكان ديني في محافظة الإسكندرية.",
+    "en": "The Sidi Bishr Mosque (Arabic: مسجد سيدي بشر, romanized: Masjid Sīdī Bishr) is a mosque located in the Sidi Bishr neighborhood of Alexandria, on the north coast of Egypt. The mosque is named in honour of Sheikh Bishr Ibn Al-Hussein Ibn Muhammad Ibn Ubayd Allah Ibn Al-Hussein Ibn Bishr Al-Jawhari, a sheikh from the late 5th-century to early…"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "مسجد_سيدي_بشر.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%A8%D8%B4%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%A8%D8%B4%D8%B1.jpg/960px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%A8%D8%B4%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Faris El-Gwely",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%A8%D8%B4%D8%B1.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%A8%D8%B4%D8%B1.jpg/960px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%A8%D8%B4%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%A8%D8%B4%D8%B1.jpg/960px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%A8%D8%B4%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Sidi Bishr Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Sidi_Bishr_Mosque"
+  },
+  {
+   "id": "sidi-yaqut-al-arsh-mosque",
+   "name": {
+    "ar": "مسجد سيدي ياقوت العرش",
+    "en": "Sidi Yaqut Al-Arsh Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.20583,
+   "lng": 29.88139,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q136683330 + Wikipedia (https://en.wikipedia.org/wiki/Sidi_Yaqut_Al-Arsh_Mosque)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد سيدي ياقوت العرش — مكان ديني في محافظة الإسكندرية.",
+    "en": "The Sidi Yaqut Al-Arsh Mosque (Arabic: مسجد سيدي ياقوت العرش, romanized: Masjid Sīdī Yāqūt al-ʻarsh) is a mosque, located in the Anfoushi neighbourhood of Alexandria, on the north coast of Egypt. It is named after Yaqut Al Arsh, an imam who lived in Alexandria during the 13th century."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Sidi_Yaqut_al-Arshi_Mosque,_Alexandria,_Egypt,_2009-1.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Sidi_Yaqut_al-Arshi_Mosque%2C_Alexandria%2C_Egypt%2C_2009-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sidi_Yaqut_al-Arshi_Mosque%2C_Alexandria%2C_Egypt%2C_2009-1.jpg/960px-Sidi_Yaqut_al-Arshi_Mosque%2C_Alexandria%2C_Egypt%2C_2009-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Share Bear",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sidi_Yaqut_al-Arshi_Mosque,_Alexandria,_Egypt,_2009-1.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sidi_Yaqut_al-Arshi_Mosque%2C_Alexandria%2C_Egypt%2C_2009-1.jpg/960px-Sidi_Yaqut_al-Arshi_Mosque%2C_Alexandria%2C_Egypt%2C_2009-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sidi_Yaqut_al-Arshi_Mosque%2C_Alexandria%2C_Egypt%2C_2009-1.jpg/960px-Sidi_Yaqut_al-Arshi_Mosque%2C_Alexandria%2C_Egypt%2C_2009-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Sidi Yaqut Al-Arsh Mosque",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Sidi_Yaqut_Al-Arsh_Mosque"
+  },
+  {
+   "id": "beit-el-umma",
+   "name": {
+    "ar": "بيت الأمة",
+    "en": "Beit El-Umma"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0375,
+   "lng": 31.23778,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q4881432 + Wikipedia (https://en.wikipedia.org/wiki/Beit_El-Umma)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "بيت الأمة هو مكان متحف سعد زغلول في منطقة المنيرة بالقرب من منطقة السيدة زينب في مدينة القاهرة.",
+    "en": "Beit El-Umma or Bayt al-Umma (House of the People) is a historic house museum and Saad Zaghlul biographical museum in Cairo, Egypt."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Saad_Zaghloul_Cemetery_&_Museum_-_Bayt_al-Umma_-_Munira_-_Cairo2.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Saad_Zaghloul_Cemetery_%26_Museum_-_Bayt_al-Umma_-_Munira_-_Cairo2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Saad_Zaghloul_Cemetery_%26_Museum_-_Bayt_al-Umma_-_Munira_-_Cairo2.jpg/960px-Saad_Zaghloul_Cemetery_%26_Museum_-_Bayt_al-Umma_-_Munira_-_Cairo2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Ashashyou",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saad_Zaghloul_Cemetery_%26_Museum_-_Bayt_al-Umma_-_Munira_-_Cairo2.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Saad_Zaghloul_Cemetery_%26_Museum_-_Bayt_al-Umma_-_Munira_-_Cairo2.jpg/960px-Saad_Zaghloul_Cemetery_%26_Museum_-_Bayt_al-Umma_-_Munira_-_Cairo2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Saad_Zaghloul_Cemetery_%26_Museum_-_Bayt_al-Umma_-_Munira_-_Cairo2.jpg/960px-Saad_Zaghloul_Cemetery_%26_Museum_-_Bayt_al-Umma_-_Munira_-_Cairo2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Beit El-Umma",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Beit_El-Umma"
+  },
+  {
+   "id": "carriage-museum-egypt",
+   "name": {
+    "ar": "متحف المركبات الملكية بالقلعة",
+    "en": "Carriage Museum (Egypt)"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.05591,
+   "lng": 31.2313,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q5046116 + Wikipedia (https://en.wikipedia.org/wiki/Carriage_Museum_(Egypt))",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف المركبات الملكية بالقلعة، هو أحد المتاحف الموجودة داخل قلعة صلاح الدين الأيوبي بالقاهرة، ويعرض عدداً من «الركايب» أو العربات التي كانت تستخدمها الأسرة العلوية. وافتُتح في 1983.",
+    "en": "The Royal Carriages Museum (Arabic: متحف المركبات الملكية) is located within the walls of the Cairo Citadel, in front of Suleiman Pasha Mosque. It is currently closed, and its contents have been relocated to the newer and larger Royal Carriages Museum in Bulaq."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "متحف_المركبات_الملكية_بالقلعة_(94180).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%2894180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%2894180%29.jpg/960px-%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%2894180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Amr F.Nagy",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_(94180).jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%2894180%29.jpg/960px-%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%2894180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%2894180%29.jpg/960px-%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%2894180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Carriage Museum (Egypt)",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Carriage_Museum_(Egypt)"
+  },
+  {
+   "id": "child-museum-cairo",
+   "name": {
+    "ar": "متحف الطفل بالقاهرة",
+    "en": "Child Museum (Cairo)"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.1005,
+   "lng": 31.3339,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q4118593 + Wikipedia (https://en.wikipedia.org/wiki/Child_Museum_(Cairo))",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف الطفل هو متحف أنشئ عام 1985 في حي مصر الجديدة بالقاهرة على مساحة 1200 متر مربع كجزء من مشروع مشترك مع المتحف البريطاني. وقد شارك في إعداد المتحف خبراء من جميع أنحاء مصر والعالم في جميع المجالات لمساعدة الأطفال.",
+    "en": "The Children's Civilization and Creativity Center (Arabic: متحف الطفل بالقاهرة) is a children's museum in Heliopolis, Cairo, Egypt, established in 1986. It was renovated twice in 1996 and in 2012."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Children's_Civilisation_and_Creativity_Centre.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Children%27s_Civilisation_and_Creativity_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Children%27s_Civilisation_and_Creativity_Centre.jpg/960px-Children%27s_Civilisation_and_Creativity_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mallarch",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Children%27s_Civilisation_and_Creativity_Centre.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Children%27s_Civilisation_and_Creativity_Centre.jpg/960px-Children%27s_Civilisation_and_Creativity_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Children%27s_Civilisation_and_Creativity_Centre.jpg/960px-Children%27s_Civilisation_and_Creativity_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Child Museum (Cairo)",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Child_Museum_(Cairo)"
+  },
+  {
+   "id": "gamal-abdel-nasser-museum",
+   "name": {
+    "ar": "متحف جمال عبد الناصر",
+    "en": "Gamal Abdel Nasser Museum"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.08652,
+   "lng": 31.31065,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q5519554 + Wikipedia (https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser_Museum)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف جمال عبد الناصر هو متحف يتناول حياة الرئيس المصري الراحل جمال عبد الناصر منذ مولده حتى وفاته أوائل السبعينيات. ويقع المتحف بالقرية الفرعونية على ضفاف النيل.",
+    "en": "The Gamal Abdel Nasser Museum is a biographical museum in Cairo, Egypt. The museum is dedicated to president Gamal Abdel Nasser, the second President of Egypt."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "الرئيس_جمال_عبد_الناصر.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3_%D8%AC%D9%85%D8%A7%D9%84_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3_%D8%AC%D9%85%D8%A7%D9%84_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1.jpg/960px-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3_%D8%AC%D9%85%D8%A7%D9%84_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Essam Azouz",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3_%D8%AC%D9%85%D8%A7%D9%84_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3_%D8%AC%D9%85%D8%A7%D9%84_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1.jpg/960px-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3_%D8%AC%D9%85%D8%A7%D9%84_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3_%D8%AC%D9%85%D8%A7%D9%84_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1.jpg/960px-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3_%D8%AC%D9%85%D8%A7%D9%84_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Gamal Abdel Nasser Museum",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser_Museum"
+  },
+  {
+   "id": "helwan-wax-museum",
+   "name": {
+    "ar": "متحف الشمع في حلوان",
+    "en": "Helwan wax museum"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 29.86028,
+   "lng": 31.32583,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q13635773 + Wikipedia (https://en.wikipedia.org/wiki/Helwan_wax_museum)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف الشمع في حلوان — مكان ثقافي في محافظة القاهرة.",
+    "en": "The Helwan Wax Museum is a small public museum located in the suburb of Helwan, in Cairo, Egypt, close to the Ain Helwan Metro station. It houses 116 statues and 26 scenes."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Museum_of_wax_-_Helwan.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Museum_of_wax_-_Helwan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Museum_of_wax_-_Helwan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Ibrahim.ID",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_of_wax_-_Helwan.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Museum_of_wax_-_Helwan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Museum_of_wax_-_Helwan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "Helwan wax museum",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Helwan_wax_museum"
+  },
+  {
+   "id": "taha-hussein-museum",
+   "name": {
+    "ar": "متحف طه حسين",
+    "en": "Taha Hussein Museum"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "lat": 30.0049,
+   "lng": 31.1851,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q22689513 + Wikipedia (https://en.wikipedia.org/wiki/Taha_Hussein_Museum)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف طه حسين — مكان ثقافي في محافظة الجيزة.",
+    "en": "Taha Hussein Museum is a historic house museum and biographical museum in Giza, Egypt. It is about the life, teaching, and residence of Taha Hussein, who was one of the most influential 20th-century Egyptian writers and intellectuals and a figurehead for the Al-Nahda—Arab Renaissance and the modernist movement in the Arab World."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Taha_Hussein_Museum_-_Cairo.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Taha_Hussein_Museum_-_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/52/Taha_Hussein_Museum_-_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taha_Hussein_Museum_-_Cairo.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/52/Taha_Hussein_Museum_-_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/52/Taha_Hussein_Museum_-_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "Taha Hussein Museum",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Taha_Hussein_Museum"
+  },
+  {
+   "id": "alexandria-museum-of-fine-arts",
+   "name": {
+    "ar": "متحف الفنون الجميلة بالاسكندرية",
+    "en": "Alexandria Museum of Fine Arts"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.195,
+   "lng": 29.9136,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q28162764 + Wikipedia (https://en.wikipedia.org/wiki/Alexandria_Museum_of_Fine_Arts)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف الفنون الجميلة بالاسكندرية — مكان ثقافي في محافظة الإسكندرية.",
+    "en": "The Alexandria Museum of Fine Arts is a museum for Egyptian and Middle-Eastern fine art in Alexandria, Egypt. Located in the Moharam Bek neighborhood, it houses a collection of works by Egyptian artist and a selection of works from Baroque, Romanticism, Rococo and Orientalism."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "AlexFineArtsMuseum.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/AlexFineArtsMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/AlexFineArtsMuseum.jpg/960px-AlexFineArtsMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:AlexFineArtsMuseum.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/AlexFineArtsMuseum.jpg/960px-AlexFineArtsMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/AlexFineArtsMuseum.jpg/960px-AlexFineArtsMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Alexandria Museum of Fine Arts",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Alexandria_Museum_of_Fine_Arts"
+  },
+  {
+   "id": "cave-of-swimmers",
+   "name": {
+    "ar": "كهف السباحين",
+    "en": "Cave of Swimmers"
+   },
+   "cat": "safari",
+   "city": {
+    "ar": "الخارجة",
+    "en": "Kharga"
+   },
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "lat": 23.59472,
+   "lng": 25.2335,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q647757 + Wikipedia (https://en.wikipedia.org/wiki/Cave_of_Swimmers)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كهف السباحين هو كهف يقع في هضبة الجلف الكبير في الصحراء الغربية، يقي في محافظة الوادي الجديد جنوب غرب مصر بالقرب من الحدود مع ليبيا. تم اكتشاف الكهف في أكتوبر 1933 من قِبل المستكشف المجري لازلو ألماسي ويحتوي الكهف على رسومات لأشخاص يسبحون نقشت على الصخور منذ أكثر من 10.000 سنة مضت أثناء العصر الجليدي الحديث.",
+    "en": "The Cave of Swimmers is a rock shelter with ancient rock art in the mountainous Gilf Kebir plateau of the Libyan Desert section of the Sahara Desert. It is located in the New Valley Governorate of southwest Egypt, near the border with Libya."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "WadiSuraSwimmers.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/WadiSuraSwimmers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/dc/WadiSuraSwimmers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:WadiSuraSwimmers.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/dc/WadiSuraSwimmers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/dc/WadiSuraSwimmers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "Cave of Swimmers",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Cave_of_Swimmers"
+  },
+  {
+   "id": "cave-of-beasts",
+   "name": {
+    "ar": "كهف المستكاوي",
+    "en": "Cave of Beasts"
+   },
+   "cat": "safari",
+   "city": {
+    "ar": "الخارجة",
+    "en": "Kharga"
+   },
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "lat": 23.65333,
+   "lng": 25.15972,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q14209288 + Wikipedia (https://en.wikipedia.org/wiki/Cave_of_Beasts)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كهف المستكاوي — مكان طبيعي ومغامرات في محافظة الوادي الجديد.",
+    "en": "The Cave of the Beasts (also named Foggini-Mestikawi Cave or Foggini Cave or Cave Wadi Sura II) is a huge natural rock shelter in the Western Desert of Egypt featuring Neolithic rock paintings, more than 7,000 years old, with about 5,000 figures."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Bestias11.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bestias11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Bestias11.JPG/960px-Bestias11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Clemens Schmillen",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bestias11.JPG",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Bestias11.JPG/960px-Bestias11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Bestias11.JPG/960px-Bestias11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Cave of Beasts",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Cave_of_Beasts"
+  },
+  {
+   "id": "cave-of-archers",
+   "name": {
+    "ar": "كهف الرماة",
+    "en": "Cave of Archers"
+   },
+   "cat": "safari",
+   "city": {
+    "ar": "الخارجة",
+    "en": "Kharga"
+   },
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "lat": 23.59472,
+   "lng": 25.23361,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q91643457 + Wikipedia (https://en.wikipedia.org/wiki/Cave_of_Archers)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كهف الرماة — مكان طبيعي ومغامرات في محافظة الوادي الجديد.",
+    "en": "Cave of Archers is a rock art shelter of the Gilf Kebir National Park in the New Valley Governorate, Egypt. It is located on the south-eastern slopes of Gilf Kebir, 40 m to the south of the Cave of Swimmers."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "CaveOfArchers.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/CaveOfArchers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/CaveOfArchers.jpg/960px-CaveOfArchers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Clemens Schmillen",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:CaveOfArchers.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/CaveOfArchers.jpg/960px-CaveOfArchers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/CaveOfArchers.jpg/960px-CaveOfArchers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Cave of Archers",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Cave_of_Archers"
+  },
+  {
+   "id": "heracleion",
+   "name": {
+    "ar": "مدينة هرقليون",
+    "en": "Heracleion"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "دمنهور",
+    "en": "Damanhour"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.31278,
+   "lng": 30.12889,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q1607758 + Wikipedia (https://en.wikipedia.org/wiki/Heracleion)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدينة هرقليون (اليونانية: Ἡράκλειον)، وتعرف أيضا باسمها المصري ثونيس (Θῶνις)، وأحيانا تسمى ثونيس-هرقليون، كانت مدينة مصرية قديمة قرب الفرع الكانوبي من النيل، حوالي 32 كم شمال شرق الإسكندرية، تقع بقايا مدينة هرقليون حاليا في خليج أبي قير على بعد 2.5 كم من الشاطيء وعلى عمق 10 متر (30 قدم)، في أبو قير حيث يستكشف علماء الآثار المدينتين الغارقتين…",
+    "en": "Heracleion (Ancient Greek: Ἡράκλειον Hērákleion), also known as Thonis (Ancient Greek: Θῶνις Thônis; from the Ancient Egyptian: Tȝ-ḥn.t; Coptic: Ⲧϩⲱⲛⲓ Thōni) and sometimes called Thonis-Heracleion, was an ancient Egyptian port city located near the Canopic Mouth of the Nile, about 32 km (20 mi) northeast of Alexandria on the Mediterranean Sea. It…"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Canopus_menouthis_herakleion.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Canopus_menouthis_herakleion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Canopus_menouthis_herakleion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "ChrisOsenbrück",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canopus_menouthis_herakleion.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Canopus_menouthis_herakleion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Canopus_menouthis_herakleion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "Heracleion",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Heracleion"
+  },
+  {
+   "id": "canopus-egypt",
+   "name": {
+    "ar": "كانوب",
+    "en": "Canopus, Egypt"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.3,
+   "lng": 30.08333,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q1145180 + Wikipedia (https://en.wikipedia.org/wiki/Canopus,_Egypt)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كانوب (باللغة القبطية: Ⲕⲁⲛⲱⲡⲟⲥ؛ وباليونانية: Κάνωπος)، وتُعرف أيضًا باسم كانوبوس (باليونانية: Κάνωβος)، مدينة ساحلية مصرية قديمة، تقع في دلتا النيل. يقع موقعها في الضواحي الشرقية لمدينة الإسكندرية الحديثة، على مسافة تقارب 25 كيلومتر (16 mi) من مركز المدينة.",
+    "en": "Canopus (Arabic: كانوب Kanubu, Coptic: Ⲕⲁⲛⲱⲡⲟⲥ, Kanopos; Ancient Greek: Κάνωπος, Kanōpos), also known as Canobus (Ancient Greek: Κάνωβος, Kanōbos), was an ancient Egyptian coastal town, located in the Nile Delta. Its site is in the eastern outskirts of modern-day Alexandria, around 25 kilometers (16 mi) from the center of that city."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Canopus_menouthis_herakleion.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Canopus_menouthis_herakleion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Canopus_menouthis_herakleion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "ChrisOsenbrück",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canopus_menouthis_herakleion.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Canopus_menouthis_herakleion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Canopus_menouthis_herakleion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "Canopus, Egypt",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Canopus,_Egypt"
+  },
+  {
+   "id": "taposiris-magna",
+   "name": {
+    "ar": "تابوزيريس",
+    "en": "Taposiris Magna"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "برج العرب",
+    "en": "Borg Al Arab"
+   },
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "lat": 30.94617,
+   "lng": 29.51869,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q7684735 + Wikipedia (https://en.wikipedia.org/wiki/Taposiris_Magna)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "تابوزيريس — مكان ثقافي في محافظة مطروح.",
+    "en": "Taposiris Magna, also known as Tapusir Magna, is a city established by Pharaoh Ptolemy II Philadelphus between 280 and 270 BC. The name means \"great tomb of Osiris\", which Plutarch identifies with an Egyptian temple in the city."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Taposiris_Magna_Temple_04.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Taposiris_Magna_Temple_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Taposiris_Magna_Temple_04.JPG/960px-Taposiris_Magna_Temple_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Einsamer Schütze",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taposiris_Magna_Temple_04.JPG",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Taposiris_Magna_Temple_04.JPG/960px-Taposiris_Magna_Temple_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Taposiris_Magna_Temple_04.JPG/960px-Taposiris_Magna_Temple_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Taposiris Magna",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Taposiris_Magna"
+  },
+  {
+   "id": "mons-smaragdus",
+   "name": {
+    "ar": "مونس سماراجدوس",
+    "en": "Mons Smaragdus"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "الغردقة",
+    "en": "Hurghada"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 24.3521,
+   "lng": 35.04868,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q1945241 + Wikipedia (https://en.wikipedia.org/wiki/Mons_Smaragdus)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مونس سماراجدوس — مكان ثقافي في محافظة البحر الأحمر.",
+    "en": "Mons Smaragdus, also known as the Sikait Mines and the Cleopatra Mines, in Wadi El Gemal National Park, Egypt, some fifteen miles (24 km) from the coast of the Red Sea, is the site of emerald mining communities dating back to ancient Egypt. These are the oldest-known emerald mines in the world, although archaeology has found most of the mining…"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "SikaitEmeraldMines1.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/SikaitEmeraldMines1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/SikaitEmeraldMines1.jpg/960px-SikaitEmeraldMines1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SikaitEmeraldMines1.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/SikaitEmeraldMines1.jpg/960px-SikaitEmeraldMines1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/SikaitEmeraldMines1.jpg/960px-SikaitEmeraldMines1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Mons Smaragdus",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Mons_Smaragdus"
+  },
+  {
+   "id": "sadd-el-kafara",
+   "name": {
+    "ar": "سد الكفرة",
+    "en": "Sadd el-Kafara"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 29.79528,
+   "lng": 31.43194,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q1720687 + Wikipedia (https://en.wikipedia.org/wiki/Sadd_el-Kafara)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "سد الكفرة — مكان ثقافي في محافظة القاهرة.",
+    "en": "Sadd el-Kafara (\"Dam of the Infidels\") was a masonry embankment dam on Wadi al-Garawi 10 km southeast of Helwan in Cairo, Egypt. The dam was built in the first half of the third millennium BC by the ancient Egyptians for flood control and is the oldest major dam in the world."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "سد_الكفرة.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/%D8%B3%D8%AF_%D8%A7%D9%84%D9%83%D9%81%D8%B1%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/49/%D8%B3%D8%AF_%D8%A7%D9%84%D9%83%D9%81%D8%B1%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Kamalelsayedmohamed",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B3%D8%AF_%D8%A7%D9%84%D9%83%D9%81%D8%B1%D8%A9.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/49/%D8%B3%D8%AF_%D8%A7%D9%84%D9%83%D9%81%D8%B1%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/49/%D8%B3%D8%AF_%D8%A7%D9%84%D9%83%D9%81%D8%B1%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "Sadd el-Kafara",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Sadd_el-Kafara"
+  },
+  {
+   "id": "berenice-troglodytica",
+   "name": {
+    "ar": "برنيس",
+    "en": "Berenice Troglodytica"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "رأس بناس",
+    "en": "Ras Banas"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 23.90861,
+   "lng": 35.4725,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q819050 + Wikipedia (https://en.wikipedia.org/wiki/Berenice_Troglodytica)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قرية برنيس هي إحدى القرى التابعة لمدينة مرسى علم في محافظة البحر الأحمر في جمهورية مصر العربية. حسب إحصاءات سنة 2018، بلغ إجمالي السكان في برنيس 869 نسمة، منهم 454 رجل و 415 امرأة.",
+    "en": "Berenice Troglodytica, also called Berenike (Greek: Βερενίκη) or Baranis, is an ancient seaport of Egypt on the western shore of the Red Sea. It is situated about 825 km south of Suez, 260 km east of Aswan in Upper Egypt and 140 km south of Marsa Alam."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Baranis.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Baranis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Baranis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "US Government, damit frei verfuegbar",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baranis.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Baranis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Baranis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "Berenice Troglodytica",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Berenice_Troglodytica"
+  },
+  {
+   "id": "kharga-oasis",
+   "name": {
+    "ar": "الواحات الخارجة",
+    "en": "Kharga Oasis"
+   },
+   "cat": "safari",
+   "city": {
+    "ar": "الواحات الخارجة",
+    "en": "Al Kharja Oases"
+   },
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "lat": 25.43833,
+   "lng": 30.55833,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q428570 + Wikipedia (https://en.wikipedia.org/wiki/Kharga_Oasis)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "الخَارجَة واحة كبيرة ومدينة مصرية وعاصمة محافظة الوادي الجديد. وتقع في الصحراء الغربية، على بعد حوالي 200 كيلومتر (125 ميلاً) إلى الغرب من وادي النيل.",
+    "en": "The Kharga Oasis (Arabic: الخارجة al-Ḫāriǧa, pronounced [elˈxæɾɡæ]) lit. 'the outer'; Coptic: (ϯ)ⲟⲩⲁϩ ⲛ̀ϩⲏⲃ (di)wah enhib, \"Oasis of Hib\", (ϯ)ⲟⲩⲁϩ ⲙ̀ⲯⲟⲓ (di)wah empsoi \"Oasis of Psoi\") is the southernmost of Egypt's five western oases."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Temple_of_Hibis.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Temple_of_Hibis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Temple_of_Hibis.jpg/960px-Temple_of_Hibis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "ASartan",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_of_Hibis.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Temple_of_Hibis.jpg/960px-Temple_of_Hibis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Temple_of_Hibis.jpg/960px-Temple_of_Hibis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Kharga Oasis",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Kharga_Oasis"
+  },
+  {
+   "id": "gabal-elba",
+   "name": {
+    "ar": "جبل علبة",
+    "en": "Gabal Elba"
+   },
+   "cat": "safari",
+   "city": {
+    "ar": "الغردقة",
+    "en": "Hurghada"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 22.18778,
+   "lng": 36.37056,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q1496829 + Wikipedia (https://en.wikipedia.org/wiki/Gabal_Elba)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "محمية علبة الطبيعية أو جبل علبة هي من أهم وأكبر المحميات الطبيعية المصرية، تقع في الركن الجنوبي الشرقي في مثلث حلايب وتبلغ مساحتها 35600 كم مربع، تقع بين خطي عرض 22 و23.30 وخطي طول 34.5 و37. وأعلنت محمية طبيعية سنة 1986.",
+    "en": "Gabal Elba (Arabic: جَبَل علْبَة Gabal ʿElba, Egyptian Arabic pronunciation: [ˈɡæbæl ˈʕelbæ], \"Box Mountain\"), or Elba Mountain, is a mountain as well as a mountainous area in the Halaib Triangle of Northeast Africa. It is claimed by both Egypt and Sudan, but is under Egyptian control."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Mohamed_Abdelzaher_-_Gebel_Elba_National_Park_09.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Mohamed_Abdelzaher_-_Gebel_Elba_National_Park_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mohamed_Abdelzaher_-_Gebel_Elba_National_Park_09.jpg/960px-Mohamed_Abdelzaher_-_Gebel_Elba_National_Park_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mohamed abdelzaher",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohamed_Abdelzaher_-_Gebel_Elba_National_Park_09.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mohamed_Abdelzaher_-_Gebel_Elba_National_Park_09.jpg/960px-Mohamed_Abdelzaher_-_Gebel_Elba_National_Park_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mohamed_Abdelzaher_-_Gebel_Elba_National_Park_09.jpg/960px-Mohamed_Abdelzaher_-_Gebel_Elba_National_Park_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Gabal Elba",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Gabal_Elba"
+  },
+  {
+   "id": "galala-mountain",
+   "name": {
+    "ar": "جبل الجلالة",
+    "en": "Galala Mountain"
+   },
+   "cat": "safari",
+   "city": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "lat": 29.38806,
+   "lng": 32.50611,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q5517914 + Wikipedia (https://en.wikipedia.org/wiki/Galala_Mountain)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جبل الجلالة سلسلة جبلية من جبال البحر الأحمر، شرق مصر، تبدأ عند العين السخنة في أقصى شمالها وتمتد جنوبا، وتنقسم إلى الجلالة البحرية شمالا والجلالة القبلية جنوبا، يفصلهما وادي عربة. يرتفع جبل الجلالة البحرية 1200 مترا.",
+    "en": "Galala Mountain or Galalah Mountain (Arabic: جبل الجلالة, romanized: Jabal al-Jalāla) is a mountain located in Suez Governorate, Egypt, with an elevation of 3,300 ft above sea level. It contains many species of plants and once had sources of water that have since dried up."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "The_perspective_of_the_galala_Plateau_Road_in_egypt.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/The_perspective_of_the_galala_Plateau_Road_in_egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/The_perspective_of_the_galala_Plateau_Road_in_egypt.jpg/960px-The_perspective_of_the_galala_Plateau_Road_in_egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Haytham109",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_perspective_of_the_galala_Plateau_Road_in_egypt.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/The_perspective_of_the_galala_Plateau_Road_in_egypt.jpg/960px-The_perspective_of_the_galala_Plateau_Road_in_egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/The_perspective_of_the_galala_Plateau_Road_in_egypt.jpg/960px-The_perspective_of_the_galala_Plateau_Road_in_egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Galala Mountain",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Galala_Mountain"
+  },
+  {
+   "id": "mokattam",
+   "name": {
+    "ar": "هضبة المقطم",
+    "en": "Mokattam"
+   },
+   "cat": "safari",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.02,
+   "lng": 31.3,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q643934 + Wikipedia (https://en.wikipedia.org/wiki/Mokattam)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "هضبة المقطم أو جبل المقطم اسم يطلق على حافة وادي الشرقية كلها ويقصد به على وجه التحديد ما يصف الناحية الشرقية الفسطاط والقاهرة. ويشغل هذا الجبل المناطق التي تقع شرق قلعة صلاح الدين الأيوبي ويعتبر من الجبال التي لعبت دوراً هاما في أعمال التشييد خلال العصرين القبطي والإسلامي.",
+    "en": "The Mokattam (Arabic: المقطم  [elmoˈʔɑtˤ.tˤɑm], also spelled Muqattam), also known as the Mukattam Mountain or Hills, is the name of an Eastern Desert plateau as well as the district built over it in the Southern Area of Cairo, Egypt."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Spelterini_Cairo_Necropolis.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Spelterini_Cairo_Necropolis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Spelterini_Cairo_Necropolis.jpg/960px-Spelterini_Cairo_Necropolis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Eduard Spelterini",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spelterini_Cairo_Necropolis.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Spelterini_Cairo_Necropolis.jpg/960px-Spelterini_Cairo_Necropolis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Spelterini_Cairo_Necropolis.jpg/960px-Spelterini_Cairo_Necropolis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Mokattam",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Mokattam"
+  },
+  {
+   "id": "mount-serbal",
+   "name": {
+    "ar": "جبل سربال",
+    "en": "Mount Serbal"
+   },
+   "cat": "safari",
+   "city": {
+    "ar": "الطور",
+    "en": "El Tor"
+   },
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "lat": 28.64639,
+   "lng": 33.65167,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q722426 + Wikipedia (https://en.wikipedia.org/wiki/Mount_Serbal)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جبل سربال هو جبل يقع في وادي فيران جنوب سيناء بمصر، يبلغ ارتفاعه 2,070 متر (6,791 قدم)، وهو أشهر جبال سيناء بعد جبل موسى، واقع إلى الشمال من مدينة الطور، والغرب من جبل موسى، وهو خامس أعلى جبل في مصر. جبل سربال هو جزء من محمية سانت كاترين الوطنية.",
+    "en": "Mount Serbal (Arabic: Jebel Serbal, جبل سربال) is a mountain located in Wadi Feiran in southern Sinai. At 2,070 metres (6,791 ft) high, it is the fifth highest mountain in Egypt."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "To_Sinai_by_car._Wadi_Feiran._Approaching_Gebel_Serbal_LOC_matpc.15560.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/To_Sinai_by_car._Wadi_Feiran._Approaching_Gebel_Serbal_LOC_matpc.15560.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/To_Sinai_by_car._Wadi_Feiran._Approaching_Gebel_Serbal_LOC_matpc.15560.jpg/960px-To_Sinai_by_car._Wadi_Feiran._Approaching_Gebel_Serbal_LOC_matpc.15560.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Matson Collection",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:To_Sinai_by_car._Wadi_Feiran._Approaching_Gebel_Serbal_LOC_matpc.15560.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/To_Sinai_by_car._Wadi_Feiran._Approaching_Gebel_Serbal_LOC_matpc.15560.jpg/960px-To_Sinai_by_car._Wadi_Feiran._Approaching_Gebel_Serbal_LOC_matpc.15560.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/To_Sinai_by_car._Wadi_Feiran._Approaching_Gebel_Serbal_LOC_matpc.15560.jpg/960px-To_Sinai_by_car._Wadi_Feiran._Approaching_Gebel_Serbal_LOC_matpc.15560.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Mount Serbal",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Mount_Serbal"
+  },
+  {
+   "id": "gabal-sha-ib-el-banat",
+   "name": {
+    "ar": "جبل شايب البنات",
+    "en": "Gabal Sha'ib El Banat"
+   },
+   "cat": "safari",
+   "city": {
+    "ar": "الغردقة",
+    "en": "Hurghada"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 26.97972,
+   "lng": 33.48639,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q3959025 + Wikipedia (https://en.wikipedia.org/wiki/Gabal_Sha'ib_El_Banat)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جبل شايب البنات هو أحد جبال البحر الأحمر في الصحراء الشرقية في مصر يقع إلى الغرب من مدينة الغردقة عند دائرة عرض 27 درجة شمالا وخط طول 33.5 درجة شرقي خط جرينتش تقريبا، ويعد هذا الجبل أعلى قمة جبلية في الصحراء الشرقية بارتفاع يصل إلى 2185 متر وهو عبارة عن كتلة بارزة من الصخور النارية تنحدر من جوانبها مجموعة من الوديان شديدة الانحدار وكثيرة الانعطاف.",
+    "en": "Gabal Sha'ib El Banat is a mountain in Egypt, situated in the Saharan Eastern Desert, 40 km from the Red Sea, between the cities of Hurghada and Safaga."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Shaiyb-al-Banat-ranges.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Shaiyb-al-Banat-ranges.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Shaiyb-al-Banat-ranges.jpg/960px-Shaiyb-al-Banat-ranges.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Edal Anton Lefterov",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shaiyb-al-Banat-ranges.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Shaiyb-al-Banat-ranges.jpg/960px-Shaiyb-al-Banat-ranges.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Shaiyb-al-Banat-ranges.jpg/960px-Shaiyb-al-Banat-ranges.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Gabal Sha'ib El Banat",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Gabal_Sha'ib_El_Banat"
+  },
+  {
+   "id": "aswan-low-dam",
+   "name": {
+    "ar": "خزان أسوان",
+    "en": "Aswan Low Dam"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "lat": 24.03389,
+   "lng": 32.86583,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q921582 + Wikipedia (https://en.wikipedia.org/wiki/Aswan_Low_Dam)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "خزان أسوان أو سد أسوان وهو يختلف عن السد العالي. بدأ العمل على إنشائه في مدينة أسوان في جنوب مصر في الفترة ما بين 1899 و1906.",
+    "en": "The Aswan Low Dam or Old Aswan Dam is a gravity masonry buttress dam on the Nile River in Aswan, Egypt. The dam was built by the British at the former first cataract of the Nile, and is located about 1000 km up-river and 690 km (direct distance) south-southeast of Cairo."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Aswan_low_dam2.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Aswan_low_dam2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Aswan_low_dam2.JPG/960px-Aswan_low_dam2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Rémih",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aswan_low_dam2.JPG",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Aswan_low_dam2.JPG/960px-Aswan_low_dam2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Aswan_low_dam2.JPG/960px-Aswan_low_dam2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Aswan Low Dam",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Aswan_Low_Dam"
+  },
+  {
+   "id": "st-peter-and-st-paul-s-church-cairo",
+   "name": {
+    "ar": "الكنيسة البطرسية",
+    "en": "St. Peter and St. Paul's Church, Cairo"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0722,
+   "lng": 31.2756,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q16127527 + Wikipedia (https://en.wikipedia.org/wiki/St._Peter_and_St._Paul's_Church,_Cairo)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "تعد الكنيسة البطرسية أشهر كنيسة كرست على اسم الرسولين «بطرس» و«بولس» وتقع هذه الكنيسة في شارع رمسيس بالعباسية، حيث تولت عائلة «بطرس غالى باشا» بناءها فوق ضريحه عام 1911 م على نفقتها الخاصة، تخليداً لذكراه، حيث يوجد أسفل الكنيسة المدفن الخاص بالعائلة. ولأهمية هذه الكنيسة من الناحية الفنية والتاريخية.",
+    "en": "St. Peter and St."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "CairoAbbasiyaButrusiyaUncropped.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/CairoAbbasiyaButrusiyaUncropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/CairoAbbasiyaButrusiyaUncropped.jpg/960px-CairoAbbasiyaButrusiyaUncropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:CairoAbbasiyaButrusiyaUncropped.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/CairoAbbasiyaButrusiyaUncropped.jpg/960px-CairoAbbasiyaButrusiyaUncropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/CairoAbbasiyaButrusiyaUncropped.jpg/960px-CairoAbbasiyaButrusiyaUncropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "St. Peter and St. Paul's Church, Cairo",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/St._Peter_and_St._Paul's_Church,_Cairo"
+  },
+  {
+   "id": "basilica-of-st-therese-of-the-child-jesus-cairo",
+   "name": {
+    "ar": "كنيسة سانت تريز بشبرا",
+    "en": "Basilica of St Therese of the Child Jesus, Cairo"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.085,
+   "lng": 31.24639,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q4255555 + Wikipedia (https://en.wikipedia.org/wiki/Basilica_of_St_Therese_of_the_Child_Jesus,_Cairo)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كنيسة سانت تريز بشبرا هي كنيسة صغيرة كاثوليكية رومانية في القاهرة، مصر، مكرسة لتيريز دو ليزيو. تم وضع حجر الأساس للكنيسة عام 1931 وتم الانتهاء من بنائها عام 1932.",
+    "en": "The Basilica of St Therese of the Child Jesus (Arabic: بازيليك سانت تريز الطفل يسوع) is a Roman Catholic minor basilica in Cairo, Egypt, dedicated to Thérèse of Lisieux. The foundation stone of the church was laid in 1931 and the construction was finished in 1932."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Basiliek_van_de_heilige_theresia_van_het_kind_jezus_cairo.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Basiliek_van_de_heilige_theresia_van_het_kind_jezus_cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Basiliek_van_de_heilige_theresia_van_het_kind_jezus_cairo.jpg/960px-Basiliek_van_de_heilige_theresia_van_het_kind_jezus_cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Ziqo",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basiliek_van_de_heilige_theresia_van_het_kind_jezus_cairo.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Basiliek_van_de_heilige_theresia_van_het_kind_jezus_cairo.jpg/960px-Basiliek_van_de_heilige_theresia_van_het_kind_jezus_cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Basiliek_van_de_heilige_theresia_van_het_kind_jezus_cairo.jpg/960px-Basiliek_van_de_heilige_theresia_van_het_kind_jezus_cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Basilica of St Therese of the Child Jesus, Cairo",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Basilica_of_St_Therese_of_the_Child_Jesus,_Cairo"
+  },
+  {
+   "id": "cairo-festival-city",
+   "name": {
+    "ar": "كايرو فستيفال سيتي",
+    "en": "Cairo Festival City"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.02702,
+   "lng": 31.4118,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q5017758 + Wikipedia (https://en.wikipedia.org/wiki/Cairo_Festival_City)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كايرو فستيفال سيتي هو أحد مشاريع مجموعة الفطيم العقارية الإماراتية وهو عبارة عن مجتمع حضري متعدد الاستخدامات يقع شرق الطريق الدائري بمدينة القاهرة الجديدة، مصر. يمتد المشروع على مساحة 700 فدان يضم فيلات، شقق سكنية، مناطق تجارية، مول، مدارس دولية ومساحات مكتبية ويضم حالياً أكبر مول في القاهرة الجديدة.الشقق السكنيه عباره عن.",
+    "en": "Cairo Festival City is a mixed-use urban development in New Cairo, Egypt, located along the Cairo Ring Road. Developed by UAE-based Al-Futtaim Real Estate, it covers approximately 3 million square meters, combining residential, commercial, retail, hospitality, and entertainment facilities and was opened in 2010."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Village18 Image L6.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Village18_Image_L6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Village18_Image_L6.jpg/960px-Village18_Image_L6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Digitalegypt",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Village18_Image_L6.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Village18_Image_L6.jpg/960px-Village18_Image_L6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Village18_Image_L6.jpg/960px-Village18_Image_L6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photoQuery": "Cairo Festival City",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/Cairo_Festival_City"
+  },
+  {
+   "id": "city-centre-alexandria",
+   "name": {
+    "ar": "سيتي سنتر الإسكندرية",
+    "en": "City Centre Alexandria"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.168,
+   "lng": 29.9319,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q16245602 + Wikipedia (https://en.wikipedia.org/wiki/City_Centre_Alexandria)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "سيتي سنتر الإسكندرية (الإنجليزية: City Centre Alexandria) هو مركز تسوق يقع بمنطقة محرم بك جنوب مدينة الإسكندرية في مصر، على مدخل طريق القاهرة الإسكندرية الصحراوي، اُفتتح في يناير 2003، تمتلكه وتُديره مجموعة ماجد الفطيم الإماراتية، تبلغ مساحته حوالي 60 ألف م²، ويضم أكثر من 170 متجر.",
+    "en": "City Centre Alexandria   is a shopping mall located in Alexandria, Egypt, where it opened on 23 January 2003. It was developed and is managed by Majid Al Futtaim Properties."
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "transport": null,
+   "featured": false,
+   "photos": [
+    {
+     "file": "Flickr_-_dlisbona_-_City_Centre_mall,_Alexandria_-_at_midnight.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Flickr_-_dlisbona_-_City_Centre_mall%2C_Alexandria_-_at_midnight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Flickr_-_dlisbona_-_City_Centre_mall%2C_Alexandria_-_at_midnight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "David Lisbona from Haifa, Israel",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_dlisbona_-_City_Centre_mall,_Alexandria_-_at_midnight.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Flickr_-_dlisbona_-_City_Centre_mall%2C_Alexandria_-_at_midnight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Flickr_-_dlisbona_-_City_Centre_mall%2C_Alexandria_-_at_midnight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photoQuery": "City Centre Alexandria",
+   "address": null,
+   "source": "https://en.wikipedia.org/wiki/City_Centre_Alexandria"
+  },
+  {
+   "id": "osman-agha-al-amsili-house-rosetta",
+   "name": {
+    "ar": "منزل عثمان آغا الأمصيلي",
+    "en": "Osman Agha Al-Amsili House"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "رشيد",
+    "en": "Rosetta"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.40365,
+   "lng": 30.4197,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q109298234 (31.40365, 30.4197)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "منزل أثري في رشيد بناه عثمان آغا الطوبجي عام 1808، وآلت ملكيته بعد ذلك إلى أحمد الأمصيلي. يعد من أهم بيوت رشيد التاريخية بواجهتيه المزخرفتين بالطوب المنجور الأحمر والأسود.",
+    "en": "A historic house in Rosetta built by Osman Agha al-Tubji in 1808 and later owned by Ahmed al-Amsili. One of Rosetta's finest historic houses, with two facades decorated in red-and-black interlaced brick."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Arabic Wikipedia — منزل الأمصيلي (رشيد); Beheira Governorate portal (behira.gov.eg/Public/Attractions.aspx)",
+   "photoQuery": "Amasyali House Rosetta Egypt",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D8%A3%D9%85%D8%B5%D9%8A%D9%84%D9%8A.jpg/1280px-%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D8%A3%D9%85%D8%B5%D9%8A%D9%84%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "منزل الأمصيلي.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D8%A3%D9%85%D8%B5%D9%8A%D9%84%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D8%A3%D9%85%D8%B5%D9%8A%D9%84%D9%8A.jpg/1280px-%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D8%A3%D9%85%D8%B5%D9%8A%D9%84%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Haytham Alhefnawy",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D8%A3%D9%85%D8%B5%D9%8A%D9%84%D9%8A.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "ramadan-house-rosetta",
+   "name": {
+    "ar": "منزل رمضان",
+    "en": "Ramadan House"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "رشيد",
+    "en": "Rosetta"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.4013,
+   "lng": 30.41911,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q45108205 (31.4013, 30.41911)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "منزل أثري في شارع بورسعيد بالحي القديم في رشيد، ضمن مجموعة بيوت مرممة، ويشتهر بسلمه المزدوج وسقفه المزخرف.",
+    "en": "A historic house on Port Said Street in Rosetta's old quarter, part of a restored cluster of houses, noted for its double staircase and decorated ceiling."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Travel2Egypt — Places to Go in Rosetta; Arabic Wikipedia — منزل رمضان",
+   "photoQuery": "Ramadan House Rosetta Egypt",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/05/RashidRamadanHouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "RashidRamadanHouse.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/RashidRamadanHouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/05/RashidRamadanHouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:RashidRamadanHouse.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "qanadili-house-rosetta",
+   "name": {
+    "ar": "منزل القناديلي",
+    "en": "Qanadili House"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "رشيد",
+    "en": "Rosetta"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.40326,
+   "lng": 30.41888,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q45108225 (31.40326, 30.41888)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "منزل أثري في شارع قنديل برشيد، أحد بيوت المدينة التاريخية المبنية بالطوب المنجور على الطراز العثماني.",
+    "en": "A historic house on Qandil Street in Rosetta, one of the city's Ottoman-era houses built in interlaced brick."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikidata Q45108225 — منزل القناديلي; Arabic Wikipedia — منزل القناديلي",
+   "photoQuery": "Qanadili House Rosetta Egypt",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "mizouni-house-rosetta",
+   "name": {
+    "ar": "منزل الميزوني (البواب)",
+    "en": "Mizouni (Al-Bawab) House"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "رشيد",
+    "en": "Rosetta"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.40223,
+   "lng": 30.42076,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q45108256 (31.40223, 30.42076)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "منزل أثري في رشيد بناه عبد الرحمن البواب الميزوني عام 1740، ويتكون من أربعة أدوار بمشربيات خشبية. عاشت فيه زبيدة البواب التي تزوجت الجنرال الفرنسي مينو.",
+    "en": "A historic house in Rosetta built by Abd al-Rahman al-Bawab al-Mizuni in 1740, rising four storeys with wooden mashrabiyyas. Zubaida al-Bawab lived here; she married the French general Menou."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Travel2Egypt — Places to Go in Rosetta; Arabic Wikipedia — منزل الميزوني",
+   "photoQuery": "Mizouni House Rosetta Egypt",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D9%88%D9%86%D9%89.jpg/1280px-%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D9%88%D9%86%D9%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "منزل الميزونى.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D9%88%D9%86%D9%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D9%88%D9%86%D9%89.jpg/1280px-%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D9%88%D9%86%D9%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Waled.abdelhamed",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D9%88%D9%86%D9%89.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "alwan-house-rosetta",
+   "name": {
+    "ar": "منزل علوان",
+    "en": "Alwan House"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "رشيد",
+    "en": "Rosetta"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.4035,
+   "lng": 30.4195,
+   "coordsVerified": "approximate",
+   "coordsSource": "Wikipedia/Wikidata publish 31.4087, 30.3896, which conflicts with the house's stated address on Dahleez El-Malik St in old Rosetta (~30.42E); pin placed approximately in the old town near the other historic houses",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "منزل أثري في شارع دهليز الملك برشيد بناه محمد آغا علوان في النصف الأول من القرن الثامن عشر، ويتكون من ثلاثة أدوار. شهد اجتماع أحمد عرابي بعلوان بك كبير تجار رشيد عام 1881.",
+    "en": "A historic house on Dahleez El-Malik Street in Rosetta built by Mohamed Agha Alwan in the first half of the 18th century, with three storeys. Ahmed Orabi met Alwan Bey, the great merchant of Rosetta, here in 1881."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Arabic Wikipedia — منزل علوان; Beheira Governorate portal (behira.gov.eg/Public/Attractions.aspx)",
+   "photoQuery": "Alwan House Rosetta Egypt",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "rosetta-lighthouse",
+   "name": {
+    "ar": "فنار رشيد",
+    "en": "Rosetta Lighthouse"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "رشيد",
+    "en": "Rosetta"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.44333,
+   "lng": 30.43,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia — List of lighthouses in Egypt: Raschid Lighthouse 31°26′36″N 30°25′48″E (31.44333, 30.43)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "فنار رشيد، أحد أربعة فنارات شيدت عام 1869 في عهد الخديوي إسماعيل لإرشاد السفن في البحر المتوسط. البرج الحالي من عام 1991 بعد أن أجبر التآكل الساحلي على نقله بعيدا عن الشاطئ.",
+    "en": "Rosetta Lighthouse, one of four lighthouses built in 1869 under Khedive Ismail to guide ships in the Mediterranean. The current tower dates from 1991, after coastal erosion forced the station inland."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Beheira Governorate portal (behira.gov.eg/Public/Attractions.aspx); Wikipedia — List of lighthouses in Egypt; ibiblio — Lighthouses of Egypt: Mediterranean Sea",
+   "photoQuery": "Rosetta Lighthouse Egypt",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "abu-mandour-mosque-rosetta",
+   "name": {
+    "ar": "مسجد أبو مندور",
+    "en": "Abu Mandour Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "رشيد",
+    "en": "Rosetta"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.3837,
+   "lng": 30.4216,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q100261693 (31.3837, 30.4216)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد أثري على ربوة تل أبو مندور المطلة على النيل جنوب رشيد، بني المسجد الحالي عام 1897 وسجل ضمن الآثار الإسلامية عام 1987. ينسب إلى العارف بالله محمد أبو مندور.",
+    "en": "A historic mosque on the Tell Abu Mandour hill overlooking the Nile south of Rosetta; the present mosque was built in 1897 and registered as an Islamic antiquity in 1987. It is named for the saint Mohamed Abu Mandour."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikidata Q100261693 — Abou Mandour Mosque; Ministry of Awqaf (awkafonline.gov.eg); Beheira Governorate portal (behira.gov.eg/Public/Attractions.aspx)",
+   "photoQuery": "Abu Mandour Mosque Rosetta Egypt",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Abu_Mandur_mosque.jpg/1280px-Abu_Mandur_mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Abu Mandur mosque.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Abu_Mandur_mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Abu_Mandur_mosque.jpg/1280px-Abu_Mandur_mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Ahmed Yousry Mahfouz",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abu_Mandur_mosque.jpg",
+     "score": 2
+    },
+    {
+     "file": "Abou Mandour Mosque, Rosetta 11.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Abou_Mandour_Mosque%2C_Rosetta_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Abou_Mandour_Mosque%2C_Rosetta_11.jpg/1280px-Abou_Mandour_Mosque%2C_Rosetta_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "لا روسا",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abou_Mandour_Mosque,_Rosetta_11.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "damanhour-opera-house",
+   "name": {
+    "ar": "دار أوبرا دمنهور",
+    "en": "Damanhour Opera House"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "دمنهور",
+    "en": "Damanhour"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.0397969,
+   "lng": 30.4695149,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 603889856 (31.0397969, 30.4695149); Wikidata Q12099397",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "دار أوبرا دمنهور، بنيت عام 1930 في عهد الملك فؤاد وكانت تعرف قديما باسم سينما وتياترو فاروق. تعد من أهم المنشآت الثقافية في محافظة البحيرة.",
+    "en": "Damanhour Opera House, built in 1930 under King Fuad I and formerly known as Cinema and Teatro Farouk. One of Beheira's most important cultural venues."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikidata Q12099397 — Damanhur Opera House; OpenStreetMap way 603889856; Arabic Wikipedia — دمنهور; Beheira Governorate portal (behira.gov.eg/Public/Attractions.aspx)",
+   "photoQuery": "Damanhour Opera House Egypt",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Damanhur_Opera_House.JPG/1280px-Damanhur_Opera_House.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Damanhur Opera House.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Damanhur_Opera_House.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Damanhur_Opera_House.JPG/1280px-Damanhur_Opera_House.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Faris knight",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Damanhur_Opera_House.JPG",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "archangel-michael-church-damanhour",
+   "name": {
+    "ar": "كنيسة الملاك ميخائيل",
+    "en": "Archangel Michael Church"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "دمنهور",
+    "en": "Damanhour"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.034237,
+   "lng": 30.470494,
+   "coordsVerified": "approximate",
+   "coordsSource": "Instagram place listing for كنيسة الملاك ميخائيل, Damanhour (31.034237, 30.470494, Mahmoud Bek Al-Habashi St, El-Qalaa); no OSM/Nominatim or Wikidata match found — pin approximate",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كنيسة قبطية أرثوذكسية في حي القلعة بدمنهور، تعد من أقدم كنائس مصر وتضم مجموعة من المخطوطات القبطية والعربية.",
+    "en": "A Coptic Orthodox church in the El-Qalaa district of Damanhour, counted among the oldest churches in Egypt, holding a collection of Coptic and Arabic manuscripts."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Beheira Governorate portal (behira.gov.eg/Public/Attractions.aspx); St-Takla.org — Saint Michael Church, Damanhour",
+   "photoQuery": "Archangel Michael Church Damanhour Egypt",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "al-tawba-mosque-damanhour",
+   "name": {
+    "ar": "مسجد التوبة",
+    "en": "Al-Tawba Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "دمنهور",
+    "en": "Damanhour"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.03611,
+   "lng": 30.46889,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia — Al-Tawba Mosque: 31°2′10″N 30°28′8″E (31.03611, 30.46889)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد التوبة في دمنهور، بناه عمرو بن العاص عام 642م ويعد من أقدم مساجد أفريقيا. مئذنته على الطراز المملوكي ويتجاوز ارتفاعها 60 مترا.",
+    "en": "Al-Tawba Mosque in Damanhour, built by Amr ibn al-As in 642 AD and one of the oldest mosques in Africa. Its Mamluk-style minaret rises over 60 metres."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikipedia — Al-Tawba Mosque; Beheira Governorate portal (behira.gov.eg/Public/Attractions.aspx)",
+   "photoQuery": "Al-Tawba Mosque Damanhour Egypt",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Tawbah_Mosque_in_Damanhour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "Tawbah Mosque in Damanhour.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Tawbah_Mosque_in_Damanhour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Tawbah_Mosque_in_Damanhour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "الباحث عمرو الجمل",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tawbah_Mosque_in_Damanhour.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "wadi-el-natrun-lakes",
+   "name": {
+    "ar": "بحيرات وادي النطرون",
+    "en": "Wadi El Natrun Lakes"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "وادي النطرون",
+    "en": "Wadi El Natrun"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 30.39639,
+   "lng": 30.31778,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q23948250 Buḩayrat al Ḩamrā' (30.39639, 30.31778); MDPI Fermentation 2022 gives El-Hamra Lake 30°23′48.28″N 30°19′13.39″E — representative lake of the 8-lake chain",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "سلسلة من ثماني بحيرات مالحة قلوية في وادي النطرون، أشهرها بحيرة الحمرا (نبع الحمرا) بمياهها الكبريتية. استخرج المصريون القدماء ملح النطرون من هذه البحيرات للتحنيط.",
+    "en": "A chain of eight alkaline saline lakes in Wadi El Natrun, the best known being El-Hamra Lake (Naba El-Hamra) with its sulphurous waters. The ancient Egyptians extracted natron salt from these lakes for mummification."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikidata Q23948250 — Buḩayrat al Ḩamrā'; MDPI Fermentation 2022 (El-Hamra Lake coordinates); BabMsr — بحيرة نبع الحمرا",
+   "photoQuery": "El Hamra Lake Wadi Natrun Egypt",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Naba%27_El-Hamra_Lake-1.jpg/1280px-Naba%27_El-Hamra_Lake-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Naba' El-Hamra Lake-1.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Naba%27_El-Hamra_Lake-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Naba%27_El-Hamra_Lake-1.jpg/1280px-Naba%27_El-Hamra_Lake-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Faris knight",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naba%27_El-Hamra_Lake-1.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "edku-salt-pans",
+   "name": {
+    "ar": "ملاحات إدكو",
+    "en": "Edku Salt Pans"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "إدكو",
+    "en": "Edku"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.315,
+   "lng": 30.27,
+   "coordsVerified": "approximate",
+   "coordsSource": "No exact geocode found (Nominatim/OSM); pin is the salt-pan belt west of Edku town between Lake Idku and the Mediterranean, north of the railway, per the 1942 aerial-photo account and the Beheira landmarks list — approximate. Distinct from live lake-idku (Lake Idku, south of the railway).",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "ملاحات إدكو التاريخية غرب المدينة بين بحيرة إدكو والبحر المتوسط، حيث تتبخر مياه البحر في أحواض ضحلة ويتجمع الملح أكواما بيضاء. وهي موقع مستقل عن بحيرة إدكو نفسها.",
+    "en": "The historic Edku salt pans west of the town, between Lake Idku and the Mediterranean, where seawater evaporates in shallow ponds and salt is gathered in white mounds. A separate site from Lake Idku itself."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Arabic Wikipedia — محافظة البحيرة (ملاحات إدكو); Alantologia — رحلة صبري موسى إلى بحيرة إدكو (1942 aerial photos of the Edku salterns)",
+   "photoQuery": "Edku salt pans Egypt",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "tell-kom-taqala",
+   "name": {
+    "ar": "تل كوم تقالا",
+    "en": "Tell Kom Taqala"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "أبو حمص",
+    "en": "Abu Hummus"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.125,
+   "lng": 30.31,
+   "coordsVerified": "approximate",
+   "coordsSource": "No exact geocode found; located from the Beheira article as ~1,500 m south of Ezbet El-Sawy and ~4,500 m north of Abu Hummus (OSM station node 1111472625: 31.0849085, 30.3097319) — pin approximate",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "تل كوم تقالا الأثري جنوب عزبة الصاوي بنحو 1500 متر وشمال مركز أبو حمص بنحو 4500 متر، وعثر فيه على قطع أثرية. وهو أحد التلال الأثرية العديدة في محافظة البحيرة.",
+    "en": "The archaeological tell of Kom Taqala, about 1,500 m south of Ezbet El-Sawy and about 4,500 m north of Abu Hummus, where antiquities have been found. One of the many archaeological tells of Beheira."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Arabic Wikipedia — محافظة البحيرة (تل كوم تقالة الأثري)",
+   "photoQuery": "Kom Taqala Egypt",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "king-farouk-palace-edifina",
+   "name": {
+    "ar": "قصر الملك فاروق (إدفينا)",
+    "en": "King Farouk Palace (Edifina)"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "إدفينا",
+    "en": "Edifina"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.3,
+   "lng": 30.518,
+   "coordsVerified": "approximate",
+   "coordsSource": "No exact geocode found; ar Wikipedia places the palace north of Edifina village on the west bank of the Rosetta branch (village mosque Al-Halabi at 31.29217, 30.51618) — pin approximate just north of the village",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قصر الملك فاروق في قرية إدفينا شمال القرية على الضفة الغربية لفرع رشيد، بني على ثلاث مراحل في عهود عباس حلمي الثاني وفؤاد الأول وفاروق، وسجل أثرا عام 2001. شغلته لاحقا كلية الطب البيطري.",
+    "en": "King Farouk's palace at Edifina village, north of the village on the west bank of the Rosetta branch, built in three phases under Abbas Helmy II, Fuad I and Farouk, and registered as an antiquity in 2001. It later housed the Faculty of Veterinary Medicine."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Arabic Wikipedia — قصر الملك فاروق (رشيد); Beheira Governorate portal (behira.gov.eg/Public/Attractions.aspx)",
+   "photoQuery": "King Farouk Palace Edifina Egypt",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "edifina-barrages",
+   "name": {
+    "ar": "قناطر إدفينا",
+    "en": "Edifina Barrages"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "إدفينا",
+    "en": "Edifina"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.295,
+   "lng": 30.52,
+   "coordsVerified": "approximate",
+   "coordsSource": "No exact geocode found; ar Wikipedia/MWRI place the barrages at the end of Edifina village on the Rosetta branch, 20 km south of Rosetta — pin approximate at the village river crossing",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قناطر إدفينا على فرع رشيد، أنشئت عام 1948 وافتتحت عام 1951، وهي القناطر الوحيدة التي تحجز مياه النيل عن مياه البحر المتوسط. تحيط بها حدائق وتعد مقصدا للنزهات.",
+    "en": "Edifina Barrages on the Rosetta branch, built in 1948 and opened in 1951 — the only barrage holding the Nile's waters back from the Mediterranean. Gardens surround it and it is a popular picnic spot."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Ministry of Water Resources and Irrigation (mwri.gov.eg — تأهيل قناطر إدفينا); Arabic Wikipedia — قناطر إدفينا",
+   "photoQuery": "Edfina Barrage Egypt",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Qanater_Edfina_Park%2C_Metoubes%2C_Kafr_el_Sheikh%2C_Egypt.png/1280px-Qanater_Edfina_Park%2C_Metoubes%2C_Kafr_el_Sheikh%2C_Egypt.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Qanater Edfina Park, Metoubes, Kafr el Sheikh, Egypt.png",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Qanater_Edfina_Park%2C_Metoubes%2C_Kafr_el_Sheikh%2C_Egypt.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Qanater_Edfina_Park%2C_Metoubes%2C_Kafr_el_Sheikh%2C_Egypt.png/1280px-Qanater_Edfina_Park%2C_Metoubes%2C_Kafr_el_Sheikh%2C_Egypt.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "TheGiftun",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qanater_Edfina_Park,_Metoubes,_Kafr_el_Sheikh,_Egypt.png",
+     "score": 2
+    },
+    {
+     "file": "قناطر ادفينا.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/%D9%82%D9%86%D8%A7%D8%B7%D8%B1_%D8%A7%D8%AF%D9%81%D9%8A%D9%86%D8%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/%D9%82%D9%86%D8%A7%D8%B7%D8%B1_%D8%A7%D8%AF%D9%81%D9%8A%D9%86%D8%A7.jpg/1280px-%D9%82%D9%86%D8%A7%D8%B7%D8%B1_%D8%A7%D8%AF%D9%81%D9%8A%D9%86%D8%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mona Abo-Abda",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%86%D8%A7%D8%B7%D8%B1_%D8%A7%D8%AF%D9%81%D9%8A%D9%86%D8%A7.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "al-halabi-mosque-edifina",
+   "name": {
+    "ar": "مسجد الحلبي",
+    "en": "Al-Halabi Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "إدفينا",
+    "en": "Edifina"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.2921665,
+   "lng": 30.5161786,
+   "coordsVerified": "verified",
+   "coordsSource": "Arabic Wikipedia — مسجد الحلبي infobox: 31°17′32″N 30°30′58″E (31.2921665, 30.5161786)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد الحلبي في إدفينا، مسجد وقبة وضريح الشيخ عبد الرحمن الحلبي، بناه أهل القرية عام 1858. عثر فيه على جزء من مصحف مخطوط نسخ عام 919هـ.",
+    "en": "Al-Halabi Mosque in Edifina, the mosque, dome and shrine of Sheikh Abdul Rahman al-Halabi, built by the villagers in 1858. A handwritten Quran section copied in 919 AH was found in it."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Arabic Wikipedia — مسجد الحلبي; Arabic Wikipedia — محافظة البحيرة (جامع الحلبي بإدفينا)",
+   "photoQuery": "Al-Halabi Mosque Edifina Egypt",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "tell-kom-el-farag",
+   "name": {
+    "ar": "تل كوم الفرج",
+    "en": "Tell Kom El-Farag"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "أبو المطامير",
+    "en": "Abu El-Matamir"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 30.977778,
+   "lng": 30.052778,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 769125336, place=locality Kom El-Farag (30.977778, 30.052778); ar Wikipedia: village of Kom El-Farag, Abu El-Matamir markaz",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قرية كوم الفرج التابعة لمركز أبو المطامير في محافظة البحيرة، وتُعرف باسم تل كوم الفرج.",
+    "en": "The village of Kom El-Farag in Abu El-Matamir markaz, Beheira Governorate, also known as Tell Kom El-Farag."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap node 769125336; Arabic Wikipedia — كوم الفرج",
+   "photoQuery": "Kom El-Farag Egypt",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "nile-mediterranean-meeting-point-rosetta",
+   "name": {
+    "ar": "ملتقى النيل والبحر المتوسط",
+    "en": "Nile–Mediterranean Meeting Point"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "رشيد",
+    "en": "Rosetta"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 31.474,
+   "lng": 30.342,
+   "coordsVerified": "approximate",
+   "coordsSource": "Derived from the lighthouse directory (ibiblio — Lighthouses of Egypt): the Raschid light station (31.44333, 30.43) lies 9 km ESE of the current Rosetta Mouth of the Nile; mouth pin ≈31.474, 30.342 — approximate",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "ملتقى النيل والبحر المتوسط عند مصب فرع رشيد، حيث تلتقي مياه النهر العذبة بمياه البحر المالحة في مشهد طبيعي فريد.",
+    "en": "The meeting point of the Nile and the Mediterranean at the mouth of the Rosetta branch, where the river's fresh water meets the sea's salt water in a unique natural scene."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Beheira Governorate portal (behira.gov.eg/Public/Attractions.aspx); ibiblio — Lighthouses of Egypt: Mediterranean Sea (Rosetta Mouth)",
+   "photoQuery": "Rosetta Nile Mediterranean meeting point Egypt",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f8/RashidNileMouth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "RashidNileMouth.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/RashidNileMouth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f8/RashidNileMouth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:RashidNileMouth.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "denshway-museum",
+   "name": {
+    "ar": "متحف دنشواي",
+    "en": "Denshway Museum"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "الشهداء",
+    "en": "El Shuhada"
+   },
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "lat": 30.60194,
+   "lng": 30.85361,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia (ar) coords 30.60194, 30.85361; map.geocode FULL_ADDRESS rel 91 (30.60215, 30.8529)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف مصري في قرية دنشواي بمركز الشهداء، أُنشئ تخليداً لشهداء حادثة دنشواي عام 1906. أُنشئ أول مرة عام 1963 على أرض الحادثة نفسها، وأُعيد بناؤه وافتُتح رسمياً في 1 يوليو 1999. صُمم على هيئة برج حمام من ثلاثة طوابق بسلالم حلزونية، ويضم 5 صالات عرض و160 عملاً فنياً ونموذجاً للمشنقة.",
+    "en": "An Egyptian museum in Denshway village, El Shuhada, built to commemorate the martyrs of the 1906 Denshway incident. First built in 1963 on the incident site itself, rebuilt and officially reopened on 1 July 1999. Designed as a pigeon tower of three levels with spiral stairs, with 5 exhibition halls, 160 artworks and a replica of the gallows."
+   },
+   "transport": {
+    "ar": "سيارة خاصة من القاهرة (حوالي 75 كم) عبر الطريق الزراعي، أو مواصلات إلى شبين الكوم ثم الشهداء.",
+    "en": "Private car from Cairo (about 75 km) via the agricultural road, or public transport to Shibin El Kom then El Shuhada."
+   },
+   "nearby": {
+    "ar": [
+     "متحف السادات — ميت أبو الكوم",
+     "مسجد سيدي شبل الأسود"
+    ],
+    "en": [
+     "Sadat Museum — Mit Abu al-Kum",
+     "Sidi Shibl Mosque"
+    ]
+   },
+   "source": "Wikipedia (ar/en) — Denshway Museum; fineart.gov.eg (Fine Arts Sector, National Museums)",
+   "photoQuery": "Denshway Museum",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "abbasi-mosque-shibin",
+   "name": {
+    "ar": "الجامع العباسي",
+    "en": "Al-Abbasi Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "شبين الكوم",
+    "en": "Shibin El Kom"
+   },
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "lat": 30.55981,
+   "lng": 31.01011,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode FULL_ADDRESS rel 83, but returned label 'الشباسي' (Al-Shabasi) — needs on-site confirmation that this point is the Abbasi Mosque",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "أقل من ساعة",
+    "en": "Under 1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد أثري في شبين الكوم بجوار مستشفى الهلال، بُني في عهد الخديوي عباس وجُدد عدة مرات آخرها عام 2000.",
+    "en": "A historic mosque in Shibin El Kom next to Al-Hilal Hospital, built in the era of Khedive Abbas and renovated several times, most recently in 2000."
+   },
+   "transport": {
+    "ar": "في وسط شبين الكوم بجوار مستشفى الهلال.",
+    "en": "In central Shibin El Kom, next to Al-Hilal Hospital."
+   },
+   "nearby": {
+    "ar": [
+     "مسجد سيدي خميس",
+     "كنيسة السيدة العذراء مريم — شبين الكوم"
+    ],
+    "en": [
+     "Sidi Khamis Mosque",
+     "Church of the Virgin Mary — Shibin El Kom"
+    ]
+   },
+   "source": "menoufia24.com / magzathar.blogspot.com (Archaeology Students Association magazine)",
+   "photoQuery": "Al-Abbasi Mosque Shibin El Kom",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "sidi-khamis-mosque",
+   "name": {
+    "ar": "مسجد سيدي خميس",
+    "en": "Sidi Khamis Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "شبين الكوم",
+    "en": "Shibin El Kom"
+   },
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "lat": 30.56787,
+   "lng": 31.01181,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode STREET-level match only, rel 87 — mosque itself not matched, street point only",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "أقل من ساعة",
+    "en": "Under 1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "معلم إسلامي تاريخي أمام محطة السكك الحديدية الرئيسية في شبين الكوم.",
+    "en": "A historic Islamic landmark in front of Shibin El Kom's main railway station."
+   },
+   "transport": {
+    "ar": "أمام محطة سكة حديد شبين الكوم مباشرة.",
+    "en": "Directly in front of Shibin El Kom railway station."
+   },
+   "nearby": {
+    "ar": [
+     "الجامع العباسي",
+     "كنيسة السيدة العذراء مريم — شبين الكوم"
+    ],
+    "en": [
+     "Al-Abbasi Mosque",
+     "Church of the Virgin Mary — Shibin El Kom"
+    ]
+   },
+   "source": "menoufia24.com / magzathar.blogspot.com (Archaeology Students Association magazine)",
+   "photoQuery": "Sidi Khamis Mosque Shibin El Kom",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "omari-mosque-ashmoun",
+   "name": {
+    "ar": "المسجد العمري",
+    "en": "Al-Omari Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "أشمون",
+    "en": "Ashmoun"
+   },
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "lat": 30.29252,
+   "lng": 30.97097,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode STREET-level match only, rel 75 — mosque itself not matched, street point only",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "أقل من ساعة",
+    "en": "Under 1 hour"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد أثري في وسط مدينة أشمون على تلة قديمة (862 م²)، بُني في العصر الأيوبي ورُمم بتمويل من المجلس الأعلى للآثار، وأصبح مزاراً سياحياً.",
+    "en": "A historic mosque in central Ashmoun on an old hill (862 m²), built in the Ayyubid era and restored with Supreme Council of Antiquities funding; now a tourist site."
+   },
+   "transport": {
+    "ar": "في وسط مدينة أشمون.",
+    "en": "In central Ashmoun."
+   },
+   "nearby": {
+    "ar": [
+     "متحف دنشواي",
+     "الجامع العباسي"
+    ],
+    "en": [
+     "Denshway Museum",
+     "Al-Abbasi Mosque"
+    ]
+   },
+   "source": "menoufia24.com",
+   "photoQuery": "Al-Omari Mosque Ashmoun",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "khalil-el-gazzar-palace",
+   "name": {
+    "ar": "قصر خليل الجزار",
+    "en": "Khalil El-Gazzar Palace"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "شبين الكوم",
+    "en": "Shebin El-Kom"
+   },
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "lat": 30.5653419,
+   "lng": 31.0131708,
+   "coordsVerified": "verified",
+   "coordsSource": "OSM Nominatim way 770245006 (Menoufia University HQ campus, Gamal Abdel Nasser St, Shebin El-Kom) centroid 30.5653419, 31.0131708; the palace is the university administration building within this campus; corroborated by arz Wikipedia university coords 30.56556, 31.01278 inside the same campus bbox",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قصر تاريخي من ثلاثة طوابق في شبين الكوم، كان ملكاً لخليل الجزار بك، ويضم اليوم مقر إدارة جامعة المنوفية في شارع جمال عبد الناصر أمام الاستاد الرياضي.",
+    "en": "A historic three-storey palace in Shebin El-Kom, once owned by Khalil El-Gazzar Bey, now housing the administration headquarters of Menoufia University on Gamal Abdel Nasser Street, in front of the university stadium."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "الجامع العباسي",
+     "مسجد سيدي خميس"
+    ],
+    "en": [
+     "Al-Abbasi Mosque",
+     "Sidi Khamis Mosque"
+    ]
+   },
+   "source": "Monufia Governorate portal (monofeya.gov.eg) — Shebin El-Kom landmarks: قصر خليل الجزار (إدارة جامعة المنوفية حالياً); Menoufia University guide (mu.menofia.edu.eg) — HQ on Gamal Abdel Nasser St in front of the stadium; mawsoati.com — three-storey palace",
+   "photoQuery": "Khalil El-Gazzar Palace Menoufia University Shebin El-Kom",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Menoufia_University-2.jpg/1280px-Menoufia_University-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Menoufia University-2.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Menoufia_University-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Menoufia_University-2.jpg/1280px-Menoufia_University-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Faris_knight",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Menoufia_University-2.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "tell-el-bandariya",
+   "name": {
+    "ar": "تل البندارية",
+    "en": "Tell El-Bandariya"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "تلا",
+    "en": "Tala"
+   },
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "lat": 30.724444,
+   "lng": 30.941111,
+   "coordsVerified": "approximate",
+   "coordsSource": "Approximate: Wikidata Q12184623 (El-Bandariya village) 30.724444, 30.941111 — village point; the tell lies on the southern side of the village per Salem et al. 2023 (Egypt. J. of Appl. Sci. 38(7-8)); neighbouring Zawiyet Bammam (Wikidata Q12214238) 30.713889, 30.938333 is also cited as its location",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مجموعة تلال أثرية متصلة قرب قريتي البندارية وزاوية بمم بمركز تلا، كانت بلدة عامرة في أواخر العصر الروماني وطوال العصر القبطي، وكشفت حفائرها (1976–2010) عن صوامع غلال وأفران لحرق الفخار ومبانٍ من الطوب اللبن وكنيسة ومقابر من أوائل الفتح الإسلامي.",
+    "en": "A group of connected archaeological hills near the villages of El-Bandariya and Zawiyet Bammam in Tala, once a thriving town in the late Roman era and throughout the Coptic era; excavations (1976–2010) uncovered grain silos, pottery kilns, mud-brick buildings, a church and cemeteries from the early Islamic conquest period."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "دير البراموس — طوخ دلكا"
+    ],
+    "en": [
+     "Baramus Monastery — Tukh Dalka"
+    ]
+   },
+   "source": "Al-Ahram (nabdapp.com) — تلال المنوفية تزيل الغبار عن تاريخها القديم; Salem et al. 2023, Egypt. J. of Appl. Sci. 38 (7-8) — Magnetic and GPR Surveys at Tal-El Bendariya (academia.edu); ar.wikipedia.org — البندارية",
+   "photoQuery": "Tell El-Bandariya Tala Menofia",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "baramus-monastery-tukh-dalka",
+   "name": {
+    "ar": "دير البراموس — طوخ دلكا",
+    "en": "Baramus Monastery — Tukh Dalka"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "تلا",
+    "en": "Tala"
+   },
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "lat": 30.6453566,
+   "lng": 30.9160977,
+   "coordsVerified": "approximate",
+   "coordsSource": "Approximate: OSM Nominatim node 4753111325 (طوخ دلكة, tourism=attraction, Tala) 30.6453566, 30.9160977 — village point; the monastery itself is not separately mapped in OSM; Wikidata Q9362621 village coords 30.65, 30.8833",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "دير في قرية طوخ دلكة بمركز تلا على مساحة 2498م²، زاول نشاطه في القرن التاسع عشر، ويُعرف باسم دير البراموس بطوخ دلكة تمييزاً له عن دير البراموس الشهير بوادي النطرون.",
+    "en": "A monastery in the village of Tukh Dalka, Tala, covering 2,498 m² and active in the 19th century; known as the Baramus Monastery of Tukh Dalka to distinguish it from the famous Baramus Monastery of Wadi El Natrun."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "تل البندارية"
+    ],
+    "en": [
+     "Tell El-Bandariya"
+    ]
+   },
+   "source": "kenanaonline.com — السياحة فى بلدى (Monufia antiquities list); magzathar.blogspot.com — جولة فى آثار محافظة المنوفية; coptichistory.org — دير البراموس والبابا شنودة",
+   "photoQuery": "Baramus Monastery Tukh Dalka",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "zawiyet-razin",
+   "name": {
+    "ar": "زاوية رزين",
+    "en": "Zawiyet Razin"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "منوف",
+    "en": "Menouf"
+   },
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "lat": 30.41222222,
+   "lng": 30.85361111,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12214245 (Zawyat Razin) coords 30.41222222, 30.85361111; en.wikipedia.org/wiki/Nikiu identifies Zawyat Razin as the site of ancient Nikiu and its fort",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قرية بمركز منوف تقوم على تل دقيانوس، وهي موقع مدينة نقيوس القديمة عاصمة الإقليم الرابع، وبها حصن بناه الإمبراطور تراجان وشهدت معركة نقيوس عام 646م، وما زالت بقايا أعمدة وأحجار أثرية ظاهرة بين بيوت القرية.",
+    "en": "A village in Menouf built on Tell Daqyanus, the site of the ancient city of Nikiu, capital of the fourth nome, with a fort built by Emperor Trajan and the scene of the Battle of Nikiu in 646 AD; remains of ancient columns and stones are still visible among the village houses."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "en.wikipedia.org/wiki/Nikiu — Zawyat Razin is ancient Nikiu; Fort Nikiou built by Emperor Trajan; Battle of Nikiou, May 646; ar.wikipedia.org/wiki/زاوية_رزين — Tell Daqyanus; masress.com (آخر ساعة، 27-05-2014) — زاوية رزين.. حصن نقيوس المنيع",
+   "photoQuery": "Zawyat Razin Nikiu",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "mohamed-ali-mosque-zagazig",
+   "name": {
+    "ar": "مسجد محمد علي — الزقازيق",
+    "en": "Mohamed Ali Mosque — Zagazig"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "الزقازيق",
+    "en": "Zagazig"
+   },
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "lat": 30.5909173,
+   "lng": 31.5086834,
+   "coordsVerified": "approximate",
+   "coordsSource": "OpenStreetMap Nominatim: Mohamed Ali Mosque Street (شارع جامع محمد على), Zagazig — OSM way 758518954 (30.5909173, 31.5086834); the mosque stands on this street in central Zagazig. No mosque building found on OSM/Wikidata, so approximate.",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد تاريخي في الزقازيق، بُني عام 1873م وأُعيد بناؤه عام 1894م في عهد عباس حلمي الثاني، ويقع في شارع جامع محمد علي وسط المدينة.",
+    "en": "A historic mosque in Zagazig, built in 1873 and rebuilt in 1894 under Abbas Helmy II, on Mohamed Ali Mosque Street in the city centre."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Sharqia Governorate portal — Islamic monuments (sharkia.gov.eg/English/Tourism/Monumental/Islamic.aspx); 'Platforms of Zagazig city mosques', Architecture & Arts Magazine (DOI 10.12816/0036896)",
+   "photoQuery": "Mohamed Ali Mosque Zagazig",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "abu-muslim-shrine-abu-hammad",
+   "name": {
+    "ar": "ضريح أبو مسلم (أبو حماد)",
+    "en": "Abu Muslim Shrine (Abu Hammad)"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "أبو حماد",
+    "en": "Abu Hammad"
+   },
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "lat": 30.486,
+   "lng": 31.6082,
+   "coordsVerified": "approximate",
+   "coordsSource": "Village point for Kafr Abu Muslim (30.486, 31.6082, mawakit-salat.org), corroborated by the published distances: 9 km south-west of Abu Hammad, 10 km north of Bilbeis and 16 km south-east of Zagazig. No shrine building on OSM/Wikidata, so approximate.",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "ضريح أيوبي في كفر أبو مسلم بمركز أبو حماد، بُني في عهد الملك الصالح نجم الدين أيوب فوق قبر الشيخ سليم أبو مسلم، ويتميز بمقرنصاته الفريدة وقبته ذات النوافذ الست عشرة.",
+    "en": "An Ayyubid shrine in Kafr Abu Muslim, Abu Hammad, built under Sultan al-Salih Najm al-Din Ayyub over the tomb of Sheikh Salim Abu Muslim, noted for its unique muqarnas and its dome with sixteen windows."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikipedia (ar) — ضريح أبو مسلم (أبوحماد); Sharqia Governorate portal — Islamic monuments (sharkia.gov.eg/English/Tourism/Monumental/Islamic.aspx)",
+   "photoQuery": "Abu Muslim shrine Abu Hammad Sharqia",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "zagazig-religious-institute",
+   "name": {
+    "ar": "المعهد الديني بالزقازيق",
+    "en": "Zagazig Religious Institute (Al-Azhar)"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "الزقازيق",
+    "en": "Zagazig"
+   },
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "lat": 30.5749958,
+   "lng": 31.5053224,
+   "coordsVerified": "approximate",
+   "coordsSource": "OpenStreetMap Nominatim: Al-Ma'had Al-Dini Street (شارع المعهد الديني), Zagazig — OSM way 89670990 (30.5749958, 31.5053224); Al-Azhar portal gives the institute's address as Al-Ma'had Al-Dini St, Al-Husseiniya, Zagazig. No institute building on OSM/Wikidata, so approximate.",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "معهد أزهري تاريخي في حي الحسينية بالزقازيق، أُنشئ في عشرينيات القرن العشرين في عهد الملك فؤاد الأول، وكان ثالث معهد أزهري ابتدائي وثانوي في الوجه البحري، وتخرج فيه الشيخ محمد متولي الشعراوي وشيخ الأزهر عبد الحليم محمود، وافتُتح متحفه بمناسبة مرور مئة عام على إنشائه في أكتوبر 2024.",
+    "en": "A historic Azhari institute in Al-Husseiniya, Zagazig, founded in the 1920s under King Fuad I as the third Azhari primary and secondary institute in Lower Egypt; its graduates include Sheikh Mohamed Metwali El-Shaarawy and Grand Imam Abdel-Halim Mahmoud, and its museum opened for its centenary in October 2024."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Al-Azhar portal (azhar.eg) — Sharqia Azharite region address, Al-Ma'had Al-Dini St, Al-Husseiniya, Zagazig; Al-Ahram / الأسبوع — centenary museum opening, October 2024",
+   "photoQuery": "Zagazig Religious Institute Al-Azhar",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "st-george-church-tanta",
+   "name": {
+    "ar": "كنيسة مار جرجس — طنطا",
+    "en": "St. George Church — Tanta"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "طنطا",
+    "en": "Tanta"
+   },
+   "gov": {
+    "ar": "الغربية",
+    "en": "Gharbia"
+   },
+   "lat": 30.7904922,
+   "lng": 30.9890981,
+   "coordsVerified": "approximate",
+   "coordsSource": "OpenStreetMap Nominatim: Ali Mubarak Street, Tanta — OSM way 952008838 (30.7904922, 30.9890981); the church (Cathedral of St George, Abu El-Naga) stands at the corner of Ali Mubarak St and Suleiman Pasha St (st-takla.org). No church building on OSM/Wikidata, so approximate.",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كاتدرائية قبطية أرثوذكسية في حي أبو النجا بشارع علي مبارك في طنطا، مكرسة للشهيد مار جرجس، وتعد من أبرز كنائس المدينة.",
+    "en": "A Coptic Orthodox cathedral in the Abu El-Naga district on Ali Mubarak Street in Tanta, dedicated to Saint George the martyr, and one of the city's most prominent churches."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "St-Takla.org — Saint George Cathedral, Abo El-Naga, Tanta; Gharbia Governorate tourism portal (gharbeia.gov.eg/Pages/tourismCategories.aspx?subMID=19)",
+   "photoQuery": "St George Church Tanta Mar Girgis",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D9%85%D8%A7%D8%B1%D9%89_%D8%AC%D8%B1%D8%AC%D8%B3_%D8%A8%D8%B7%D9%86%D8%B7%D8%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "author": "Spicey",
+     "file": "كنيسة مارى جرجس بطنطا.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D9%85%D8%A7%D8%B1%D9%89_%D8%AC%D8%B1%D8%AC%D8%B3_%D8%A8%D8%B7%D9%86%D8%B7%D8%A7.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D9%85%D8%A7%D8%B1%D9%89_%D8%AC%D8%B1%D8%AC%D8%B3_%D8%A8%D8%B7%D9%86%D8%B7%D8%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D9%85%D8%A7%D8%B1%D9%89_%D8%AC%D8%B1%D8%AC%D8%B3_%D8%A8%D8%B7%D9%86%D8%B7%D8%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+   ]
+  },
+  {
+   "id": "ali-bey-al-kabir-sabil-tanta",
+   "name": {
+    "ar": "سبيل علي بك الكبير — طنطا",
+    "en": "Sabil of Ali Bey Al-Kabir — Tanta"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "طنطا",
+    "en": "Tanta"
+   },
+   "gov": {
+    "ar": "الغربية",
+    "en": "Gharbia"
+   },
+   "lat": 30.7747825,
+   "lng": 30.9997859,
+   "coordsVerified": "approximate",
+   "coordsSource": "OpenStreetMap Nominatim: Al-Galaa Street, Tanta — OSM way 725808676 (30.7747825, 30.9997859); the sabil stands in the median of Al-Galaa St at the southern entrance of Tanta (babmsr.com). No sabil building on OSM/Wikidata, so approximate.",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "سبيل أثري في شارع الجلاء عند المدخل الجنوبي لطنطا، أنشأه علي بك الكبير نحو عام 1772م قبالة مسجد السيد البدوي، ونُقل حجرًا حجرًا إلى مكانه الحالي عام 1986م، وتتميز واجهته نصف الدائرية بزخارفها ونوافذها المقوسة، وتلحق به حديقة متحفية.",
+    "en": "A historic sabil on Al-Galaa Street at the southern entrance of Tanta, built by Ali Bey al-Kabir around 1772 opposite the Al-Badawi Mosque and moved stone by stone to its present site in 1986; its semicircular facade is noted for its carved decoration and arched windows, with a museum garden attached."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Bab Masr (babmsr.com) — Sabil Ali Bey Al-Kabir; Gharbia Governorate tourism portal (gharbeia.gov.eg/Pages/tourismCategories.aspx?subMID=19)",
+   "photoQuery": "Sabil Ali Bey Al-Kabir Tanta",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/90/%D8%B3%D8%A8%D9%8A%D9%84_%D8%B9%D9%84%D9%89_%D8%A8%D9%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "author": "Ahmed Farid",
+     "file": "سبيل على بك.jpg",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B3%D8%A8%D9%8A%D9%84_%D8%B9%D9%84%D9%89_%D8%A8%D9%83.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/90/%D8%B3%D8%A8%D9%8A%D9%84_%D8%B9%D9%84%D9%89_%D8%A8%D9%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/%D8%B3%D8%A8%D9%8A%D9%84_%D8%B9%D9%84%D9%89_%D8%A8%D9%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+     "author": "RolandUnger",
+     "file": "TantaAliBek.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:TantaAliBek.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/66/TantaAliBek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/TantaAliBek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+   ]
+  },
+  {
+   "id": "abd-el-rahim-al-qenaei-mosque",
+   "name": {
+    "ar": "مسجد سيدي عبد الرحيم القناوي",
+    "en": "Abdel Rahim Al-Qenaei Mosque"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "قنا",
+    "en": "Qena"
+   },
+   "gov": {
+    "ar": "قنا",
+    "en": "Qena"
+   },
+   "lat": 26.164,
+   "lng": 32.7265,
+   "coordsVerified": "approximate",
+   "coordsSource": "Approximate: no OSM Nominatim/Wikidata entry found for the mosque; 26.1640, 32.7265 per OpenTravelGuide (Midan Sidi Abd el-Rahim, Qena city), corroborated by 26.165135, 32.726355 in a Meta place listing and Plus Code 5P8G+3H3 (masjid4all / PrayersConnect).",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد في الميدان الرئيسي بمدينة قنا فوق ضريح الشيخ عبد الرحيم القناوي، العالم الصوفي المغربي الأصل الذي استقر في قنا وتوفي عام 1195، ويُقام مولده السنوي وهو أكبر احتفالات قنا، والدخول مجاني خارج أوقات الصلاة.",
+    "en": "A mosque on the main square of Qena city, built over the tomb of the 12th-century Sufi scholar Abd el-Rahim al-Qenawi (died 1195), whose annual moulid is Qena's biggest festival; free to visit outside prayer times."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Ootlah — Tourism in Qena Governorate (https://www.ootlah.com/en/eg-tourism-qena-governorate.html); OpenTravelGuide — Sidi Abd el-Rahim el-Qenawi Mosque (https://opentravelguide.com/egypt/qena/attractions/sidi-abd-el-rahim-el-qenawi-mosque/)",
+   "photoQuery": "Sidi Abd el-Rahim Mosque Qena",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%D8%B3%D8%A7%D8%AD%D8%A9_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D8%B1%D9%81_%D8%A8%D8%A7%D9%84%D9%84%D9%87_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D8%A7%D9%84%D9%82%D9%86%D8%A7%D9%88%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "ساحة مسجد العارف بالله سيدي عبدالرحيم القناوي.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%D8%B3%D8%A7%D8%AD%D8%A9_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D8%B1%D9%81_%D8%A8%D8%A7%D9%84%D9%84%D9%87_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D8%A7%D9%84%D9%82%D9%86%D8%A7%D9%88%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%D8%B3%D8%A7%D8%AD%D8%A9_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D8%B1%D9%81_%D8%A8%D8%A7%D9%84%D9%84%D9%87_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D8%A7%D9%84%D9%82%D9%86%D8%A7%D9%88%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Koko.kawrshe",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B3%D8%A7%D8%AD%D8%A9_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D8%B1%D9%81_%D8%A8%D8%A7%D9%84%D9%84%D9%87_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D8%A7%D9%84%D9%82%D9%86%D8%A7%D9%88%D9%8A.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "meidum-mastaba-16-nefermaat",
+   "name": {
+    "ar": "مصطبة نفرماعت وإيتت (مصطبة ميدوم 16)",
+    "en": "Mastaba of Nefermaat and Itet (Meidum Mastaba 16)"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "ميدوم",
+    "en": "Meidum"
+   },
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "lat": 29.394865,
+   "lng": 31.158245,
+   "coordsVerified": "approximate",
+   "coordsSource": "Approximate: no OSM/Wikidata entry found for Mastaba 16; 29.394865, 31.158245 per Meta place listing 'Mastaba of Nefermaat and Atet'; consistent with sources placing it less than 1 km north of Meidum Pyramid (OSM way 89034641: 29.3883705, 31.1571284) — Zenodo, UCL Digital Egypt, Travel2Egypt.",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مصطبة الأمير نفرماعت، ابن الملك سنفرو، وزوجته إيتت من الأسرة الرابعة، مبنية من الطوب اللبن وجدرانها الداخلية مكسوة بالحجر الجيري، وبها مصليان منفصلان؛ وفي مصلى إيتت عُثر على لوحة «إوز ميدوم» الشهيرة المعروضة الآن بالمتحف المصري، وهي من المقابر الثلاث المفتوحة للزيارة في ميدوم.",
+    "en": "The mastaba of Prince Nefermaat, son of King Sneferu, and his wife Itet (4th Dynasty), built of mudbrick with limestone-lined inner walls and two separate chapels; the famous Meidum Geese painting was found in Itet's chapel and is now in the Egyptian Museum in Cairo. One of the three tombs open to visitors at Meidum."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "State Information Service (SIS) — Beni Suef (https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/); Travel2Egypt — Meidum Necropolis (https://travel2egypt.org/guide/beni-suef/meidum-necropolis); UCL Digital Egypt — Meydum, Mastaba of Nefermaat and Atet (https://www.ucl.ac.uk/museums-static/digitalegypt/meydum/nefermaat/index.html)",
+   "photoQuery": "Mastaba of Nefermaat Meidum",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mastaba_of_Nefermaat.jpg/1280px-Mastaba_of_Nefermaat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Mastaba of Nefermaat.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Mastaba_of_Nefermaat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mastaba_of_Nefermaat.jpg/1280px-Mastaba_of_Nefermaat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Juan R. Lazaro",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mastaba_of_Nefermaat.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "meidum-mastaba-17",
+   "name": {
+    "ar": "مصطبة ميدوم 17",
+    "en": "Meidum Mastaba 17"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "ميدوم",
+    "en": "Meidum"
+   },
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "lat": 29.3896183,
+   "lng": 31.1585755,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap via Photon: way 836206836 'Mastaba M17', Meidum, Beni Suef — 29.3896183, 31.1585755; just north-east of Meidum Pyramid (OSM way 89034641: 29.3883705, 31.1571284), matching sources placing it at the pyramid's north-east enclosure corner.",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أكبر مصاطب ميدوم بعد مصطبة نفرماعت، تقع عند الركن الشمالي الشرقي لسور الهرم، وصاحبها مجهول ويُرجح أنه أمير من الأسرة الرابعة؛ حجرة دفنها تضم تابوتاً من الجرانيت الأحمر بلا نقوش من أقدم التوابيت من نوعه، وهي من المقابر الثلاث المفتوحة للزيارة في ميدوم وتُدخل عبر نفق اللصوص.",
+    "en": "The largest mastaba at Meidum after Nefermaat's, at the north-east corner of the pyramid enclosure; its owner is unknown, probably a 4th-Dynasty royal prince. Its burial chamber holds an uninscribed red-granite sarcophagus, one of the earliest of its type. One of the three tombs open to visitors at Meidum, entered through the robbers' tunnel."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "State Information Service (SIS) — Beni Suef (https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/); Travel2Egypt — Meidum Necropolis (https://travel2egypt.org/guide/beni-suef/meidum-necropolis); FayoumTour — Meidum Necropolis (https://fayoumtour.com/monuments-sight-seeing-attractions-meidum-necropolis/)",
+   "photoQuery": "Mastaba 17 Meidum",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Mastaba_M17_%28Meidum%29_02.jpg/1280px-Mastaba_M17_%28Meidum%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Mastaba M17 (Meidum) 02.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Mastaba_M17_%28Meidum%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Mastaba_M17_%28Meidum%29_02.jpg/1280px-Mastaba_M17_%28Meidum%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Olaf Tausch",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mastaba_M17_(Meidum)_02.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "al-mudhal-archaeological-site",
+   "name": {
+    "ar": "المضل الأثري",
+    "en": "Al-Mudil (Al-Mudhal) Archaeological Site"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "الفشن",
+    "en": "Al-Fashn"
+   },
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "lat": 28.852405,
+   "lng": 30.932573,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q25388163 (Mudil Psalter), coordinate location P625: 28.852405, 30.932573 — the findspot of the Mudil Psalter, about 5 km north-east of the city of Al-Fashn per Wikipedia (SIS spells the site 'Al-Mudhal').",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مقبرة قبطية مهجورة قرب الفشن عُثر فيها عام 1984 على «مزامير المضل»، أقدم نسخة قبطية كاملة من سفر المزامير من أواخر القرن الرابع أو أوائل الخامس الميلادي، وهي محفوظة الآن بالمتحف القبطي بالقاهرة، كما عُثر بالموقع على حلي وأقمشة مزخرفة بنقوش قبطية.",
+    "en": "A deserted Coptic cemetery near Al-Fashn where the Mudil Psalter — the oldest complete Coptic Book of Psalms, late 4th / early 5th century — was found in 1984 in a girl's grave; it is now in the Coptic Museum in Cairo. Jewellery and fabrics decorated with Coptic inscriptions were also found at the site."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "State Information Service (SIS) — Beni Suef (https://beta.sis.gov.eg/en/egypt/political-system/executive-authority/beni-suef/); Wikipedia — Mudil Psalter (https://en.wikipedia.org/wiki/Mudil_Psalter); SIS — Oldest Coptic Psalter now on display (https://sis.gov.eg/en/media-center/news/oldest-coptic-psalter-now-on-display-in-coptic-museum-after-restoration/)",
+   "photoQuery": "Mudil Psalter Al-Mudil Beni Suef",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "city-stars-mall",
+   "name": {
+    "ar": "سيتي ستارز مول",
+    "en": "City Stars Mall"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.073268,
+   "lng": 31.345869,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim way 284147372 (type: mall, Nasr City, Cairo)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مول كبير في مدينة نصر يضم مئات المحلات والمطاعم ودور سينما وفنادق.",
+    "en": "A large mall in Nasr City with hundreds of shops, restaurants, cinemas and hotels."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikipedia: https://en.wikipedia.org/wiki/City_Stars ; OpenStreetMap way 284147372",
+   "photoQuery": "City Stars Mall Cairo",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/City_stars_020.jpg/1280px-City_stars_020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "City stars 020.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/City_stars_020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/City_stars_020.jpg/1280px-City_stars_020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Salehmetwaly",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_stars_020.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "mall-of-arabia",
+   "name": {
+    "ar": "مول العرب",
+    "en": "Mall of Arabia"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "السادس من أكتوبر",
+    "en": "6 October"
+   },
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "lat": 30.006765,
+   "lng": 30.976115,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim relation 13478008 (type: mall, 6th of October City)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مول كبير في مدينة 6 أكتوبر يضم محلات ومطاعم وسينما ونافورة راقصة.",
+    "en": "A large mall in 6th of October City with shops, restaurants, cinemas and a dancing fountain."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikipedia: https://en.wikipedia.org/wiki/Mall_of_Arabia ; OpenStreetMap relation 13478008",
+   "photoQuery": "Mall of Arabia 6 October",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Mall_of_Arabia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "Mall of Arabia.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Mall_of_Arabia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Mall_of_Arabia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Nohagheith",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mall_of_Arabia.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "arkan-plaza",
+   "name": {
+    "ar": "أركان بلازا",
+    "en": "Arkan Plaza"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الشيخ زايد",
+    "en": "Sheikh Zayed"
+   },
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "lat": 30.020223,
+   "lng": 31.003295,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim relation 16868114 (type: mall, Sheikh Zayed)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مجمع تجاري وترفيهي مفتوح في الشيخ زايد يضم محلات ومطاعم ومقاهٍ.",
+    "en": "An open-air shopping and entertainment complex in Sheikh Zayed with shops, restaurants and cafes."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Official website: https://www.arkanplaza.com ; OpenStreetMap relation 16868114",
+   "photoQuery": "Arkan Plaza Sheikh Zayed",
+   "featured": false,
+   "img": null,
+   "photos": []
+  },
+  {
+   "id": "san-stefano-grand-plaza",
+   "name": {
+    "ar": "سان ستيفانو جراند بلازا",
+    "en": "San Stefano Grand Plaza"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.245506,
+   "lng": 29.966674,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim way 112447566 (type: mall, Alexandria); Wikidata Q3471638",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مجمع تجاري وترفيهي في سان ستيفانو بالإسكندرية على الكورنيش، أسفل أبراج سان ستيفانو جراند بلازا.",
+    "en": "A shopping and entertainment complex in San Stefano, Alexandria, on the Corniche, at the base of the San Stefano Grand Plaza towers."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikipedia: https://en.wikipedia.org/wiki/San_Stefano_Grand_Plaza ; Wikidata Q3471638 ; OpenStreetMap way 112447566",
+   "photoQuery": "San Stefano Grand Plaza Alexandria",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/San_Stefano_Grand_Plaza%2C_Alexandria%2C_Egypt.jpg/1280px-San_Stefano_Grand_Plaza%2C_Alexandria%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "San Stefano Grand Plaza, Alexandria, Egypt.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/San_Stefano_Grand_Plaza%2C_Alexandria%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/San_Stefano_Grand_Plaza%2C_Alexandria%2C_Egypt.jpg/1280px-San_Stefano_Grand_Plaza%2C_Alexandria%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Sowr",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Stefano_Grand_Plaza,_Alexandria,_Egypt.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "senzo-mall",
+   "name": {
+    "ar": "سينزو مول",
+    "en": "Senzo Mall"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الغردقة",
+    "en": "Hurghada"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 27.095126,
+   "lng": 33.822013,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim way 152178587 (type: mall, Hurghada)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مول في الغردقة يضم محلات ومطاعم وسينما.",
+    "en": "A mall in Hurghada with shops, restaurants and a cinema."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Official website: https://www.senzomall.com ; OpenStreetMap way 152178587",
+   "photoQuery": "Senzo Mall Hurghada",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Senzo_Mall_%28by_night%29_-_Hurghada_-_panoramio.jpg/1280px-Senzo_Mall_%28by_night%29_-_Hurghada_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Senzo Mall (by night) - Hurghada - panoramio.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Senzo_Mall_%28by_night%29_-_Hurghada_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Senzo_Mall_%28by_night%29_-_Hurghada_-_panoramio.jpg/1280px-Senzo_Mall_%28by_night%29_-_Hurghada_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Almondox",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senzo_Mall_(by_night)_-_Hurghada_-_panoramio.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "nile-city-mall",
+   "name": {
+    "ar": "نايل سيتي مول",
+    "en": "Nile City Mall"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.071774,
+   "lng": 31.227951,
+   "coordsVerified": "approximate",
+   "coordsSource": "Wikidata Q24036175 (Nile City Towers) coordinates 30.071774, 31.227951 — the mall is at the base of the towers on the Nile Corniche; no exact OSM mall node exists, nearest OSM feature is Fairmont Nile City Hotel way 273246248 at 30.0719545, 31.2278767 in the same complex",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": 0,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مول في أبراج نايل سيتي على كورنيش النيل بالقاهرة يضم محلات ومطاعم وسينما.",
+    "en": "A mall in the Nile City Towers on the Nile Corniche in Cairo with shops, restaurants and a cinema."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikidata Q24036175 (Nile City Towers, Cairo) ; OpenStreetMap Fairmont Nile City way 273246248 (same complex)",
+   "photoQuery": "Nile City Mall Cairo",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Fairmont_Nile_City_Exterior.jpg/1280px-Fairmont_Nile_City_Exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photos": [
+    {
+     "file": "Fairmont Nile City Exterior.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Fairmont_Nile_City_Exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Fairmont_Nile_City_Exterior.jpg/1280px-Fairmont_Nile_City_Exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "OmarMFaroukk",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fairmont_Nile_City_Exterior.jpg",
+     "score": 2
+    }
+   ]
   }
  ],
  "services": [
@@ -34352,10 +41865,6 @@ window.MG_SEED = {
      "text": "مكان مميز / مدفوع ⭐",
      "status": "approved"
     },
-    "featuredBadge": {
-     "text": "مميز ⭐",
-     "status": "approved"
-    },
     "confirmDel": {
      "text": "هل أنت متأكد من حذف هذا المكان؟",
      "status": "approved"
@@ -34738,6 +42247,14 @@ window.MG_SEED = {
     },
     "mapLoading": {
      "text": "جارٍ تحميل الخريطة الحقيقية…",
+     "status": "approved"
+    },
+    "nearbyEmpty": {
+     "text": "لا توجد خدمات قريبة موثقة الإحداثيات",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "مميز ⭐",
      "status": "approved"
     },
     "appLockedMsg": {
@@ -35294,10 +42811,6 @@ window.MG_SEED = {
      "text": "Featured / paid place ⭐",
      "status": "approved"
     },
-    "featuredBadge": {
-     "text": "Featured ⭐",
-     "status": "approved"
-    },
     "confirmDel": {
      "text": "Are you sure you want to delete this place?",
      "status": "approved"
@@ -35680,6 +43193,14 @@ window.MG_SEED = {
     },
     "mapLoading": {
      "text": "Loading the real map…",
+     "status": "approved"
+    },
+    "nearbyEmpty": {
+     "text": "No nearby services with verified coordinates",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "Featured ⭐",
      "status": "approved"
     },
     "appLockedMsg": {
@@ -36236,10 +43757,6 @@ window.MG_SEED = {
      "text": "Lieu à la une / payant ⭐",
      "status": "approved"
     },
-    "featuredBadge": {
-     "text": "À la une ⭐",
-     "status": "approved"
-    },
     "confirmDel": {
      "text": "Êtes-vous sûr de vouloir supprimer ce lieu ?",
      "status": "approved"
@@ -36622,6 +44139,14 @@ window.MG_SEED = {
     },
     "mapLoading": {
      "text": "Chargement de la carte réelle…",
+     "status": "approved"
+    },
+    "nearbyEmpty": {
+     "text": "Aucun service à proximité avec des coordonnées vérifiées",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "À la une ⭐",
      "status": "approved"
     },
     "appLockedMsg": {
@@ -37178,10 +44703,6 @@ window.MG_SEED = {
      "text": "Empfohlener / bezahlter Ort ⭐",
      "status": "approved"
     },
-    "featuredBadge": {
-     "text": "Empfohlen ⭐",
-     "status": "approved"
-    },
     "confirmDel": {
      "text": "Sind Sie sicher, dass Sie diesen Ort löschen möchten?",
      "status": "approved"
@@ -37564,6 +45085,14 @@ window.MG_SEED = {
     },
     "mapLoading": {
      "text": "Echte Karte wird geladen…",
+     "status": "approved"
+    },
+    "nearbyEmpty": {
+     "text": "Keine Dienste in der Nähe mit verifizierten Koordinaten",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "Empfohlen ⭐",
      "status": "approved"
     },
     "appLockedMsg": {
@@ -38120,10 +45649,6 @@ window.MG_SEED = {
      "text": "Lugar destacado / de pago ⭐",
      "status": "approved"
     },
-    "featuredBadge": {
-     "text": "Destacado ⭐",
-     "status": "approved"
-    },
     "confirmDel": {
      "text": "¿Seguro que quieres eliminar este lugar?",
      "status": "approved"
@@ -38506,6 +46031,14 @@ window.MG_SEED = {
     },
     "mapLoading": {
      "text": "Cargando el mapa real…",
+     "status": "approved"
+    },
+    "nearbyEmpty": {
+     "text": "No hay servicios cercanos con coordenadas verificadas",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "Destacado ⭐",
      "status": "approved"
     },
     "appLockedMsg": {
@@ -39062,10 +46595,6 @@ window.MG_SEED = {
      "text": "Luogo in evidenza / a pagamento ⭐",
      "status": "approved"
     },
-    "featuredBadge": {
-     "text": "In evidenza ⭐",
-     "status": "approved"
-    },
     "confirmDel": {
      "text": "Sei sicuro di voler eliminare questo luogo?",
      "status": "approved"
@@ -39448,6 +46977,14 @@ window.MG_SEED = {
     },
     "mapLoading": {
      "text": "Caricamento della mappa reale…",
+     "status": "approved"
+    },
+    "nearbyEmpty": {
+     "text": "Nessun servizio vicino con coordinate verificate",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "In evidenza ⭐",
      "status": "approved"
     },
     "appLockedMsg": {
@@ -40004,10 +47541,6 @@ window.MG_SEED = {
      "text": "Избранное / платное место ⭐",
      "status": "approved"
     },
-    "featuredBadge": {
-     "text": "Избранное ⭐",
-     "status": "approved"
-    },
     "confirmDel": {
      "text": "Вы уверены, что хотите удалить это место?",
      "status": "approved"
@@ -40390,6 +47923,14 @@ window.MG_SEED = {
     },
     "mapLoading": {
      "text": "Загрузка настоящей карты…",
+     "status": "approved"
+    },
+    "nearbyEmpty": {
+     "text": "Поблизости нет сервисов с проверенными координатами",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "Избранное ⭐",
      "status": "approved"
     },
     "appLockedMsg": {
@@ -40946,10 +48487,6 @@ window.MG_SEED = {
      "text": "精选/付费景点 ⭐",
      "status": "approved"
     },
-    "featuredBadge": {
-     "text": "精选 ⭐",
-     "status": "approved"
-    },
     "confirmDel": {
      "text": "您确定要删除此景点吗？",
      "status": "approved"
@@ -41332,6 +48869,14 @@ window.MG_SEED = {
     },
     "mapLoading": {
      "text": "正在加载真实地图…",
+     "status": "approved"
+    },
+    "nearbyEmpty": {
+     "text": "附近没有坐标已验证的服务",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "精选 ⭐",
      "status": "approved"
     },
     "appLockedMsg": {
@@ -41888,10 +49433,6 @@ window.MG_SEED = {
      "text": "注目のスポット / 有料 ⭐",
      "status": "approved"
     },
-    "featuredBadge": {
-     "text": "注目 ⭐",
-     "status": "approved"
-    },
     "confirmDel": {
      "text": "このスポットを削除してもよろしいですか？",
      "status": "approved"
@@ -42274,6 +49815,14 @@ window.MG_SEED = {
     },
     "mapLoading": {
      "text": "実際の地図を読み込み中…",
+     "status": "approved"
+    },
+    "nearbyEmpty": {
+     "text": "座標が確認済みの近くのサービスはありません",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "注目 ⭐",
      "status": "approved"
     },
     "appLockedMsg": {
@@ -42830,10 +50379,6 @@ window.MG_SEED = {
      "text": "Öne çıkan / ücretli yer ⭐",
      "status": "approved"
     },
-    "featuredBadge": {
-     "text": "Öne çıkan ⭐",
-     "status": "approved"
-    },
     "confirmDel": {
      "text": "Bu yeri silmek istediğinize emin misiniz?",
      "status": "approved"
@@ -43216,6 +50761,14 @@ window.MG_SEED = {
     },
     "mapLoading": {
      "text": "Gerçek harita yükleniyor…",
+     "status": "approved"
+    },
+    "nearbyEmpty": {
+     "text": "Koordinatları doğrulanmış yakında hizmet yok",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "Öne çıkan ⭐",
      "status": "approved"
     },
     "appLockedMsg": {
@@ -43772,10 +51325,6 @@ window.MG_SEED = {
      "text": "Local em destaque / pago ⭐",
      "status": "approved"
     },
-    "featuredBadge": {
-     "text": "Em destaque ⭐",
-     "status": "approved"
-    },
     "confirmDel": {
      "text": "Tem a certeza de que quer eliminar este local?",
      "status": "approved"
@@ -44158,6 +51707,14 @@ window.MG_SEED = {
     },
     "mapLoading": {
      "text": "A carregar o mapa real…",
+     "status": "approved"
+    },
+    "nearbyEmpty": {
+     "text": "Não há serviços próximos com coordenadas verificadas",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "Em destaque ⭐",
      "status": "approved"
     },
     "appLockedMsg": {
