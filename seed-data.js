@@ -400,7 +400,7 @@ window.MG_SEED = {
   {
    "id": "giza-pyramids",
    "photo": "https://images.unsplash.com/photo-1539768943523-d0aebe4490c6?auto=format&fit=crop&w=1200&q=80",
-   "cat": "historical",
+   "cat": "cultural",
    "featured": true,
    "rating": 4.9,
    "reviews": 45200,
@@ -458,13 +458,13 @@ window.MG_SEED = {
    "photoQuery": "Giza Pyramids & the Sphinx Egypt",
    "photos": [
     {
-     "file": "The Great Sphinx, Pyramids of Gizeh-1839) by David Roberts, RA.jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Great_Sphinx%2C_Pyramids_of_Gizeh-1839%29_by_David_Roberts%2C_RA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/The_Great_Sphinx%2C_Pyramids_of_Gizeh-1839%29_by_David_Roberts%2C_RA.jpg/1280px-The_Great_Sphinx%2C_Pyramids_of_Gizeh-1839%29_by_David_Roberts%2C_RA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "author": "David Roberts",
-     "license": "Public domain",
+     "file": "Giza-pyramids.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Giza-pyramids.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Giza-pyramids.JPG/1280px-Giza-pyramids.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Robster1983",
+     "license": "CC0",
      "source": "Wikimedia Commons",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Sphinx,_Pyramids_of_Gizeh-1839)_by_David_Roberts,_RA.jpg",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giza-pyramids.JPG",
      "score": 2
     },
     {
@@ -648,7 +648,7 @@ window.MG_SEED = {
   {
    "id": "karnak",
    "photo": "https://images.unsplash.com/photo-1568322445389-f64ac2515020?auto=format&fit=crop&w=1200&q=80",
-   "cat": "historical",
+   "cat": "cultural",
    "featured": true,
    "rating": 4.9,
    "reviews": 21400,
@@ -734,7 +734,7 @@ window.MG_SEED = {
   {
    "id": "valley-kings",
    "photo": "https://images.unsplash.com/photo-1568322445389-f64ac2515020?auto=format&fit=crop&w=1200&q=80",
-   "cat": "historical",
+   "cat": "cultural",
    "rating": 4.8,
    "reviews": 18900,
    "priceEg": 300,
@@ -829,7 +829,7 @@ window.MG_SEED = {
   {
    "id": "abu-simbel",
    "photo": "https://images.unsplash.com/photo-1568322445389-f64ac2515020?auto=format&fit=crop&w=1200&q=80",
-   "cat": "historical",
+   "cat": "cultural",
    "rating": 4.9,
    "reviews": 16700,
    "priceEg": 300,
@@ -905,7 +905,7 @@ window.MG_SEED = {
   {
    "id": "saladin-citadel",
    "photo": "https://images.unsplash.com/photo-1572252009286-268acec5ca0a?auto=format&fit=crop&w=1200&q=80",
-   "cat": "historical",
+   "cat": "cultural",
    "rating": 4.7,
    "reviews": 14300,
    "priceEg": 300,
@@ -1001,7 +1001,7 @@ window.MG_SEED = {
   {
    "id": "qaitbay",
    "photo": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=80",
-   "cat": "historical",
+   "cat": "cultural",
    "rating": 4.7,
    "reviews": 11200,
    "priceEg": 100,
@@ -3031,7 +3031,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/7/76/Coptic_museum3crop.jpg"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "القاهرة",
     "en": "Cairo"
@@ -3103,7 +3103,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/7/77/Abdeenpalace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "القاهرة",
     "en": "Cairo"
@@ -3175,7 +3175,7 @@ window.MG_SEED = {
    "img": "https://live.staticflickr.com/65535/47859629452_78dafb1026_b.jpg"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "القاهرة",
     "en": "Cairo"
@@ -3443,7 +3443,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Gayer-Anderson_Museum%2C_Cairo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "البدرشين",
     "en": "Badrashin"
@@ -3515,7 +3515,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Saqqara%2C_Pyramid_of_Djoser_and_nearby_tombs%2C_Pictures%2C_photo_6_of_8_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV87_002.jpg/1280px-Saqqara%2C_Pyramid_of_Djoser_and_nearby_tombs%2C_Pictures%2C_photo_6_of_8_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV87_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "البدرشين",
     "en": "Badrashin"
@@ -3599,7 +3599,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Memphis%2C_Ramses_II%2C_Ancient_Egypt.jpg/1280px-Memphis%2C_Ramses_II%2C_Ancient_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "البدرشين",
     "en": "Badrashin"
@@ -3671,7 +3671,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Miscellanea%2C_Dahshur%2C_The_Bent_Pyramid%2C_1870%2C_photo_1_of_1_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_009.jpg/1280px-Miscellanea%2C_Dahshur%2C_The_Bent_Pyramid%2C_1870%2C_photo_1_of_1_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "مصر الجديدة",
     "en": "Heliopolis"
@@ -3979,7 +3979,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Umm_Kulthum_Museum%2C_World_Heritage_Day%2C_Cairo_01.jpg/1280px-Umm_Kulthum_Museum%2C_World_Heritage_Day%2C_Cairo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "القاهرة",
     "en": "Cairo"
@@ -6103,7 +6103,7 @@ window.MG_SEED = {
   },
   {
    "id": "luxor-temple",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6175,7 +6175,7 @@ window.MG_SEED = {
   },
   {
    "id": "hatshepsut-temple",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6270,7 +6270,7 @@ window.MG_SEED = {
   },
   {
    "id": "medinet-habu",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6362,7 +6362,7 @@ window.MG_SEED = {
   },
   {
    "id": "ramesseum",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6457,7 +6457,7 @@ window.MG_SEED = {
   },
   {
    "id": "colossi-memnon",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6552,7 +6552,7 @@ window.MG_SEED = {
   },
   {
    "id": "deir-el-medina",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6644,7 +6644,7 @@ window.MG_SEED = {
   },
   {
    "id": "tombs-of-the-nobles",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6893,7 +6893,7 @@ window.MG_SEED = {
   },
   {
    "id": "valley-of-the-queens",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -6985,7 +6985,7 @@ window.MG_SEED = {
   },
   {
    "id": "seti-i-temple-qurna",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -7057,7 +7057,7 @@ window.MG_SEED = {
   },
   {
    "id": "howard-carter-house",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -7152,7 +7152,7 @@ window.MG_SEED = {
   },
   {
    "id": "avenue-of-sphinxes",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -7224,7 +7224,7 @@ window.MG_SEED = {
   },
   {
    "id": "esna-temple-khnum",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -7316,7 +7316,7 @@ window.MG_SEED = {
   },
   {
    "id": "temple-of-montu-medamud",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "الأقصر",
     "en": "Luxor"
@@ -7480,7 +7480,7 @@ window.MG_SEED = {
   },
   {
    "id": "philae-temple",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -7575,7 +7575,7 @@ window.MG_SEED = {
   },
   {
    "id": "edfu-temple",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -7647,7 +7647,7 @@ window.MG_SEED = {
   },
   {
    "id": "kom-ombo-temple",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -7719,7 +7719,7 @@ window.MG_SEED = {
   },
   {
    "id": "high-dam",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -7814,7 +7814,7 @@ window.MG_SEED = {
   },
   {
    "id": "unfinished-obelisk",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -7958,7 +7958,7 @@ window.MG_SEED = {
   },
   {
    "id": "elephantine-island",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -8267,7 +8267,7 @@ window.MG_SEED = {
   },
   {
    "id": "temple-of-kalabsha",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -8359,7 +8359,7 @@ window.MG_SEED = {
   },
   {
    "id": "tombs-nobles-aswan",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -8595,7 +8595,7 @@ window.MG_SEED = {
   },
   {
    "id": "temple-of-beit-el-wali",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -8690,7 +8690,7 @@ window.MG_SEED = {
   },
   {
    "id": "sehel-island",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -8869,7 +8869,7 @@ window.MG_SEED = {
   },
   {
    "id": "wadi-es-sebua-temple",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "أسوان",
     "en": "Aswan"
@@ -8941,7 +8941,7 @@ window.MG_SEED = {
   },
   {
    "id": "dendera-temple",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "قنا",
     "en": "Qena"
@@ -9036,7 +9036,7 @@ window.MG_SEED = {
   },
   {
    "id": "qift-temple-min",
-   "cat": "historical",
+   "cat": "cultural",
    "gov": {
     "ar": "قنا",
     "en": "Qena"
@@ -9696,7 +9696,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/EWUG_visit_to_Alexandria_National_Museum%2C_April_2025_-_004.jpg/1280px-EWUG_visit_to_Alexandria_National_Museum%2C_April_2025_-_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "الإسكندرية",
     "en": "Alexandria"
@@ -9791,7 +9791,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Agathosdaimon_Catacombs_of_Kom_El_Shoqafa%2C_Alexandria%2C_Egypt.jpg/1280px-Agathosdaimon_Catacombs_of_Kom_El_Shoqafa%2C_Alexandria%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "الإسكندرية",
     "en": "Alexandria"
@@ -9873,7 +9873,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Alexandria%2C_Pompey%27s_pillar%2C_19th_century_pictures%2C_1870%2C_photo_1_of_2_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_050.jpg/1280px-Alexandria%2C_Pompey%27s_pillar%2C_19th_century_pictures%2C_1870%2C_photo_1_of_2_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "الإسكندرية",
     "en": "Alexandria"
@@ -11441,7 +11441,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/El_Alamein_1942_-_British_infantry.jpg/1280px-El_Alamein_1942_-_British_infantry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "العلمين",
     "en": "El Alamein"
@@ -12326,7 +12326,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Wadi_El_Natrun._Deir_el-Baramus._Drie_figuren_bij_portierswoning%2C_GDE000645.jpg/1280px-Wadi_El_Natrun._Deir_el-Baramus._Drie_figuren_bij_portierswoning%2C_GDE000645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "رشيد",
     "en": "Rosetta"
@@ -14251,7 +14251,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/29/PortGhalibMarina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "القصير",
     "en": "El Quseir"
@@ -14346,7 +14346,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Al-Quseir_Fort_001.jpg/1280px-Al-Quseir_Fort_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "مرسى علم",
     "en": "Marsa Alam"
@@ -15621,7 +15621,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Sinai_Coloured_Canyon_-_panoramio.jpg/1280px-Sinai_Coloured_Canyon_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "طابا",
     "en": "Taba"
@@ -15800,7 +15800,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Taba_Heights_Hyatt_R01.jpg/1280px-Taba_Heights_Hyatt_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "سانت كاترين",
     "en": "Saint Catherine"
@@ -16226,7 +16226,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Wadi_Al_Rayan_Protected_Area.jpg/1280px-Wadi_Al_Rayan_Protected_Area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "الفيوم",
     "en": "Fayoum"
@@ -16321,7 +16321,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ceramic_bowl_Fayoum_ware_Fatimid_12th_AD_Egypt.jpg/1280px-Ceramic_bowl_Fayoum_ware_Fatimid_12th_AD_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "الفيوم",
     "en": "Fayoum"
@@ -16416,7 +16416,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Hawara_Pyramid_03.JPG/1280px-Hawara_Pyramid_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "الفيوم",
     "en": "Fayoum"
@@ -16511,7 +16511,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/El_Lahun_Pyramid_01.JPG/1280px-El_Lahun_Pyramid_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "الفيوم",
     "en": "Fayoum"
@@ -16606,7 +16606,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Medinet_Madi_01.JPG/1280px-Medinet_Madi_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "الفيوم",
     "en": "Fayoum"
@@ -16856,7 +16856,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Wooden_Church_Ceiling_of_Deir_el_Naqlun.jpg/1280px-Wooden_Church_Ceiling_of_Deir_el_Naqlun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "الفيوم",
     "en": "Fayoum"
@@ -17262,7 +17262,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/The_Pharaohs%27_golden_parade_stamps_04.jpg/1280px-The_Pharaohs%27_golden_parade_stamps_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "الباويطي",
     "en": "Bawiti"
@@ -17357,7 +17357,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Temple_of_Alexander_the_Great%2C_Bahariya_Oasis%2C_Egypt%2C_01.jpg/1280px-Temple_of_Alexander_the_Great%2C_Bahariya_Oasis%2C_Egypt%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "الفرافرة",
     "en": "Farafra"
@@ -17547,7 +17547,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Badr%27s_Heritage_Museum_in_Farafra_Oasis.jpg/1280px-Badr%27s_Heritage_Museum_in_Farafra_Oasis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "موط",
     "en": "Mut"
@@ -17639,7 +17639,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/3/34/Al-Qasr%2COttomanVillage_2007jan15_nearDakhlaOasisEgypt38_byDanielCsorfoly.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "موط",
     "en": "Mut"
@@ -17734,7 +17734,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/2d/DeirHagarGateway1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "الخارجة",
     "en": "Kharga"
@@ -17829,7 +17829,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flickr_-_isawnyu_-_Hibis%2C_Temple_%28I%29.jpg/1280px-Flickr_-_isawnyu_-_Hibis%2C_Temple_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "الخارجة",
     "en": "Kharga"
@@ -17921,7 +17921,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Facsimile_of_Painting_in_the_Chapel_of_Peace%2C_Bagawat_Necropolis%2C_Kharga_Oasis_MET_sf30-4-229s1.jpg/1280px-Facsimile_of_Painting_in_the_Chapel_of_Peace%2C_Bagawat_Necropolis%2C_Kharga_Oasis_MET_sf30-4-229s1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "الخارجة",
     "en": "Kharga"
@@ -18016,7 +18016,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/f/f4/GhweitaPM4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "المنيا",
     "en": "Minya"
@@ -18088,7 +18088,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fragment_of_a_painted_floor_%28cornflowers%29%2C_Tell_el-Amarna%2C_Maru_Aten%2C_New_Kingdom%2C_Dynasty_18%2C_reign_of_Akhenaten%2C_c._1352-1336_BC%2C_plaster%2C_pigment_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07916.JPG"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "المنيا",
     "en": "Minya"
@@ -18160,7 +18160,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/0/09/Beni_Hassan_tomb_15_wrestling_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "المنيا",
     "en": "Minya"
@@ -18252,7 +18252,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Tuna_el-Gebel._Kanaal_Bahr_Yusef%2C_GDE000630.jpg/1280px-Tuna_el-Gebel._Kanaal_Bahr_Yusef%2C_GDE000630.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "المنيا",
     "en": "Minya"
@@ -18511,7 +18511,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Two-handed_pottery_vase_of_Amenhotep_MET_MMA60.38.jpg/1280px-Two-handed_pottery_vase_of_Amenhotep_MET_MMA60.38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "المنيا",
     "en": "Minya"
@@ -18606,7 +18606,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/DeirBershaAnbaBishoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "المنيا",
     "en": "Minya"
@@ -18880,7 +18880,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/DeirMuharraqGeneralGate.jpg/1280px-DeirMuharraqGeneralGate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "أسيوط",
     "en": "Asyut"
@@ -18964,7 +18964,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/6/69/MeirTombB2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "أسيوط",
     "en": "Asyut"
@@ -19037,7 +19037,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ibi_6th_dynasty_relief.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "أسيوط",
     "en": "Asyut"
@@ -19129,7 +19129,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Assuit_Barrage_across_River_Nile-Egyptian_Effendi_at_entrance_of_Barage_Flickr.jpg/1280px-Assuit_Barrage_across_River_Nile-Egyptian_Effendi_at_entrance_of_Barage_Flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "بني سويف",
     "en": "Beni Suef"
@@ -19274,7 +19274,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Wadi_sannur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "بني سويف",
     "en": "Beni Suef"
@@ -19515,7 +19515,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/0/0d/MansuraLuqmanHall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "المنصورة",
     "en": "Mansoura"
@@ -19610,7 +19610,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mansoura-Egypt-2013-%282%29.JPG/1280px-Mansoura-Egypt-2013-%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "تمي الأمديد",
     "en": "Timay al-Imdid"
@@ -19705,7 +19705,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/1/15/Egipto%2C_1882_%22Moneda_del_Nomo_de_Mendes%22_%2821409781596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "شربين",
     "en": "Shirbin"
@@ -19923,7 +19923,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Sheet_15_Belqas_%28IA_dr_sheet-15-belqas-10285024%29.jpg/1280px-Sheet_15_Belqas_%28IA_dr_sheet-15-belqas-10285024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "ميت غمر",
     "en": "Mit Ghamr"
@@ -20186,7 +20186,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Tanta_Museum_122.jpg/1280px-Tanta_Museum_122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "سمنود",
     "en": "Samanoud"
@@ -20281,7 +20281,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/A_King_and_a_Ram-headed_God%2C_from_the_Temple_of_Isis_at_Behbeit_el-Hagar%2C_Ny_Carlsberg_Glyptotek%2C_285-221_BC%2C_20220618_1028_6988.jpg/1280px-A_King_and_a_Ram-headed_God%2C_from_the_Temple_of_Isis_at_Behbeit_el-Hagar%2C_Ny_Carlsberg_Glyptotek%2C_285-221_BC%2C_20220618_1028_6988.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "سمنود",
     "en": "Samanoud"
@@ -20376,7 +20376,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/City_Layout_of_the_Ancient_Wiang_Phang_Kham.jpg/1280px-City_Layout_of_the_Ancient_Wiang_Phang_Kham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "سمنود",
     "en": "Samanoud"
@@ -20520,7 +20520,7 @@ window.MG_SEED = {
    "photos": []
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "الزقازيق",
     "en": "Zagazig"
@@ -20615,7 +20615,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/a/a2/TellBastaSphinx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "صان الحجر",
     "en": "San el-Hagar"
@@ -20843,7 +20843,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Urabi_revolt_1881.jpg/1280px-Urabi_revolt_1881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "فاقوس",
     "en": "Faqus"
@@ -21106,7 +21106,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ras_Elbar_El-Lisan.jpg/1280px-Ras_Elbar_El-Lisan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "دمياط",
     "en": "Damietta"
@@ -22092,7 +22092,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Carte_de_la_Province_du_Qelioubeh_%C3%A0_l%27%C3%A9chelle_d%27un_millim%C3%A8tre_pour_cent_m%C3%A8tres_-_btv1b84945846.jpg/1280px-Carte_de_la_Province_du_Qelioubeh_%C3%A0_l%27%C3%A9chelle_d%27un_millim%C3%A8tre_pour_cent_m%C3%A8tres_-_btv1b84945846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "بنها",
     "en": "Benha"
@@ -22187,7 +22187,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Female_mask%2C_architectural_decoration%2C_1_of_4%2C_Athribis%2C_Tell_Atrib_at_Benha%2C_Egypt%2C_100-150_AD%2C_marble_-_Hessisches_Landesmuseum_Darmstadt_-_Darmstadt%2C_Germany_-_DSC09999.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "شبرا الخيمة",
     "en": "Shubra El-Kheima"
@@ -22427,7 +22427,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Port_Said_submachine-gun_N_171752%2C_Egyptian_National_Military_Museum_%281%29.jpg/1280px-Port_Said_submachine-gun_N_171752%2C_Egyptian_National_Military_Museum_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "بورسعيد",
     "en": "Port Said"
@@ -22519,7 +22519,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gezicht_op_de_haven_van_Port_Said_met_schepen_en_vuurtoren_Phare_de_Port-Said_%28titel_op_object%29%2C_RP-F-F01161-S.jpg/1280px-Gezicht_op_de_haven_van_Port_Said_met_schepen_en_vuurtoren_Phare_de_Port-Said_%28titel_op_object%29%2C_RP-F-F01161-S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "بورسعيد",
     "en": "Port Said"
@@ -23427,7 +23427,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Great_Bitter_Lake%2C_Egypt.jpg/1280px-Great_Bitter_Lake%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "الإسماعيلية",
     "en": "Ismailia"
@@ -23834,7 +23834,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Suez_Bay%2C_Egypt_%28Justus_Perthes%27_Geographische_Anstalt%2C_1856%29.jpg/1280px-Suez_Bay%2C_Egypt_%28Justus_Perthes%27_Geographische_Anstalt%2C_1856%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "السويس",
     "en": "Suez"
@@ -24051,7 +24051,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/3/31/ElArish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "العريش",
     "en": "Al-Arish"
@@ -24311,7 +24311,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Sinai_Peninsula_-_Sabkhet_El_Bardawil_-_War_Office_-_btv1b101042951.jpg/1280px-Sinai_Peninsula_-_Sabkhet_El_Bardawil_-_War_Office_-_btv1b101042951.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "نخل",
     "en": "Nakhl"
@@ -24384,7 +24384,7 @@ window.MG_SEED = {
    "img": "https://live.staticflickr.com/164/350577158_fe58fc58e3_b.jpg"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "أبيدوس",
     "en": "Abydos"
@@ -24669,7 +24669,7 @@ window.MG_SEED = {
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Red_Monastery_Sohag_Egypt_Sanctuary_North_apse.jpg/1280px-Red_Monastery_Sohag_Egypt_Sanctuary_North_apse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "أخميم",
     "en": "Akhmim"
@@ -24764,7 +24764,7 @@ window.MG_SEED = {
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/21/AkhmimOpenAirMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
-   "cat": "historical",
+   "cat": "cultural",
    "city": {
     "ar": "أتريب",
     "en": "Athribis"
@@ -25381,7 +25381,7 @@ window.MG_SEED = {
   },
   {
    "id": "al-moez-street",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "شارع المعز / القاهرة الفاطمية",
     "en": "Al-Moez Street / Fatimid Cairo"
@@ -25466,7 +25466,7 @@ window.MG_SEED = {
   },
   {
    "id": "tahrir-square",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "ميدان التحرير",
     "en": "Tahrir Square"
@@ -25551,7 +25551,7 @@ window.MG_SEED = {
   },
   {
    "id": "downtown-cairo",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "وسط البلد — القاهرة الخديوية",
     "en": "Downtown Cairo – Khedivial Cairo"
@@ -25625,7 +25625,7 @@ window.MG_SEED = {
   },
   {
    "id": "religions-complex",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "مجمع الأديان",
     "en": "Religions Complex"
@@ -25781,7 +25781,7 @@ window.MG_SEED = {
   },
   {
    "id": "aisha-fahmy-palace",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "قصر عائشة فهمي",
     "en": "Aisha Fahmy Palace"
@@ -26033,7 +26033,7 @@ window.MG_SEED = {
   },
   {
    "id": "abu-sir-pyramids",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "أهرامات أبو صير",
     "en": "Abusir Pyramids"
@@ -26102,7 +26102,7 @@ window.MG_SEED = {
   },
   {
    "id": "abu-ghurob-sun-temples",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "معابد الشمس في أبو غراب",
     "en": "Sun Temples of Abu Ghurob"
@@ -26236,7 +26236,7 @@ window.MG_SEED = {
   },
   {
    "id": "nilometer-roda",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "مقياس النيل بالروضة",
     "en": "Nilometer on Rhoda Island"
@@ -26305,7 +26305,7 @@ window.MG_SEED = {
   },
   {
    "id": "manasterly-palace",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "قصر المناسترلي",
     "en": "Manasterly Palace"
@@ -27047,7 +27047,7 @@ window.MG_SEED = {
   },
   {
    "id": "tell-el-yahudiya",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "تل اليهودية (ليونتوبوليس)",
     "en": "Tell el-Yahudiya (Leontopolis)"
@@ -27099,7 +27099,7 @@ window.MG_SEED = {
   },
   {
    "id": "stanley-bridge",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "كوبري ستانلي",
     "en": "Stanley Bridge"
@@ -27742,7 +27742,7 @@ window.MG_SEED = {
   },
   {
    "id": "shali-fortress",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "قلعة شالي",
     "en": "Shali Fortress"
@@ -27820,7 +27820,7 @@ window.MG_SEED = {
   },
   {
    "id": "oracle-temple-siwa",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "معبد الوحي",
     "en": "Temple of the Oracle"
@@ -27887,7 +27887,7 @@ window.MG_SEED = {
   },
   {
    "id": "gebel-el-mawta",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "جبل الموتى",
     "en": "Mountain of the Dead"
@@ -28408,7 +28408,7 @@ window.MG_SEED = {
   },
   {
    "id": "fuwwah-old-town",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "مدينة فوه التاريخية",
     "en": "Fuwwah Historic Town"
@@ -28559,7 +28559,7 @@ window.MG_SEED = {
   },
   {
    "id": "buto-tell-el-farain",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "مدينة بوتو الأثرية — تل الفراعين",
     "en": "Ancient Buto — Tell el-Fara'in"
@@ -28980,7 +28980,7 @@ window.MG_SEED = {
   },
   {
    "id": "el-ferdan-railway-bridge",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "كوبري الفردان للسكك الحديدية",
     "en": "El Ferdan Railway Bridge"
@@ -29106,7 +29106,7 @@ window.MG_SEED = {
   },
   {
    "id": "zawyet-el-amwat",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "زاوية الأموات",
     "en": "Zawyet el-Amwat (City of the Dead)"
@@ -29184,7 +29184,7 @@ window.MG_SEED = {
   },
   {
    "id": "antinopolis",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "أنصينا (أنتينوبوليس)",
     "en": "Antinopolis (Antinoöpolis)"
@@ -29251,7 +29251,7 @@ window.MG_SEED = {
   },
   {
    "id": "speos-artemidos",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "كهف أرتميس (إصطبل عنتر)",
     "en": "Speos Artemidos (Istabl Antar)"
@@ -29716,7 +29716,7 @@ window.MG_SEED = {
   },
   {
    "id": "naqada-site",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "نقادة — موقع حضارة نقادة",
     "en": "Naqada — Site of the Naqada Culture"
@@ -29857,7 +29857,7 @@ window.MG_SEED = {
   },
   {
    "id": "deir-el-shelwit",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "دير الشلويط",
     "en": "Deir el-Shelwit (Temple of Isis)"
@@ -29935,7 +29935,7 @@ window.MG_SEED = {
   },
   {
    "id": "malkata-palace",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "قصر الملقطة",
     "en": "Malkata Palace (Palace of Amenhotep III)"
@@ -30015,7 +30015,7 @@ window.MG_SEED = {
   },
   {
    "id": "temple-of-montu-tod",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "معبد منتو في الطود",
     "en": "Temple of Montu at El-Tod"
@@ -30096,7 +30096,7 @@ window.MG_SEED = {
   },
   {
    "id": "armant-montu-temple",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "معبد منتو في أرمنت",
     "en": "Temple of Montu at Armant (Hermonthis)"
@@ -30166,7 +30166,7 @@ window.MG_SEED = {
   },
   {
    "id": "fatimid-cemetery-aswan",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "الجبانة الفاطمية بأسوان",
     "en": "Fatimid Cemetery of Aswan"
@@ -30247,7 +30247,7 @@ window.MG_SEED = {
   },
   {
    "id": "temple-of-amada",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "معبد عمادة",
     "en": "Temple of Amada"
@@ -30325,7 +30325,7 @@ window.MG_SEED = {
   },
   {
    "id": "temple-of-derr",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "معبد الدر",
     "en": "Temple of Derr"
@@ -30403,7 +30403,7 @@ window.MG_SEED = {
   },
   {
    "id": "temple-of-dakka",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "معبد الدكة",
     "en": "Temple of Dakka"
@@ -31022,7 +31022,7 @@ window.MG_SEED = {
   },
   {
    "id": "balat-dakhla",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "بلاط",
     "en": "Balat"
@@ -31247,7 +31247,7 @@ window.MG_SEED = {
   },
   {
    "id": "dush-temple",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "معبد دوش",
     "en": "Temple of Dush"
@@ -31330,7 +31330,7 @@ window.MG_SEED = {
   },
   {
    "id": "nadura-temple",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "معبد الناضورة",
     "en": "Temple of Nadura"
@@ -31413,7 +31413,7 @@ window.MG_SEED = {
   },
   {
    "id": "zayyan-temple",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "معبد قصر الزيان",
     "en": "Qasr el-Zayyan Temple"
@@ -31496,7 +31496,7 @@ window.MG_SEED = {
   },
   {
    "id": "mut-el-kharab",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "معبد موت بالخراب",
     "en": "Temple of Mut at Mut el-Kharab"
@@ -31577,7 +31577,7 @@ window.MG_SEED = {
   },
   {
    "id": "pelusium",
-   "cat": "historical",
+   "cat": "cultural",
    "name": {
     "ar": "الفرما (بيلوزيوم)",
     "en": "Pelusium (Tell el-Farama)"
@@ -33893,21 +33893,6 @@ window.MG_SEED = {
  ],
  "categories": [
   {
-   "id": "historical",
-   "icon": "🏛️",
-   "color": "#7c2d12",
-   "name": {
-    "ar": "تاريخية",
-    "en": "Historical"
-   },
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/The_Great_Sphinx%2C_Pyramids_of_Gizeh-1839%29_by_David_Roberts%2C_RA.jpg/1280px-The_Great_Sphinx%2C_Pyramids_of_Gizeh-1839%29_by_David_Roberts%2C_RA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageAuthor": "David Roberts",
-   "imageLicense": "Public domain",
-   "imageLicenseUrl": "",
-   "imageSource": "Wikimedia Commons",
-   "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Sphinx,_Pyramids_of_Gizeh-1839)_by_David_Roberts,_RA.jpg"
-  },
-  {
    "id": "religious",
    "icon": "🕌",
    "color": "#0e7490",
@@ -33924,11 +33909,11 @@ window.MG_SEED = {
   },
   {
    "id": "cultural",
-   "icon": "🎭",
-   "color": "#b45309",
+   "icon": "🏛️",
+   "color": "#7c2d12",
    "name": {
-    "ar": "ثقافية",
-    "en": "Cultural"
+    "ar": "ثقافية وتاريخية",
+    "en": "Cultural & Historical"
    },
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Statues_and_Amulets_of_Ancient_Egyptian_Gods_at_Egyptian_Museum_Cairo.jpg/1280px-Statues_and_Amulets_of_Ancient_Egyptian_Gods_at_Egyptian_Museum_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "imageAuthor": "Ywpark2003",
@@ -34117,10 +34102,6 @@ window.MG_SEED = {
     },
     "bookTicket": {
      "text": "احجز تذكرة",
-     "status": "approved"
-    },
-    "booked": {
-     "text": "تم تسجيل طلب حجز التذكرة!",
      "status": "approved"
     },
     "addedTrip": {
@@ -34369,6 +34350,10 @@ window.MG_SEED = {
     },
     "featuredPaid": {
      "text": "مكان مميز / مدفوع ⭐",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "مميز ⭐",
      "status": "approved"
     },
     "confirmDel": {
@@ -34755,6 +34740,62 @@ window.MG_SEED = {
      "text": "جارٍ تحميل الخريطة الحقيقية…",
      "status": "approved"
     },
+    "appLockedMsg": {
+     "text": "MasrGuide مغلق حالياً للصيانة — عُد لاحقاً.",
+     "status": "approved"
+    },
+    "appLockedTitle": {
+     "text": "التطبيق مغلق مؤقتاً",
+     "status": "approved"
+    },
+    "checkoutChoosePlan": {
+     "text": "اختر خطة أولاً",
+     "status": "approved"
+    },
+    "checkoutConfirmBtn": {
+     "text": "تأكيد الطلب",
+     "status": "approved"
+    },
+    "checkoutDisabled": {
+     "text": "الدفع غير مفعّل",
+     "status": "approved"
+    },
+    "checkoutFailed": {
+     "text": "تعذّر إرسال الطلب — حاول مجدداً.",
+     "status": "approved"
+    },
+    "checkoutInstapayHandle": {
+     "text": "عنوان InstaPay",
+     "status": "approved"
+    },
+    "checkoutName": {
+     "text": "الاسم",
+     "status": "approved"
+    },
+    "checkoutNoMethods": {
+     "text": "لا توجد طرق دفع مفعّلة حالياً",
+     "status": "approved"
+    },
+    "checkoutPaidBtn": {
+     "text": "دفعت",
+     "status": "approved"
+    },
+    "checkoutPhone": {
+     "text": "رقم التليفون",
+     "status": "approved"
+    },
+    "checkoutSuccess": {
+     "text": "تم تسجيل طلبك — بانتظار تأكيد المالك.",
+     "status": "approved"
+    },
+    "checkoutTitle": {
+     "text": "الدفع",
+     "status": "approved"
+    },
+    "booked": {
+     "text": "تم تسجيل طلب حجز التذكرة!",
+     "status": "approved"
+    },
     "navExplore": {
      "text": "استكشف",
      "status": "approved"
@@ -35005,10 +35046,6 @@ window.MG_SEED = {
      "text": "Book ticket",
      "status": "approved"
     },
-    "booked": {
-     "text": "Ticket booking recorded!",
-     "status": "approved"
-    },
     "addedTrip": {
      "text": "Added to your trip plan",
      "status": "approved"
@@ -35255,6 +35292,10 @@ window.MG_SEED = {
     },
     "featuredPaid": {
      "text": "Featured / paid place ⭐",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "Featured ⭐",
      "status": "approved"
     },
     "confirmDel": {
@@ -35641,6 +35682,62 @@ window.MG_SEED = {
      "text": "Loading the real map…",
      "status": "approved"
     },
+    "appLockedMsg": {
+     "text": "MasrGuide is currently closed for maintenance — please check back later.",
+     "status": "approved"
+    },
+    "appLockedTitle": {
+     "text": "The app is temporarily closed",
+     "status": "approved"
+    },
+    "checkoutChoosePlan": {
+     "text": "Choose a plan first",
+     "status": "approved"
+    },
+    "checkoutConfirmBtn": {
+     "text": "Confirm order",
+     "status": "approved"
+    },
+    "checkoutDisabled": {
+     "text": "Payment is not enabled",
+     "status": "approved"
+    },
+    "checkoutFailed": {
+     "text": "Could not send the order — please try again.",
+     "status": "approved"
+    },
+    "checkoutInstapayHandle": {
+     "text": "InstaPay address",
+     "status": "approved"
+    },
+    "checkoutName": {
+     "text": "Name",
+     "status": "approved"
+    },
+    "checkoutNoMethods": {
+     "text": "No payment methods are enabled right now",
+     "status": "approved"
+    },
+    "checkoutPaidBtn": {
+     "text": "I paid",
+     "status": "approved"
+    },
+    "checkoutPhone": {
+     "text": "Phone number",
+     "status": "approved"
+    },
+    "checkoutSuccess": {
+     "text": "Your order was recorded — awaiting the owner's confirmation.",
+     "status": "approved"
+    },
+    "checkoutTitle": {
+     "text": "Checkout",
+     "status": "approved"
+    },
+    "booked": {
+     "text": "Ticket booking recorded!",
+     "status": "approved"
+    },
     "navExplore": {
      "text": "Explore",
      "status": "approved"
@@ -35891,10 +35988,6 @@ window.MG_SEED = {
      "text": "Réserver un billet",
      "status": "approved"
     },
-    "booked": {
-     "text": "Demande de réservation enregistrée !",
-     "status": "approved"
-    },
     "addedTrip": {
      "text": "Ajouté à votre itinéraire",
      "status": "approved"
@@ -36141,6 +36234,10 @@ window.MG_SEED = {
     },
     "featuredPaid": {
      "text": "Lieu à la une / payant ⭐",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "À la une ⭐",
      "status": "approved"
     },
     "confirmDel": {
@@ -36527,6 +36624,62 @@ window.MG_SEED = {
      "text": "Chargement de la carte réelle…",
      "status": "approved"
     },
+    "appLockedMsg": {
+     "text": "MasrGuide est actuellement fermé pour maintenance — revenez plus tard.",
+     "status": "approved"
+    },
+    "appLockedTitle": {
+     "text": "L'application est temporairement fermée",
+     "status": "approved"
+    },
+    "checkoutChoosePlan": {
+     "text": "Choisissez d'abord une formule",
+     "status": "approved"
+    },
+    "checkoutConfirmBtn": {
+     "text": "Confirmer la commande",
+     "status": "approved"
+    },
+    "checkoutDisabled": {
+     "text": "Le paiement n'est pas activé",
+     "status": "approved"
+    },
+    "checkoutFailed": {
+     "text": "Impossible d'envoyer la commande — veuillez réessayer.",
+     "status": "approved"
+    },
+    "checkoutInstapayHandle": {
+     "text": "Adresse InstaPay",
+     "status": "approved"
+    },
+    "checkoutName": {
+     "text": "Nom",
+     "status": "approved"
+    },
+    "checkoutNoMethods": {
+     "text": "Aucun moyen de paiement n'est activé pour le moment",
+     "status": "approved"
+    },
+    "checkoutPaidBtn": {
+     "text": "J'ai payé",
+     "status": "approved"
+    },
+    "checkoutPhone": {
+     "text": "Numéro de téléphone",
+     "status": "approved"
+    },
+    "checkoutSuccess": {
+     "text": "Votre commande a été enregistrée — en attente de confirmation du propriétaire.",
+     "status": "approved"
+    },
+    "checkoutTitle": {
+     "text": "Paiement",
+     "status": "approved"
+    },
+    "booked": {
+     "text": "Demande de réservation enregistrée !",
+     "status": "approved"
+    },
     "navExplore": {
      "text": "Explorer",
      "status": "approved"
@@ -36777,10 +36930,6 @@ window.MG_SEED = {
      "text": "Ticket buchen",
      "status": "approved"
     },
-    "booked": {
-     "text": "Ticketbuchung erfasst!",
-     "status": "approved"
-    },
     "addedTrip": {
      "text": "Zum Reiseplan hinzugefügt",
      "status": "approved"
@@ -37027,6 +37176,10 @@ window.MG_SEED = {
     },
     "featuredPaid": {
      "text": "Empfohlener / bezahlter Ort ⭐",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "Empfohlen ⭐",
      "status": "approved"
     },
     "confirmDel": {
@@ -37413,6 +37566,62 @@ window.MG_SEED = {
      "text": "Echte Karte wird geladen…",
      "status": "approved"
     },
+    "appLockedMsg": {
+     "text": "MasrGuide ist derzeit wegen Wartung geschlossen — bitte schauen Sie später wieder vorbei.",
+     "status": "approved"
+    },
+    "appLockedTitle": {
+     "text": "Die App ist vorübergehend geschlossen",
+     "status": "approved"
+    },
+    "checkoutChoosePlan": {
+     "text": "Wählen Sie zuerst einen Tarif",
+     "status": "approved"
+    },
+    "checkoutConfirmBtn": {
+     "text": "Bestellung bestätigen",
+     "status": "approved"
+    },
+    "checkoutDisabled": {
+     "text": "Zahlung ist nicht aktiviert",
+     "status": "approved"
+    },
+    "checkoutFailed": {
+     "text": "Die Bestellung konnte nicht gesendet werden — bitte erneut versuchen.",
+     "status": "approved"
+    },
+    "checkoutInstapayHandle": {
+     "text": "InstaPay-Adresse",
+     "status": "approved"
+    },
+    "checkoutName": {
+     "text": "Name",
+     "status": "approved"
+    },
+    "checkoutNoMethods": {
+     "text": "Derzeit ist keine Zahlungsmethode aktiviert",
+     "status": "approved"
+    },
+    "checkoutPaidBtn": {
+     "text": "Ich habe bezahlt",
+     "status": "approved"
+    },
+    "checkoutPhone": {
+     "text": "Telefonnummer",
+     "status": "approved"
+    },
+    "checkoutSuccess": {
+     "text": "Ihre Bestellung wurde erfasst — sie wartet auf die Bestätigung des Eigentümers.",
+     "status": "approved"
+    },
+    "checkoutTitle": {
+     "text": "Zahlung",
+     "status": "approved"
+    },
+    "booked": {
+     "text": "Ticketbuchung erfasst!",
+     "status": "approved"
+    },
     "navExplore": {
      "text": "Entdecken",
      "status": "approved"
@@ -37663,10 +37872,6 @@ window.MG_SEED = {
      "text": "Reservar entrada",
      "status": "approved"
     },
-    "booked": {
-     "text": "¡Reserva de entrada registrada!",
-     "status": "approved"
-    },
     "addedTrip": {
      "text": "Añadido a tu plan de viaje",
      "status": "approved"
@@ -37913,6 +38118,10 @@ window.MG_SEED = {
     },
     "featuredPaid": {
      "text": "Lugar destacado / de pago ⭐",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "Destacado ⭐",
      "status": "approved"
     },
     "confirmDel": {
@@ -38299,6 +38508,62 @@ window.MG_SEED = {
      "text": "Cargando el mapa real…",
      "status": "approved"
     },
+    "appLockedMsg": {
+     "text": "MasrGuide está cerrado actualmente por mantenimiento. Vuelva más tarde.",
+     "status": "approved"
+    },
+    "appLockedTitle": {
+     "text": "La aplicación está cerrada temporalmente",
+     "status": "approved"
+    },
+    "checkoutChoosePlan": {
+     "text": "Elija primero un plan",
+     "status": "approved"
+    },
+    "checkoutConfirmBtn": {
+     "text": "Confirmar pedido",
+     "status": "approved"
+    },
+    "checkoutDisabled": {
+     "text": "El pago no está activado",
+     "status": "approved"
+    },
+    "checkoutFailed": {
+     "text": "No se pudo enviar el pedido. Inténtelo de nuevo.",
+     "status": "approved"
+    },
+    "checkoutInstapayHandle": {
+     "text": "Dirección de InstaPay",
+     "status": "approved"
+    },
+    "checkoutName": {
+     "text": "Nombre",
+     "status": "approved"
+    },
+    "checkoutNoMethods": {
+     "text": "No hay métodos de pago activados en este momento",
+     "status": "approved"
+    },
+    "checkoutPaidBtn": {
+     "text": "Ya pagué",
+     "status": "approved"
+    },
+    "checkoutPhone": {
+     "text": "Número de teléfono",
+     "status": "approved"
+    },
+    "checkoutSuccess": {
+     "text": "Su pedido quedó registrado — a la espera de la confirmación del propietario.",
+     "status": "approved"
+    },
+    "checkoutTitle": {
+     "text": "Pago",
+     "status": "approved"
+    },
+    "booked": {
+     "text": "¡Reserva de entrada registrada!",
+     "status": "approved"
+    },
     "navExplore": {
      "text": "Explorar",
      "status": "approved"
@@ -38549,10 +38814,6 @@ window.MG_SEED = {
      "text": "Prenota un biglietto",
      "status": "approved"
     },
-    "booked": {
-     "text": "Prenotazione registrata!",
-     "status": "approved"
-    },
     "addedTrip": {
      "text": "Aggiunto al tuo piano di viaggio",
      "status": "approved"
@@ -38799,6 +39060,10 @@ window.MG_SEED = {
     },
     "featuredPaid": {
      "text": "Luogo in evidenza / a pagamento ⭐",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "In evidenza ⭐",
      "status": "approved"
     },
     "confirmDel": {
@@ -39185,6 +39450,62 @@ window.MG_SEED = {
      "text": "Caricamento della mappa reale…",
      "status": "approved"
     },
+    "appLockedMsg": {
+     "text": "MasrGuide è attualmente chiuso per manutenzione. Torna più tardi.",
+     "status": "approved"
+    },
+    "appLockedTitle": {
+     "text": "L'app è temporaneamente chiusa",
+     "status": "approved"
+    },
+    "checkoutChoosePlan": {
+     "text": "Scegli prima un piano",
+     "status": "approved"
+    },
+    "checkoutConfirmBtn": {
+     "text": "Conferma ordine",
+     "status": "approved"
+    },
+    "checkoutDisabled": {
+     "text": "Il pagamento non è attivo",
+     "status": "approved"
+    },
+    "checkoutFailed": {
+     "text": "Impossibile inviare l'ordine. Riprova.",
+     "status": "approved"
+    },
+    "checkoutInstapayHandle": {
+     "text": "Indirizzo InstaPay",
+     "status": "approved"
+    },
+    "checkoutName": {
+     "text": "Nome",
+     "status": "approved"
+    },
+    "checkoutNoMethods": {
+     "text": "Nessun metodo di pagamento è attivo al momento",
+     "status": "approved"
+    },
+    "checkoutPaidBtn": {
+     "text": "Ho pagato",
+     "status": "approved"
+    },
+    "checkoutPhone": {
+     "text": "Numero di telefono",
+     "status": "approved"
+    },
+    "checkoutSuccess": {
+     "text": "Il tuo ordine è stato registrato — in attesa di conferma del proprietario.",
+     "status": "approved"
+    },
+    "checkoutTitle": {
+     "text": "Pagamento",
+     "status": "approved"
+    },
+    "booked": {
+     "text": "Prenotazione registrata!",
+     "status": "approved"
+    },
     "navExplore": {
      "text": "Esplora",
      "status": "approved"
@@ -39435,10 +39756,6 @@ window.MG_SEED = {
      "text": "Забронировать билет",
      "status": "approved"
     },
-    "booked": {
-     "text": "Бронирование билета записано!",
-     "status": "approved"
-    },
     "addedTrip": {
      "text": "Добавлено в план поездки",
      "status": "approved"
@@ -39685,6 +40002,10 @@ window.MG_SEED = {
     },
     "featuredPaid": {
      "text": "Избранное / платное место ⭐",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "Избранное ⭐",
      "status": "approved"
     },
     "confirmDel": {
@@ -40071,6 +40392,62 @@ window.MG_SEED = {
      "text": "Загрузка настоящей карты…",
      "status": "approved"
     },
+    "appLockedMsg": {
+     "text": "MasrGuide в настоящее время закрыт на обслуживание. Зайдите позже.",
+     "status": "approved"
+    },
+    "appLockedTitle": {
+     "text": "Приложение временно закрыто",
+     "status": "approved"
+    },
+    "checkoutChoosePlan": {
+     "text": "Сначала выберите план",
+     "status": "approved"
+    },
+    "checkoutConfirmBtn": {
+     "text": "Подтвердить заказ",
+     "status": "approved"
+    },
+    "checkoutDisabled": {
+     "text": "Оплата не включена",
+     "status": "approved"
+    },
+    "checkoutFailed": {
+     "text": "Не удалось отправить заказ — попробуйте ещё раз.",
+     "status": "approved"
+    },
+    "checkoutInstapayHandle": {
+     "text": "Адрес InstaPay",
+     "status": "approved"
+    },
+    "checkoutName": {
+     "text": "Имя",
+     "status": "approved"
+    },
+    "checkoutNoMethods": {
+     "text": "Сейчас нет включённых способов оплаты",
+     "status": "approved"
+    },
+    "checkoutPaidBtn": {
+     "text": "Я оплатил",
+     "status": "approved"
+    },
+    "checkoutPhone": {
+     "text": "Номер телефона",
+     "status": "approved"
+    },
+    "checkoutSuccess": {
+     "text": "Ваш заказ записан — ожидает подтверждения владельца.",
+     "status": "approved"
+    },
+    "checkoutTitle": {
+     "text": "Оплата",
+     "status": "approved"
+    },
+    "booked": {
+     "text": "Бронирование билета записано!",
+     "status": "approved"
+    },
     "navExplore": {
      "text": "Открыть",
      "status": "approved"
@@ -40321,10 +40698,6 @@ window.MG_SEED = {
      "text": "预订门票",
      "status": "approved"
     },
-    "booked": {
-     "text": "门票预订已记录！",
-     "status": "approved"
-    },
     "addedTrip": {
      "text": "已添加到行程计划",
      "status": "approved"
@@ -40571,6 +40944,10 @@ window.MG_SEED = {
     },
     "featuredPaid": {
      "text": "精选/付费景点 ⭐",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "精选 ⭐",
      "status": "approved"
     },
     "confirmDel": {
@@ -40957,6 +41334,62 @@ window.MG_SEED = {
      "text": "正在加载真实地图…",
      "status": "approved"
     },
+    "appLockedMsg": {
+     "text": "MasrGuide 目前因维护而关闭，请稍后再来。",
+     "status": "approved"
+    },
+    "appLockedTitle": {
+     "text": "应用暂时关闭",
+     "status": "approved"
+    },
+    "checkoutChoosePlan": {
+     "text": "请先选择套餐",
+     "status": "approved"
+    },
+    "checkoutConfirmBtn": {
+     "text": "确认订单",
+     "status": "approved"
+    },
+    "checkoutDisabled": {
+     "text": "支付未启用",
+     "status": "approved"
+    },
+    "checkoutFailed": {
+     "text": "无法发送订单——请重试。",
+     "status": "approved"
+    },
+    "checkoutInstapayHandle": {
+     "text": "InstaPay 地址",
+     "status": "approved"
+    },
+    "checkoutName": {
+     "text": "姓名",
+     "status": "approved"
+    },
+    "checkoutNoMethods": {
+     "text": "目前没有启用的支付方式",
+     "status": "approved"
+    },
+    "checkoutPaidBtn": {
+     "text": "我已付款",
+     "status": "approved"
+    },
+    "checkoutPhone": {
+     "text": "电话号码",
+     "status": "approved"
+    },
+    "checkoutSuccess": {
+     "text": "您的订单已记录——等待店主确认。",
+     "status": "approved"
+    },
+    "checkoutTitle": {
+     "text": "支付",
+     "status": "approved"
+    },
+    "booked": {
+     "text": "门票预订已记录！",
+     "status": "approved"
+    },
     "navExplore": {
      "text": "探索",
      "status": "approved"
@@ -41207,10 +41640,6 @@ window.MG_SEED = {
      "text": "チケットを予約",
      "status": "approved"
     },
-    "booked": {
-     "text": "チケット予約を記録しました！",
-     "status": "approved"
-    },
     "addedTrip": {
      "text": "旅行プランに追加しました",
      "status": "approved"
@@ -41457,6 +41886,10 @@ window.MG_SEED = {
     },
     "featuredPaid": {
      "text": "注目のスポット / 有料 ⭐",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "注目 ⭐",
      "status": "approved"
     },
     "confirmDel": {
@@ -41843,6 +42276,62 @@ window.MG_SEED = {
      "text": "実際の地図を読み込み中…",
      "status": "approved"
     },
+    "appLockedMsg": {
+     "text": "MasrGuide は現在メンテナンスのため閉鎖されています。後ほどまたお越しください。",
+     "status": "approved"
+    },
+    "appLockedTitle": {
+     "text": "アプリは一時的に閉鎖されています",
+     "status": "approved"
+    },
+    "checkoutChoosePlan": {
+     "text": "まずプランを選択してください",
+     "status": "approved"
+    },
+    "checkoutConfirmBtn": {
+     "text": "注文を確定",
+     "status": "approved"
+    },
+    "checkoutDisabled": {
+     "text": "お支払いは有効になっていません",
+     "status": "approved"
+    },
+    "checkoutFailed": {
+     "text": "注文を送信できませんでした——もう一度お試しください。",
+     "status": "approved"
+    },
+    "checkoutInstapayHandle": {
+     "text": "InstaPay アドレス",
+     "status": "approved"
+    },
+    "checkoutName": {
+     "text": "名前",
+     "status": "approved"
+    },
+    "checkoutNoMethods": {
+     "text": "現在有効な支払い方法はありません",
+     "status": "approved"
+    },
+    "checkoutPaidBtn": {
+     "text": "支払いました",
+     "status": "approved"
+    },
+    "checkoutPhone": {
+     "text": "電話番号",
+     "status": "approved"
+    },
+    "checkoutSuccess": {
+     "text": "ご注文を記録しました——オーナーの確認をお待ちください。",
+     "status": "approved"
+    },
+    "checkoutTitle": {
+     "text": "お支払い",
+     "status": "approved"
+    },
+    "booked": {
+     "text": "チケット予約を記録しました！",
+     "status": "approved"
+    },
     "navExplore": {
      "text": "探す",
      "status": "approved"
@@ -42093,10 +42582,6 @@ window.MG_SEED = {
      "text": "Bilet ayırt",
      "status": "approved"
     },
-    "booked": {
-     "text": "Bilet rezervasyonu kaydedildi!",
-     "status": "approved"
-    },
     "addedTrip": {
      "text": "Seyahat planınıza eklendi",
      "status": "approved"
@@ -42343,6 +42828,10 @@ window.MG_SEED = {
     },
     "featuredPaid": {
      "text": "Öne çıkan / ücretli yer ⭐",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "Öne çıkan ⭐",
      "status": "approved"
     },
     "confirmDel": {
@@ -42729,6 +43218,62 @@ window.MG_SEED = {
      "text": "Gerçek harita yükleniyor…",
      "status": "approved"
     },
+    "appLockedMsg": {
+     "text": "MasrGuide şu anda bakım nedeniyle kapalı. Lütfen daha sonra tekrar kontrol edin.",
+     "status": "approved"
+    },
+    "appLockedTitle": {
+     "text": "Uygulama geçici olarak kapalı",
+     "status": "approved"
+    },
+    "checkoutChoosePlan": {
+     "text": "Önce bir plan seçin",
+     "status": "approved"
+    },
+    "checkoutConfirmBtn": {
+     "text": "Siparişi onayla",
+     "status": "approved"
+    },
+    "checkoutDisabled": {
+     "text": "Ödeme etkin değil",
+     "status": "approved"
+    },
+    "checkoutFailed": {
+     "text": "Sipariş gönderilemedi — lütfen tekrar deneyin.",
+     "status": "approved"
+    },
+    "checkoutInstapayHandle": {
+     "text": "InstaPay adresi",
+     "status": "approved"
+    },
+    "checkoutName": {
+     "text": "Ad",
+     "status": "approved"
+    },
+    "checkoutNoMethods": {
+     "text": "Şu anda etkin bir ödeme yöntemi yok",
+     "status": "approved"
+    },
+    "checkoutPaidBtn": {
+     "text": "Ödedim",
+     "status": "approved"
+    },
+    "checkoutPhone": {
+     "text": "Telefon numarası",
+     "status": "approved"
+    },
+    "checkoutSuccess": {
+     "text": "Siparişiniz kaydedildi — sahibinin onayı bekleniyor.",
+     "status": "approved"
+    },
+    "checkoutTitle": {
+     "text": "Ödeme",
+     "status": "approved"
+    },
+    "booked": {
+     "text": "Bilet rezervasyonu kaydedildi!",
+     "status": "approved"
+    },
     "navExplore": {
      "text": "Keşfet",
      "status": "approved"
@@ -42979,10 +43524,6 @@ window.MG_SEED = {
      "text": "Reservar bilhete",
      "status": "approved"
     },
-    "booked": {
-     "text": "Reserva de bilhete registada!",
-     "status": "approved"
-    },
     "addedTrip": {
      "text": "Adicionado ao seu plano de viagem",
      "status": "approved"
@@ -43229,6 +43770,10 @@ window.MG_SEED = {
     },
     "featuredPaid": {
      "text": "Local em destaque / pago ⭐",
+     "status": "approved"
+    },
+    "featuredBadge": {
+     "text": "Em destaque ⭐",
      "status": "approved"
     },
     "confirmDel": {
@@ -43613,6 +44158,62 @@ window.MG_SEED = {
     },
     "mapLoading": {
      "text": "A carregar o mapa real…",
+     "status": "approved"
+    },
+    "appLockedMsg": {
+     "text": "O MasrGuide está fechado para manutenção. Volte mais tarde.",
+     "status": "approved"
+    },
+    "appLockedTitle": {
+     "text": "O aplicativo está temporariamente fechado",
+     "status": "approved"
+    },
+    "checkoutChoosePlan": {
+     "text": "Escolha primeiro um plano",
+     "status": "approved"
+    },
+    "checkoutConfirmBtn": {
+     "text": "Confirmar pedido",
+     "status": "approved"
+    },
+    "checkoutDisabled": {
+     "text": "O pagamento não está ativado",
+     "status": "approved"
+    },
+    "checkoutFailed": {
+     "text": "Não foi possível enviar o pedido. Tente novamente.",
+     "status": "approved"
+    },
+    "checkoutInstapayHandle": {
+     "text": "Endereço InstaPay",
+     "status": "approved"
+    },
+    "checkoutName": {
+     "text": "Nome",
+     "status": "approved"
+    },
+    "checkoutNoMethods": {
+     "text": "Nenhum método de pagamento está ativado no momento",
+     "status": "approved"
+    },
+    "checkoutPaidBtn": {
+     "text": "Já paguei",
+     "status": "approved"
+    },
+    "checkoutPhone": {
+     "text": "Número de telefone",
+     "status": "approved"
+    },
+    "checkoutSuccess": {
+     "text": "O seu pedido foi registado — a aguardar a confirmação do proprietário.",
+     "status": "approved"
+    },
+    "checkoutTitle": {
+     "text": "Pagamento",
+     "status": "approved"
+    },
+    "booked": {
+     "text": "Reserva de bilhete registada!",
      "status": "approved"
     },
     "navExplore": {
@@ -44009,22 +44610,26 @@ window.MG_SEED = {
     }
    },
    "packing": {
-    "historical": {
+    "cultural": {
      "ar": [
-      "حذاء مريح للمشي الطويل",
-      "كتاب أو دليل عن الآثار",
-      "نظارة شمس",
+      "حذاء مريح",
+      "كاميرا",
+      "دليل سياحي أو تطبيق",
       "قبعة شمس",
       "زجاجة ماء",
-      "كاميرا"
+      "حذاء مريح للمشي الطويل",
+      "كتاب أو دليل عن الآثار",
+      "نظارة شمس"
      ],
      "en": [
-      "Comfortable walking shoes",
-      "A guidebook about the monuments",
-      "Sunglasses",
+      "Comfortable shoes",
+      "Camera",
+      "Guidebook or app",
       "Sun hat",
       "Water bottle",
-      "Camera"
+      "Comfortable walking shoes",
+      "A guidebook about the monuments",
+      "Sunglasses"
      ]
     },
     "religious": {
@@ -44041,22 +44646,6 @@ window.MG_SEED = {
       "Comfortable walking shoes",
       "Water bottle",
       "Camera"
-     ]
-    },
-    "cultural": {
-     "ar": [
-      "حذاء مريح",
-      "كاميرا",
-      "دليل سياحي أو تطبيق",
-      "قبعة شمس",
-      "زجاجة ماء"
-     ],
-     "en": [
-      "Comfortable shoes",
-      "Camera",
-      "Guidebook or app",
-      "Sun hat",
-      "Water bottle"
      ]
     },
     "entertainment": {
@@ -44140,7 +44729,51 @@ window.MG_SEED = {
    "dataSource": "Ministry of Tourism and Antiquities / Egyptian Tourism Authority"
   },
   "payment": {
-   "mode": "free"
+   "mode": "free",
+   "instapayHandle": ""
+  },
+  "appLock": {
+   "locked": false
+  },
+  "paymentMethods": {
+   "methods": [
+    {
+     "id": "instapay",
+     "name": {
+      "ar": "InstaPay — تحويل يدوي",
+      "en": "InstaPay — manual transfer"
+     },
+     "instructions": {
+      "ar": "حوّل المبلغ إلى عنوان InstaPay التالي، ثم اضغط \"دفعت\".",
+      "en": "Transfer the amount to the following InstaPay address, then tap \"I paid\"."
+     },
+     "enabled": false
+    },
+    {
+     "id": "cash",
+     "name": {
+      "ar": "دفع نقدي",
+      "en": "Cash payment"
+     },
+     "instructions": {
+      "ar": "ادفع نقداً عند الاستلام / في المكان.",
+      "en": "Pay in cash on delivery / at the place."
+     },
+     "enabled": false
+    },
+    {
+     "id": "paymob",
+     "name": {
+      "ar": "Paymob — بطاقة عبر بوابة (لاحقاً)",
+      "en": "Paymob — card via gateway (later)"
+     },
+     "instructions": {
+      "ar": "تُفعَّل لاحقاً — لا مفاتيح محفوظة.",
+      "en": "Enabled later — no keys stored."
+     },
+     "enabled": false
+    }
+   ]
   },
   "booking": {
    "dailyCap": 5,

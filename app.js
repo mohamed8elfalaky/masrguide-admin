@@ -17,6 +17,7 @@ var COLLS = { places:'mg_places', services:'mg_services', categories:'mg_categor
   plans:'mg_plans', subscriptions:'mg_subscriptions', ratings:'mg_ratings',
   bookings:'mg_bookings', requests:'mg_requests', trips:'mg_trips', users:'mg_users', admins:'mg_admins',
   adStats:'mg_ad_stats', audit:'mg_audit', settings:'mg_settings', translations:'mg_translations',
+  orders:'mg_orders',
   devices:'mg_devices', accessCodes:'mg_access_codes', accessSessions:'mg_access_sessions',
   codeUses:'mg_code_uses', invites:'mg_invites', pages:'mg_pages', pageVersions:'mg_page_versions' };
 var OWNER_UID = 'rKUGHi6NZpRoKDBTPqeZamu8uWF2';
@@ -298,6 +299,11 @@ navRequests:{ar:'طلبات الحجز',en:'Booking requests'},
   passcodeSet2:{ar:'رمز مرور معيّن',en:'Passcode is set'},
   passcodeNotSet:{ar:'لم يُعيّن رمز مرور بعد.',en:'No passcode set yet.'},
   codeGen:{ar:'توليد أكواد اشتراك',en:'Generate subscription codes'},
+  codeGenList:{ar:'الأكواد المولّدة',en:'Generated codes'},
+  codeGenFailed:{ar:'فشل توليد الأكواد: ليس لديك صلاحية أو القواعد لم تُنشر بعد',en:'Failed to generate codes: you do not have permission, or the rules have not been published yet'},
+  codeCopyAll:{ar:'نسخ الكل',en:'Copy all'},
+  codeGenEmpty:{ar:'لا توجد أكواد بعد',en:'No codes yet'},
+  sessionsEmpty:{ar:'لا توجد جلسات بعد',en:'No sessions yet'},
   codeCount:{ar:'العدد',en:'Count'}, codeSingle:{ar:'استخدام واحد',en:'Single-use'},
   codeMulti:{ar:'متعدد الاستخدام',en:'Multi-use'}, codeExpiry:{ar:'تاريخ الانتهاء',en:'Expiry date'},
   codeMaxUses:{ar:'أقصى عدد استخدامات',en:'Max uses'}, codeLabel:{ar:'وصف الكود',en:'Code label'},
@@ -423,6 +429,30 @@ navRequests:{ar:'طلبات الحجز',en:'Booking requests'},
   featureTrips:{ar:'الرحلات',en:'Trips'}, featureAds:{ar:'الإعلانات',en:'Ads'},
   /* --- security screen --- */
   securityTitle:{ar:'الأمان',en:'Security'},
+  appLockTitle:{ar:'قفل تطبيق MasrGuide',en:'Lock the MasrGuide app'},
+  appLockNote:{ar:'لما يتفعل، الموقع العام يعرض شاشة "مغلق / تحت الصيانة" بدل المحتوى، وتقدر تفتحه تاني في أي وقت من هنا. للمالك فقط.',en:'When on, the public site shows a "Closed / under maintenance" screen instead of its content. You can reopen it anytime from here. Owner only.'},
+  appLockLocked:{ar:'مغلق حالياً (وضع الصيانة)',en:'Currently locked (maintenance mode)'},
+  appLockUnlocked:{ar:'مفتوح — الموقع يعمل عادي',en:'Open — the site works normally'},
+  appLockLock:{ar:'اقفل التطبيق',en:'Lock the app'},
+  appLockUnlock:{ar:'افتح التطبيق',en:'Unlock the app'},
+  payMethodsTitle:{ar:'طرق الدفع',en:'Payment methods'},
+  payMethodsNote:{ar:'كل الطرق مغلقة افتراضياً. فعّل الطريقة اللي تناسبك فقط — InstaPay يدوي والدفع النقدي أولاً، وPaymob لاحقاً.',en:'All methods are off by default. Enable only the methods you want — InstaPay manual and cash first, Paymob later.'},
+  payMethodOn:{ar:'مفعّلة',en:'Enabled'},
+  payMethodOff:{ar:'متوقفة',en:'Disabled'},
+  gatewayKeysTitle:{ar:'مفتاح بوابة Paymob',en:'Paymob gateway key'},
+  gatewayKeysNote:{ar:'لا يوجد مفتاح محفوظ هنا ولا في المستودع ولا في الشات. المفتاح يضاف عبر رابط vault عند موافقة المالك فقط.',en:'No key is stored here, in the repo, or in chat. The key is added via a vault link only upon the owner’s approval.'},
+  gatewayKeysPlaceholder:{ar:'يضاف عبر رابط vault عند موافقة المالك',en:'Added via vault link upon the owner’s approval'},
+  instapayHandleLabel:{ar:'عنوان InstaPay',en:'InstaPay address'},
+  instapayHandleNote:{ar:'يظهر للعميل في صفحة الدفع لما يختار InstaPay. فارغ افتراضياً — أضفه من هنا.',en:'Shown to the customer on the checkout page when they choose InstaPay. Empty by default — add it here.'},
+  ordersTitle:{ar:'الطلبات',en:'Orders'},
+  orderPending:{ar:'بانتظار التأكيد',en:'Pending confirmation'},
+  orderPaid:{ar:'مدفوع',en:'Paid'},
+  orderCancelled:{ar:'ملغي',en:'Cancelled'},
+  orderApprove:{ar:'تأكيد الدفع',en:'Confirm payment'},
+  orderReject:{ar:'رفض',en:'Reject'},
+  orderPlan:{ar:'الخطة',en:'Plan'},
+  orderMethod:{ar:'الطريقة',en:'Method'},
+  orderAmount:{ar:'المبلغ',en:'Amount'},
   emailVerified:{ar:'البريد موثّق',en:'Email verified'},
   emailNotVerified:{ar:'البريد غير موثّق',en:'Email not verified'},
   passwordPolicy:{ar:'سياسة كلمة المرور',en:'Password policy'},
@@ -454,7 +484,7 @@ function emptyData(){
   return { places:[], services:[], categories:[], partners:[], ads:[], sponsored:[],
     advertisers:[], plans:[], subscriptions:[], users:[], admins:[], ratings:[],
     bookings:[], requests:[], trips:[], audit:[], adStats:[], settings:{}, translations:{}, languages:[],
-    devices:[], accessCodes:[], accessSessions:[], codeUses:[], invites:[], pages:[], pageVersions:[] };
+    devices:[], accessCodes:[], accessSessions:[], codeUses:[], invites:[], pages:[], pageVersions:[], orders:[] };
 }
 function L(o){ if(!o) return ''; if(typeof o === 'string') return o; return o.ar || o.en || ''; }
 function fmt(n){ return Number(n||0).toLocaleString('en-US'); }
@@ -511,7 +541,7 @@ var PERM_MAP = { places:'places', services:'services', categories:'categories',
 function writeAllowed(key, id, action){
   if(S.isOwner) return true;
   if(key === 'settings'){
-    if(id === 'access' || id === 'payment' || id === 'navigation' || id === 'features') return false;
+    if(id === 'access' || id === 'payment' || id === 'appLock' || id === 'paymentMethods' || id === 'navigation' || id === 'features') return false;
     return canDo('settings', action === 'delete' ? 'delete' : 'edit');
   }
   var mod = PERM_MAP[key];
@@ -830,7 +860,7 @@ function loadAll(){
   var jobs = [];
   ['places','services','categories','partners','ads','sponsored','advertisers','plans',
    'subscriptions','ratings','bookings','trips','users','admins','adStats','audit',
-   'devices','accessCodes','accessSessions','codeUses','invites','pages','pageVersions','requests'
+   'devices','accessCodes','accessSessions','codeUses','invites','pages','pageVersions','requests','orders'
   ].forEach(function(key){
     jobs.push(FB.mod.getDocs(fcoll(COLLS[key])).then(function(qs){
       var arr = [];
@@ -963,7 +993,7 @@ function applyI18n(){
     var k = el.getAttribute('data-i18n');
     if(AI[k]) el.textContent = T(k);
   });
-  $('#btn-lang-toggle').textContent = uiLang === 'ar' ? 'English' : 'العربية';
+  $('#btn-lang-toggle').textContent = uiLang === 'ar' ? '🌐 English' : '🌐 العربية';
 }
 function showSection(sec){
   if(!canViewSection(sec)){
@@ -2260,12 +2290,35 @@ function renderSponsored(){
 function renderPayment(){
   var el = $('#sec-payment');
   var mode = (D.settings.payment && D.settings.payment.mode) || 'free';
+  var payMethods = (((D.settings.paymentMethods || {}).methods) || []).length ? D.settings.paymentMethods.methods : defaultPayMethods();
   el.innerHTML =
     '<div class="card"><h3>'+esc(T('paymentMode'))+'</h3>' +
     '<p class="msg">'+esc(T('paywallNote'))+'</p>' +
     '<div class="row"><button class="btn '+(mode==='free'?'primary':'')+'" id="pm-free" '+(canEdit()?'':'disabled')+'>'+esc(T('free'))+'</button>' +
     '<button class="btn '+(mode==='paid'?'primary':'')+'" id="pm-paid" '+(canEdit()?'':'disabled')+'>'+esc(T('paid'))+'</button></div>' +
     '<p class="muted small">'+esc(T('status'))+': <b>'+esc(mode)+'</b></p></div>' +
+    '<div class="card"><h3>'+esc(T('payMethodsTitle'))+'</h3><p class="muted small">'+esc(T('payMethodsNote'))+'</p>' +
+    payMethods.map(function(m){
+      return '<div class="form-grid" style="margin-top:10px"><div><label>'+esc(T('name'))+' (ar)</label><input id="pm-name-ar-'+m.id+'" value="'+escAttr((m.name&&m.name.ar)||'')+'"></div>' +
+      '<div><label>'+esc(T('name'))+' (en)</label><input id="pm-name-en-'+m.id+'" value="'+escAttr((m.name&&m.name.en)||'')+'" dir="ltr"></div>' +
+      '<div><label>التعليمات (ar)</label><input id="pm-instr-ar-'+m.id+'" value="'+escAttr((m.instructions&&m.instructions.ar)||'')+'"></div>' +
+      '<div><label>Instructions (en)</label><input id="pm-instr-en-'+m.id+'" value="'+escAttr((m.instructions&&m.instructions.en)||'')+'" dir="ltr"></div></div>' +
+      '<div class="row"><label><input type="checkbox" id="pm-on-'+m.id+'" '+(m.enabled?'checked':'')+'> '+esc(m.enabled?T('payMethodOn'):T('payMethodOff'))+'</label>' +
+      '<span class="pill '+(m.enabled?'on':'off')+'">'+esc(m.enabled?T('payMethodOn'):T('payMethodOff'))+'</span></div>';
+    }).join('') +
+    '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-pay-methods">'+esc(T('save'))+'</button></div></div>' +
+    '<div class="card"><h3>'+esc(T('instapayHandleLabel'))+'</h3><p class="muted small">'+esc(T('instapayHandleNote'))+'</p>' +
+    '<div class="form-grid"><div><label>'+esc(T('instapayHandleLabel'))+'</label><input id="pm-instapay-handle" dir="ltr" value="'+escAttr(((D.settings.payment||{}).instapayHandle)||'')+'" placeholder="username@instapay"></div></div>' +
+    '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-pay-handle">'+esc(T('save'))+'</button></div></div>' +
+    '<div class="card"><h3>'+esc(T('gatewayKeysTitle'))+'</h3><p class="muted small">'+esc(T('gatewayKeysNote'))+'</p>' +
+    '<div class="form-grid"><div><label>Paymob</label><input disabled value="" placeholder="'+escAttr(T('gatewayKeysPlaceholder'))+'" dir="ltr"></div></div></div>' +
+    '<div class="card"><h3>'+esc(T('ordersTitle'))+' ('+D.orders.length+')</h3>' +
+    (D.orders.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('date'))+'</th><th>'+esc(T('orderPlan'))+'</th><th>'+esc(T('orderMethod'))+'</th><th>'+esc(T('orderAmount'))+'</th><th>'+esc(T('status'))+'</th><th></th></tr>' +
+      D.orders.slice().sort(function(a,b){ return (b.createdAt||0)-(a.createdAt||0); }).map(function(o){
+        var st = o.status === 'paid' ? T('orderPaid') : (o.status === 'cancelled' ? T('orderCancelled') : T('orderPending'));
+        return '<tr><td>'+esc(new Date(o.createdAt||0).toISOString().slice(0,10))+'</td><td>'+esc(o.planName||o.planId||'')+'</td><td>'+esc(o.method||'')+'</td><td>'+esc(o.amount!=null?fmt(o.amount)+' EGP':'—')+'</td><td>'+esc(st)+'</td><td>' +
+        (o.status === 'pending' ? '<button class="btn primary" data-order-approve="'+escAttr(o.id)+'">'+esc(T('orderApprove'))+'</button> <button class="btn" data-order-reject="'+escAttr(o.id)+'">'+esc(T('orderReject'))+'</button>' : '') + '</td></tr>';
+      }).join('') + '</table></div>' : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>' +
     '<div id="pay-plans"></div>' +
     '<div class="card"><h3>'+esc(T('subscriptions'))+' ('+D.subscriptions.length+')</h3>' +
     (D.subscriptions.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('user'))+'</th><th>'+esc(T('plan'))+'</th><th>'+esc(T('status'))+'</th><th>'+esc(T('date'))+'</th></tr>' +
@@ -2304,12 +2357,47 @@ function renderPayment(){
     ],
     render: renderPayment
   });
+  $('#btn-pay-methods').onclick = function(){
+    var next = {methods: payMethods.map(function(m){
+      return {id:m.id,
+        name:{ar: (document.getElementById('pm-name-ar-'+m.id)||{}).value || (m.name&&m.name.ar) || '', en: (document.getElementById('pm-name-en-'+m.id)||{}).value || (m.name&&m.name.en) || ''},
+        instructions:{ar: (document.getElementById('pm-instr-ar-'+m.id)||{}).value || (m.instructions&&m.instructions.ar) || '', en: (document.getElementById('pm-instr-en-'+m.id)||{}).value || (m.instructions&&m.instructions.en) || ''},
+        enabled: !!((document.getElementById('pm-on-'+m.id)||{}).checked)};
+    })};
+    writeDoc('settings', 'paymentMethods', next, 'payment.methods').then(function(){ toast(T('saved')); renderPayment(); });
+  };
+  $('#btn-pay-handle').onclick = function(){
+    var cur = (D.settings.payment || {});
+    writeDoc('settings', 'payment', {mode: cur.mode || 'free', instapayHandle: (document.getElementById('pm-instapay-handle')||{}).value || ''}, 'payment.instapay').then(function(){ toast(T('saved')); renderPayment(); });
+  };
+  el.querySelectorAll('[data-order-approve]').forEach(function(b){
+    b.onclick = function(){
+      var o = findIn('orders', b.getAttribute('data-order-approve')); if(!o) return;
+      var data = Object.assign({}, o); delete data.id; data.status = 'paid';
+      writeDoc('orders', o.id, data, 'order.paid').then(function(){ toast(T('saved')); renderPayment(); });
+    };
+  });
+  el.querySelectorAll('[data-order-reject]').forEach(function(b){
+    b.onclick = function(){
+      var o = findIn('orders', b.getAttribute('data-order-reject')); if(!o) return;
+      var data = Object.assign({}, o); delete data.id; data.status = 'cancelled';
+      writeDoc('orders', o.id, data, 'order.cancelled').then(function(){ toast(T('saved')); renderPayment(); });
+    };
+  });
 }
 function setPaymentMode(mode){
-  writeDoc('settings', 'payment', {mode: mode}, 'update').then(function(){
-    D.settings.payment = {mode: mode};
+  var cur = (D.settings.payment || {});
+  writeDoc('settings', 'payment', {mode: mode, instapayHandle: cur.instapayHandle || ''}, 'payment.mode').then(function(){
+    D.settings.payment = {mode: mode, instapayHandle: cur.instapayHandle || ''};
     toast(T('saved')); renderPayment();
   }).catch(function(){});
+}
+function defaultPayMethods(){
+  return [
+    {id:'instapay', name:{ar:'InstaPay — تحويل يدوي', en:'InstaPay — manual transfer'}, instructions:{ar:'حوّل المبلغ إلى عنوان InstaPay التالي، ثم اضغط "دفعت".', en:'Transfer the amount to the following InstaPay address, then tap "I paid".'}, enabled:false},
+    {id:'cash', name:{ar:'دفع نقدي', en:'Cash payment'}, instructions:{ar:'ادفع نقداً عند الاستلام / في المكان.', en:'Pay in cash on delivery / at the place.'}, enabled:false},
+    {id:'paymob', name:{ar:'Paymob — بطاقة عبر بوابة (لاحقاً)', en:'Paymob — card via gateway (later)'}, instructions:{ar:'تُفعَّل لاحقاً — لا مفاتيح محفوظة.', en:'Enabled later — no keys stored.'}, enabled:false}
+  ];
 }
 
 /* ---------- languages & translations ---------- */
@@ -3331,9 +3419,23 @@ function renderAccess(){
   var el = $('#sec-access');
   if(!S.isOwner){ el.innerHTML = '<div class="card"><p class="msg err">'+esc(T('ownerOnly'))+'</p></div>'; return; }
   var acc = (D.settings && D.settings.access) || {};
+  var lock = (D.settings && D.settings.appLock) || {};
+  var locked = lock.locked === true;
   var mode = acc.mode || 'public';
   function modeRadio(v, label){
     return '<label style="display:block;margin:6px 0"><input type="radio" name="acc-mode" value="'+v+'"'+(mode===v?' checked':'')+'> '+esc(label)+'</label>';
+  }
+  /* Generated codes are shown once (only their hashes are stored), so they
+     live in S.lastGenCodes and are re-rendered by renderAccess() — the
+     post-success loadAll()+renderAccess() must NOT wipe them. */
+  function genCodesHTML(){
+    var codes = S.lastGenCodes || [];
+    if(!codes.length) return '';
+    return '<p class="muted">'+esc(T('codeShowOnce'))+'</p>' +
+      codes.map(function(c){
+        return '<div class="row"><input readonly dir="ltr" value="'+escAttr(c)+'"><button class="btn small" data-copy-code="'+escAttr(c)+'">'+esc(T('copy'))+'</button></div>';
+      }).join('') +
+      '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-copy-all">'+esc(T('codeCopyAll'))+'</button> <button class="btn" id="btn-gen-hide">'+esc(T('hide'))+'</button></div>';
   }
   el.innerHTML = '<div class="card"><h3>'+esc(T('accessTitle'))+'</h3>' +
     '<p class="muted small" style="white-space:pre-line">'+esc(T('accessNote'))+'</p>' +
@@ -3351,22 +3453,22 @@ function renderAccess(){
     '<div><label>'+esc(T('codeMaxUses'))+'</label><input id="acc-code-max" type="number" value="1" min="1"></div></div>' +
     '<div class="row" style="margin-top:10px"><label><input type="checkbox" id="acc-code-single" checked> '+esc(T('codeSingle'))+'</label>' +
     '<button class="btn primary" id="btn-acc-gen">'+esc(T('codeGenerate'))+'</button></div>' +
-    '<div id="acc-gen-out" style="margin-top:10px"></div></div>' +
-    '<div class="card"><h3>'+esc(T('codeGen'))+' ('+D.accessCodes.length+')</h3>' +
+    '<div id="acc-gen-out" style="margin-top:10px">'+genCodesHTML()+'</div></div>' +
+    '<div class="card"><h3>'+esc(T('codeGenList'))+' ('+D.accessCodes.length+')</h3>' +
     (D.accessCodes.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('codeLabel'))+'</th><th>'+esc(T('codeHash'))+'</th><th>'+esc(T('codeUses'))+'</th><th>'+esc(T('codeExpiry'))+'</th><th>'+esc(T('codeStatus'))+'</th><th>'+esc(T('actions'))+'</th></tr>' +
     D.accessCodes.map(function(c){
       var st = c.revoked ? T('codeRevoked') : (c.expiresAt && c.expiresAt < Date.now() ? T('codeExpired') : ((c.maxUses && (c.uses||0) >= c.maxUses) ? T('codeUsedUp') : T('inviteActive')));
       return '<tr><td>'+esc(c.label||'')+'</td><td dir="ltr">'+esc(String(c.id||'').slice(0,12))+'</td><td>'+esc(String(c.uses||0)+' / '+String(c.maxUses||'∞'))+'</td><td>'+esc(fmtDateShort(c.expiresAt))+'</td><td>'+esc(st)+'</td>' +
         '<td>'+(c.revoked ? '<button class="btn small" data-code-enable="'+escAttr(c.id)+'">'+esc(T('codeEnable'))+'</button> ' : '<button class="btn small danger" data-code-revoke="'+escAttr(c.id)+'">'+esc(T('codeRevoke'))+'</button> ') +
         '<button class="btn small danger" data-code-del="'+escAttr(c.id)+'">'+esc(T('del'))+'</button></td></tr>';
-    }).join('') + '</table></div>' : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>' +
+    }).join('') + '</table></div>' : '<p class="empty-state">🔑 '+esc(T('codeGenEmpty'))+'</p>') + '</div>' +
     '<div class="card"><h3>'+esc(T('sessions'))+' ('+D.accessSessions.length+')</h3>' +
     (D.accessSessions.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('sessionDevice'))+'</th><th>'+esc(T('accessTitle'))+'</th><th>'+esc(T('date'))+'</th><th>'+esc(T('sessionExpires'))+'</th><th>'+esc(T('codeStatus'))+'</th><th>'+esc(T('actions'))+'</th></tr>' +
     D.accessSessions.map(function(s){
       var st = s.revoked ? T('sessionRevoked') : (s.expiresAt && s.expiresAt < Date.now() ? T('codeExpired') : T('active'));
       return '<tr><td dir="ltr">'+esc(shortId(s.deviceId||s.id))+'</td><td>'+esc(s.mode||'')+'</td><td>'+esc(fmtDate(s.createdAt))+'</td><td>'+esc(fmtDate(s.expiresAt))+'</td><td>'+esc(st)+'</td>' +
         '<td>'+(s.revoked ? '' : '<button class="btn small danger" data-sess-revoke="'+escAttr(s.id)+'">'+esc(T('sessionRevoke'))+'</button>')+'</td></tr>';
-    }).join('') + '</table></div>' : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>' +
+    }).join('') + '</table></div>' : '<p class="empty-state">👥 '+esc(T('sessionsEmpty'))+'</p>') + '</div>' +
     '<div class="card"><h3>'+esc(T('hideForgot'))+'</h3>' +
     '<p class="muted small">'+esc(T('hideForgotNote'))+'</p>' +
     '<label><input type="checkbox" id="acc-hide-forgot"'+(acc.hideForgotPassword?' checked':'')+'> '+esc(T('hideForgot'))+'</label>' +
@@ -3379,6 +3481,21 @@ function renderAccess(){
     var next = Object.assign({}, acc); next.mode = v;
     writeDoc('settings', 'access', next, 'access.mode').then(function(){ toast(T('accessModeSaved')); renderAccess(); });
   };
+  $$('[data-copy-code]').forEach(function(b){
+    b.onclick = function(){
+      var v = b.getAttribute('data-copy-code');
+      if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(v).then(function(){ toast(T('codeCopied')); });
+      else toast(T('codeCopied'));
+    };
+  });
+  var copyAll = $('#btn-copy-all');
+  if(copyAll) copyAll.onclick = function(){
+    var txt = (S.lastGenCodes || []).join('\n');
+    if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function(){ toast(T('codeCopied')); });
+    else toast(T('codeCopied'));
+  };
+  var hideGen = $('#btn-gen-hide');
+  if(hideGen) hideGen.onclick = function(){ S.lastGenCodes = []; renderAccess(); };
   $('#btn-acc-pass').onclick = function(){
     var p1 = $('#acc-pass1').value, p2 = $('#acc-pass2').value;
     if(p1.length < 8){ toast(T('passcodeShort')); return; }
@@ -3391,11 +3508,13 @@ function renderAccess(){
       .catch(function(){ toast(T('passcodeShort')); });
   };
   $('#btn-acc-gen').onclick = function(){
+    var btn = $('#btn-acc-gen');
     var count = parseInt($('#acc-code-count').value || '5', 10) || 5;
     var label = $('#acc-code-label').value || '';
     var expVal = $('#acc-code-exp').value;
     var maxUses = $('#acc-code-single').checked ? 1 : (parseInt($('#acc-code-max').value || '1', 10) || 1);
     var out = $('#acc-gen-out');
+    btn.disabled = true;
     out.innerHTML = '<p class="muted">'+esc(T('codeShowOnce'))+'</p><div id="acc-gen-list"></div>';
     var plain = [];
     var chain = Promise.resolve();
@@ -3414,18 +3533,12 @@ function renderAccess(){
       })();
     }
     chain.then(function(){
-      var list = $('#acc-gen-list');
-      if(list) list.innerHTML = plain.map(function(c){
-        return '<div class="row"><input readonly dir="ltr" value="'+escAttr(c)+'"><button class="btn small" data-copy-code="'+escAttr(c)+'">'+esc(T('copy'))+'</button></div>';
-      }).join('');
-      $$('[data-copy-code]').forEach(function(b){
-        b.onclick = function(){
-          var v = b.getAttribute('data-copy-code');
-          if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(v).then(function(){ toast(T('codeCopied')); });
-          else toast(T('codeCopied'));
-        };
-      });
+      S.lastGenCodes = plain.slice();
       loadAll().then(function(){ renderAccess(); });
+    }).catch(function(err){
+      var code = (err && (err.code || err.message)) ? String(err.code || err.message) : '';
+      out.innerHTML = '<p class="msg err">'+esc(T('codeGenFailed')) + (code ? ' ('+esc(code)+')' : '') + '</p>';
+      btn.disabled = false;
     });
   };
   el.querySelectorAll('[data-code-revoke],[data-code-enable]').forEach(function(b){
@@ -3544,6 +3657,9 @@ function renderSecurity(){
     '<div class="card"><h3>'+esc(T('sessionTimeout'))+'</h3><p class="muted small">'+esc(T('sessionTimeoutNote'))+'</p>' +
     '<div class="form-grid"><div><label>'+esc(T('sessionTimeout'))+'</label><input id="sec-timeout" type="number" value="'+escAttr(String(acc.sessionTimeoutMin || 30))+'" min="5" max="480"></div></div>' +
     '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-sec-timeout">'+esc(T('save'))+'</button></div></div>' +
+    '<div class="card"><h3>'+esc(T('appLockTitle'))+'</h3><p class="muted small">'+esc(T('appLockNote'))+'</p>' +
+    '<p>'+esc(locked ? T('appLockLocked') : T('appLockUnlocked')) + (lock.lockedAt ? ' — ' + esc(String(lock.lockedAt).slice(0,16).replace('T',' ')) : '') + '</p>' +
+    '<div class="row"><button class="btn '+(locked?'':'primary')+'" id="btn-app-lock">'+esc(locked ? T('appLockUnlock') : T('appLockLock'))+'</button></div></div>' +
     '<div class="card"><h3>'+esc(T('passwordPolicy'))+'</h3><p class="muted small">'+esc(T('passwordPolicyNote'))+'</p></div>' +
     '<div class="card"><h3>App Check</h3><p class="muted small">'+esc(T('appCheckNote'))+'</p></div>' +
     '<div class="card"><h3>'+esc(T('navAudit'))+'</h3><div class="row"><button class="btn" id="btn-sec-audit">'+esc(T('navAudit'))+'</button></div></div>';
@@ -3558,6 +3674,10 @@ function renderSecurity(){
     var next = Object.assign({}, acc);
     next.sessionTimeoutMin = parseInt($('#sec-timeout').value || '30', 10) || 30;
     writeDoc('settings', 'access', next, 'access.security').then(function(){ toast(T('saved')); renderSecurity(); });
+  };
+  $('#btn-app-lock').onclick = function(){
+    var next = {locked: !locked, lockedAt: new Date().toISOString(), lockedBy: (S.user && S.user.email) || ''};
+    writeDoc('settings', 'appLock', next, locked ? 'app.unlock' : 'app.lock').then(function(){ toast(T('saved')); renderSecurity(); });
   };
   $('#btn-sec-audit').onclick = function(){ showSection('audit'); };
 }

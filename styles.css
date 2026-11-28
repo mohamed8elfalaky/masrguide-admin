@@ -113,3 +113,6 @@ tr.draft-row{background:#fffbeb}
    which overrides the UA [hidden]{display:none} rule — so the login view
    stayed visible after a successful login (step 5 "hang"). */
 [hidden]{display:none !important}
+
+/* ---------- empty state (nice empty tables) ---------- */
+.empty-state{text-align:center;color:#6b5d4f;border:1px dashed #d8cbb0;border-radius:12px;padding:22px 12px;margin:10px 0;background:#fffdf6}
