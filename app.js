@@ -1031,6 +1031,51 @@ function undoAudit(entry){
 }
 function stripId(o){ var c = Object.assign({}, o); delete c.id; return c; }
 
+/* ---------- one-document repair: cairo-tower (2026-11-28) ----------
+   The manager saved cairo-tower from the admin BEFORE the import /
+   Places-form full-replace fixes landed, so Firestore
+   mg_places/cairo-tower still holds the downgraded values
+   (coordsVerified 'approximate', prices nulled). The bundle
+   (seed-data.js) is correct. This targeted repair runs ONCE per page
+   session, chained after the post-login Firestore load, and rewrites
+   ONLY that one document — and only the 10 known fields — merged onto
+   the live doc so every other field (photos, desc, img, ...) is
+   preserved. It is NOT a general reseed: no other document is ever
+   touched, and when the doc already matches the seed nothing is
+   written at all. Guards: FB.ready only (never in local-seed fallback
+   mode), editor permission only (silent skip otherwise), once-flag. */
+var CT_REPAIR_FIELDS = ['coordsVerified','lat','lng','coordsSource','priceEg','priceForeign','priceStudent','priceChild','hours','source'];
+var ctRepairDone = false;
+function ctSame(a, b){
+  if(a === undefined) a = null;
+  if(b === undefined) b = null;
+  if(a === null || b === null) return a === b;
+  if(typeof a === 'object' || typeof b === 'object') return JSON.stringify(a) === JSON.stringify(b);
+  return a === b;
+}
+function repairCairoTower(){
+  if(ctRepairDone) return Promise.resolve(false);
+  ctRepairDone = true; // attempted at most once per page session
+  if(!FB.ready) return Promise.resolve(false); // local-seed fallback: no Firestore to write
+  if(!canEdit() || !writeAllowed('places','cairo-tower','update')) return Promise.resolve(false); // silent skip: no toast, no failed write
+  var seed = seedData();
+  var seedRec = seed && seed.places && seed.places.find(function(p){ return p.id === 'cairo-tower'; });
+  if(!seedRec) return Promise.resolve(false);
+  var seedFields = {};
+  CT_REPAIR_FIELDS.forEach(function(f){ seedFields[f] = (seedRec[f] === undefined ? null : seedRec[f]); });
+  var existing = findIn('places','cairo-tower');
+  if(!existing){
+    // Doc missing entirely: write the full seed record.
+    return writeDoc('places','cairo-tower', stripId(seedRec), 'place.repair')
+      .then(function(){ return true; }).catch(function(){ return false; });
+  }
+  var differs = CT_REPAIR_FIELDS.some(function(f){ return !ctSame(existing[f], seedFields[f]); });
+  if(!differs) return Promise.resolve(false); // already correct: write nothing
+  var repaired = Object.assign({}, existing, seedFields); // merge: every other field survives
+  return writeDoc('places','cairo-tower', stripId(repaired), 'place.repair')
+    .then(function(){ return true; }).catch(function(){ return false; });
+}
+
 /* ---------- navigation / i18n ---------- */
 function applyI18n(){
   document.documentElement.lang = uiLang;
@@ -1199,6 +1244,7 @@ function afterLoginSuccess(user, res){
       return runStep(3, 'Data', T('loginStepData'), function(){ return loadAll(); }).then(function(ok){
         dataOk = ok;
         if(!ok) return loadLocalSeed(); // enter with local/seed data now
+        return repairCairoTower(); // one-document cairo-tower repair (no-op when already correct)
       });
     })
     .then(function(){ return runStep(4, 'Audit', T('loginStepAudit'), function(){ writeAudit('auth.login', 'mg_admins/' + user.uid, null, {email:user.email, role:res.role}); }); })
@@ -1239,6 +1285,7 @@ function afterLoginSuccess(user, res){
         if(!dataOk){
           setTimeout(function(){
             loadAll().then(function(){
+              repairCairoTower(); // first attempt after a timed-out login load
               if(S.user){ hideDbBanner(); renderSection(S.sec); }
             });
           }, 5000);
@@ -4682,6 +4729,7 @@ document.addEventListener('DOMContentLoaded', boot);
 if(document.readyState !== 'loading') boot();
 window.MGADMIN = { get state(){ return S; }, get data(){ return D; }, T:T, showSection:showSection, loadAll:loadAll, writeDoc:writeDoc, deleteDoc:deleteDoc, undoAudit:undoAudit, signInWithTimeout:signInWithTimeout, afterLoginSuccess:afterLoginSuccess, checkAdmin:checkAdmin, writeAudit:writeAudit, enterApp:enterApp, validatePlaceRow:validatePlaceRow, rowToPlace:rowToPlace, trCompletion:trCompletion, seedImport:seedImport,
   sha256Hex:sha256Hex, genCode:genCode, parseUA:parseUA, validateInviteClaim:validateInviteClaim,
+  repairCairoTower:repairCairoTower,
   staffCan:staffCan, allowlistCheck:allowlistCheck, slugValid:slugValid, slugify:slugify,
   sanitizeHtml:sanitizeHtml, canDo:canDo, pageVisibleToPublic:pageVisibleToPublic,
   featureEnabled:featureEnabled, maybeAutoSeed:maybeAutoSeed, autoSeedDecision:autoSeedDecision,
