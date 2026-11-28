@@ -232,8 +232,21 @@ navRequests:{ar:'طلبات الحجز',en:'Booking requests'},
   views:{ar:'المشاهدات',en:'Views'}, clicks:{ar:'النقرات',en:'Clicks'},
   budget:{ar:'الميزانية',en:'Budget'}, priority:{ar:'الأولوية',en:'Priority'},
   logo:{ar:'الشعار (رابط)',en:'Logo (URL)'}, location:{ar:'الموقع',en:'Location'},
-  paymentMode:{ar:'وضع الدفع',en:'Payment mode'}, free:{ar:'مجاني',en:'Free'}, paid:{ar:'مدفوع',en:'Paid'},
+  paymentMode:{ar:'وضع الدفع',en:'Payment mode'}, payModeSummary:{ar:'وضع الدفع (ملخص)',en:'Payment mode (summary)'}, free:{ar:'مجاني',en:'Free'}, paid:{ar:'مدفوع',en:'Paid'},
   paywallNote:{ar:'لا توجد بوابة دفع مربوطة ولا أي أموال فعلية. هذا مفتاح وهيكل جاهز فقط؛ أي ربط دفع حقيقي يحتاج موافقة المالك.',en:'No payment provider is connected and no real money is involved. This is a switch and ready structure only; any real payment integration needs the owner’s approval.'},
+  paidEffectsTitle:{ar:'ماذا يغيّر الوضع المدفوع؟',en:'What does paid mode change?'},
+  paidEffectsIntro:{ar:'عندما يكون وضع الدفع «مدفوعاً»، يتغيّر الموقع العام كالتالي:',en:'When payment mode is "paid", the public site changes as follows:'},
+  paidEffBadge:{ar:'شارة «مميز» على بطاقات الأماكن تصبح «مدفوع».',en:'The "featured" badge on place cards becomes "paid".'},
+  paidEffPaywall:{ar:'يظهر قسم «خطط الاشتراك» في الصفحة الرئيسية — فقط إذا كان قسم paywall مضمّناً في أقسام الصفحة الرئيسية وكانت هناك خطة مفعّلة لها سعر.',en:'A "Subscription plans" block appears on the public home page — only if the paywall section is included in the homepage sections and there is an active plan with a price.'},
+  paidEffCheckout:{ar:'صفحة الدفع تعمل فقط في الوضع المدفوع، وفقط لطرق الدفع المفعّلة هنا (InstaPay / نقدي). إذا لم تفعّل أي طريقة، تظهر صفحة الدفع «معطّلة».',en:'Checkout works only in paid mode, and only for the payment methods enabled here (InstaPay / cash). If no method is enabled, checkout shows as "disabled".'},
+  paidFreeNote:{ar:'الوضع الحالي مجاني — لا يظهر أي أثر من آثار الوضع المدفوع للزوار.',en:'Current mode is free — none of the paid-mode effects are visible to visitors.'},
+  paidWarnNoPlan:{ar:'⚠️ الوضع مدفوع لكن لا توجد خطة مفعّلة لها سعر — قسم خطط الاشتراك سيظهر فارغاً للزوار.',en:'⚠️ Paid mode is on but there is no active plan with a price — the plans block will appear empty to visitors.'},
+  paidWarnNoMethod:{ar:'⚠️ الوضع مدفوع لكن لا توجد طريقة دفع مفعّلة — صفحة الدفع ستظهر «معطّلة» ولن يستطيع أي زائر إتمام الدفع.',en:'⚠️ Paid mode is on but no payment method is enabled — checkout will show as "disabled" and no visitor can complete a payment.'},
+  paidWarnNoPaywallSec:{ar:'⚠️ قسم خطط الاشتراك (paywall) غير مضمّن في أقسام الصفحة الرئيسية — لن يظهر قسم الخطط للزوار حتى لو كان الوضع مدفوعاً.',en:'⚠️ The plans (paywall) section is not included in the homepage sections — the plans block will not appear to visitors even in paid mode.'},
+  paidAddPaywallSec:{ar:'➕ أضف قسم خطط الاشتراك إلى الصفحة الرئيسية',en:'Add the plans section to the home page'},
+  paidWarnNoPrice:{ar:'⚠️ خطة بدون سعر — ستظهر للزوار بلا سعر: ',en:'⚠️ Plan without a price — it will show to visitors with no price: '},
+  planNoPrice:{ar:'⚠️ بدون سعر',en:'No price'},
+  planPriceRequired:{ar:'السعر مطلوب — أدخل سعر الخطة (ج.م) قبل الحفظ.',en:'Price is required — enter the plan price (EGP) before saving.'},
   plans:{ar:'خطط الاشتراك',en:'Subscription plans'}, planPrice:{ar:'السعر (ج.م)',en:'Price (EGP)'},
   durationDays:{ar:'المدة (أيام)',en:'Duration (days)'}, features:{ar:'المميزات',en:'Features'},
   paidAccess:{ar:'صلاحية المحتوى المدفوع',en:'Paid-content access'}, plan:{ar:'الخطة',en:'Plan'},
@@ -342,7 +355,7 @@ navRequests:{ar:'طلبات الحجز',en:'Booking requests'},
   codeMaxUses:{ar:'أقصى عدد استخدامات',en:'Max uses'}, codeLabel:{ar:'وصف الكود',en:'Code label'},
   codeGenerate:{ar:'توليد',en:'Generate'},
   codeShowOnce:{ar:'الأكواد التالية تظهر مرة واحدة فقط — انسخها الآن واحفظها في مكان آمن:',en:'The following codes are shown only once — copy them now and store them safely:'},
-  codeCopied:{ar:'تم النسخ',en:'Copied'},
+  codeCopied:{ar:'تم النسخ',en:'Copied'}, copyFailed:{ar:'تعذّر النسخ — انسخ الكود يدوياً',en:'Copy failed — please copy the code manually'},
   codeHash:{ar:'البصمة (أول 12 حرفاً)',en:'Fingerprint (first 12 chars)'},
   codeUses:{ar:'الاستخدامات',en:'Uses'}, codeStatus:{ar:'الحالة',en:'Status'},
   codeRevoked:{ar:'ملغى',en:'Revoked'}, codeExpired:{ar:'منتهي',en:'Expired'},
@@ -1565,8 +1578,8 @@ function renderDashboard(){
       }).join('') +
     '</div></div>' +
     '<div class="card"><h3>'+esc(T('recentAudit'))+'</h3>' +
-      (recent.length ? '<table><tr><th>'+esc(T('date'))+'</th><th>'+esc(T('by'))+'</th><th>'+esc(T('action'))+'</th><th>'+esc(T('target'))+'</th></tr>' +
-        recent.map(function(a){ return '<tr><td>'+esc((a.at||'').slice(0,16).replace('T',' '))+'</td><td>'+esc(a.byEmail||a.by||'')+'</td><td>'+esc(a.action||'')+'</td><td dir="ltr">'+esc(a.target||'')+'</td></tr>'; }).join('') + '</table>'
+      (recent.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('date'))+'</th><th>'+esc(T('by'))+'</th><th>'+esc(T('action'))+'</th><th>'+esc(T('target'))+'</th></tr>' +
+        recent.map(function(a){ return '<tr><td>'+esc((a.at||'').slice(0,16).replace('T',' '))+'</td><td>'+esc(a.byEmail||a.by||'')+'</td><td>'+esc(a.action||'')+'</td><td dir="ltr">'+esc(a.target||'')+'</td></tr>'; }).join('') + '</table></div>'
       : '<p class="muted">'+esc(T('noData'))+'</p>') +
     '</div>';
   $$('#sec-dashboard [data-go]').forEach(function(b){
@@ -1575,6 +1588,32 @@ function renderDashboard(){
 }
 
 /* ---------- places ---------- */
+/* Preservation helpers (Cairo Tower fix): a blank value in a form or an
+   imported row means "no change", never "delete the existing value".
+   isEmptyVal: null / ''. isEmptyBi: a {ar,en} object with both sides empty
+   (strings or empty arrays, e.g. nearby). */
+function isEmptyVal(v){ return v == null || v === ''; }
+function isEmptyBi(v){
+  if(!v) return true;
+  function e(x){ return x == null || x === '' || (Array.isArray(x) && !x.length); }
+  return e(v.ar) && e(v.en);
+}
+/* Fill every blank field of a normalized import row from the existing
+   record (coordsVerified, prices, hours, source, photos, ...). Only
+   genuinely NEW records keep the defaults. */
+function fillBlanksFrom(norm, ex){
+  if(!ex) return norm;
+  Object.keys(norm).forEach(function(k){
+    var nv = norm[k], ev = ex[k];
+    if(ev == null) return;
+    if(nv == null || nv === ''){ norm[k] = ev; return; }
+    if(typeof nv === 'object'){
+      if(Array.isArray(nv)){ if(!nv.length && Array.isArray(ev) && ev.length) norm[k] = ev; return; }
+      if(isEmptyBi(nv) && !isEmptyBi(ev)) norm[k] = ev;
+    }
+  });
+  return norm;
+}
 function placeFormHTML(p){
   p = p || {};
   function bi(label, base){
@@ -1654,6 +1693,10 @@ function renderPlaces(){
   var el = $('#sec-places');
   if(S.editing){
     var p = S.editing === 'new' ? {} : findIn('places', S.editing);
+    /* Snapshot what the form actually loaded, so the save can tell a field
+       the user deliberately cleared (loaded non-empty) from a field the
+       form never carried (loaded empty) — the latter must not clobber. */
+    S.placeFormLoaded = JSON.parse(JSON.stringify(p || {}));
     el.innerHTML = '<div class="card"><h3>'+(S.editing==='new'?esc(T('add')):esc(T('edit')))+' — '+esc(T('navPlaces'))+'</h3>' +
       '<form id="place-form">' + placeFormHTML(p) + '</form>' +
       '<div class="row"><button class="btn primary" id="btn-save-place" '+(canEdit()?'':'disabled')+'>'+esc(T('save'))+'</button>' +
@@ -1679,8 +1722,34 @@ function renderPlaces(){
       var obj = readPlaceForm($('#place-form'));
       if(!obj.id){ toast(T('errMissingId')); return; }
       var isNew = S.editing === 'new';
+      if(isNew){
+        /* A new place with no explicit verification state: coords are
+           approximate when given, absent when not (same rule as import). */
+        if(!obj.coordsVerified) obj.coordsVerified = (obj.lat != null ? 'approximate' : 'none');
+      } else {
+        /* Edit = merge, not replace: fields the form does not emit (e.g.
+           the legacy img) survive, and a field the form never loaded must
+           not silently reset an existing value. */
+        var existing = findIn('places', obj.id) || {};
+        var loaded = S.placeFormLoaded || {};
+        obj = Object.assign({}, existing, obj);
+        /* coordsVerified blank is never a valid value — keep the existing. */
+        if(isEmptyVal(obj.coordsVerified) && !isEmptyVal(existing.coordsVerified)) obj.coordsVerified = existing.coordsVerified;
+        ['priceEg','priceForeign','priceStudent','priceChild','source','coordsSource','mapsLink','address','photoQuery','lat','lng','rating','reviews'].forEach(function(k){
+          if(isEmptyVal(obj[k]) && isEmptyVal(loaded[k]) && !isEmptyVal(existing[k])) obj[k] = existing[k];
+        });
+        ['name','city','gov','hours','duration','season','transport','desc'].forEach(function(k){
+          if(isEmptyBi(obj[k]) && isEmptyBi(loaded[k]) && !isEmptyBi(existing[k])) obj[k] = existing[k];
+        });
+        if(isEmptyBi(obj.nearby) && isEmptyBi(loaded.nearby) && !isEmptyBi(existing.nearby)) obj.nearby = existing.nearby;
+        if(!obj.photos.length && !(loaded.photos||[]).length && (existing.photos||[]).length){
+          obj.photos = existing.photos;
+          obj.photo = existing.photo || (existing.photos[0] && existing.photos[0].url) || '';
+        }
+        if(isEmptyVal(obj.photo) && !isEmptyVal(existing.photo)) obj.photo = existing.photo;
+      }
       writeDoc('places', obj.id, stripId(obj), isNew ? 'create' : 'update').then(function(){
-        toast(T('saved')); S.editing = null; renderPlaces();
+        toast(T('saved')); S.editing = null; S.placeFormLoaded = null; renderPlaces();
       }).catch(function(){});
     };
     return;
@@ -1780,11 +1849,16 @@ function validatePlaceRow(r, existingIds, fileIds){
   if(r.coordsVerified && ['verified','approximate','none'].indexOf(String(r.coordsVerified).trim()) < 0) errs.push(T('errBadCoordsVerified'));
   return errs;
 }
-function rowToPlace(r){
+/* rowToPlace(r, ex): normalize one import row. ex = the existing record
+   for this id (or null for a new place). A blank cell means "no change":
+   every blank field is filled from ex, so re-importing a row that only
+   updates the name can never downgrade coordsVerified or null the prices
+   (the Cairo Tower bug: blank coordsVerified defaulted to 'approximate'). */
+function rowToPlace(r, ex){
   function num(v){ return v === '' || v == null ? null : Number(v); }
   function bi(ar, en){ return {ar: ar||'', en: en||''}; }
-  return {
-    id: String(r.id||'').trim(), cat: r.cat||'cultural',
+  var out = {
+    id: String(r.id||'').trim(), cat: (r.cat && String(r.cat).trim()) || (ex ? ex.cat : null) || 'cultural',
     gov: bi(r.gov_ar, r.gov_en), city: bi(r.city_ar, r.city_en),
     name: bi(r.name_ar, r.name_en), desc: bi(r.desc_ar, r.desc_en),
     rating: num(r.rating), reviews: num(r.reviews),
@@ -1795,12 +1869,25 @@ function rowToPlace(r){
     nearby: { ar: r.nearby_ar ? String(r.nearby_ar).split('|').map(function(s){return s.trim();}).filter(Boolean) : [],
               en: r.nearby_en ? String(r.nearby_en).split('|').map(function(s){return s.trim();}).filter(Boolean) : [] },
     lat: num(r.lat), lng: num(r.lng),
-    coordsVerified: (function(){ var v = String(r.coordsVerified||'').trim(); if(v) return v; return (r.lat !== '' && r.lat != null) ? 'approximate' : 'none'; })(),
+    coordsVerified: (function(){
+      var v = String(r.coordsVerified||'').trim(); if(v) return v;
+      var hasLat = r.lat !== '' && r.lat != null, hasLng = r.lng !== '' && r.lng != null;
+      var latChanged = hasLat && ex && Number(r.lat) !== ex.lat;
+      var lngChanged = hasLng && ex && Number(r.lng) !== ex.lng;
+      /* Same coords (or none given) -> keep the existing verification;
+         new/different coords -> approximate; new place -> old default. */
+      if(ex && ex.coordsVerified && !latChanged && !lngChanged) return ex.coordsVerified;
+      return (hasLat || (ex && ex.lat != null)) ? 'approximate' : 'none';
+    })(),
     coordsSource: r.coordsSource||'', address: r.address||'', mapsLink: r.mapsLink||'',
     source: r.source||'', photoQuery: r.photoQuery||'',
-    featured: String(r.featured||'').toLowerCase() === 'true' || r.featured === true,
+    featured: (function(){
+      if(r.featured === '' || r.featured == null) return ex ? !!ex.featured : false;
+      return String(r.featured).toLowerCase() === 'true' || r.featured === true;
+    })(),
     photo: r.photo||'', photos: r.photo ? [{url:r.photo, author:r.photoAuthor||'', license:r.photoLicense||'', source:r.photoSource||''}] : []
   };
+  return fillBlanksFrom(out, ex);
 }
 function renderImport(){
   var el = $('#sec-import');
@@ -1866,7 +1953,7 @@ function renderImport(){
     var valid = S.importRows.filter(function(r){ return !r._errs.length; });
     var chain = Promise.resolve();
     valid.forEach(function(r){
-      var p = rowToPlace(r);
+      var p = rowToPlace(r, findIn('places', String(r.id||'').trim()));
       chain = chain.then(function(){ return writeDoc('places', p.id, stripId(p), 'import'); });
     });
     chain.then(function(){
@@ -2010,6 +2097,9 @@ function crudRender(el, cfg){
     $('#btn-crud-save').onclick = function(){
       var data = readForm($('#crud-form'), cfg.fields);
       if(cfg.onSave) data = cfg.onSave(data, obj) || data;
+      /* Optional per-list validation (e.g. plans must have a price):
+         returning a message aborts the save and shows it. */
+      if(cfg.validate){ var verr = cfg.validate(data, obj); if(verr){ toast(verr); return; } }
       var id = data.id || obj.id || ('x' + Date.now());
       if(cfg.idFrom) id = cfg.idFrom(data, obj);
       writeDoc(cfg.coll, id, stripId(data), editing === 'new' ? 'create' : 'update').then(function(){
@@ -2571,12 +2661,37 @@ function renderPayment(){
   var el = $('#sec-payment');
   var mode = (D.settings.payment && D.settings.payment.mode) || 'free';
   var payMethods = (((D.settings.paymentMethods || {}).methods) || []).length ? D.settings.paymentMethods.methods : defaultPayMethods();
+  /* What paid mode actually changes, computed from live data — so the
+     owner is never confused again when "nothing visibly changes". */
+  var activePlans = (D.plans||[]).filter(function(p){ return p.active && p.price != null; });
+  var noPricePlans = (D.plans||[]).filter(function(p){ return p.price == null; });
+  var enabledMethods = payMethods.filter(function(m){ return m.enabled; });
+  var hpDoc = D.settings.homepage;
+  var hpSecsRaw = hpDoc && hpDoc.sections;
+  var hpSecs = Array.isArray(hpSecsRaw) ? hpSecsRaw.map(function(s){ return s.id; }) : [];
+  /* No homepage doc at all -> the public site uses its built-in sections
+     and the paywall block DOES render in paid mode. */
+  var hasPaywallSec = !hpDoc || !Array.isArray(hpSecsRaw) || hpSecs.indexOf('paywall') >= 0;
+  var warns = [];
+  if(mode === 'paid'){
+    if(!activePlans.length) warns.push(T('paidWarnNoPlan'));
+    if(!enabledMethods.length) warns.push(T('paidWarnNoMethod'));
+    if(hpDoc && !hasPaywallSec) warns.push(T('paidWarnNoPaywallSec'));
+    noPricePlans.forEach(function(p){ warns.push(T('paidWarnNoPrice') + (L(p.name) || p.id)); });
+  }
   el.innerHTML =
     '<div class="card"><h3>'+esc(T('paymentMode'))+'</h3>' +
     '<p class="msg">'+esc(T('paywallNote'))+'</p>' +
     '<div class="row"><button class="btn '+(mode==='free'?'primary':'')+'" id="pm-free" '+(canEdit()?'':'disabled')+'>'+esc(T('free'))+'</button>' +
     '<button class="btn '+(mode==='paid'?'primary':'')+'" id="pm-paid" '+(canEdit()?'':'disabled')+'>'+esc(T('paid'))+'</button></div>' +
     '<p class="muted small">'+esc(T('status'))+': <b>'+esc(mode)+'</b></p></div>' +
+    '<div class="card"><h3>'+esc(T('paidEffectsTitle'))+'</h3>' +
+    '<p class="muted small">'+esc(T('paidEffectsIntro'))+'</p>' +
+    '<ul><li>'+esc(T('paidEffBadge'))+'</li><li>'+esc(T('paidEffPaywall'))+'</li><li>'+esc(T('paidEffCheckout'))+'</li></ul>' +
+    (mode === 'free' ? '<p class="muted">'+esc(T('paidFreeNote'))+'</p>' : '') +
+    (warns.length ? '<div class="msg err">' + warns.map(function(w){ return '<div>'+esc(w)+'</div>'; }).join('') + '</div>' : '') +
+    (mode === 'paid' && hpDoc && !hasPaywallSec ? '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-add-paywall-sec">'+esc(T('paidAddPaywallSec'))+'</button></div>' : '') +
+    '</div>' +
     '<div class="card"><h3>'+esc(T('payMethodsTitle'))+'</h3><p class="muted small">'+esc(T('payMethodsNote'))+'</p>' +
     payMethods.map(function(m){
       return '<div class="form-grid" style="margin-top:10px"><div><label>'+esc(T('name'))+' (ar)</label><input id="pm-name-ar-'+m.id+'" value="'+escAttr((m.name&&m.name.ar)||'')+'"></div>' +
@@ -2613,6 +2728,19 @@ function renderPayment(){
       }).join('') + '</table></div>' : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>';
   $('#pm-free').onclick = function(){ setPaymentMode('free'); };
   $('#pm-paid').onclick = function(){ setPaymentMode('paid'); };
+  var apb = $('#btn-add-paywall-sec');
+  if(apb) apb.onclick = function(){
+    var hp = D.settings.homepage || {sections:[
+      {id:'hero',visible:true,order:0},{id:'categories',visible:true,order:1},
+      {id:'featured',visible:true,order:2},{id:'places',visible:true,order:3},
+      {id:'planner',visible:true,order:4},{id:'ads',visible:true,order:5},{id:'footer',visible:true,order:6}], hero:{title:{ar:'',en:''},subtitle:{ar:'',en:''}}};
+    var secs = (hp.sections||[]).slice();
+    if(secs.some(function(s){ return s.id === 'paywall'; })) return;
+    var maxO = secs.reduce(function(m,s){ return Math.max(m, s.order||0); }, -1);
+    secs.push({id:'paywall', visible:true, order:maxO+1});
+    var hp2 = Object.assign({}, hp, {sections:secs});
+    writeDoc('settings', 'homepage', hp2, 'update').then(function(){ D.settings.homepage = hp2; toast(T('saved')); renderPayment(); });
+  };
   el.querySelectorAll('[data-paid-user]').forEach(function(cb){
     cb.onchange = function(){
       var u = findIn('users', cb.getAttribute('data-paid-user'));
@@ -2626,7 +2754,7 @@ function renderPayment(){
     items: function(){ return D.plans; },
     columns: [
       {label: T('name'), render: function(p){ return esc(L(p.name)); }},
-      {label: T('planPrice'), render: function(p){ return p.price == null ? '—' : fmt(p.price) + ' EGP'; }},
+      {label: T('planPrice'), render: function(p){ return p.price == null ? '<span class="pill off">'+esc(T('planNoPrice'))+'</span>' : fmt(p.price) + ' EGP'; }},
       {label: T('durationDays'), render: function(p){ return p.durationDays == null ? '—' : esc(String(p.durationDays)); }},
       {label: T('status'), render: function(p){ return p.active ? '<span class="pill on">'+esc(T('show'))+'</span>' : '<span class="pill off">'+esc(T('hide'))+'</span>'; }}
     ],
@@ -2635,6 +2763,9 @@ function renderPayment(){
       {k:'price', label:T('planPrice'), type:'number'}, {k:'durationDays', label:T('durationDays'), type:'number'},
       {k:'features', label:T('features'), type:'bi'}, {k:'active', label:T('enabled'), type:'checkbox'}
     ],
+    /* A plan without a price is junk: it would show to visitors with no
+       price and a working subscribe button. Block the save. */
+    validate: function(data){ if(data.price == null || isNaN(Number(data.price)) || Number(data.price) < 0) return T('planPriceRequired'); return null; },
     render: renderPayment
   });
   $('#btn-pay-methods').onclick = function(){
@@ -2903,7 +3034,7 @@ function renderSettings(){
     '<div><label>'+esc(T('dataSource'))+'</label><input id="st-src" value="'+escAttr(site.dataSource||'')+'"></div>' +
     '<div><label>'+esc(T('lastUpdated'))+'</label><input id="st-upd" value="'+escAttr(site.dataUpdated||'')+'"></div>' +
     '</div><div class="row" style="margin-top:10px"><button class="btn primary" id="btn-site-save" '+(canEdit()?'':'disabled')+'>'+esc(T('save'))+'</button></div></div>' +
-    '<div class="card"><h3>'+esc(T('paymentMode'))+'</h3><p>'+esc(T('status'))+': <b>'+esc((D.settings.payment && D.settings.payment.mode) || 'free')+'</b></p>' +
+    '<div class="card"><h3>'+esc(T('payModeSummary'))+'</h3><p>'+esc(T('status'))+': <b>'+esc((D.settings.payment && D.settings.payment.mode) || 'free')+'</b></p>' +
     '<p class="muted small">'+esc(T('paywallNote'))+'</p></div>';
   $('#btn-site-save').onclick = function(){
     var s = {name:{ar:$('#st-name-ar').value, en:$('#st-name-en').value},
@@ -3247,19 +3378,28 @@ function validateServiceRow(r, existingIds, fileIds){
   if(r.listingStartDate && !/^\d{4}-\d{2}-\d{2}$/.test(String(r.listingStartDate).trim())) errs.push(T('errBadDate'));
   return errs;
 }
-function rowToService(r){
+/* rowToService(r, ex): same preserve-on-import rule as rowToPlace — a blank
+   cell means "no change", never "delete the existing value". */
+function rowToService(r, ex){
   function num(v){ return v === '' || v == null ? null : Number(v); }
   function bi(ar, en){ return {ar: ar || '', en: en || ''}; }
-  var level = String(r.listingLevel || '').trim();
-  if(level !== 'paid') level = 'free';
+  var levelRaw = String(r.listingLevel || '').trim();
+  var level = (levelRaw === 'paid' || levelRaw === 'free') ? levelRaw : (ex ? ex.listingLevel : null) || 'free';
   var start = String(r.listingStartDate || '').trim();
-  return {
-    id: String(r.id || '').trim(), type: r.type || 'restaurant', city: r.city || '',
+  var out = {
+    id: String(r.id || '').trim(), type: (r.type && String(r.type).trim()) || (ex ? ex.type : null) || 'restaurant', city: r.city || '',
     gov: (r.gov_ar || r.gov_en) ? bi(r.gov_ar, r.gov_en) : (r.gov || null), source: r.source || '',
     name: bi(r.name_ar, r.name_en), rating: num(r.rating), dist: r.dist || '',
     hours: bi(r.hours_ar, r.hours_en),
     lat: num(r.lat), lng: num(r.lng),
-    coordsVerified: (function(){ var v = String(r.coordsVerified || '').trim(); if(v) return v; return (r.lat !== '' && r.lat != null) ? 'approximate' : 'none'; })(),
+    coordsVerified: (function(){
+      var v = String(r.coordsVerified || '').trim(); if(v) return v;
+      var hasLat = r.lat !== '' && r.lat != null, hasLng = r.lng !== '' && r.lng != null;
+      var latChanged = hasLat && ex && Number(r.lat) !== ex.lat;
+      var lngChanged = hasLng && ex && Number(r.lng) !== ex.lng;
+      if(ex && ex.coordsVerified && !latChanged && !lngChanged) return ex.coordsVerified;
+      return (hasLat || (ex && ex.lat != null)) ? 'approximate' : 'none';
+    })(),
     coordsSource: r.coordsSource || '', address: r.address || '', mapsLink: r.mapsLink || '',
     phone: r.phone || '', phoneSource: r.phoneSource || '',
     phoneVerified: (function(){ var v = String(r.phoneVerified || '').trim(); if(v === 'true') return true; if(v === 'false') return false; return null; })(),
@@ -3268,6 +3408,10 @@ function rowToService(r){
     listingPrice: level === 'paid' ? num(r.listingPrice) : null,
     listingStartDate: level === 'paid' ? (start || null) : null
   };
+  out = fillBlanksFrom(out, ex);
+  /* A free listing carries no price/start date, even if the old record had one. */
+  if(out.listingLevel !== 'paid'){ out.listingPrice = null; out.listingStartDate = null; }
+  return out;
 }
 function handleServiceRows(arr){
   var existingIds = new Set(D.services.map(function(s){ return s.id; }));
@@ -3345,7 +3489,7 @@ function bindServiceImport(){
     var valid = S.serviceImportRows.filter(function(r){ return !r._errs.length; });
     var chain = Promise.resolve();
     valid.forEach(function(r){
-      var s = rowToService(r);
+      var s = rowToService(r, findIn('services', String(r.id||'').trim()));
       chain = chain.then(function(){ return writeDoc('services', s.id, stripId(s), 'import'); });
     });
     chain.then(function(){
@@ -3841,6 +3985,22 @@ function renderDevices(){
 
 /* ---------- access mode ---------- */
 function renderAccess(){
+  // Copy helper: Clipboard API first, legacy textarea fallback on rejection
+  // (a denied clipboard permission must not become an unhandled error).
+  function legacyCopy(v){
+    try{
+      var ta = document.createElement('textarea'); ta.value = v; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = false; try{ ok = document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      toast(ok ? T('codeCopied') : T('copyFailed'));
+    }catch(e){ toast(T('copyFailed')); }
+  }
+  function copyText(v){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(v).then(function(){ toast(T('codeCopied')); }).catch(function(){ legacyCopy(v); });
+    } else legacyCopy(v);
+  }
   var el = $('#sec-access');
   if(!S.isOwner){ el.innerHTML = '<div class="card"><p class="msg err">'+esc(T('ownerOnly'))+'</p></div>'; return; }
   var acc = (D.settings && D.settings.access) || {};
@@ -3909,15 +4069,13 @@ function renderAccess(){
   $$('[data-copy-code]').forEach(function(b){
     b.onclick = function(){
       var v = b.getAttribute('data-copy-code');
-      if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(v).then(function(){ toast(T('codeCopied')); });
-      else toast(T('codeCopied'));
+      copyText(v);
     };
   });
   var copyAll = $('#btn-copy-all');
   if(copyAll) copyAll.onclick = function(){
     var txt = (S.lastGenCodes || []).join('\n');
-    if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function(){ toast(T('codeCopied')); });
-    else toast(T('codeCopied'));
+    copyText(txt);
   };
   var hideGen = $('#btn-gen-hide');
   if(hideGen) hideGen.onclick = function(){ S.lastGenCodes = []; renderAccess(); };
@@ -4069,6 +4227,8 @@ function renderSecurity(){
   if(!S.isOwner){ el.innerHTML = '<div class="card"><p class="msg err">'+esc(T('ownerOnly'))+'</p></div>'; return; }
   var verified = S.user && S.user.emailVerified === true;
   var acc = (D.settings && D.settings.access) || {};
+  var lock = (D.settings && D.settings.appLock) || {};
+  var locked = lock.locked === true;
   el.innerHTML = '<div class="card"><h3>'+esc(T('securityTitle'))+'</h3>' +
     '<div class="kv"><b>'+esc(T('email'))+'</b><span dir="ltr">'+esc(S.user ? S.user.email : '')+'</span>' +
     '<b>'+esc(T('emailVerified'))+'</b><span>'+esc(verified ? T('emailVerified') : T('emailNotVerified'))+'</span></div>' +

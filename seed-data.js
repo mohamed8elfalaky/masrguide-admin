@@ -74490,14 +74490,19 @@ window.MG_SEED = {
      "order": 4
     },
     {
-     "id": "ads",
+     "id": "paywall",
      "visible": true,
      "order": 5
     },
     {
-     "id": "footer",
+     "id": "ads",
      "visible": true,
      "order": 6
+    },
+    {
+     "id": "footer",
+     "visible": true,
+     "order": 7
     }
    ],
    "hero": {
