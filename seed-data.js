@@ -20931,7 +20931,19 @@ window.MG_SEED = {
     "en": "Train or bus from Cairo to Tanta; the market is walking distance from the train station."
    },
    "featured": false,
-   "photos": []
+   "photos": [
+    {
+     "author": "Roland Unger",
+     "file": "TantaSuq.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "score": 3,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:TantaSuq.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b1/TantaSuq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/TantaSuq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+   ]
   },
   {
    "cat": "cultural",
@@ -38119,7 +38131,19 @@ window.MG_SEED = {
    "photoQuery": "Edku salt pans Egypt",
    "featured": false,
    "img": null,
-   "photos": []
+   "photos": [
+    {
+     "author": "Hossam el-Hamalawy حسام الحملاوي",
+     "file": "5184161459_7fb0a50fcc_b.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "score": 2,
+     "source": "Flickr via Openverse",
+     "sourceUrl": "https://www.flickr.com/photos/87153545@N00/5184161459",
+     "thumb": "https://live.staticflickr.com/1295/5184161459_7fb0a50fcc_b.jpg",
+     "url": "https://live.staticflickr.com/1295/5184161459_7fb0a50fcc_b.jpg"
+    }
+   ]
   },
   {
    "id": "tell-kom-taqala",
@@ -38918,7 +38942,19 @@ window.MG_SEED = {
    "photoQuery": "Mohamed Ali Mosque Zagazig",
    "featured": false,
    "img": null,
-   "photos": []
+   "photos": [
+    {
+     "author": "Dr.walid reda ashour",
+     "file": "محافظة الشرقية - الزقازيق - الجامع الكبير بالقيسارية.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82_-_%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D8%A8%D8%A7%D9%84%D9%82%D9%8A%D8%B3%D8%A7%D8%B1%D9%8A%D8%A9.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82_-_%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D8%A8%D8%A7%D9%84%D9%82%D9%8A%D8%B3%D8%A7%D8%B1%D9%8A%D8%A9.jpg/1280px-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82_-_%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D8%A8%D8%A7%D9%84%D9%82%D9%8A%D8%B3%D8%A7%D8%B1%D9%8A%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82_-_%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D8%A8%D8%A7%D9%84%D9%82%D9%8A%D8%B3%D8%A7%D8%B1%D9%8A%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+   ]
   },
   {
    "id": "abu-muslim-shrine-abu-hammad",
@@ -38964,7 +39000,18 @@ window.MG_SEED = {
    "photoQuery": "Abu Muslim shrine Abu Hammad Sharqia",
    "featured": false,
    "img": null,
-   "photos": []
+   "photos": [
+    {
+     "author": "BasmalaEmad1",
+     "file": "مسجد كفر أبو مسلم الكبير.jpg",
+     "license": "CC0",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D9%83%D9%81%D8%B1_%D8%A3%D8%A8%D9%88_%D9%85%D8%B3%D9%84%D9%85_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/%D9%85%D8%B3%D8%AC%D8%AF_%D9%83%D9%81%D8%B1_%D8%A3%D8%A8%D9%88_%D9%85%D8%B3%D9%84%D9%85_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1.jpg/1280px-%D9%85%D8%B3%D8%AC%D8%AF_%D9%83%D9%81%D8%B1_%D8%A3%D8%A8%D9%88_%D9%85%D8%B3%D9%84%D9%85_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/%D9%85%D8%B3%D8%AC%D8%AF_%D9%83%D9%81%D8%B1_%D8%A3%D8%A8%D9%88_%D9%85%D8%B3%D9%84%D9%85_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+   ]
   },
   {
    "id": "zagazig-religious-institute",
@@ -40919,7 +40966,19 @@ window.MG_SEED = {
    "source": "Bibliotheca Alexandrina — المنابر الباقية في شرق الدلتا (دراسة ماجستير، جامعة طنطا 2006)؛ Alam Al-Hur (fw4n.com) — مدينة ميت غمر",
    "photoQuery": "Ghamri Mosque Mit Ghamr",
    "featured": false,
-   "photos": [],
+   "photos": [
+    {
+     "author": "Ahmed dx95",
+     "file": "The top of the Al-Ghamry Minaret.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_top_of_the_Al-Ghamry_Minaret.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f5/The_top_of_the_Al-Ghamry_Minaret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/The_top_of_the_Al-Ghamry_Minaret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+   ],
    "img": null,
    "coordsVerified": "approximate",
    "coordsSource": "Point = Mit Ghamr town centre (Nominatim 30.7169001, 31.2577644); mosque stands in the old quarter (fw4n.com, Mit Ghamr landmarks) — exact building not mapped in OSM",
@@ -41343,7 +41402,18 @@ window.MG_SEED = {
    "img": null,
    "photo": null,
    "address": null,
-   "photos": []
+   "photos": [
+    {
+     "author": "Lehnert & Landrock",
+     "file": "Port Said - The Abbas Mosque - Lehnert & Landrock - btv1b10104017v (1 of 2).jpg",
+     "license": "Public domain",
+     "score": 3,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port_Said_-_The_Abbas_Mosque_-_Lehnert_%26_Landrock_-_btv1b10104017v_(1_of_2).jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Port_Said_-_The_Abbas_Mosque_-_Lehnert_%26_Landrock_-_btv1b10104017v_%281_of_2%29.jpg/1280px-Port_Said_-_The_Abbas_Mosque_-_Lehnert_%26_Landrock_-_btv1b10104017v_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Port_Said_-_The_Abbas_Mosque_-_Lehnert_%26_Landrock_-_btv1b10104017v_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+   ]
   },
   {
    "id": "el-montazah-park-port-said",
@@ -42869,7 +42939,29 @@ window.MG_SEED = {
    "img": null,
    "photo": null,
    "address": null,
-   "photos": []
+   "photos": [
+    {
+     "file": "AbuSirMalaqNecropolisRockTomb.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/AbuSirMalaqNecropolisRockTomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/AbuSirMalaqNecropolisRockTomb.jpg/1280px-AbuSirMalaqNecropolisRockTomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:AbuSirMalaqNecropolisRockTomb.jpg",
+     "score": 3
+    },
+    {
+     "file": "Abusir el-Meleq 1903.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Abusir_el-Meleq_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Abusir_el-Meleq_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Otto Rubensohn",
+     "license": "Public domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abusir_el-Meleq_1903.jpg",
+     "score": 2
+    }
+   ]
   },
   {
    "id": "el-hiba",
@@ -43481,7 +43573,19 @@ window.MG_SEED = {
    "img": null,
    "photo": null,
    "address": null,
-   "photos": []
+   "photos": [
+    {
+     "file": "DeirRifaTombs.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/DeirRifaTombs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/DeirRifaTombs.jpg/1280px-DeirRifaTombs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:DeirRifaTombs.jpg",
+     "score": 3
+    }
+   ]
   },
   {
    "id": "el-hawawish-tombs",
@@ -43931,7 +44035,30 @@ window.MG_SEED = {
    "img": null,
    "photo": null,
    "address": null,
-   "photos": []
+   "photos": [
+    {
+     "file": "Рас-Насрани.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/%D0%A0%D0%B0%D1%81-%D0%9D%D0%B0%D1%81%D1%80%D0%B0%D0%BD%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%D0%A0%D0%B0%D1%81-%D0%9D%D0%B0%D1%81%D1%80%D0%B0%D0%BD%D0%B8.jpg/1280px-%D0%A0%D0%B0%D1%81-%D0%9D%D0%B0%D1%81%D1%80%D0%B0%D0%BD%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "74papa",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D1%81-%D0%9D%D0%B0%D1%81%D1%80%D0%B0%D0%BD%D0%B8.jpg",
+     "score": 3
+    },
+    {
+     "file": "RasNasraniCorals.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/RasNasraniCorals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2c/RasNasraniCorals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:RasNasraniCorals.jpg",
+     "score": 2
+    }
+   ]
   },
   {
    "id": "jackson-reef",
@@ -44369,7 +44496,29 @@ window.MG_SEED = {
    "img": null,
    "photo": null,
    "address": null,
-   "photos": []
+   "photos": [
+    {
+     "author": "mattk1979",
+     "file": "3641550059_b2ed54fe1e_b.jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "score": 3,
+     "source": "Flickr via Openverse",
+     "sourceUrl": "https://www.flickr.com/photos/24879135@N04/3641550059",
+     "thumb": "https://live.staticflickr.com/3362/3641550059_b2ed54fe1e_b.jpg",
+     "url": "https://live.staticflickr.com/3362/3641550059_b2ed54fe1e_b.jpg"
+    },
+    {
+     "file": "Butorides striata brevipes, Marsa Shagra, Red Sea, Egypt 1.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Butorides_striata_brevipes%2C_Marsa_Shagra%2C_Red_Sea%2C_Egypt_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Butorides_striata_brevipes%2C_Marsa_Shagra%2C_Red_Sea%2C_Egypt_1.jpg/1280px-Butorides_striata_brevipes%2C_Marsa_Shagra%2C_Red_Sea%2C_Egypt_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "andrewdeacon",
+     "license": "CC0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Butorides_striata_brevipes,_Marsa_Shagra,_Red_Sea,_Egypt_1.jpg",
+     "score": 2
+    }
+   ]
   },
   {
    "id": "mons-claudianus",
@@ -45475,7 +45624,30 @@ window.MG_SEED = {
    "img": null,
    "photo": null,
    "address": null,
-   "photos": []
+   "photos": [
+    {
+     "file": "2012 Souq al Gomaa Cairo by Al Hussainy Mohamed 7272305272.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/2012_Souq_al_Gomaa_Cairo_by_Al_Hussainy_Mohamed_7272305272.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2012_Souq_al_Gomaa_Cairo_by_Al_Hussainy_Mohamed_7272305272.jpg/1280px-2012_Souq_al_Gomaa_Cairo_by_Al_Hussainy_Mohamed_7272305272.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Al Hussainy Mohamed",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Souq_al_Gomaa_Cairo_by_Al_Hussainy_Mohamed_7272305272.jpg",
+     "score": 3
+    },
+    {
+     "file": "2012 Souq al Gomaa Cairo by Al Hussainy Mohamed 7272329026.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/2012_Souq_al_Gomaa_Cairo_by_Al_Hussainy_Mohamed_7272329026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/2012_Souq_al_Gomaa_Cairo_by_Al_Hussainy_Mohamed_7272329026.jpg/1280px-2012_Souq_al_Gomaa_Cairo_by_Al_Hussainy_Mohamed_7272329026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Al Hussainy Mohamed",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Souq_al_Gomaa_Cairo_by_Al_Hussainy_Mohamed_7272329026.jpg",
+     "score": 2
+    }
+   ]
   },
   {
    "id": "wekala-el-balah",
@@ -45523,7 +45695,19 @@ window.MG_SEED = {
    "img": null,
    "photo": null,
    "address": null,
-   "photos": []
+   "photos": [
+    {
+     "file": "سوق وكالة البلح.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/%D8%B3%D9%88%D9%82_%D9%88%D9%83%D8%A7%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%84%D8%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/%D8%B3%D9%88%D9%82_%D9%88%D9%83%D8%A7%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%84%D8%AD.jpg/1280px-%D8%B3%D9%88%D9%82_%D9%88%D9%83%D8%A7%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%84%D8%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Aya Eissa shehab",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B3%D9%88%D9%82_%D9%88%D9%83%D8%A7%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%84%D8%AD.jpg",
+     "score": 2
+    }
+   ]
   },
   {
    "id": "dandy-mega-mall",
