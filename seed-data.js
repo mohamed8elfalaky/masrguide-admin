@@ -59461,6 +59461,26 @@ window.MG_SEED = {
     "foTransport": {
      "text": "المواصلات",
      "status": "approved"
+    },
+    "shShare": {
+     "text": "مشاركة الخروجة",
+     "status": "approved"
+    },
+    "shCopied": {
+     "text": "تم نسخ رابط الخروجة ✓",
+     "status": "approved"
+    },
+    "shCopyManual": {
+     "text": "انسخ الرابط يدويًا:",
+     "status": "approved"
+    },
+    "shTitle": {
+     "text": "خروجة مع صحابي — MasrGuide",
+     "status": "approved"
+    },
+    "shIntro": {
+     "text": "خروجة مع صحابي 🎉",
+     "status": "approved"
     }
    }
   },
@@ -60706,6 +60726,26 @@ window.MG_SEED = {
     },
     "foTransport": {
      "text": "Transport",
+     "status": "approved"
+    },
+    "shShare": {
+     "text": "Share this outing",
+     "status": "approved"
+    },
+    "shCopied": {
+     "text": "Outing link copied ✓",
+     "status": "approved"
+    },
+    "shCopyManual": {
+     "text": "Copy the link manually:",
+     "status": "approved"
+    },
+    "shTitle": {
+     "text": "Friends outing — MasrGuide",
+     "status": "approved"
+    },
+    "shIntro": {
+     "text": "Friends outing 🎉",
      "status": "approved"
     }
    }
@@ -61953,6 +61993,26 @@ window.MG_SEED = {
     "foTransport": {
      "text": "Transport",
      "status": "approved"
+    },
+    "shShare": {
+     "text": "Partager cette sortie",
+     "status": "approved"
+    },
+    "shCopied": {
+     "text": "Lien de la sortie copié ✓",
+     "status": "approved"
+    },
+    "shCopyManual": {
+     "text": "Copiez le lien manuellement :",
+     "status": "approved"
+    },
+    "shTitle": {
+     "text": "Sortie entre amis — MasrGuide",
+     "status": "approved"
+    },
+    "shIntro": {
+     "text": "Sortie entre amis 🎉",
+     "status": "approved"
     }
    }
   },
@@ -63198,6 +63258,26 @@ window.MG_SEED = {
     },
     "foTransport": {
      "text": "Anfahrt",
+     "status": "approved"
+    },
+    "shShare": {
+     "text": "Ausflug teilen",
+     "status": "approved"
+    },
+    "shCopied": {
+     "text": "Link zum Ausflug kopiert ✓",
+     "status": "approved"
+    },
+    "shCopyManual": {
+     "text": "Link manuell kopieren:",
+     "status": "approved"
+    },
+    "shTitle": {
+     "text": "Ausflug mit Freunden — MasrGuide",
+     "status": "approved"
+    },
+    "shIntro": {
+     "text": "Ausflug mit Freunden 🎉",
      "status": "approved"
     }
    }
@@ -64445,6 +64525,26 @@ window.MG_SEED = {
     "foTransport": {
      "text": "Transporte",
      "status": "approved"
+    },
+    "shShare": {
+     "text": "Compartir esta salida",
+     "status": "approved"
+    },
+    "shCopied": {
+     "text": "Enlace de la salida copiado ✓",
+     "status": "approved"
+    },
+    "shCopyManual": {
+     "text": "Copia el enlace manualmente:",
+     "status": "approved"
+    },
+    "shTitle": {
+     "text": "Salida con amigos — MasrGuide",
+     "status": "approved"
+    },
+    "shIntro": {
+     "text": "Salida con amigos 🎉",
+     "status": "approved"
     }
    }
   },
@@ -65690,6 +65790,26 @@ window.MG_SEED = {
     },
     "foTransport": {
      "text": "Trasporti",
+     "status": "approved"
+    },
+    "shShare": {
+     "text": "Condividi questa uscita",
+     "status": "approved"
+    },
+    "shCopied": {
+     "text": "Link dell'uscita copiato ✓",
+     "status": "approved"
+    },
+    "shCopyManual": {
+     "text": "Copia il link manualmente:",
+     "status": "approved"
+    },
+    "shTitle": {
+     "text": "Uscita con gli amici — MasrGuide",
+     "status": "approved"
+    },
+    "shIntro": {
+     "text": "Uscita con gli amici 🎉",
      "status": "approved"
     }
    }
@@ -66937,6 +67057,26 @@ window.MG_SEED = {
     "foTransport": {
      "text": "Транспорт",
      "status": "approved"
+    },
+    "shShare": {
+     "text": "Поделиться прогулкой",
+     "status": "approved"
+    },
+    "shCopied": {
+     "text": "Ссылка на прогулку скопирована ✓",
+     "status": "approved"
+    },
+    "shCopyManual": {
+     "text": "Скопируйте ссылку вручную:",
+     "status": "approved"
+    },
+    "shTitle": {
+     "text": "Прогулка с друзьями — MasrGuide",
+     "status": "approved"
+    },
+    "shIntro": {
+     "text": "Прогулка с друзьями 🎉",
+     "status": "approved"
     }
    }
   },
@@ -68182,6 +68322,26 @@ window.MG_SEED = {
     },
     "foTransport": {
      "text": "交通",
+     "status": "approved"
+    },
+    "shShare": {
+     "text": "分享这次出游",
+     "status": "approved"
+    },
+    "shCopied": {
+     "text": "出游链接已复制 ✓",
+     "status": "approved"
+    },
+    "shCopyManual": {
+     "text": "请手动复制链接：",
+     "status": "approved"
+    },
+    "shTitle": {
+     "text": "和朋友一起出游 — MasrGuide",
+     "status": "approved"
+    },
+    "shIntro": {
+     "text": "和朋友一起出游 🎉",
      "status": "approved"
     }
    }
@@ -69429,6 +69589,26 @@ window.MG_SEED = {
     "foTransport": {
      "text": "交通",
      "status": "approved"
+    },
+    "shShare": {
+     "text": "このお出かけをシェア",
+     "status": "approved"
+    },
+    "shCopied": {
+     "text": "お出かけのリンクをコピーしました ✓",
+     "status": "approved"
+    },
+    "shCopyManual": {
+     "text": "リンクを手動でコピーしてください：",
+     "status": "approved"
+    },
+    "shTitle": {
+     "text": "友達とのお出かけ — MasrGuide",
+     "status": "approved"
+    },
+    "shIntro": {
+     "text": "友達とのお出かけ 🎉",
+     "status": "approved"
     }
    }
   },
@@ -70675,6 +70855,26 @@ window.MG_SEED = {
     "foTransport": {
      "text": "Ulaşım",
      "status": "approved"
+    },
+    "shShare": {
+     "text": "Bu geziyi paylaş",
+     "status": "approved"
+    },
+    "shCopied": {
+     "text": "Gezi bağlantısı kopyalandı ✓",
+     "status": "approved"
+    },
+    "shCopyManual": {
+     "text": "Bağlantıyı manuel olarak kopyalayın:",
+     "status": "approved"
+    },
+    "shTitle": {
+     "text": "Arkadaşlarla gezi — MasrGuide",
+     "status": "approved"
+    },
+    "shIntro": {
+     "text": "Arkadaşlarla gezi 🎉",
+     "status": "approved"
     }
    }
   },
@@ -71920,6 +72120,26 @@ window.MG_SEED = {
     },
     "foTransport": {
      "text": "Transporte",
+     "status": "approved"
+    },
+    "shShare": {
+     "text": "Partilhar esta saída",
+     "status": "approved"
+    },
+    "shCopied": {
+     "text": "Ligação da saída copiada ✓",
+     "status": "approved"
+    },
+    "shCopyManual": {
+     "text": "Copia a ligação manualmente:",
+     "status": "approved"
+    },
+    "shTitle": {
+     "text": "Saída com amigos — MasrGuide",
+     "status": "approved"
+    },
+    "shIntro": {
+     "text": "Saída com amigos 🎉",
      "status": "approved"
     }
    }
