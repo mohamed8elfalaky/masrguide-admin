@@ -19,7 +19,8 @@ var COLLS = { places:'mg_places', services:'mg_services', categories:'mg_categor
   adStats:'mg_ad_stats', audit:'mg_audit', settings:'mg_settings', translations:'mg_translations',
   orders:'mg_orders',
   devices:'mg_devices', accessCodes:'mg_access_codes', accessSessions:'mg_access_sessions',
-  codeUses:'mg_code_uses', invites:'mg_invites', pages:'mg_pages', pageVersions:'mg_page_versions' };
+  codeUses:'mg_code_uses', invites:'mg_invites', pages:'mg_pages', pageVersions:'mg_page_versions',
+  nearbyServices:'mg_nearby_services' };
 var OWNER_UID = 'rKUGHi6NZpRoKDBTPqeZamu8uWF2';
 // Permission modules (each with view/edit/delete). 'reports' is view-only.
 // 'photos' governs changing the photos array on places (rules-enforced).
@@ -37,6 +38,10 @@ var AI = {
   navDashboard:{ar:'لوحة المعلومات',en:'Dashboard'}, navPlaces:{ar:'الأماكن',en:'Places'},
   navImport:{ar:'استيراد / تصدير',en:'Import / Export'}, navCategories:{ar:'الأقسام والمحافظات',en:'Categories & Governorates'},
   navServices:{ar:'الخدمات والفنادق',en:'Services & Hotels'}, navPartners:{ar:'الشراكات',en:'Partnerships'},
+  navNearbyServices:{ar:'خدمات قريبة',en:'Nearby services'},
+  delete:{ar:'حذف',en:'Delete'},
+  service:{ar:'خدمة',en:'Service'},
+  choosePlace:{ar:'اختر مكاناً',en:'Choose a place'},
   navAds:{ar:'الإعلانات',en:'Ads'}, navSponsored:{ar:'الرعاية',en:'Sponsored'},
   navPayment:{ar:'وضع الدفع',en:'Payment mode'}, navLanguages:{ar:'اللغات والترجمات',en:'Languages & Translations'},
   navHomepage:{ar:'الصفحة الرئيسية',en:'Homepage'}, navSettings:{ar:'الإعدادات',en:'Settings'},
@@ -278,6 +283,7 @@ navRequests:{ar:'طلبات الحجز',en:'Booking requests'},
   help_places:{ar:'أضف أو عدّل أو احذف الأماكن السياحية.',en:'Add, edit or delete tourist places.'},
   help_categories:{ar:'الأقسام وأنواع السياحة والمحافظات.',en:'Categories, tourism types and governorates.'},
   help_services:{ar:'المطاعم والفنادق والصيدليات والمتاجر القريبة من الأماكن.',en:'Restaurants, hotels, pharmacies and shops near places.'},
+  help_nearbyServices:{ar:'خدمات قريبة من كل مكان (صيدليات، سوبر ماركت، مطاعم، مستشفيات) من OpenStreetMap — أضف أو عدّل أو احذف، واستورد/صدّر جماعياً.',en:'Nearby services per place (pharmacies, supermarkets, restaurants, hospitals) from OpenStreetMap — add, edit, delete, bulk import/export.'},
   help_import:{ar:'استورد مئات الأماكن دفعة واحدة أو صدّر البيانات.',en:'Import hundreds of places at once, or export the data.'},
   help_photos:{ar:'كل صور الأماكن في مكان واحد: من لديه صور ومن ينقصه، وبأي ترخيص.',en:'All place photos in one place: who has photos, who is missing them, and under which license.'},
   help_ads:{ar:'إعلانات البانر في الموقع العام.',en:'Banner ads on the public site.'},
@@ -511,7 +517,7 @@ function emptyData(){
   return { places:[], services:[], categories:[], partners:[], ads:[], sponsored:[],
     advertisers:[], plans:[], subscriptions:[], users:[], admins:[], ratings:[],
     bookings:[], requests:[], trips:[], audit:[], adStats:[], settings:{}, translations:{}, languages:[],
-    devices:[], accessCodes:[], accessSessions:[], codeUses:[], invites:[], pages:[], pageVersions:[], orders:[] };
+    devices:[], accessCodes:[], accessSessions:[], codeUses:[], invites:[], pages:[], pageVersions:[], orders:[], nearbyServices:[] };
 }
 function L(o){ if(!o) return ''; if(typeof o === 'string') return o; return o.ar || o.en || ''; }
 function fmt(n){ return Number(n||0).toLocaleString('en-US'); }
@@ -553,7 +559,7 @@ function canViewSection(sec){
     pages:['pages','view'], homepage:['settings','view'], languages:['translations','view'],
     users:false, devices:false, access:false, settings:['settings','view'],
     payment:false, bot:['settings','view'], seed:false, security:false,
-    audit:true, reports:['reports','view'], ratings:['ratings','view'], trips:['reports','view'], requests:['requests','view'] };
+    audit:true, reports:['reports','view'], ratings:['ratings','view'], trips:['reports','view'], requests:['requests','view'], nearbyServices:['places','view'] };
   var m = map[sec];
   if(m === true) return true;
   if(m === false) return false;
@@ -564,7 +570,7 @@ function canViewSection(sec){
 var PERM_MAP = { places:'places', services:'services', categories:'categories',
   ads:'ads', sponsored:'sponsored', advertisers:'ads', plans:null, translations:'translations',
   ratings:'ratings', users:'users', admins:null, devices:null, accessCodes:null,
-  accessSessions:null, codeUses:null, invites:null, pages:'pages', pageVersions:'pages', requests:'requests' };
+  accessSessions:null, codeUses:null, invites:null, pages:'pages', pageVersions:'pages', requests:'requests', nearbyServices:'places' };
 function writeAllowed(key, id, action){
   if(S.isOwner) return true;
   if(key === 'settings'){
@@ -887,7 +893,7 @@ function loadAll(){
   var jobs = [];
   ['places','services','categories','partners','ads','sponsored','advertisers','plans',
    'subscriptions','ratings','bookings','trips','users','admins','adStats','audit',
-   'devices','accessCodes','accessSessions','codeUses','invites','pages','pageVersions','requests','orders'
+   'devices','accessCodes','accessSessions','codeUses','invites','pages','pageVersions','nearbyServices','requests','orders'
   ].forEach(function(key){
     jobs.push(FB.mod.getDocs(fcoll(COLLS[key])).then(function(qs){
       var arr = [];
@@ -1034,7 +1040,7 @@ function showSection(sec){
   var titles = { dashboard:'📊', places:'📍', import:'📥', categories:'🗂️', services:'🍽️',
     partners:'🤝', ads:'📣', sponsored:'⭐', payment:'💳', languages:'🌍', homepage:'🏠',
     settings:'⚙️', users:'👥', ratings:'💬', trips:'🧳', audit:'📜', bot:'🤖', seed:'🌱',
-    devices:'📱', access:'🔑', photos:'🖼️', pages:'📄', security:'🛡️', reports:'📈', requests:'📅' };
+    devices:'📱', access:'🔑', photos:'🖼️', pages:'📄', security:'🛡️', reports:'📈', requests:'📅', nearbyServices:'🗺️' };
   $('#sec-title').textContent = (titles[sec] || '') + ' ' + T('nav' + sec.charAt(0).toUpperCase() + sec.slice(1));
   var help = $('#sec-help');
   if(help) help.textContent = T('help_' + sec) || '';
@@ -1048,7 +1054,7 @@ function renderSection(sec){
     languages:renderLanguages, homepage:renderHomepage, settings:renderSettings,
     users:renderUsers, ratings:renderRatings, trips:renderTrips, audit:renderAudit,
     bot:renderBot, seed:renderSeed, devices:renderDevices, access:renderAccess,
-    photos:renderPhotos, pages:renderPages, security:renderSecurity, reports:renderReports, requests:renderRequests }[sec];
+    photos:renderPhotos, pages:renderPages, security:renderSecurity, reports:renderReports, requests:renderRequests, nearbyServices:renderNearbyServices }[sec];
   if(fn) fn();
 }
 function setModeBadge(){
@@ -2177,6 +2183,250 @@ function renderServices(){
   if(eb) eb.onclick = function(){ exportServicesCSV(); };
   var tb = document.getElementById('btn-tpl-svc-csv');
   if(tb) tb.onclick = function(){ downloadServicesTemplate(); };
+}
+
+var NB = { placeId: null, importRows: null };
+var NB_TYPES = ['pharmacy', 'supermarket', 'restaurant', 'hospital'];
+var NB_TYPE_L = { pharmacy: '💊 صيدلية', supermarket: '🛒 سوبر ماركت', restaurant: '🍽 مطعم', hospital: '🏥 مستشفى' };
+function nbHaversine(lat1, lon1, lat2, lon2){
+  var r = 6371000, p1 = lat1 * Math.PI / 180, p2 = lat2 * Math.PI / 180;
+  var dphi = (lat2 - lat1) * Math.PI / 180, dlmb = (lon2 - lon1) * Math.PI / 180;
+  var a = Math.sin(dphi / 2) * Math.sin(dphi / 2) + Math.cos(p1) * Math.cos(p2) * Math.sin(dlmb / 2) * Math.sin(dlmb / 2);
+  return 2 * r * Math.asin(Math.sqrt(a));
+}
+function nbPlace(id){ return (D.places || []).find(function(p){ return p.id === id; }); }
+function nbDoc(placeId){
+  return (D.nearbyServices || []).find(function(d){ return d.placeId === placeId || d.id === placeId; });
+}
+function nbSave(placeId, services, action){
+  return writeDoc('nearbyServices', placeId, { placeId: placeId, services: services }, action || 'update');
+}
+function nbDistLabel(m){
+  if(m == null) return '—';
+  if(m < 1000) return Math.round(m) + ' م';
+  return (Math.round(m / 100) / 10) + ' كم';
+}
+function nbSvcToCsvRow(placeId, s){
+  function q(v){
+    v = v == null ? '' : String(v);
+    return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+  }
+  var h = ['placeId', 'name_ar', 'name_en', 'type', 'lat', 'lng', 'distanceM', 'source', 'osmId', 'phone'];
+  var row = { placeId: placeId, name_ar: s.name && s.name.ar, name_en: s.name && s.name.en,
+    type: s.type, lat: s.lat, lng: s.lng, distanceM: s.distanceM, source: s.source || '',
+    osmId: s.osmId || '', phone: s.phone || '' };
+  return h.map(function(k){ return q(row[k]); }).join(',');
+}
+function nbExportCSV(docs){
+  var h = 'placeId,name_ar,name_en,type,lat,lng,distanceM,source,osmId,phone';
+  var lines = [h];
+  docs.forEach(function(d){
+    (d.services || []).forEach(function(s){ lines.push(nbSvcToCsvRow(d.placeId || d.id, s)); });
+  });
+  download('masrguide-nearby-services.csv', '\ufeff' + lines.join('\n'), 'text/csv;charset=utf-8');
+}
+function nbExportJSON(docs){
+  var out = {};
+  docs.forEach(function(d){ out[d.placeId || d.id] = d.services || []; });
+  download('masrguide-nearby-services.json', JSON.stringify(out, null, 1), 'application/json');
+}
+function nbValidateService(placeId, s){
+  var errs = [];
+  if(!placeId || !nbPlace(placeId)) errs.push('placeId غير موجود: ' + placeId);
+  if(!s.name || (!s.name.ar && !s.name.en)) errs.push('اسم مفقود');
+  if(NB_TYPES.indexOf(s.type) < 0) errs.push('نوع غير صالح: ' + s.type);
+  if(typeof s.lat !== 'number' || isNaN(s.lat) || typeof s.lng !== 'number' || isNaN(s.lng)) errs.push('إحداثيات غير صالحة');
+  return errs;
+}
+function nbNormalizeService(place, s){
+  var out = {
+    name: { ar: (s.name && s.name.ar) || (s.name_ar) || (s.name_en) || '', en: (s.name && s.name.en) || (s.name_en) || (s.name_ar) || '' },
+    type: s.type, lat: Number(s.lat), lng: Number(s.lng),
+    distanceM: (s.distanceM != null && s.distanceM !== '') ? Math.round(Number(s.distanceM)) : null,
+    source: s.source || 'يدوي', osmId: s.osmId || null, phone: s.phone || null,
+    coordsVerified: s.coordsVerified === 'approximate' ? 'approximate' : 'verified'
+  };
+  if(out.distanceM == null && place && place.lat != null && place.lng != null)
+    out.distanceM = Math.round(nbHaversine(place.lat, place.lng, out.lat, out.lng));
+  if(!out.name.en) out.name.en = out.name.ar;
+  if(!out.name.ar) out.name.ar = out.name.en;
+  return out;
+}
+function renderNearbyServices(){
+  var el = $('#sec-nearbyServices');
+  var docs = D.nearbyServices || [];
+  var totalSvc = docs.reduce(function(n, d){ return n + (d.services || []).length; }, 0);
+  var withCoords = (D.places || []).filter(function(p){ return p.lat != null && p.lng != null; }).length;
+  if(NB.placeId){
+    var place = nbPlace(NB.placeId);
+    var doc = nbDoc(NB.placeId);
+    var list = doc ? (doc.services || []).slice().sort(function(a, b){ return (a.distanceM || 0) - (b.distanceM || 0); }) : [];
+    el.innerHTML =
+      '<div class="card"><h3>🗺 ' + esc(place ? L(place.name) : NB.placeId) + '</h3>' +
+      '<p class="muted small">' + esc(T('help_nearbyServices')) + '</p>' +
+      '<div class="row"><button class="btn" id="btn-nb-back">← ' + esc(T('back') || 'رجوع') + '</button>' +
+      '<button class="btn" id="btn-nb-exp-j" ' + (list.length ? '' : 'disabled') + '>' + esc(T('exportJson')) + '</button>' +
+      '<button class="btn" id="btn-nb-exp-c" ' + (list.length ? '' : 'disabled') + '>' + esc(T('exportCsv')) + '</button>' +
+      '<button class="btn" id="btn-nb-del" ' + (canEdit() && doc ? '' : 'disabled') + '>' + esc(T('delete') || 'حذف الكل') + '</button></div></div>' +
+      '<div class="card"><h3>➕ ' + esc(T('add') || 'إضافة') + ' — ' + esc(T('service') || 'خدمة') + '</h3>' +
+      '<div class="form-grid">' +
+      '<div><label>الاسم (ar)</label><input id="nb-f-ar"></div>' +
+      '<div><label>الاسم (en)</label><input id="nb-f-en"></div>' +
+      '<div><label>النوع</label><select id="nb-f-type">' + NB_TYPES.map(function(t){ return '<option value="' + t + '">' + esc(NB_TYPE_L[t]) + '</option>'; }).join('') + '</select></div>' +
+      '<div><label>خط العرض lat</label><input id="nb-f-lat" type="number" step="any" placeholder="30.0444"></div>' +
+      '<div><label>خط الطول lng</label><input id="nb-f-lng" type="number" step="any" placeholder="31.2357"></div>' +
+      '<div><label>التليفون (اختياري)</label><input id="nb-f-phone" dir="ltr"></div>' +
+      '<div><label>حالة التحقق</label><select id="nb-f-ver"><option value="verified">متحقق ✓</option><option value="approximate">تقريبي</option></select></div>' +
+      '<div><label>المصدر</label><input id="nb-f-src" value="يدوي"></div>' +
+      '</div><div class="row" style="margin-top:10px"><button class="btn primary" id="btn-nb-add" ' + (canEdit() ? '' : 'disabled') + '>' + esc(T('save') || 'حفظ') + '</button></div>' +
+      '<p class="muted small">المسافة تُحسب تلقائياً من إحداثيات المكان. لا تخترع رقماً أو إحداثيات — اترك الحقل فاضياً لو غير موثق.</p></div>' +
+      '<div class="card"><h3>' + esc(T('services') || 'الخدمات') + ' (' + list.length + ')</h3>' +
+      (list.length ? '<div class="table-wrap"><table><tr><th>الاسم</th><th>النوع</th><th>المسافة</th><th>التليفون</th><th>المصدر</th><th></th></tr>' +
+        list.map(function(s, i){
+          return '<tr><td>' + esc(L(s.name)) + '</td><td>' + esc(NB_TYPE_L[s.type] || s.type) + '</td><td>' + esc(nbDistLabel(s.distanceM)) + '</td><td dir="ltr">' + esc(s.phone || '—') + '</td><td>' + esc(s.source || '') + (s.coordsVerified === 'approximate' ? ' (تقريبي)' : '') + '</td>' +
+            '<td><button class="btn" data-nb-del="' + i + '" ' + (canEdit() ? '' : 'disabled') + '>✕</button></td></tr>';
+        }).join('') + '</table></div>' : '<p class="muted">لا توجد خدمات مسجلة لهذا المكان.</p>') + '</div>';
+    $('#btn-nb-back').onclick = function(){ NB.placeId = null; renderNearbyServices(); };
+    $('#btn-nb-exp-j').onclick = function(){ nbExportJSON(doc ? [doc] : []); };
+    $('#btn-nb-exp-c').onclick = function(){ nbExportCSV(doc ? [doc] : []); };
+    $('#btn-nb-del').onclick = function(){
+      if(!confirm(T('confirmDelete') || 'حذف كل الخدمات القريبة لهذا المكان؟')) return;
+      deleteDoc('nearbyServices', NB.placeId, 'delete').then(function(){ toast(T('saved')); NB.placeId = null; renderNearbyServices(); }).catch(function(){});
+    };
+    $('#btn-nb-add').onclick = function(){
+      var s = nbNormalizeService(place, {
+        name_ar: $('#nb-f-ar').value.trim(), name_en: $('#nb-f-en').value.trim(),
+        type: $('#nb-f-type').value, lat: parseFloat($('#nb-f-lat').value),
+        lng: parseFloat($('#nb-f-lng').value), phone: $('#nb-f-phone').value.trim() || null,
+        source: $('#nb-f-src').value.trim() || 'يدوي', coordsVerified: $('#nb-f-ver').value
+      });
+      var errs = nbValidateService(NB.placeId, s);
+      if(errs.length){ toast(errs.join('؛ ')); return; }
+      var next = (doc ? doc.services || [] : []).concat([s]);
+      next.sort(function(a, b){ return (a.distanceM || 0) - (b.distanceM || 0); });
+      nbSave(NB.placeId, next, doc ? 'update' : 'create').then(function(){ toast(T('saved')); renderNearbyServices(); }).catch(function(){});
+    };
+    el.querySelectorAll('[data-nb-del]').forEach(function(b){
+      b.onclick = function(){
+        var i = +b.getAttribute('data-nb-del');
+        var next = list.slice(); next.splice(i, 1);
+        nbSave(NB.placeId, next, 'update').then(function(){ toast(T('saved')); renderNearbyServices(); }).catch(function(){});
+      };
+    });
+    return;
+  }
+  var rows = docs.slice().sort(function(a, b){ return ((b.services || []).length) - ((a.services || []).length); });
+  el.innerHTML =
+    '<div class="card"><h3>🗺 ' + esc(T('navNearbyServices')) + ' (' + docs.length + ' ' + esc(T('places') || 'مكان') + ' • ' + totalSvc + ' ' + esc(T('services') || 'خدمة') + ')</h3>' +
+    '<p class="muted small">' + esc(T('help_nearbyServices')) + ' ' + esc(T('places') || 'الأماكن') + ' ' + withCoords + '/' + (D.places || []).length + ' ' + (uiLang === 'ar' ? 'بإحداثيات' : 'with coordinates') + '.</p>' +
+    '<div class="row"><button class="btn" id="btn-nb-exp-all-j">' + esc(T('exportJson')) + '</button>' +
+    '<button class="btn" id="btn-nb-exp-all-c">' + esc(T('exportCsv')) + '</button>' +
+    '<label class="btn" for="nb-imp-file" style="cursor:pointer">' + esc(T('import') || 'استيراد') + ' JSON/CSV</label>' +
+    '<input type="file" id="nb-imp-file" accept=".json,.csv" hidden></div>' +
+    '<div class="row" style="margin-top:10px"><select id="nb-place-sel"><option value="">— ' + esc(T('choosePlace') || 'اختر مكاناً') + ' —</option>' +
+    (D.places || []).filter(function(p){ return p.lat != null; }).map(function(p){ return '<option value="' + escAttr(p.id) + '">' + esc(L(p.name)) + ' (' + esc(L(p.city)) + ')</option>'; }).join('') +
+    '</select><button class="btn primary" id="btn-nb-open">' + esc(T('edit') || 'فتح') + '</button></div></div>' +
+    (NB.importRows ? '<div class="card"><h3>' + esc(T('preview')) + ' — ✓ ' + NB.importRows.ok.length + ' • ✕ ' + NB.importRows.bad.length + '</h3>' +
+      (NB.importRows.bad.length ? '<div class="table-wrap"><table><tr><th>#</th><th>placeId</th><th>الخطأ</th></tr>' +
+        NB.importRows.bad.slice(0, 50).map(function(b, i){ return '<tr><td>' + (i + 1) + '</td><td dir="ltr">' + esc(b.placeId || '') + '</td><td>' + esc(b.errs.join('؛ ')) + '</td></tr>'; }).join('') + '</table></div>' : '') +
+      '<div class="row" style="margin-top:10px"><button class="btn primary" id="btn-nb-do-imp" ' + (canEdit() && NB.importRows.ok.length ? '' : 'disabled') + '>' + esc(T('importNow')) + ' (' + NB.importRows.ok.length + ')</button>' +
+      '<button class="btn" id="btn-nb-clr-imp">' + esc(T('cancel')) + '</button></div></div>' : '') +
+    '<div class="card"><div class="table-wrap"><table><tr><th>' + esc(T('place') || 'المكان') + '</th><th>' + esc(T('services') || 'الخدمات') + '</th><th>💊</th><th>🛒</th><th>🍽</th><th>🏥</th><th>' + esc(T('source') || 'المصدر') + '</th><th></th></tr>' +
+    (rows.length ? rows.map(function(d){
+      var p = nbPlace(d.placeId || d.id);
+      var cnt = function(t){ return (d.services || []).filter(function(s){ return s.type === t; }).length; };
+      var src = (d.services || []).map(function(s){ return s.source; }).filter(function(v, i, a){ return v && a.indexOf(v) === i; }).join('، ');
+      return '<tr><td>' + esc(p ? L(p.name) : (d.placeId || d.id)) + '</td><td><b>' + (d.services || []).length + '</b></td><td>' + cnt('pharmacy') + '</td><td>' + cnt('supermarket') + '</td><td>' + cnt('restaurant') + '</td><td>' + cnt('hospital') + '</td><td>' + esc(src || '—') + '</td>' +
+        '<td><button class="btn" data-nb-open="' + escAttr(d.placeId || d.id) + '">' + esc(T('edit') || 'فتح') + '</button> ' +
+        '<button class="btn" data-nb-del-doc="' + escAttr(d.placeId || d.id) + '" ' + (canEdit() ? '' : 'disabled') + '>✕</button></td></tr>';
+    }).join('') : '<tr><td colspan="8" class="muted">لا توجد بيانات بعد — استورد ملف JSON/CSV أو افتح مكاناً وأضف خدماته.</td></tr>') +
+    '</table></div></div>';
+  $('#btn-nb-exp-all-j').onclick = function(){ nbExportJSON(docs); };
+  $('#btn-nb-exp-all-c').onclick = function(){ nbExportCSV(docs); };
+  $('#btn-nb-open').onclick = function(){
+    var v = $('#nb-place-sel').value;
+    if(!v){ toast(T('choosePlace') || 'اختر مكاناً'); return; }
+    NB.placeId = v; renderNearbyServices();
+  };
+  el.querySelectorAll('[data-nb-open]').forEach(function(b){
+    b.onclick = function(){ NB.placeId = b.getAttribute('data-nb-open'); renderNearbyServices(); };
+  });
+  el.querySelectorAll('[data-nb-del-doc]').forEach(function(b){
+    b.onclick = function(){
+      if(!confirm(T('confirmDelete') || 'حذف كل الخدمات القريبة لهذا المكان؟')) return;
+      deleteDoc('nearbyServices', b.getAttribute('data-nb-del-doc'), 'delete').then(function(){ toast(T('saved')); renderNearbyServices(); }).catch(function(){});
+    };
+  });
+  $('#nb-imp-file').onchange = function(){
+    var f = $('#nb-imp-file').files[0]; if(!f) return;
+    var r = new FileReader();
+    r.onload = function(){
+      var ok = [], bad = [];
+      try{
+        if(/\.json$/i.test(f.name)){
+          var j = JSON.parse(r.result);
+          var entries = Array.isArray(j) ? j : Object.keys(j).map(function(k){ return { placeId: k, services: j[k] }; });
+          entries.forEach(function(e){
+            var place = nbPlace(e.placeId);
+            (e.services || []).forEach(function(s){
+              var n = nbNormalizeService(place, s);
+              var errs = nbValidateService(e.placeId, n);
+              if(errs.length) bad.push({ placeId: e.placeId, errs: errs });
+              else ok.push({ placeId: e.placeId, svc: n });
+            });
+          });
+        } else {
+          var lines = parseCSV(r.result);
+          if(!lines.length) throw new Error('empty file');
+          var headers = lines[0].map(function(h){ return String(h).trim(); });
+          lines.slice(1).forEach(function(line){
+            var o = {};
+            headers.forEach(function(h, i){ o[h] = line[i] == null ? '' : line[i]; });
+            var s = { name_ar: o.name_ar, name_en: o.name_en, type: o.type,
+              lat: parseFloat(o.lat), lng: parseFloat(o.lng),
+              distanceM: o.distanceM === '' ? null : parseFloat(o.distanceM),
+              source: o.source || 'يدوي', osmId: o.osmId || null, phone: o.phone || null,
+              coordsVerified: o.coordsVerified || 'verified' };
+            var n = nbNormalizeService(nbPlace(o.placeId), s);
+            var errs = nbValidateService(o.placeId, n);
+            if(errs.length) bad.push({ placeId: o.placeId, errs: errs });
+            else ok.push({ placeId: o.placeId, svc: n });
+          });
+        }
+      }catch(e){ bad.push({ placeId: '', errs: [String(e)] }); }
+      NB.importRows = { ok: ok, bad: bad };
+      renderNearbyServices();
+    };
+    r.readAsText(f);
+  };
+  var clr = $('#btn-nb-clr-imp');
+  if(clr) clr.onclick = function(){ NB.importRows = null; renderNearbyServices(); };
+  var go = $('#btn-nb-do-imp');
+  if(go) go.onclick = function(){
+    var byPlace = {};
+    NB.importRows.ok.forEach(function(o){
+      (byPlace[o.placeId] = byPlace[o.placeId] || []).push(o.svc);
+    });
+    var chain = Promise.resolve();
+    Object.keys(byPlace).forEach(function(pid){
+      chain = chain.then(function(){
+        var existing = nbDoc(pid);
+        var next = (existing ? (existing.services || []) : []).concat(byPlace[pid]);
+        var seen = {};
+        next = next.filter(function(s){
+          var k = (s.osmId || '') + '|' + s.type + '|' + s.lat + ',' + s.lng;
+          if(seen[k]) return false; seen[k] = true; return true;
+        });
+        next.sort(function(a, b){ return (a.distanceM || 0) - (b.distanceM || 0); });
+        return nbSave(pid, next, existing ? 'update' : 'create');
+      });
+    });
+    chain.then(function(){
+      writeAudit('import', 'mg_nearby_services/bulk', null, { count: NB.importRows.ok.length, at: new Date().toISOString() });
+      toast(T('saved') + ' (' + NB.importRows.ok.length + ')');
+      NB.importRows = null; renderNearbyServices();
+    }).catch(function(){});
+  };
 }
 
 /* ---------- partners ---------- */
