@@ -157,6 +157,8 @@ navRequests:{ar:'طلبات الحجز',en:'Booking requests'},
   loginErrOpNotAllowed:{ar:'تسجيل الدخول بالإيميل وكلمة المرور غير مفعّل في المشروع.',en:'Email/password sign-in is not enabled in the project.'},
   loginErrInvalidEmail:{ar:'صيغة البريد الإلكتروني غير صحيحة.',en:'The email address format is invalid.'},
   loginErrUnknown:{ar:'تعذّر تسجيل الدخول.',en:'Could not sign in.'},
+  loginSigningIn:{ar:'جارٍ تسجيل الدخول…',en:'Signing in…'},
+  loginErrTimeout:{ar:'تعذّر الوصول لخدمة تسجيل الدخول من شبكتك، جرّب شبكة تانية أو متصفح تاني',en:'Could not reach the sign-in service from your network — try another network or browser'},
   loginErrPermDenied:{ar:'دخلت بنجاح، لكن تحميل بيانات الإدارة رُفض: قواعد Firestore لسه ما اتنشرتش. انشر قواعد MasrGuide من Firebase Console ثم حاول تاني.',en:'Signed in, but loading the admin data was denied: the Firestore rules are not published yet. Publish the MasrGuide rules from the Firebase Console, then try again.'},
   loginErrUnavailable:{ar:'دخلت بنجاح، لكن خدمة Firestore غير متاحة حالياً — حاول تاني بعد شوية.',en:'Signed in, but Firestore is unavailable right now — try again in a bit.'},
   loginErrPostLogin:{ar:'دخلت بنجاح، لكن إكمال دخول الإدارة فشل.',en:'Signed in, but completing the admin sign-in failed.'},
@@ -437,7 +439,7 @@ var S = {
   perms:null, hideForgot:false, lastActivity:Date.now(), idleWarned:false,
   idleTimer:null, loginFails:0, loginLockedUntil:0, loginLockouts:0, pageEditing:null,
   pageBlockEdit:-1, photosFilter:'all', photosQuery:'', devicesFilter:'all',
-  totpSecret:null, totpSession:null, mfaResolver:null, seedMarker:null
+  totpSecret:null, totpSession:null, mfaResolver:null, seedMarker:null, signingIn:false, enteredUid:null
 };
 var D = null; // data container, see emptyData()
 function emptyData(){
@@ -1000,12 +1002,14 @@ function noteLoginFail(){
 function afterLoginSuccess(user, res){
   S.user = user; S.role = res.role; S.isOwner = !!res.isOwner; S.isAdmin = true;
   S.perms = res.perms || (S.isOwner ? null : {});
+  S.enteredUid = user.uid; // marks this login as entered (single-flight guard)
   S.loginFails = 0; S.loginLockedUntil = 0; S.loginLockouts = 0;
   writeAudit('auth.login', 'mg_admins/' + user.uid, null, {email:user.email, role:res.role});
   return ensureOwnerAdminDoc(user)
     .then(function(){ return registerMyDevice(); })
     .then(function(){ return loadAll(); })
-    .then(function(){ enterApp(); armIdleTimer(); return maybeAutoSeed(); });
+    .then(function(){ enterApp(); armIdleTimer(); return maybeAutoSeed(); })
+    .catch(function(err){ S.enteredUid = null; throw err; });
 }
 function showVerifyPanel(user){
   var msg = $('#login-msg');
@@ -1049,6 +1053,7 @@ function signInErrText(err){
   if(code === 'auth/user-disabled') return T('loginErrDisabled') + ' — ' + code;
   if(code === 'auth/operation-not-allowed') return T('loginErrOpNotAllowed') + ' — ' + code;
   if(code === 'auth/invalid-email') return T('loginErrInvalidEmail') + ' — ' + code;
+  if(code === 'auth-timeout') return T('loginErrTimeout') + ' — ' + code;
   return T('loginErrUnknown') + (code ? ' — ' + code : '');
 }
 function postLoginErrText(err){
@@ -1065,17 +1070,36 @@ function setConnStatus(state){
   else if(state === 'offline'){ el.textContent = T('connOffline'); el.style.color = '#b91c1c'; el.style.cursor = 'pointer'; el.title = 'اضغط لإعادة المحاولة'; el.onclick = function(){ location.reload(); }; }
   else { el.textContent = T('connChecking'); el.style.color = ''; el.style.cursor = ''; el.onclick = null; }
 }
+/* Sign-in with a hard timeout: on some networks the Identity Toolkit
+   request never returns and the login button looks dead. After 15s
+   reject with code 'auth-timeout' (a network failure, never counted
+   toward the lockout). If the real sign-in settles later, the
+   onAuthStateChanged path still completes the login. */
+function signInWithTimeout(auth, email, pass, ms){
+  return Promise.race([
+    FB.mod.signInWithEmailAndPassword(auth, email, pass),
+    new Promise(function(_, rej){
+      setTimeout(function(){ var e = new Error('timeout'); e.code = 'auth-timeout'; rej(e); }, ms);
+    })
+  ]);
+}
 function bindAuth(){
   $('#btn-login').addEventListener('click', function(){
     var email = $('#login-email').value.trim();
     var pass = $('#login-pass').value;
     var msg = $('#login-msg');
+    var btn = $('#btn-login');
+    if(S.signingIn) return; // a sign-in is already in flight — no parallel attempt
     if(!FB.ready){ showMsg(msg, T('fbUnavailable'), 'err'); return; }
     var locked = loginFailLockout();
     if(locked){ showMsg(msg, T('loginLocked') + ' — ' + locked + 's', 'err'); return; }
-    FB.mod.signInWithEmailAndPassword(FB.auth, email, pass).then(function(cred){
+    S.signingIn = true;
+    if(btn) btn.disabled = true;
+    showMsg(msg, T('loginSigningIn')); // immediate feedback — the button never looks dead
+    signInWithTimeout(FB.auth, email, pass, 15000).then(function(cred){
       return checkAdmin(cred.user).then(function(res){
         if(!res || !res.role){
+          S.signingIn = false; if(btn) btn.disabled = false;
           if(res && res.error){ FB.mod.signOut(FB.auth); showMsg(msg, postLoginErrText(res.error), 'err'); return; }
           if(res && res.unverified){ showVerifyPanel(cred.user); return; }
           if(res && res.noDoc){ showClaimPanel(cred.user); return; }
@@ -1083,7 +1107,10 @@ function bindAuth(){
           showMsg(msg, T('accessDenied'), 'err');
           return;
         }
-        return afterLoginSuccess(cred.user, res).catch(function(err){
+        return afterLoginSuccess(cred.user, res).then(function(){
+          S.signingIn = false;
+        }).catch(function(err){
+          S.signingIn = false; if(btn) btn.disabled = false;
           // Signed in OK, but completing the admin sign-in failed
           // (e.g. loadAll denied because the rules are not published).
           // Specific reason + code, NOT counted as a failed login.
@@ -1093,6 +1120,7 @@ function bindAuth(){
         });
       });
     }).catch(function(err){
+      S.signingIn = false; if(btn) btn.disabled = false;
       // Sign-in failure ONLY (post-login errors are handled above).
       // Multi-factor (TOTP) challenge?
       if(err && err.code === 'auth/multi-factor-auth-required' && err.resolver){
@@ -3763,21 +3791,27 @@ function boot(){
     loadLoginSettings();
     FB.mod.onAuthStateChanged(FB.auth, function(user){
       if(!user) return;
+      // Single-flight guard: while the click handler owns a sign-in, or
+      // this user is already entered, do not run the same login twice.
+      if(S.signingIn) return;
+      if(S.enteredUid === user.uid) return;
       checkAdmin(user).then(function(res){
         if(!res || !res.role){ FB.mod.signOut(FB.auth); return; }
-        S.user = user; S.role = res.role; S.isOwner = !!res.isOwner; S.isAdmin = true;
-        S.perms = res.perms || (S.isOwner ? null : {});
-        ensureOwnerAdminDoc(user).then(function(){ return loadAll(); }).then(function(){
-          enterApp();
-          return maybeAutoSeed();
-        });
+        return afterLoginSuccess(user, res);
+      }).catch(function(err){
+        // This path had no error handling before: a rejected step failed
+        // silently and left the user signed in but stuck on the login screen.
+        var msg = $('#login-msg');
+        if(msg) showMsg(msg, postLoginErrText(err), 'err');
+        var av = $('#app-view');
+        if(av && av.hidden){ FB.mod.signOut(FB.auth); }
       });
     });
   });
 }
 document.addEventListener('DOMContentLoaded', boot);
 if(document.readyState !== 'loading') boot();
-window.MGADMIN = { get state(){ return S; }, get data(){ return D; }, T:T, showSection:showSection, loadAll:loadAll, writeDoc:writeDoc, deleteDoc:deleteDoc, undoAudit:undoAudit, validatePlaceRow:validatePlaceRow, rowToPlace:rowToPlace, trCompletion:trCompletion, seedImport:seedImport,
+window.MGADMIN = { get state(){ return S; }, get data(){ return D; }, T:T, showSection:showSection, loadAll:loadAll, writeDoc:writeDoc, deleteDoc:deleteDoc, undoAudit:undoAudit, signInWithTimeout:signInWithTimeout, validatePlaceRow:validatePlaceRow, rowToPlace:rowToPlace, trCompletion:trCompletion, seedImport:seedImport,
   sha256Hex:sha256Hex, genCode:genCode, parseUA:parseUA, validateInviteClaim:validateInviteClaim,
   staffCan:staffCan, allowlistCheck:allowlistCheck, slugValid:slugValid, slugify:slugify,
   sanitizeHtml:sanitizeHtml, canDo:canDo, pageVisibleToPublic:pageVisibleToPublic,
