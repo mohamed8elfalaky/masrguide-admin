@@ -1917,7 +1917,7 @@ function exportServicesCSV(){
 
 function downloadServicesTemplate(){
   var headers = ['id','type','city','gov_ar','gov_en','name_ar','name_en','rating','dist','hours_ar','hours_en','lat','lng','coordsVerified','coordsSource','address','mapsLink','phone','phoneSource','phoneVerified','phoneNote','listingLevel','listingPrice','listingStartDate','source'];
-  var ex = 'svc-c9,hotel,القاهرة,فندق فورسيزونز نايل بلازا,Four Seasons Hotel Cairo at Nile Plaza,4.8,600 م,,,,,verified,map.geocode,,,+20 2 2791 7000,https://www.fourseasons.com/caironp/,true,branch,free,,';
+  var ex = 'svc-c9,hotel,القاهرة,القاهرة,Cairo,فندق فورسيزونز نايل بلازا,Four Seasons Hotel Cairo at Nile Plaza,4.8,600 م,,,,,verified,map.geocode,,,+20 2 2791 7000,https://www.fourseasons.com/caironp/,true,branch,free,,,OpenStreetMap';
   download('masrguide-services-template.csv', '\ufeff' + headers.join(',') + '\n' + ex + '\n', 'text/csv;charset=utf-8');
 }
 
@@ -3031,7 +3031,7 @@ function bindServiceImport(){
   if(!tplCsv) return;
   tplCsv.onclick = function(){
     var header = 'id,type,city,gov_ar,gov_en,name_ar,name_en,rating,dist,hours_ar,hours_en,lat,lng,coordsVerified,coordsSource,address,mapsLink,phone,phoneSource,phoneVerified,phoneNote,listingLevel,listingPrice,listingStartDate,source';
-    var ex = 'svc-cairo-1,restaurant,القاهرة,مطعم النيل,Nile Restaurant,4.5,0.5 كم,يومياً 9 ص – 11 م,Daily 9 AM – 11 PM,30.0444,31.2357,verified,map.geocode,كورنيش النيل,,,,,,free,,';
+    var ex = 'svc-cairo-1,restaurant,القاهرة,القاهرة,Cairo,مطعم النيل,Nile Restaurant,4.5,0.5 كم,يومياً 9 ص – 11 م,Daily 9 AM – 11 PM,30.0444,31.2357,verified,map.geocode,كورنيش النيل,,,,,,free,,,';
     download('masrguide-services-template.csv', '\ufeff' + header + '\n' + ex + '\n', 'text/csv;charset=utf-8');
   };
   $('#btn-svc-tpl-json').onclick = function(){
