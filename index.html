@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
 <title>MasrGuide — لوحة الإدارة</title>
-<link rel="stylesheet" href="styles.css?v=1.0">
+<link rel="stylesheet" href="styles.css?v=1.1">
 </head>
 <body>
 <!-- ================= Login ================= -->
@@ -121,6 +121,7 @@
     </header>
     <div id="sec-help" class="sec-help muted small"></div>
     <div id="toast" class="toast" hidden></div>
+    <div id="db-banner" class="db-banner" hidden></div>
 
     <section id="sec-dashboard" class="sec"></section>
     <section id="sec-places" class="sec" hidden></section>
@@ -150,9 +151,11 @@
   </main>
 </div>
 
+<div id="debug-panel" class="debug-panel" hidden></div>
+
 <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
 <script src="firebase-config.js?v=1.1"></script>
 <script src="seed-data.js?v=1.0" onerror="window.MG_SEED=null"></script>
-<script src="app.js?v=1.4"></script>
+<script src="app.js?v=1.5"></script>
 </body>
 </html>

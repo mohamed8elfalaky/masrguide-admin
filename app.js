@@ -159,6 +159,13 @@ navRequests:{ar:'طلبات الحجز',en:'Booking requests'},
   loginErrUnknown:{ar:'تعذّر تسجيل الدخول.',en:'Could not sign in.'},
   loginSigningIn:{ar:'جارٍ تسجيل الدخول…',en:'Signing in…'},
   loginErrTimeout:{ar:'تعذّر الوصول لخدمة تسجيل الدخول من شبكتك، جرّب شبكة تانية أو متصفح تاني',en:'Could not reach the sign-in service from your network — try another network or browser'},
+  loginStepOwner:{ar:'التحقق من حساب المالك',en:'Verifying the owner account'},
+  loginStepDevice:{ar:'تسجيل الجهاز',en:'Registering the device'},
+  loginStepData:{ar:'تحميل البيانات',en:'Loading the data'},
+  loginStepAudit:{ar:'تسجيل الدخول في السجل',en:'Recording the sign-in'},
+  loginStepOpen:{ar:'فتح لوحة الإدارة',en:'Opening the admin panel'},
+  dbOffline:{ar:'تعذّر الاتصال بقاعدة البيانات',en:'Could not reach the database'},
+  dbOfflineRetry:{ar:'اضغط لإعادة المحاولة',en:'Tap to retry'},
   loginErrPermDenied:{ar:'دخلت بنجاح، لكن تحميل بيانات الإدارة رُفض: قواعد Firestore لسه ما اتنشرتش. انشر قواعد MasrGuide من Firebase Console ثم حاول تاني.',en:'Signed in, but loading the admin data was denied: the Firestore rules are not published yet. Publish the MasrGuide rules from the Firebase Console, then try again.'},
   loginErrUnavailable:{ar:'دخلت بنجاح، لكن خدمة Firestore غير متاحة حالياً — حاول تاني بعد شوية.',en:'Signed in, but Firestore is unavailable right now — try again in a bit.'},
   loginErrPostLogin:{ar:'دخلت بنجاح، لكن إكمال دخول الإدارة فشل.',en:'Signed in, but completing the admin sign-in failed.'},
@@ -439,9 +446,10 @@ var S = {
   perms:null, hideForgot:false, lastActivity:Date.now(), idleWarned:false,
   idleTimer:null, loginFails:0, loginLockedUntil:0, loginLockouts:0, pageEditing:null,
   pageBlockEdit:-1, photosFilter:'all', photosQuery:'', devicesFilter:'all',
-  totpSecret:null, totpSession:null, mfaResolver:null, seedMarker:null, signingIn:false, enteredUid:null
+  totpSecret:null, totpSession:null, mfaResolver:null, seedMarker:null, signingIn:false, enteredUid:null, dbOffline:null, loginSteps:[]
 };
 var D = null; // data container, see emptyData()
+var Dgen = 0; // invalidates stale in-flight loadAll results (timeout + background retry)
 function emptyData(){
   return { places:[], services:[], categories:[], partners:[], ads:[], sponsored:[],
     advertisers:[], plans:[], subscriptions:[], users:[], admins:[], ratings:[],
@@ -645,6 +653,7 @@ function fcoll(coll){ return FB.mod.collection(FB.db, coll); }
 
 function initFirebase(){
   if(window.MGADMIN_TEST_SEED){ S.testMode = true; return Promise.resolve(false); }
+  if(window.MGADMIN_TEST_FB){ var t = window.MGADMIN_TEST_FB; FB.app = t.app || {}; FB.auth = t.auth || {}; FB.db = t.db || {}; FB.mod = t.mod; FB.ready = true; return Promise.resolve(true); }
   if(!window.MG_FIREBASE_CONFIG) return Promise.resolve(false);
   return Promise.all([
     import('https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js'),
@@ -654,7 +663,14 @@ function initFirebase(){
     var appMod = mods[0], authMod = mods[1], fsMod = mods[2];
     FB.app = appMod.initializeApp(window.MG_FIREBASE_CONFIG);
     FB.auth = authMod.getAuth(FB.app);
-    FB.db = fsMod.getFirestore(FB.app);
+    // Long-polling auto-detect: on networks where the Firestore WebChannel
+    // stream is blocked, plain getFirestore() hangs forever (no error).
+    // Auto-detect falls back to HTTP long polling when the stream fails.
+    try{
+      FB.db = fsMod.initializeFirestore(FB.app, { experimentalAutoDetectLongPolling:true });
+    }catch(e){
+      FB.db = fsMod.getFirestore(FB.app); // already initialized (e.g. double boot)
+    }
     FB.mod = Object.assign({}, appMod, authMod, fsMod);
     FB.ready = true;
     // App Check (OFF unless a reCAPTCHA v3 site key is set in firebase-config.js).
@@ -805,17 +821,10 @@ function seedData(){
   return null;
 }
 function loadAll(){
+  var gen = ++Dgen;
   var seed = seedData();
   if(!FB.ready){
-    D = emptyData();
-    if(seed){
-      D.places = (seed.places||[]).map(function(p){ return Object.assign({}, p); });
-      D.services = (seed.services||[]).map(function(p){ return Object.assign({}, p); });
-      D.categories = (seed.categories||[]).map(function(p){ return Object.assign({}, p); });
-      D.translations = seed.translations || {};
-      D.languages = seed.languages || [];
-      D.settings = seed.settings || {};
-    }
+    loadLocalSeed();
     return Promise.resolve();
   }
   var jobs = [];
@@ -836,12 +845,32 @@ function loadAll(){
     var o = {}; qs.forEach(function(d){ o[d.id] = d.data(); }); return ['translations', o];
   }).catch(function(){ return ['translations', {}]; }));
   return Promise.all(jobs).then(function(results){
+    if(gen !== Dgen) return; // superseded by a newer load (timeout + local fallback, or a retry)
     D = emptyData();
     results.forEach(function(pair){ D[pair[0]] = pair[1]; });
     D.languages = (D.settings.languages && D.settings.languages.languages) || [];
     if(!D.languages.length && seed && seed.languages) D.languages = seed.languages;
     if(!D.categories.length && seed && seed.categories) D.categories = seed.categories;
   });
+}
+
+/* Local/seed fallback load: instant, never touches the network. Used to
+   enter the app when the Firestore load times out; the server load then
+   retries in the background. Bumps Dgen so a stale in-flight Firestore
+   load cannot overwrite the seed data afterwards. */
+function loadLocalSeed(){
+  Dgen++;
+  D = emptyData();
+  var seed = seedData();
+  if(seed){
+    D.places = (seed.places||[]).map(function(p){ return Object.assign({}, p); });
+    D.services = (seed.services||[]).map(function(p){ return Object.assign({}, p); });
+    D.categories = (seed.categories||[]).map(function(p){ return Object.assign({}, p); });
+    D.translations = seed.translations || {};
+    D.languages = seed.languages || [];
+    D.settings = seed.settings || {};
+  }
+  return Promise.resolve();
 }
 
 function collArr(key){ return (D && D[key]) || []; }
@@ -1000,18 +1029,115 @@ function noteLoginFail(){
   }
   return 0;
 }
+/* ---------- post-login step timeouts + ?debug=1 step log ----------
+   Firestore never rejects when its stream is blocked — it just hangs.
+   Every post-login step therefore races a 10s timeout; a timeout is
+   recorded (not fatal): the login continues with local/seed data. */
+var DEBUG_STEPS = (typeof location !== 'undefined' && /[?&]debug=1/.test(location.search));
+function debugLog(line){
+  try{ console.log('[mg-login] ' + line); }catch(e){}
+  if(!DEBUG_STEPS) return;
+  var p = document.getElementById('debug-panel');
+  if(p){ p.hidden = false; var d = document.createElement('div'); d.textContent = line; p.appendChild(d); }
+}
+function loginStepLog(name, status, ms){
+  S.loginSteps.push({step:name, status:status, ms:ms});
+  debugLog('[' + ms + 'ms] ' + name + ': ' + status);
+}
+function withStepTimeout(promise, ms, stepName){
+  return Promise.race([
+    promise,
+    new Promise(function(_, rej){
+      setTimeout(function(){ var e = new Error('timeout: ' + stepName); e.code = 'firestore-timeout'; e.step = stepName; rej(e); }, ms);
+    })
+  ]);
+}
+/* Red offline banner (top of the app view). Shows which step failed and
+   retries the server load on tap. */
+function showDbBanner(labelAr){
+  S.dbOffline = labelAr;
+  var b = document.getElementById('db-banner');
+  if(!b) return;
+  b.textContent = T('dbOffline') + ': ' + labelAr + ' — الكود firestore-timeout. ' + T('dbOfflineRetry');
+  b.hidden = false;
+  if(!b._bound){ b._bound = true; b.addEventListener('click', retryServerLoad); }
+}
+function hideDbBanner(){
+  S.dbOffline = null;
+  var b = document.getElementById('db-banner');
+  if(b) b.hidden = true;
+}
+function retryServerLoad(){
+  var b = document.getElementById('db-banner');
+  if(b) b.textContent = T('loginStepData') + '…';
+  loadAll().then(function(){
+    hideDbBanner();
+    renderSection(S.sec);
+    toast(T('saved'));
+  });
+}
 function afterLoginSuccess(user, res){
   S.user = user; S.role = res.role; S.isOwner = !!res.isOwner; S.isAdmin = true;
   S.perms = res.perms || (S.isOwner ? null : {});
   S.enteredUid = user.uid; // marks this login as entered (single-flight guard)
   S.loginFails = 0; S.loginLockedUntil = 0; S.loginLockouts = 0;
-  return ensureOwnerAdminDoc(user)
-    .then(function(){ return registerMyDevice(); })
-    .then(function(){ return loadAll(); })
-    // Audit AFTER loadAll: loadAll reassigns D, which would wipe an
-    // entry written into the pre-loadAll container.
-    .then(function(){ writeAudit('auth.login', 'mg_admins/' + user.uid, null, {email:user.email, role:res.role}); })
-    .then(function(){ enterApp(); armIdleTimer(); return maybeAutoSeed(); })
+  S.dbOffline = null; S.loginSteps = [];
+  var msg = document.getElementById('login-msg');
+  var t0 = Date.now();
+  var total = 5;
+  var failedStep = null; // {label, code} — first step that timed out
+  var dataOk = false;
+  var offline = false; // set once a Firestore step times out: skip the rest
+  function showStep(i, key){
+    if(msg) showMsg(msg, T('loginStep' + key) + ' (' + i + '/' + total + ')…');
+    debugLog('step ' + i + '/' + total + ': ' + key + ' started');
+  }
+  function runStep(i, key, labelAr, fn){
+    if(offline){
+      // Same blocked network: do not burn another 10s. The audit still
+      // records locally (its Firestore write hangs in the background).
+      loginStepLog(key, 'skipped-offline', 0);
+      if(key === 'Audit') writeAudit('auth.login', 'mg_admins/' + user.uid, null, {email:user.email, role:res.role});
+      return Promise.resolve(false);
+    }
+    showStep(i, key);
+    var s = Date.now();
+    return withStepTimeout(fn(), 10000, key).then(function(){
+      loginStepLog(key, 'ok', Date.now() - s);
+      return true;
+    }).catch(function(err){
+      loginStepLog(key, 'timeout', Date.now() - s);
+      offline = true;
+      if(!failedStep) failedStep = {label: labelAr, code: (err && err.code) || 'firestore-timeout'};
+      return false;
+    });
+  }
+  return runStep(1, 'Owner', T('loginStepOwner'), function(){ return ensureOwnerAdminDoc(user); })
+    .then(function(){ return runStep(2, 'Device', T('loginStepDevice'), function(){ return registerMyDevice(); }); })
+    .then(function(){
+      return runStep(3, 'Data', T('loginStepData'), function(){ return loadAll(); }).then(function(ok){
+        dataOk = ok;
+        if(!ok) return loadLocalSeed(); // enter with local/seed data now
+      });
+    })
+    .then(function(){ return runStep(4, 'Audit', T('loginStepAudit'), function(){ writeAudit('auth.login', 'mg_admins/' + user.uid, null, {email:user.email, role:res.role}); }); })
+    .then(function(){
+      showStep(5, 'Open');
+      enterApp(); armIdleTimer();
+      if(failedStep) showDbBanner(failedStep.label);
+      debugLog('login done in ' + (Date.now() - t0) + 'ms; serverOk=' + dataOk + '; failedStep=' + (failedStep ? failedStep.label : 'none'));
+      if(!dataOk){
+        // Background retry of the server load (does not block anything).
+        setTimeout(function(){
+          loadAll().then(function(){
+            if(S.user){ hideDbBanner(); renderSection(S.sec); }
+          });
+        }, 5000);
+      }
+      // Auto-seed ONLY after a clearly successful connection — never blocks login.
+      if(dataOk) return maybeAutoSeed();
+      return Promise.resolve();
+    })
     .catch(function(err){ S.enteredUid = null; throw err; });
 }
 function showVerifyPanel(user){
