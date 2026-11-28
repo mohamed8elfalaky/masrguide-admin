@@ -24913,7 +24913,7 @@ window.MG_SEED = {
    },
    "id": "abydos-temple",
    "lat": 26.1847,
-   "lng": 32.9289,
+   "lng": 31.9189,
    "name": {
     "ar": "معبد أبيدوس (معبد سيتي الأول)",
     "en": "Abydos Temple (Temple of Seti I)"
@@ -24983,8 +24983,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Temple_of_Seti_I%2C_Abydos%2C_Egypt.jpg/1280px-Temple_of_Seti_I%2C_Abydos%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode no match; osm:node/13892054585 'Abydos' 100.778 km — no POI within 10 km (OSM Abydos node 100.8 km away)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia 'Abydos, Egypt' (26.185, 31.9189) + Wikidata Q1881992 (26.1864, 31.9163)"
   },
   {
    "cat": "religious",
@@ -39766,6 +39766,6348 @@ window.MG_SEED = {
     }
    ],
    "address": null
+  },
+  {
+   "id": "egypt-garden-shebin",
+   "photo": null,
+   "cat": "entertainment",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 5,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "حديقة مصر",
+    "en": "Egypt Garden"
+   },
+   "city": {
+    "ar": "شبين الكوم",
+    "en": "Shibin El-Kom"
+   },
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "من أشهر حدائق المنوفية، تقع في شبين الكوم بالقرب من شارع عمر أفندي أمام بنك مصر. حديقة عامة بمساحات خضراء وألعاب للأطفال وكافيهات، وتستقبل الأسر في الأعياد والمناسبات بتذكرة دخول رمزية.",
+    "en": "One of Monufia's best-known public gardens, in Shibin El-Kom near Omar Afandi Street, opposite Bank Misr. A public garden with green lawns, children's play areas and cafés, popular with families on feasts and holidays for a nominal entry ticket."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "مسجد سيدي شبل الأسود",
+     "كنيسة السيدة العذراء مريم — شبين الكوم"
+    ],
+    "en": [
+     "Mosque of Sayyid Shibl al-Aswad",
+     "Church of the Virgin Mary — Shibin El Kom"
+    ]
+   },
+   "lat": 30.5588412,
+   "lng": 31.0110561,
+   "source": "Al-Bawaba (Masress) — أفضل أماكن الخروج في عيد الأضحى 2025 بالمنوفية؛ Al-Watan — مواعيد عمل الحدائق العامة 2024",
+   "photoQuery": "Egypt Garden Shibin El Kom",
+   "featured": false,
+   "photos": [],
+   "img": null,
+   "coordsVerified": "verified",
+   "coordsSource": "OSM node 1450083911 (حديقة مصر, Shibin El Kom) 30.5588412, 31.0110561; Nominatim confirms",
+   "address": "شارع عمر أفندي، أمام بنك مصر، شبين الكوم"
+  },
+  {
+   "id": "shebin-corniche",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c3/%D8%A8%D8%AD%D8%B1_%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "cat": "entertainment",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "كورنيش شبين الكوم",
+    "en": "Shebin El-Kom Corniche"
+   },
+   "city": {
+    "ar": "شبين الكوم",
+    "en": "Shibin El-Kom"
+   },
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كورنيش مطوّر على بحر شبين في قلب شبين الكوم، أُعيد تأهيله على مراحل بمقاعد رخامية مضيئة ونخيل وأعمدة ديكورية وبلاط حراري. يضم ممشى سياحياً جديداً بطول 500 متر افتتحه رئيس الوزراء، مع كافيهات ومطاعم مطلة على الماء ورحلات مراكب نيلية.",
+    "en": "A redeveloped corniche on Bahr Shebin in the heart of Shibin El-Kom, refurbished in stages with illuminated marble benches, palms, decorative lighting columns and paving. It includes a new 500 m tourist promenade opened by the Prime Minister, with waterfront cafés and restaurants and Nile boat trips."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "حديقة مصر",
+     "حديقة الطفل — شبين الكوم"
+    ],
+    "en": [
+     "Egypt Garden",
+     "Children's Garden — Shibin El-Kom"
+    ]
+   },
+   "lat": 30.5545106,
+   "lng": 31.0097923,
+   "source": "Al-Watan (Jan 2025) — محافظ المنوفية يفتتح تطوير كورنيش شبين الكوم؛ Cabinet (egyin.com) — رئيس الوزراء يفتتح الممشى السياحي الجديد بشبين الكوم",
+   "photoQuery": "Shebin El Kom Corniche Nile",
+   "featured": false,
+   "photos": [
+    {
+     "file": "بحر شبين الكوم.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/%D8%A8%D8%AD%D8%B1_%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/%D8%A8%D8%AD%D8%B1_%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85.jpg/1280px-%D8%A8%D8%AD%D8%B1_%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Abuhazem2010",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A8%D8%AD%D8%B1_%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/%D8%A8%D8%AD%D8%B1_%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85.jpg/1280px-%D8%A8%D8%AD%D8%B1_%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "Point = Shibin El-Kom town centre on Bahr Shebin (Nominatim 30.5545106, 31.0097923); redeveloped corniche runs along the waterway from Omar Afandi Bridge to the pedestrian bridge (governorate statement, Jan 2025) — exact promenade line not mapped in OSM",
+   "address": null
+  },
+  {
+   "id": "30-june-park-el-bagour",
+   "photo": null,
+   "cat": "entertainment",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 0,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "حديقة 30 يونيو — الباجور",
+    "en": "30 June Park — El-Bagour"
+   },
+   "city": {
+    "ar": "الباجور",
+    "en": "El-Bagour"
+   },
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "حديقة عامة في مدينة الباجور تُعد من أجمل حدائق المنوفية، ببرجولات وأعمدة إنارة وأشجار وإضاءة ليلية. الدخول إليها مجاني على مدار اليوم، وتستقبل الأهالي للتنزه وقضاء الوقت مع العائلات.",
+    "en": "A public garden in El-Bagour, counted among Monufia's most beautiful parks, with pergolas, lighting columns, trees and night lighting. Entry is free all day, and locals come to stroll and spend time with their families."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "مسجد سيدي شبل الأسود"
+    ],
+    "en": [
+     "Mosque of Sayyid Shibl al-Aswad"
+    ]
+   },
+   "lat": 30.45,
+   "lng": 31.05,
+   "source": "Al-Watan — أجمل 5 حدائق ترفيهية في المنوفية (Jan 2024)؛ Al-Bawaba — عيد الأضحى 2025 بالمنوفية",
+   "photoQuery": "30 June Park El Bagour",
+   "featured": false,
+   "photos": [],
+   "img": null,
+   "coordsVerified": "approximate",
+   "coordsSource": "Point = El-Bagour town centre (Nominatim 30.45, 31.05); park not mapped as a named OSM feature — location within the town to be refined",
+   "address": null
+  },
+  {
+   "id": "jehan-sadat-park-tala",
+   "photo": null,
+   "cat": "entertainment",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 5,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "حديقة جيهان السادات — تلا",
+    "en": "Jehan El-Sadat Park — Tala"
+   },
+   "city": {
+    "ar": "تلا",
+    "en": "Tala"
+   },
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "حديقة عامة في مدينة تلا طُوّرت مؤخراً لتصبح من أبرز أماكن التنزه في المدينة، بخدمات ترفيهية كاملة وأشجار وبرجولات وأعمدة إنارة ليلية. تفتح من التاسعة صباحاً حتى منتصف الليل بتذكرة دخول رمزية.",
+    "en": "A public garden in Tala, recently redeveloped into one of the town's main outing spots, with full recreational services, trees, pergolas and night lighting. It opens from 9 AM to midnight for a nominal entry ticket."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "متحف السادات — ميت أبو الكوم"
+    ],
+    "en": [
+     "Sadat Museum — Mit Abul Kum"
+    ]
+   },
+   "lat": 30.68002,
+   "lng": 30.943393,
+   "source": "Al-Watan — أجمل 5 حدائق ترفيهية في المنوفية (Jan 2024)؛ Al-Watan — مواعيد عمل الحدائق 2024",
+   "photoQuery": "Jehan Sadat Park Tala",
+   "featured": false,
+   "photos": [],
+   "img": null,
+   "coordsVerified": "approximate",
+   "coordsSource": "Point = Tala town centre (Nominatim 30.68002, 30.943393); park not mapped as a named OSM feature — location within the town to be refined",
+   "address": null
+  },
+  {
+   "id": "samanoud-virgin-mary-abanob-church",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f3/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D8%B9%D8%B0%D8%B1%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF_%D8%A3%D8%A8%D8%A7%D9%86%D9%88%D8%A8%D8%8C_%D8%B3%D9%85%D9%86%D9%88%D8%AF_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "cat": "religious",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "كنيسة السيدة العذراء مريم والشهيد أبانوب — سمنود",
+    "en": "Church of the Virgin Mary and Saint Abanob — Samanoud"
+   },
+   "city": {
+    "ar": "سمنود",
+    "en": "Samanoud"
+   },
+   "gov": {
+    "ar": "الغربية",
+    "en": "Gharbia"
+   },
+   "hours": null,
+   "duration": {
+    "ar": "نصف ساعة إلى ساعة",
+    "en": "30–60 minutes"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كنيسة أثرية في شرق مدينة سمنود بشارع سعد زغلول، من محطات مسار العائلة المقدسة في مصر؛ إذ استراحت العائلة فيها وبُنيت الكنيسة في موضعها في القرن الرابع الميلادي. تضم ماجوراً كبيراً من الجرانيت قيل إن السيدة العذراء عجنت فيه الخبز، وبئراً مقدسة ورفات الشهيد أبانوب. رُممت ترميماً شاملاً بين 2005 و2016، وافتُتح تطوير محيطها كنقطة أولى للمسار في يناير 2021.",
+    "en": "A historic church in eastern Samanoud on Saad Zaghloul Street, a station of the Holy Family Trail in Egypt: the Holy Family rested here and a church was built on the spot in the 4th century. It holds a large granite kneading trough said to have been used by the Virgin Mary to knead bread, a blessed well and the relics of Saint Abanob. Fully restored between 2005 and 2016, its surroundings were developed as the trail's first point and opened in January 2021."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "مدينة سمنود الأثرية — سبنيتوس",
+     "معبد إيزيس — بهبيت الحجار"
+    ],
+    "en": [
+     "Ancient Samanoud — Sebennytos",
+     "Temple of Isis — Behbeit el-Hagar"
+    ]
+   },
+   "lat": 30.9625208,
+   "lng": 31.2454336,
+   "source": "State Information Service (SIS) — تطوير نقطة مسار العائلة المقدسة بسمنود (Jan 2021)؛ abou-alhool.com — مسار العائلة المقدسة في مصر",
+   "photoQuery": "Virgin Mary Abanob Church Samanoud",
+   "featured": false,
+   "photos": [
+    {
+     "file": "كنيسة العذراء والشهيد أبانوب، سمنود 15.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D8%B9%D8%B0%D8%B1%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF_%D8%A3%D8%A8%D8%A7%D9%86%D9%88%D8%A8%D8%8C_%D8%B3%D9%85%D9%86%D9%88%D8%AF_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D8%B9%D8%B0%D8%B1%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF_%D8%A3%D8%A8%D8%A7%D9%86%D9%88%D8%A8%D8%8C_%D8%B3%D9%85%D9%86%D9%88%D8%AF_15.jpg/1280px-%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D8%B9%D8%B0%D8%B1%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF_%D8%A3%D8%A8%D8%A7%D9%86%D9%88%D8%A8%D8%8C_%D8%B3%D9%85%D9%86%D9%88%D8%AF_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "ديفيد عادل وهبة خليل 2",
+     "license": "CC0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D8%B9%D8%B0%D8%B1%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF_%D8%A3%D8%A8%D8%A7%D9%86%D9%88%D8%A8%D8%8C_%D8%B3%D9%85%D9%86%D9%88%D8%AF_15.jpg",
+     "score": 2
+    },
+    {
+     "file": "كنيسة العذراء والشهيد أبانوب، سمنود 05.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D8%B9%D8%B0%D8%B1%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF_%D8%A3%D8%A8%D8%A7%D9%86%D9%88%D8%A8%D8%8C_%D8%B3%D9%85%D9%86%D9%88%D8%AF_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D8%B9%D8%B0%D8%B1%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF_%D8%A3%D8%A8%D8%A7%D9%86%D9%88%D8%A8%D8%8C_%D8%B3%D9%85%D9%86%D9%88%D8%AF_05.jpg/1280px-%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D8%B9%D8%B0%D8%B1%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF_%D8%A3%D8%A8%D8%A7%D9%86%D9%88%D8%A8%D8%8C_%D8%B3%D9%85%D9%86%D9%88%D8%AF_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "ديفيد عادل وهبة خليل 2",
+     "license": "CC0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D8%B9%D8%B0%D8%B1%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF_%D8%A3%D8%A8%D8%A7%D9%86%D9%88%D8%A8%D8%8C_%D8%B3%D9%85%D9%86%D9%88%D8%AF_05.jpg",
+     "score": 1
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D8%B9%D8%B0%D8%B1%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF_%D8%A3%D8%A8%D8%A7%D9%86%D9%88%D8%A8%D8%8C_%D8%B3%D9%85%D9%86%D9%88%D8%AF_15.jpg/1280px-%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D8%B9%D8%B0%D8%B1%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF_%D8%A3%D8%A8%D8%A7%D9%86%D9%88%D8%A8%D8%8C_%D8%B3%D9%85%D9%86%D9%88%D8%AF_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "Point = Saad Zaghloul Street, Samanoud (Nominatim 30.9625208, 31.2454336); church stands on this street in the eastern part of town (abou-alhool Holy Family trail article) — exact building not mapped in OSM",
+   "address": "شارع سعد زغلول، شرق مدينة سمنود"
+  },
+  {
+   "id": "mutawalli-mosque-mahalla",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/74/%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%84%D9%8A_%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "cat": "religious",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "مسجد المتولي (الطريني الكبير) — المحلة الكبرى",
+    "en": "Al-Mutawalli Mosque (Al-Tarini Al-Kabir) — El-Mahalla El-Kubra"
+   },
+   "city": {
+    "ar": "المحلة الكبرى",
+    "en": "El-Mahalla El-Kubra"
+   },
+   "gov": {
+    "ar": "الغربية",
+    "en": "Gharbia"
+   },
+   "hours": null,
+   "duration": {
+    "ar": "نصف ساعة إلى ساعة",
+    "en": "30–60 minutes"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد تاريخي في المحلة الكبرى بين منطقة نقرة صابحة وشارع العمرية، أنشأه الشيخ أحمد الطريني الكبير عام 1410م (813هـ). أكبر مساجد المحلة بمساحة فدانين و149 عموداً ومئذنة يبلغ طولها 74 متراً ومنبر خشبي مطعّم بالعاج والصدف، وسُجّل أثراً عام 1951.",
+    "en": "A historic mosque in El-Mahalla El-Kubra, between Naqrat Sabaha and Al-Omaria Street, built by Sheikh Ahmed al-Tarini the Elder in 1410 AD (813 AH). The largest mosque in Mahalla at two feddans, with 149 columns, a 74 m minaret and a wooden minbar inlaid with ivory and mother-of-pearl; registered as an antiquity in 1951."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "مسجد وضريح السيد أحمد البدوي",
+     "متحف طنطا الأثري"
+    ],
+    "en": [
+     "Mosque and Shrine of Sayyid Ahmed al-Badawi",
+     "Tanta Archaeological Museum"
+    ]
+   },
+   "lat": 30.9723517,
+   "lng": 31.1683002,
+   "source": "Wikipedia (ar) — مسجد المتولي (المحلة الكبرى)",
+   "photoQuery": "Mutawalli Mosque Mahalla",
+   "featured": false,
+   "photos": [
+    {
+     "file": "واجهة جامع المتولي بالمحلة الكبرى.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%84%D9%8A_%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%84%D9%8A_%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89.jpg/1280px-%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%84%D9%8A_%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "MeraMora",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%84%D9%8A_%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89.jpg",
+     "score": 2
+    },
+    {
+     "file": "مأذنة جامع المتولي بالمحلة الكبرى.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/%D9%85%D8%A3%D8%B0%D9%86%D8%A9_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%84%D9%8A_%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/%D9%85%D8%A3%D8%B0%D9%86%D8%A9_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%84%D9%8A_%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89.jpg/1280px-%D9%85%D8%A3%D8%B0%D9%86%D8%A9_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%84%D9%8A_%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "MeraMora",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%A3%D8%B0%D9%86%D8%A9_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%84%D9%8A_%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89.jpg",
+     "score": 1
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%84%D9%8A_%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89.jpg/1280px-%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%84%D9%8A_%D8%A8%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "Point = El-Mahalla El-Kubra city centre (Nominatim 30.9723517, 31.1683002); mosque stands between Naqrat Sabaha and Al-Omaria Street (Wikipedia ar) — exact building not mapped in OSM",
+   "address": "بين منطقة نقرة صابحة وشارع العمرية، المحلة الكبرى"
+  },
+  {
+   "id": "mall-of-tanta",
+   "photo": null,
+   "cat": "entertainment",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "مول طنطا",
+    "en": "Mall of Tanta"
+   },
+   "city": {
+    "ar": "طنطا",
+    "en": "Tanta"
+   },
+   "gov": {
+    "ar": "الغربية",
+    "en": "Gharbia"
+   },
+   "hours": null,
+   "duration": {
+    "ar": "ساعتان إلى 3 ساعات",
+    "en": "2–3 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مول تجاري كبير على طريق كفر الشيخ في طنطا، افتتحته شركة مراكز عام 2019 كأول مول بمعايير عالمية في محافظات مصر خارج القاهرة والإسكندرية. يمتد على مساحة 135 ألف متر مربع ويضم هايبر ماركت وسينما ومنطقة مطاعم وماركات أزياء وألعاباً للأطفال.",
+    "en": "A large shopping mall on the Kafr El-Sheikh road in Tanta, opened by Marakez in 2019 as the first internationally modelled mall in Egypt's governorates outside Cairo and Alexandria. It covers 135,000 sqm with a hypermarket, cinema, food court, fashion brands and children's entertainment."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "مسجد وضريح السيد أحمد البدوي",
+     "متحف طنطا الأثري"
+    ],
+    "en": [
+     "Mosque and Shrine of Sayyid Ahmed al-Badawi",
+     "Tanta Archaeological Museum"
+    ]
+   },
+   "lat": 30.8386993,
+   "lng": 31.018979,
+   "source": "Marakez (marakez.net) — Mall of Tanta؛ Marakez/ITDA press release (Mar 2021)",
+   "photoQuery": "Mall of Tanta",
+   "featured": false,
+   "photos": [],
+   "img": null,
+   "coordsVerified": "verified",
+   "coordsSource": "OSM node 12018623769 (مول طنطا, طريق كفر الشيخ, طنطا) 30.8386993, 31.0189790",
+   "address": "طريق كفر الشيخ، طنطا"
+  },
+  {
+   "id": "zifta-barrage",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/91/%D9%82%D9%86%D8%A7%D8%B7%D8%B1_%D8%B2%D9%81%D8%AA%D9%89_-_1902.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "cat": "cultural",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "قناطر زفتى (دهتورة)",
+    "en": "Zifta Barrage (Dahatura)"
+   },
+   "city": {
+    "ar": "زفتى",
+    "en": "Zifta"
+   },
+   "gov": {
+    "ar": "الغربية",
+    "en": "Gharbia"
+   },
+   "hours": null,
+   "duration": {
+    "ar": "نصف ساعة إلى ساعة",
+    "en": "30–60 minutes"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قناطر تاريخية على فرع دمياط بين مدينتي زفتى وميت غمر، عُرفت باسم قناطر دهتورة أو «الخمسين عين» لعدد عيونها. أُنشئت في مطلع القرن العشرين في عهد الخديوي عباس، ووثّقتها صورة فوتوغرافية عام 1902، وما زالت تربط بين ضفتي النيل في الدلتا.",
+    "en": "A historic barrage on the Damietta branch between Zifta and Mit Ghamr, known as the Dahatura Barrage or the 'Fifty Eyes' for its many openings. Built in the early 20th century under Khedive Abbas and photographed in 1902, it still links the two Nile banks in the Delta."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "تل المقدام — ليونتوبوليس",
+     "مدينة سمنود الأثرية — سبنيتوس"
+    ],
+    "en": [
+     "Tell el-Muqdam — Leontopolis",
+     "Ancient Samanoud — Sebennytos"
+    ]
+   },
+   "lat": 30.7435913,
+   "lng": 31.2403718,
+   "source": "Alam Al-Hur (fw4n.com) — مدينة ميت غمر (قناطر دهتورة / الخمسين عين)؛ Wikimedia Commons — Zifta Barrage 1902 photo",
+   "photoQuery": "Zifta Barrage",
+   "featured": false,
+   "photos": [
+    {
+     "file": "قناطر زفتى - 1902.png",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/%D9%82%D9%86%D8%A7%D8%B7%D8%B1_%D8%B2%D9%81%D8%AA%D9%89_-_1902.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/91/%D9%82%D9%86%D8%A7%D8%B7%D8%B1_%D8%B2%D9%81%D8%AA%D9%89_-_1902.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Hussein Sirri Pasha",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%86%D8%A7%D8%B7%D8%B1_%D8%B2%D9%81%D8%AA%D9%89_-_1902.png",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/91/%D9%82%D9%86%D8%A7%D8%B7%D8%B1_%D8%B2%D9%81%D8%AA%D9%89_-_1902.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "OSM node 94062642 (قناطر زفتى) 30.7435913, 31.2403718; structure spans the Damietta branch between Zifta (Gharbia) and Mit Ghamr (Dakahlia)",
+   "address": null
+  },
+  {
+   "id": "zagazig-zoo",
+   "photo": null,
+   "cat": "entertainment",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 5,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "حديقة حيوان الزقازيق",
+    "en": "Zagazig Zoo"
+   },
+   "city": {
+    "ar": "الزقازيق",
+    "en": "Zagazig"
+   },
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "hours": {
+    "ar": "يومياً 8 ص – 6:30 م",
+    "en": "Daily 8 AM – 6:30 PM"
+   },
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "حديقة حيوان في الزقازيق بالقرب من شارع الأمن الوطني، أُنشئت عام 2000 وتتبع الإدارة المركزية لحدائق الحيوان على مساحة خمسة أفدنة. تضم نحو 25 نوعاً من الحيوانات والطيور، بينها قرود وغزلان وبجع وتماسيح وسلاحف، مع بيت للزواحف وملاهي أطفال وكافيتيريا. تفتح يومياً من الثامنة صباحاً حتى السادسة والنصف مساءً بتذكرة 5 جنيهات.",
+    "en": "A zoo in Zagazig near National Security Street, founded in 2000 and run by the Central Administration for Zoos on five feddans. It holds about 25 species of animals and birds, including monkeys, gazelles, pelicans, crocodiles and tortoises, with a reptile house, children's rides and a cafeteria. Open daily 8 AM to 6:30 PM; entry 5 EGP."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "تل بسطة — بوباستيس",
+     "متحف آثار تل بسطة"
+    ],
+    "en": [
+     "Tell Basta — Bubastis",
+     "Museum of Tell Basta Antiquities"
+    ]
+   },
+   "lat": 30.5879137,
+   "lng": 31.4961927,
+   "source": "Wikipedia (ar) — حديقة حيوان الزقازيق؛ Veto/Masress (Apr 2025) — حديقة حيوان الزقازيق تستقبل آلاف المواطنين",
+   "photoQuery": "Zagazig Zoo",
+   "featured": false,
+   "photos": [],
+   "img": null,
+   "coordsVerified": "verified",
+   "coordsSource": "OSM node 771835972 (حديقة حيوان الزقازيق) 30.5879137, 31.4961927; Wikipedia (ar) coords 30.58806, 31.495118 agree",
+   "address": "شارع الكيلاني، بالقرب من شارع الأمن الوطني، الزقازيق"
+  },
+  {
+   "id": "tell-el-retaba",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/21/Section_of_a_Limestone_Temple_Relief_of_Ramesses_II_slaying_an_Asiatic_enemy_excavated_at_Tell_El-Retaba_1292-1190_BCE_%28Dynasty_19%29_Egypt_Penn_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "cat": "cultural",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "تل الرتابة",
+    "en": "Tell el-Retaba"
+   },
+   "city": {
+    "ar": "الصالحية الجديدة",
+    "en": "Al-Salheya Al-Gedida"
+   },
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "موقع أثري في وادي الطميلات بالشرقية، مدينة محصّنة من عصر الدولة الحديثة فيها معبد «آتوم سيد تشكو» من عهد رمسيس الثاني. حدّدها بعض الباحثين بمدينة فيثوم (بيثوم) المذكورة في سفر الخروج، وتحفر فيها بعثة بولندية سلوفاكية مشتركة منذ 2007.",
+    "en": "An archaeological site in Wadi Tumilat, Sharqia: a fortified New Kingdom city with the temple of 'Atum, Lord of Tjeku' from the reign of Ramesses II. Some scholars identify it with the biblical Pithom of Exodus, and a joint Polish-Slovak mission has excavated it since 2007."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "تل الضبعة — أفاريس",
+     "تل بسطة — بوباستيس"
+    ],
+    "en": [
+     "Tell el-Dab'a — Avaris",
+     "Tell Basta — Bubastis"
+    ]
+   },
+   "lat": 30.548735,
+   "lng": 31.964023,
+   "source": "Wikipedia (en) — Tell er-Retaba؛ Polish Centre of Mediterranean Archaeology, University of Warsaw — Tell el-Retaba mission",
+   "photoQuery": "Tell el-Retaba",
+   "featured": false,
+   "photos": [
+    {
+     "file": "Section of a Limestone Temple Relief of Ramesses II slaying an Asiatic enemy excavated at Tell El-Retaba 1292-1190 BCE (Dynasty 19) Egypt Penn Museum.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Section_of_a_Limestone_Temple_Relief_of_Ramesses_II_slaying_an_Asiatic_enemy_excavated_at_Tell_El-Retaba_1292-1190_BCE_%28Dynasty_19%29_Egypt_Penn_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Section_of_a_Limestone_Temple_Relief_of_Ramesses_II_slaying_an_Asiatic_enemy_excavated_at_Tell_El-Retaba_1292-1190_BCE_%28Dynasty_19%29_Egypt_Penn_Museum.jpg/1280px-Section_of_a_Limestone_Temple_Relief_of_Ramesses_II_slaying_an_Asiatic_enemy_excavated_at_Tell_El-Retaba_1292-1190_BCE_%28Dynasty_19%29_Egypt_Penn_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mary Harrsch",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Section_of_a_Limestone_Temple_Relief_of_Ramesses_II_slaying_an_Asiatic_enemy_excavated_at_Tell_El-Retaba_1292-1190_BCE_%28Dynasty_19%29_Egypt_Penn_Museum.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Section_of_a_Limestone_Temple_Relief_of_Ramesses_II_slaying_an_Asiatic_enemy_excavated_at_Tell_El-Retaba_1292-1190_BCE_%28Dynasty_19%29_Egypt_Penn_Museum.jpg/1280px-Section_of_a_Limestone_Temple_Relief_of_Ramesses_II_slaying_an_Asiatic_enemy_excavated_at_Tell_El-Retaba_1292-1190_BCE_%28Dynasty_19%29_Egypt_Penn_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q19717027 coords 30.548735, 31.964023; Wikipedia (en) Tell er-Retaba 30.5475, 31.9636; Nominatim reverse geocode places the point in Al Sharqia Governorate",
+   "address": null
+  },
+  {
+   "id": "children-park-zagazig",
+   "photo": null,
+   "cat": "entertainment",
+   "rating": null,
+   "reviews": null,
+   "priceEg": 1,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "حديقة الطفل — الزقازيق",
+    "en": "Children's Garden — Zagazig"
+   },
+   "city": {
+    "ar": "الزقازيق",
+    "en": "Zagazig"
+   },
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "hours": {
+    "ar": "يومياً 12 م – 11 م",
+    "en": "Daily 12 PM – 11 PM"
+   },
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "حديقة الطفل العامة في الزقازيق عند مدخل المنتزه أمام كمبيو مول، من أكثر حدائق المدينة إقبالاً من الأهالي خاصة في الأعياد والعطلات. تضم ألعاباً ممتعة للأطفال ومساحات خضراء واسعة ومكتبة لبيع الكتب، وتفتح من الظهر حتى الحادية عشرة مساءً بتذكرة جنيه واحد.",
+    "en": "The public Children's Garden in Zagazig at the entrance to Al-Montaza, opposite Campio Mall, one of the city's busiest parks, especially on feasts and holidays. It has children's rides, wide green areas and a bookshop, and opens from noon to 11 PM for a 1 EGP ticket."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "حديقة حيوان الزقازيق",
+     "تل بسطة — بوباستيس"
+    ],
+    "en": [
+     "Zagazig Zoo",
+     "Tell Basta — Bubastis"
+    ]
+   },
+   "lat": 30.5853431,
+   "lng": 31.5035127,
+   "source": "aslelmkan.com — أماكن خروج في الزقازيق؛ Klyoum (2025) — حريق بمكتبة داخل حديقة الطفل بالزقازيق",
+   "photoQuery": "Children Park Zagazig",
+   "featured": false,
+   "photos": [],
+   "img": null,
+   "coordsVerified": "approximate",
+   "coordsSource": "Point = Zagazig city centre (Nominatim 30.5853431, 31.5035127); park stands at the entrance to Al-Montaza, opposite Campio Mall (aslelmkan guide) — exact plot not mapped in OSM",
+   "address": "مدخل المنتزه، أمام كمبيو مول، الزقازيق"
+  },
+  {
+   "id": "zagazig-stadium",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Egypt_Zagazig_Stadium_Nov-2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "cat": "sports",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "ستاد الزقازيق (ستاد جامعة الزقازيق)",
+    "en": "Zagazig Stadium (Zagazig University Stadium)"
+   },
+   "city": {
+    "ar": "الزقازيق",
+    "en": "Zagazig"
+   },
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "hours": null,
+   "duration": {
+    "ar": "ساعتان إلى 3 ساعات",
+    "en": "2–3 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "ستاد رياضي متعدد الاستخدامات في الزقازيق بشارع عمر المختار، ويُعرف رسمياً باسم ستاد جامعة الزقازيق. ملعب نادي الشرقية ويتسع لنحو 20 ألف متفرج، وافتُتح عام 1950.",
+    "en": "A multi-purpose sports stadium in Zagazig on Omar Al-Mokhtar Street, officially Zagazig University Stadium. Home of El Sharkia SC with a capacity of about 20,000 spectators; opened in 1950."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "تل بسطة — بوباستيس",
+     "متحف أحمد عرابي — ههيا"
+    ],
+    "en": [
+     "Tell Basta — Bubastis",
+     "Ahmed Urabi Museum — Hihya"
+    ]
+   },
+   "lat": 30.5919649,
+   "lng": 31.4770009,
+   "source": "Wikipedia (en) — Zagazig Stadium؛ Wikipedia — List of football stadiums in Egypt",
+   "photoQuery": "Zagazig Stadium",
+   "featured": false,
+   "photos": [
+    {
+     "file": "Egypt Zagazig Stadium Nov-2006.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Egypt_Zagazig_Stadium_Nov-2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/91/Egypt_Zagazig_Stadium_Nov-2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Miklog",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egypt_Zagazig_Stadium_Nov-2006.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/91/Egypt_Zagazig_Stadium_Nov-2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "OSM way 1263517528 (Zagazig Stadium, Omar Al Mokhtar Street) 30.5919649, 31.4770009; Wikipedia (en) coords 30.591667, 31.476944 agree",
+   "address": "شارع عمر المختار، الزقازيق"
+  },
+  {
+   "id": "irrigation-models-museum",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c3/El_Qanater_El_Khayreya_%2C_photo_by_Hatem_Moushir_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "cat": "cultural",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "متحف نماذج الري — القناطر الخيرية",
+    "en": "Irrigation Models Museum — El-Qanater El-Khayriya"
+   },
+   "city": {
+    "ar": "القناطر الخيرية",
+    "en": "El-Qanater El-Khayriya"
+   },
+   "gov": {
+    "ar": "القليوبية",
+    "en": "Qalyubia"
+   },
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف متخصص في القناطر الخيرية وسط حدائقها التاريخية، تأسس عام 1929 ويُعد من أقدم المتاحف المتخصصة في مصر. يوثّق تطور هندسة الري المصرية من العصور الفرعونية حتى اليوم بنماذج ومجسمات للقناطر والسدود والترع، ومنها أول خريطة للنيل أعدّها بطليموس. أُعيد افتتاحه بعد تطويره في نوفمبر 2011، وتضم حديقته شجرة تين بنغالي تاريخية.",
+    "en": "A specialist museum in El-Qanater El-Khayriya amid its historic gardens, founded in 1929 and among Egypt's oldest specialist museums. It documents the development of Egyptian irrigation engineering from Pharaonic times to today with models of barrages, dams and canals, including Ptolemy's first map of the Nile. Reopened after renovation in November 2011; its garden holds a historic Bengal fig tree."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "القناطر الخيرية وحدائقها",
+     "قصر محمد علي — شبرا الخيمة"
+    ],
+    "en": [
+     "The Delta Barrages and Gardens",
+     "Mohamed Ali Palace — Shubra El-Kheima"
+    ]
+   },
+   "lat": 30.1923539,
+   "lng": 31.1163604,
+   "source": "Wikipedia (ar) — متحف نماذج الري؛ Ministry of Water Resources and Irrigation (mwri.gov.eg) — متحف الثورة",
+   "photoQuery": "Irrigation Models Museum Qanatir",
+   "featured": false,
+   "photos": [
+    {
+     "file": "El Qanater El Khayreya , photo by Hatem Moushir 28.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/El_Qanater_El_Khayreya_%2C_photo_by_Hatem_Moushir_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/El_Qanater_El_Khayreya_%2C_photo_by_Hatem_Moushir_28.jpg/1280px-El_Qanater_El_Khayreya_%2C_photo_by_Hatem_Moushir_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Hatem Moushir",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Qanater_El_Khayreya_%2C_photo_by_Hatem_Moushir_28.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/El_Qanater_El_Khayreya_%2C_photo_by_Hatem_Moushir_28.jpg/1280px-El_Qanater_El_Khayreya_%2C_photo_by_Hatem_Moushir_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia (ar) infobox / Wikidata P625 coords 30.1923539, 31.1163604",
+   "address": null
+  },
+  {
+   "id": "benha-stadium",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/10/%D8%B3%D8%AA%D8%A7%D8%AF_%D8%A8%D9%86%D9%87%D8%A7_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "cat": "sports",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "ستاد بنها الرياضي",
+    "en": "Benha Stadium"
+   },
+   "city": {
+    "ar": "بنها",
+    "en": "Benha"
+   },
+   "gov": {
+    "ar": "القليوبية",
+    "en": "Qalyubia"
+   },
+   "hours": null,
+   "duration": {
+    "ar": "ساعتان إلى 3 ساعات",
+    "en": "2–3 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "الملعب الرئيسي لنادي بنها الرياضي في شارع فريد ندا بمدينة بنها، افتُتح عام 1970 بأرضية عشبية وطُوّر عام 2016. يستضيف مباريات نادي بنها، وفي سبتمبر 2025 وُقّع بروتوكول لتطويره وتحويله إلى مركز رياضي متكامل.",
+    "en": "The main stadium of Benha Sporting Club on Farid Nada Street in Benha, opened in 1970 with a grass pitch and renovated in 2016. It hosts Benha SC matches; in September 2025 a protocol was signed to redevelop it into an integrated sports centre."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "كورنيش بنها على النيل",
+     "تل أتريب الأثري — أتريب"
+    ],
+    "en": [
+     "Benha Corniche on the Nile",
+     "Tell Atrib — Athribis"
+    ]
+   },
+   "lat": 30.468979,
+   "lng": 31.185997,
+   "source": "Wikipedia (ar) — ستاد بنها؛ Qalyubia Gate (qalyubiagate.com) — استاد بنها الرياضي",
+   "photoQuery": "Benha Stadium",
+   "featured": false,
+   "photos": [
+    {
+     "file": "ستاد بنها الرياضي.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/%D8%B3%D8%AA%D8%A7%D8%AF_%D8%A8%D9%86%D9%87%D8%A7_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/%D8%B3%D8%AA%D8%A7%D8%AF_%D8%A8%D9%86%D9%87%D8%A7_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A.jpg/1280px-%D8%B3%D8%AA%D8%A7%D8%AF_%D8%A8%D9%86%D9%87%D8%A7_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Wessam mohsen",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B3%D8%AA%D8%A7%D8%AF_%D8%A8%D9%86%D9%87%D8%A7_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/%D8%B3%D8%AA%D8%A7%D8%AF_%D8%A8%D9%86%D9%87%D8%A7_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A.jpg/1280px-%D8%B3%D8%AA%D8%A7%D8%AF_%D8%A8%D9%86%D9%87%D8%A7_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "Instagram place data for ستاد بنها الرياضي 30.468979, 31.185997; OSM flanking neighbourhoods Stadium West Housing 30.4693965, 31.1838957 and East Stadium Housing 30.4687337, 31.1879568 agree; plus-code F59P+X67 (Trip.com)",
+   "address": "شارع فريد ندا / شارع الدكتور فؤاد محيي الدين، بنها"
+  },
+  {
+   "id": "nasser-mosque-benha",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Naser_mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "cat": "religious",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "مسجد ناصر — بنها",
+    "en": "Nasser Mosque — Benha"
+   },
+   "city": {
+    "ar": "بنها",
+    "en": "Benha"
+   },
+   "gov": {
+    "ar": "القليوبية",
+    "en": "Qalyubia"
+   },
+   "hours": null,
+   "duration": {
+    "ar": "نصف ساعة إلى ساعة",
+    "en": "30–60 minutes"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد بارز في حي الفلل بمدينة بنها، من أشهر معالم المدينة بمئذنتيه وقبته المضيئة ليلاً. يقع بالقرب من كورنيش النيل ويُعد نقطة استدلال معروفة في بنها.",
+    "en": "A prominent mosque in the Al-Vilal district of Benha, one of the city's best-known landmarks with its two minarets and dome, lit at night. It stands near the Nile Corniche and is a well-known meeting point in Benha."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "كورنيش بنها على النيل",
+     "تل أتريب الأثري — أتريب"
+    ],
+    "en": [
+     "Benha Corniche on the Nile",
+     "Tell Atrib — Athribis"
+    ]
+   },
+   "lat": 30.4624974,
+   "lng": 31.184063,
+   "source": "Wikipedia (ar) — بنها (أهم المعالم: مسجد ناصر)؛ Wikimedia Commons — Naser Mosque in Benha",
+   "photoQuery": "Nasser Mosque Benha",
+   "featured": false,
+   "photos": [
+    {
+     "file": "Naser mosque.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Naser_mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Naser_mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Pendodo2002",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naser_mosque.jpg",
+     "score": 2
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Naser_mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "approximate",
+   "coordsSource": "Point = Benha city centre (Nominatim 30.4624974, 31.184063); mosque stands in the Al-Vilal district (Wikipedia ar, بنها) — exact building not mapped in OSM",
+   "address": "حي الفلل، بنها"
+  },
+  {
+   "id": "shagaret-el-dorr-garden",
+   "photo": null,
+   "cat": "entertainment",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "حديقة شجرة الدر — المنصورة",
+    "en": "Shagaret El-Dorr Garden — Mansoura"
+   },
+   "city": {
+    "ar": "المنصورة",
+    "en": "Mansoura"
+   },
+   "gov": {
+    "ar": "الدقهلية",
+    "en": "Dakahlia"
+   },
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أكبر حدائق المنصورة وأشهرها، على ضفاف النيل في شارع المشاية السفلية، وكانت في الأصل جزيرة في النيل عُرفت باسم جزيرة الورد. تمتد على نحو 20 فداناً بمساحات خضراء وأشجار وزهور نادرة وكافيتيريا وألعاب أطفال وممشى يطل على النيل، وتشهد أعمال تطوير أعلنتها المحافظة.",
+    "en": "Mansoura's largest and most famous garden, on the Nile along the lower Mashaya, originally an island in the river known as Gezirat El-Ward (Rose Island). It covers about 20 feddans of lawns, rare trees and flowers, with a cafeteria, children's games and a Nile-side walkway; the governorate has announced redevelopment works."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "دار ابن لقمان — متحف المنصورة القومي",
+     "كورنيش المنصورة"
+    ],
+    "en": [
+     "Dar Ibn Luqman — Mansoura National Museum",
+     "Mansoura Corniche"
+    ]
+   },
+   "lat": 31.0469187,
+   "lng": 31.363812,
+   "source": "Al-Bawaba News — حديقة شجرة الدر بالمنصورة؛ Mansoura University (thfac.mans.edu.eg) — دليل الطالب الوافد",
+   "photoQuery": "Shagaret El Dorr Garden Mansoura",
+   "featured": false,
+   "photos": [],
+   "img": null,
+   "coordsVerified": "verified",
+   "coordsSource": "OSM way 256122482 (شجرة الدر, park) 31.0469187, 31.363812",
+   "address": "شارع المشاية السفلية، المنصورة"
+  },
+  {
+   "id": "mall-of-mansoura",
+   "photo": null,
+   "cat": "entertainment",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "مول المنصورة",
+    "en": "Mall of Mansoura"
+   },
+   "city": {
+    "ar": "المنصورة",
+    "en": "Mansoura"
+   },
+   "gov": {
+    "ar": "الدقهلية",
+    "en": "Dakahlia"
+   },
+   "hours": null,
+   "duration": {
+    "ar": "ساعتان إلى 3 ساعات",
+    "en": "2–3 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مول تجاري إقليمي كبير على طريق المنصورة–طلخا/جمصة، افتتحته شركة مراكز في 28 يونيو 2026 بحفل للفنان تامر عاشور. يمتد على 150 ألف متر مربع ويضم هايبر ماركت على 6000 متر وسينما ومنطقة مطاعم وماركات عالمية وساحات مفتوحة وأكثر من 2000 موقف سيارة.",
+    "en": "A large super-regional mall on the Mansoura–Talkha/Gamasa road, opened by Marakez on 28 June 2026 with a concert by Tamer Ashour. It spans 150,000 sqm with a 6,000 sqm hypermarket, cinema, food court, international brands, open piazzas and over 2,000 parking spaces."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "كورنيش المنصورة",
+     "دار ابن لقمان — متحف المنصورة القومي"
+    ],
+    "en": [
+     "Mansoura Corniche",
+     "Dar Ibn Luqman — Mansoura National Museum"
+    ]
+   },
+   "lat": 31.072402,
+   "lng": 31.358748,
+   "source": "Marakez (marakez.net / ITDA) — Mall of Mansoura؛ Scoop Empire (28 Jun 2026) — grand opening",
+   "photoQuery": "Mall of Mansoura",
+   "featured": false,
+   "photos": [],
+   "img": null,
+   "coordsVerified": "approximate",
+   "coordsSource": "Point from new-mansoura.com listing 31.072402, 31.358748 (Mansoura–Talkha/Gamasa road, per Marakez); exact mall footprint not yet in OSM",
+   "address": "طريق المنصورة–جمصة (أول طريق المنصورة–جمصة)"
+  },
+  {
+   "id": "ghamri-mosque-mit-ghamr",
+   "photo": null,
+   "cat": "religious",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "name": {
+    "ar": "جامع الغمري — ميت غمر",
+    "en": "Al-Ghamri Mosque — Mit Ghamr"
+   },
+   "city": {
+    "ar": "ميت غمر",
+    "en": "Mit Ghamr"
+   },
+   "gov": {
+    "ar": "الدقهلية",
+    "en": "Dakahlia"
+   },
+   "hours": null,
+   "duration": {
+    "ar": "نصف ساعة إلى ساعة",
+    "en": "30–60 minutes"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "من أقدم مساجد ميت غمر، ويعود نقشه التأسيسي إلى عام 905هـ/1499م في العصر المملوكي. يُعد من أهم المعالم الإسلامية في المدينة إلى جانب زاوية الأمير حماد، ويقع في حيها القديم.",
+    "en": "One of Mit Ghamr's oldest mosques, its foundation inscription dated 905 AH/1499 AD in the Mamluk era. It is counted among the town's main Islamic landmarks alongside the Zawiyat al-Amir Hammad, in the old quarter."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "تل المقدام — ليونتوبوليس",
+     "دار ابن لقمان — متحف المنصورة القومي"
+    ],
+    "en": [
+     "Tell el-Muqdam — Leontopolis",
+     "Dar Ibn Luqman — Mansoura National Museum"
+    ]
+   },
+   "lat": 30.7169001,
+   "lng": 31.2577644,
+   "source": "Bibliotheca Alexandrina — المنابر الباقية في شرق الدلتا (دراسة ماجستير، جامعة طنطا 2006)؛ Alam Al-Hur (fw4n.com) — مدينة ميت غمر",
+   "photoQuery": "Ghamri Mosque Mit Ghamr",
+   "featured": false,
+   "photos": [],
+   "img": null,
+   "coordsVerified": "approximate",
+   "coordsSource": "Point = Mit Ghamr town centre (Nominatim 30.7169001, 31.2577644); mosque stands in the old quarter (fw4n.com, Mit Ghamr landmarks) — exact building not mapped in OSM",
+   "address": null
+  },
+  {
+   "id": "naucratis",
+   "name": {
+    "ar": "ناوكراتيس",
+    "en": "Naucratis"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "إيتاي البارود",
+    "en": "Itay El-Barud"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 30.8996243,
+   "lng": 30.5923303,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node/12631692502",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدينة تجارية يونانية قديمة على الفرع الكانوبي للنيل، أسّسها تجار يونانيون في القرن السابع قبل الميلاد وكانت الميناء اليوناني الرئيسي في مصر قبل تأسيس الإسكندرية. نقّب فيها فلندرز بيتري عامي 1884 و1885 فكشف عن معابد لأبولو وأفروديت وهيرا والديوسكوري. لا يزال موقعها تلاً أثرياً قرب إيتاي البارود، وتُعرض مكتشفاتها في المتاحف العالمية.",
+    "en": "An ancient Greek trading city on the Canopic branch of the Nile, founded by Greek merchants in the 7th century BC as Egypt's main Greek port before Alexandria was built. Flinders Petrie excavated it in 1884-85, uncovering temples of Apollo, Aphrodite, Hera and the Dioscuri. The site is still an archaeological mound near Itay El-Barud, and its finds are displayed in museums around the world."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikipedia — Naucratis; OpenStreetMap",
+   "photoQuery": "Naucratis Egypt archaeological site",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/62/Petrie%27s_sketch_plan_of_Naucratis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/62/Petrie%27s_sketch_plan_of_Naucratis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Petrie's sketch plan of Naucratis.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Petrie%27s_sketch_plan_of_Naucratis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/62/Petrie%27s_sketch_plan_of_Naucratis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Carrilano",
+     "license": "Public domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petrie%27s%20sketch%20plan%20of%20Naucratis.jpg",
+     "score": 1,
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    }
+   ]
+  },
+  {
+   "id": "kom-el-hisn",
+   "name": {
+    "ar": "كوم الحصن",
+    "en": "Kom el-Hisn (Yamu)"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "كوم حمادة",
+    "en": "Kom Hamada"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 30.7955,
+   "lng": 30.6004,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q8048107 (Wikipedia — Kom el-Hisn)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مستوطنة من عصر الدولة القديمة في الدلتا، يُرجَّح أنها عاصمة الإقليم الثالث لمصر السفلى المعروفة باسم يمو. كشفت الحفائر فيها عن معبد لسكمت-حتحور ومقبرة كبيرة منها مقبرة خيسوور. الموقع تل أثري قرب كوم حمادة.",
+    "en": "An Old Kingdom settlement in the Delta, believed to be Yamu, capital of the 3rd nome of Lower Egypt. Excavations uncovered a temple of Sekhmet-Hathor and a large necropolis including the Tomb of Khesuwer. The site is an archaeological mound near Kom Hamada."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikipedia — Kom el-Hisn (Yamu)",
+   "photoQuery": "Kom el-Hisn Yamu Egypt",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "tell-el-abqain",
+   "name": {
+    "ar": "تل الأبقعين",
+    "en": "Tell el-Abqain"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "حوش عيسى",
+    "en": "Hosh Issa"
+   },
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "lat": 30.868,
+   "lng": 30.339,
+   "coordsVerified": "approximate",
+   "coordsSource": "Approximate: ~5-7 km SE of Hosh Issa (OSM node/769129741, 30.9128, 30.2906) per Ministry/academic reports; exact mound not on OSM",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدينة محصّنة من عصر الدولة الحديثة على الطريق الحربي الغربي للدلتا، وفي 2024 أعلنت وزارة السياحة والآثار اكتشاف حصن عسكري وثكنات ومخازن وورش داخلها. من مكتشفاتها دفن احتفالي لحصان حرب ولوحات للملك رمسيس الثاني. يقع التل على بعد نحو 5 إلى 7 كيلومترات جنوب شرق حوش عيسى.",
+    "en": "A fortified New Kingdom town on the Delta's western military road; in 2024 the Ministry of Tourism and Antiquities announced a military fortress, barracks, stores and workshops found there. Finds include a ceremonial war-horse burial and stelae of Ramesses II. The mound lies about 5-7 km southeast of Hosh Issa."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Egypt Ministry of Tourism and Antiquities, 2024; Academia — Tell Abqa'in",
+   "photoQuery": "Tell el-Abqain Beheira Egypt",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "kafr-el-sheikh-zoo",
+   "name": {
+    "ar": "حديقة حيوان كفر الشيخ",
+    "en": "Kafr El Sheikh Zoo"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr El Sheikh"
+   },
+   "gov": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr El Sheikh"
+   },
+   "lat": 31.1051413,
+   "lng": 30.9476442,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way/409618883",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "حديقة حيوان مدينة كفر الشيخ على شارع المحافظة، متنفس عائلي يضم أقفاصاً للحيوانات والطيور ومساحات خضراء. وجهة نزهة شعبية لسكان المدينة في الأعياد وعطلات نهاية الأسبوع.",
+    "en": "The city zoo of Kafr El Sheikh on El-Mohafza Street, a family outing with animal and bird enclosures and green areas. A popular picnic spot for city residents on holidays and weekends."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap",
+   "photoQuery": "Kafr El Sheikh Zoo Egypt",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "el-borg-burullus",
+   "name": {
+    "ar": "برج البرلس",
+    "en": "El-Borg, Burullus"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "برج البرلس",
+    "en": "Borg El-Burullus"
+   },
+   "gov": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr El Sheikh"
+   },
+   "lat": 31.582728,
+   "lng": 30.9774388,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node/767997839",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قرية صيد قديمة عند مصب بحيرة البرلس في البحر المتوسط، حيث تلتقي مياه البحيرة بالبحر. تشتهر بقوارب الصيد والجزر الصغيرة داخل البحيرة، وتُعد نقطة انطلاق لرحلات الصيد ومشاهدة الطيور في المحمية.",
+    "en": "An old fishing village at the mouth of Lake Burullus where the lake meets the Mediterranean. It is known for its fishing boats and the small islands inside the lake, and serves as a starting point for fishing trips and birdwatching in the reserve."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap",
+   "photoQuery": "Burullus lake fishermen Egypt",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Fishers_and_small_island_in_Lake_Burullus_-_Egypt.jpg/960px-Fishers_and_small_island_in_Lake_Burullus_-_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/03/Fishers_and_small_island_in_Lake_Burullus_-_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Fishers and small island in Lake Burullus - Egypt.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Fishers_and_small_island_in_Lake_Burullus_-_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Fishers_and_small_island_in_Lake_Burullus_-_Egypt.jpg/960px-Fishers_and_small_island_in_Lake_Burullus_-_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Myousry6666",
+     "license": "CC BY-SA 4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fishers%20and%20small%20island%20in%20Lake%20Burullus%20-%20Egypt.jpg",
+     "score": 2,
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ]
+  },
+  {
+   "id": "damietta-furniture-city",
+   "name": {
+    "ar": "مدينة دمياط للأثاث",
+    "en": "Damietta Furniture City"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "شطا",
+    "en": "Shata"
+   },
+   "gov": {
+    "ar": "دمياط",
+    "en": "Damietta"
+   },
+   "lat": 31.426,
+   "lng": 31.718,
+   "coordsVerified": "approximate",
+   "coordsSource": "Approximate: on the Damietta-New Damietta road near Shata, ~10 km NW of Damietta city per press reports; exact site not on OSM",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدينة صناعية متخصصة في الأثاث افتُتحت في ديسمبر 2019 على مساحة 331 فداناً على طريق دمياط-دمياط الجديدة. تضم نحو 1400 ورشة ومصانع ومعرضاً تجارياً كبيراً للأثاث، وتُعد امتداداً لشهرة دمياط التاريخية في صناعة الأثاث.",
+    "en": "A furniture-making industrial city opened in December 2019 on 331 feddans along the Damietta-New Damietta road. It holds about 1,400 workshops and factories plus a large furniture shopping mall, extending Damietta's historic fame in furniture making."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Egypt Today / Egyptfwd, Dec 2019; AYADY — Damietta Furniture City",
+   "photoQuery": "Damietta Furniture City Egypt",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "port-said-fish-market",
+   "name": {
+    "ar": "سوق السمك الجديد ببورسعيد",
+    "en": "Port Said Fish Market"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "lat": 31.2577816,
+   "lng": 32.2923751,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node/11170881549",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "سوق السمك الجديد في حي العرب، أكبر سوق سمك متكامل في مصر على مساحة 20 ألف متر مربع. تختار صيدك من أكثر من مئة محل ثم يطهوه لك أحد المطاعم داخل السوق مشوياً أو مقلياً. يزدحم السوق أيام العطلات بزوار يأتون من كل المحافظات.",
+    "en": "The new fish market in the Al-Arab district, Egypt's largest integrated fish market on 20,000 square metres. You pick your catch from over a hundred stalls, then a restaurant inside the market grills or fries it for you. It fills up on holidays with visitors from all over Egypt."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "bluelifehub — Port Said Fish Market; evendo",
+   "photoQuery": "Port Said Fish Market Egypt",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%B3%D9%85%D9%83_%D9%81%D9%8A_%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF.jpg/960px-%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%B3%D9%85%D9%83_%D9%81%D9%8A_%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF.jpg",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f2/%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%B3%D9%85%D9%83_%D9%81%D9%8A_%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF.jpg",
+   "address": "سوق السمك الجديد، حي العرب، بورسعيد",
+   "photos": [
+    {
+     "file": "صورة لسوق السمك في بورسعيد.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%B3%D9%85%D9%83_%D9%81%D9%8A_%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%B3%D9%85%D9%83_%D9%81%D9%8A_%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF.jpg/960px-%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%B3%D9%85%D9%83_%D9%81%D9%8A_%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF.jpg",
+     "author": "Nesma morshedi",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%B3%D9%85%D9%83_%D9%81%D9%8A_%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "el-abbasi-mosque-port-said",
+   "name": {
+    "ar": "الجامع العباسي",
+    "en": "Al-Abbasi Mosque, Port Said"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "lat": 31.2651,
+   "lng": 32.3015,
+   "coordsVerified": "approximate",
+   "coordsSource": "Approximate: Al-Abbasi quarter, Port Said (nearby OSM point 31.2651, 32.3015); exact mosque point not on OSM",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "من أقدم مساجد بورسعيد، بُني عام 1904 في عهد الخديوي عباس حلمي الثاني وسُمّي باسمه، وهو ثاني مساجد المدينة بعد التوفيقي. سُجّل أثراً إسلامياً عام 2006 ورُمّم وأُعيد افتتاحه في أغسطس 2018، وكان ملتقى المقاومة الشعبية خلال العدوان الثلاثي عام 1956.",
+    "en": "One of Port Said's oldest mosques, built in 1904 under Khedive Abbas Helmy II and named after him; it is the city's second mosque after the Tawfiqi. Listed as an Islamic monument in 2006, it was restored and reopened in August 2018, and was a gathering point of the popular resistance during the 1956 Tripartite Aggression."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "SIS — Al-Abbasi Mosque, Port Said (sis.gov.eg)",
+   "photoQuery": "Al-Abbasi Mosque Port Said",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "el-montazah-park-port-said",
+   "name": {
+    "ar": "حديقة المنتزه ببورسعيد",
+    "en": "El-Montazah Park, Port Said"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "lat": 31.2675,
+   "lng": 32.304,
+   "coordsVerified": "approximate",
+   "coordsSource": "Approximate: Google Plus Code 7893+2JJ, El Sharq, Port Said (evendo listing), decoded with Port Said reference",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "حديقة عامة في حي الشرق ببورسعيد بمساحات خضراء وممرات وإطلالات على البحر المتوسط. متنفس هادئ للعائلات في قلب المدينة ومقصد للنزهات المسائية.",
+    "en": "A public park in Port Said's El-Sharq district with lawns, paths and views of the Mediterranean. A calm green escape for families in the heart of the city and a favourite for evening strolls."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "evendo — El-Montazah Park, Port Said",
+   "photoQuery": "El-Montazah Park Port Said",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "port-said-war-cemetery",
+   "name": {
+    "ar": "مقابر الكومنولث ببورسعيد",
+    "en": "Port Said War Memorial Cemetery"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "lat": 31.2735294,
+   "lng": 32.2763505,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way/702983722",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مقبرة الكومنولث الحربية في بورسعيد، تضم رفات جنود من الحربين العالميتين الأولى والثانية بينهم جنود فرنسيون. صفوف شواهد بيضاء موحدة وحدائق هادئة في موقع يوثّق التاريخ العسكري للمدينة وقناة السويس.",
+    "en": "The Commonwealth war cemetery in Port Said, holding soldiers of the First and Second World Wars, including French troops. Rows of uniform white headstones and quiet gardens in a site that records the military history of the city and the Suez Canal."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap; Commonwealth War Graves Commission",
+   "photoQuery": "Port Said War Memorial Cemetery",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D9%83%D9%88%D9%85%D9%86%D9%88%D9%84%D8%AB_-_%D8%A8%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF.jpg/960px-%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D9%83%D9%88%D9%85%D9%86%D9%88%D9%84%D8%AB_-_%D8%A8%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d0/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D9%83%D9%88%D9%85%D9%86%D9%88%D9%84%D8%AB_-_%D8%A8%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "مقابر الكومنولث - ببورسعيد.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D9%83%D9%88%D9%85%D9%86%D9%88%D9%84%D8%AB_-_%D8%A8%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D9%83%D9%88%D9%85%D9%86%D9%88%D9%84%D8%AB_-_%D8%A8%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF.jpg/960px-%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D9%83%D9%88%D9%85%D9%86%D9%88%D9%84%D8%AB_-_%D8%A8%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mohamed kamal 1984",
+     "license": "CC BY-SA 4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%82%D8%A7%D8%A8%D8%B1%20%D8%A7%D9%84%D9%83%D9%88%D9%85%D9%86%D9%88%D9%84%D8%AB%20-%20%D8%A8%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF.jpg",
+     "score": 2,
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ]
+  },
+  {
+   "id": "tell-el-maskhuta",
+   "name": {
+    "ar": "تل المسخوطة",
+    "en": "Tell el-Maskhuta (Pithom)"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القصاصين",
+    "en": "El-Kassasin"
+   },
+   "gov": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia"
+   },
+   "lat": 30.5523259,
+   "lng": 32.0985546,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way/243182530",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "تل أثري في وادي الطميلات قرب القصاصين، يُعرَّف بأنه مدينة بيثوم (بيتوم) مدينة المخازن التي تُنسب إلى رمسيس الثاني، ويُرجّح آخرون أنها مدينة تكو (سُكّوت). نقّب فيه نافيل عام 1883 ثم مشروع وادي الطميلات بين 1978 و1985، وكُشف فيه عن معبد للإله أتوم.",
+    "en": "An archaeological mound in Wadi Tumilat near El-Kassasin, identified as Pithom, the store city attributed to Ramesses II, though others identify it as Tjeku (Succoth). Naville excavated it in 1883, followed by the Wadi Tumilat Project in 1978-85, which uncovered a temple of the god Atum."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikipedia — Pithom; OpenStreetMap",
+   "photoQuery": "Tell el-Maskhuta Pithom Egypt",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Mashuta_%28Pithom%29%2C_Egypt_LOC_matpc.23182.jpg/960px-Mashuta_%28Pithom%29%2C_Egypt_LOC_matpc.23182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mashuta_%28Pithom%29%2C_Egypt_LOC_matpc.23182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Mashuta (Pithom), Egypt LOC matpc.23182.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mashuta_%28Pithom%29%2C_Egypt_LOC_matpc.23182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Mashuta_%28Pithom%29%2C_Egypt_LOC_matpc.23182.jpg/960px-Mashuta_%28Pithom%29%2C_Egypt_LOC_matpc.23182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Matson Collection",
+     "license": "Public domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mashuta%20%28Pithom%29%2C%20Egypt%20LOC%20matpc.23182.jpg",
+     "score": 2,
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+    }
+   ]
+  },
+  {
+   "id": "el-qantara-sharq",
+   "name": {
+    "ar": "القنطرة شرق",
+    "en": "El Qantara Sharq"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القنطرة شرق",
+    "en": "El Qantara Sharq"
+   },
+   "gov": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia"
+   },
+   "lat": 30.8636259,
+   "lng": 32.3251656,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node/768596321",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مدينة على الضفة الشرقية لقناة السويس عند معبر المعدية، نشأت مع حفر القناة في القرن التاسع عشر. كانت محطة مهمة على طريق القوافل إلى سيناء، ولا تزال المعدية تربطها بالقنطرة غرب عبر القناة.",
+    "en": "A town on the eastern bank of the Suez Canal at the ferry crossing, founded when the canal was dug in the 19th century. It was an important stop on the caravan road to Sinai, and the ferry still links it to El Qantara West across the canal."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap; Tropenmuseum",
+   "photoQuery": "El Qantara Suez Canal Egypt",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/98/COLLECTIE_TROPENMUSEUM_El_Qantara_aan_het_Suezkanaal._TMnr_60002276.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/98/COLLECTIE_TROPENMUSEUM_El_Qantara_aan_het_Suezkanaal._TMnr_60002276.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "COLLECTIE TROPENMUSEUM El Qantara aan het Suezkanaal. TMnr 60002276.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/COLLECTIE_TROPENMUSEUM_El_Qantara_aan_het_Suezkanaal._TMnr_60002276.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/98/COLLECTIE_TROPENMUSEUM_El_Qantara_aan_het_Suezkanaal._TMnr_60002276.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Hippolyte Arnoux",
+     "license": "CC BY-SA 3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:COLLECTIE%20TROPENMUSEUM%20El%20Qantara%20aan%20het%20Suezkanaal.%20TMnr%2060002276.jpg",
+     "score": 2,
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   ]
+  },
+  {
+   "id": "tell-el-herr",
+   "name": {
+    "ar": "تل الحير",
+    "en": "Tell el-Herr"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القنطرة شرق",
+    "en": "El Qantara Sharq"
+   },
+   "gov": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia"
+   },
+   "lat": 30.96478,
+   "lng": 32.49286,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q23977563",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "حصن حدودي من عصر الدولة الحديثة (المجدول) على طريق سيناء الشرقي قرب القنطرة شرق، حرس الحدود الشرقية لمصر. كشفت الحفائر عن أسوار وجدران من الطوب اللبن ومبانٍ عسكرية وإدارية.",
+    "en": "A New Kingdom border fortress (migdol) on the eastern road to Sinai near El Qantara East, guarding Egypt's eastern frontier. Excavations revealed mudbrick walls and military and administrative buildings."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikidata — Tell el-Herr (Q23977563)",
+   "photoQuery": "Tell el-Herr Egypt",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "fayed-war-cemetery",
+   "name": {
+    "ar": "مقبرة فايد الحربية",
+    "en": "Fayed War Cemetery"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "فايد",
+    "en": "Fayed"
+   },
+   "gov": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia"
+   },
+   "lat": 30.30636,
+   "lng": 32.32818,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q28148157",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مقبرة الكومنولث الحربية في فايد على البحيرة المرة الكبرى، تضم رفات جنود من الحرب العالمية الثانية (1939–1945). بوابتها المقوسة وصليب التضحية وشواهدها البيضاء بين النخيل تجعلها من أكثر المقابر الحربية هدوءاً في مصر.",
+    "en": "The Commonwealth war cemetery in Fayed on the Great Bitter Lake, holding Second World War soldiers (1939-1945). Its arched entrance, Cross of Sacrifice and white headstones among the palms make it one of Egypt's quietest war cemeteries."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikidata — Fayed War Cemetery (Q28148157); Commonwealth War Graves Commission",
+   "photoQuery": "Fayed War Cemetery Egypt",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fayed_War_Cemetery.JPG/960px-Fayed_War_Cemetery.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/23/Fayed_War_Cemetery.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Fayed War Cemetery.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Fayed_War_Cemetery.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fayed_War_Cemetery.JPG/960px-Fayed_War_Cemetery.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Nicola",
+     "license": "CC BY-SA 3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fayed%20War%20Cemetery.JPG",
+     "score": 2,
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   ]
+  },
+  {
+   "address": "Ain Sokhna Road, Suez, Egypt",
+   "cat": "entertainment",
+   "city": {
+    "ar": "العين السخنة",
+    "en": "Ain Sokhna"
+   },
+   "coordsSource": "OSM way 307003058 بورتو السخنة, leisure=resort",
+   "coordsVerified": "verified",
+   "desc": {
+    "ar": "منتجع سياحي متكامل على طريق العين السخنة في محافظة السويس، يضم فنادق وشاليهات وشاطئًا على خليج السويس ومرافق ترفيهية، ومنها التلفريك الذي يظهر في لافتة مدخله. من أشهر وجهات قضاء عطلة نهاية الأسبوع القريبة من القاهرة.",
+    "en": "A full resort complex on the Ain Sokhna road in Suez governorate, with hotels, chalets, a beach on the Gulf of Suez and leisure facilities, including the cable car shown on its entrance sign. One of the most popular weekend destinations near Cairo."
+   },
+   "duration": null,
+   "featured": false,
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "hours": null,
+   "id": "porto-sokhna",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/da/Egypt_Porto_Sokhna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "lat": 29.437716,
+   "lng": 32.4778779,
+   "name": {
+    "ar": "بورتو السخنة",
+    "en": "Porto Sokhna"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/da/Egypt_Porto_Sokhna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "photoQuery": "Porto Sokhna Ain Sokhna",
+   "photos": [
+    {
+     "author": "Rebeccananonof",
+     "file": "Egypt Porto Sokhna.jpg",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egypt_Porto_Sokhna.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/da/Egypt_Porto_Sokhna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Egypt_Porto_Sokhna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+   ],
+   "priceChild": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "rating": null,
+   "reviews": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "source": "OpenStreetMap way 307003058 — بورتو السخنة, leisure=resort, Ain Sokhna road, Suez; Wikimedia Commons — File:Egypt Porto Sokhna.jpg.",
+   "transport": null
+  },
+  {
+   "id": "stella-di-mare-sokhna",
+   "name": {
+    "ar": "ستيلا دي ماري",
+    "en": "Stella di Mare, Ain Sokhna"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "العين السخنة",
+    "en": "Ain Sokhna"
+   },
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "lat": 29.6699506,
+   "lng": 32.3494465,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node/1917050723",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "منتجع ونادٍ للغولف في العين السخنة على خليج السويس، يضم شاطئاً خاصاً ومسابح وملاعب غولف وحدائق. وجهة عائلية هادئة لقضاء عطلة نهاية الأسبوع على البحر الأحمر.",
+    "en": "A resort and golf country club at Ain Sokhna on the Gulf of Suez, with a private beach, pools, golf courses and gardens. A quiet family getaway for a Red Sea weekend."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap",
+   "photoQuery": "Stella di Mare Ain Sokhna",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Stella_Di_Mare_Sea_Club_Hotel_-_Poolside_-_panoramio.jpg/960px-Stella_Di_Mare_Sea_Club_Hotel_-_Poolside_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/25/Stella_Di_Mare_Sea_Club_Hotel_-_Poolside_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Stella Di Mare Sea Club Hotel - Poolside - panoramio.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Stella_Di_Mare_Sea_Club_Hotel_-_Poolside_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Stella_Di_Mare_Sea_Club_Hotel_-_Poolside_-_panoramio.jpg/960px-Stella_Di_Mare_Sea_Club_Hotel_-_Poolside_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Tammer Salem",
+     "license": "CC BY-SA 3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stella%20Di%20Mare%20Sea%20Club%20Hotel%20-%20Poolside%20-%20panoramio.jpg",
+     "score": 2,
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   ]
+  },
+  {
+   "id": "zaafarana-beach",
+   "name": {
+    "ar": "الزعفرانة",
+    "en": "Zaafarana Beach"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الزعفرانة",
+    "en": "Zaafarana"
+   },
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "lat": 29.1167,
+   "lng": 32.65,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q9385791",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قرية صيد وشاطئ على ساحل البحر الأحمر جنوب العين السخنة على طريق السويس-الغردقة. ترسو قوارب الصيد على رمالها، ومياهها الهادئة وشاطئها الرملي تجعلها محطة استراحة للمسافرين على الطريق الساحلي.",
+    "en": "A fishing village and beach on the Red Sea coast south of Ain Sokhna on the Suez-Hurghada road. Fishing boats rest on its sand, and its calm water and sandy shore make it a rest stop for travellers on the coastal road."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikidata — Zafarana (Q9385791)",
+   "photoQuery": "Zaafarana beach Red Sea Egypt",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Boat_at_Zaafarana_by_Hatem_Moushir_2.JPG/960px-Boat_at_Zaafarana_by_Hatem_Moushir_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Boat_at_Zaafarana_by_Hatem_Moushir_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Boat at Zaafarana by Hatem Moushir 2.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Boat_at_Zaafarana_by_Hatem_Moushir_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Boat_at_Zaafarana_by_Hatem_Moushir_2.JPG/960px-Boat_at_Zaafarana_by_Hatem_Moushir_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Hatem Moushir",
+     "license": "CC BY-SA 3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boat%20at%20Zaafarana%20by%20Hatem%20Moushir%202.JPG",
+     "score": 2,
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   ]
+  },
+  {
+   "id": "suez-war-cemetery",
+   "name": {
+    "ar": "مقبرة السويس الحربية",
+    "en": "Suez War Memorial Cemetery"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "lat": 29.9727637,
+   "lng": 32.5363375,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way/702996708",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مقبرة الكومنولث الحربية في السويس، تضم رفات جنود من الحربين العالميتين الأولى والثانية. تقع قرب مدخل قناة السويس الجنوبي، وتوثّق التاريخ العسكري للمدينة خلال حروب القناة.",
+    "en": "The Commonwealth war cemetery in Suez, holding soldiers of the First and Second World Wars. It stands near the southern entrance of the Suez Canal and records the city's military history through the canal wars."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap; Commonwealth War Graves Commission",
+   "photoQuery": "Suez War Memorial Cemetery",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "address": null,
+   "cat": "cultural",
+   "city": {
+    "ar": "رأس البر",
+    "en": "Ras El-Bar"
+   },
+   "coordsSource": "Wikipedia — List of lighthouses in Egypt (31°31′24″N 31°50′54″E); OpenStreetMap lighthouse node",
+   "coordsVerified": "verified",
+   "desc": {
+    "ar": "فنار دمياط في رأس البر، أُنشئت محطته عام 1870 وأُعيد بناؤه عام 1992 ببرج ارتفاعه 39 متراً. يرشد السفن عند مصب فرع دمياط حيث يلتقي النيل بالبحر المتوسط، قرب منطقة اللسان، وهو من معالم رأس البر الشهيرة.",
+    "en": "Damietta Lighthouse at Ras El-Bar: the light station was established in 1870 and the current 39-metre tower was built in 1992. It guides ships at the mouth of the Damietta branch where the Nile meets the Mediterranean, near El-Lisan, and is one of Ras El-Bar's best-known landmarks."
+   },
+   "duration": null,
+   "featured": false,
+   "gov": {
+    "ar": "دمياط",
+    "en": "Damietta"
+   },
+   "hours": null,
+   "id": "damietta-lighthouse-ras-el-bar",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/%D9%81%D9%86%D8%A7%D8%B1_%D8%B1%D8%A7%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1_%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%AF%D9%85%D9%8A%D8%A7%D8%B7.jpg/960px-%D9%81%D9%86%D8%A7%D8%B1_%D8%B1%D8%A7%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1_%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%AF%D9%85%D9%8A%D8%A7%D8%B7.jpg",
+   "lat": 31.523333,
+   "lng": 31.848333,
+   "name": {
+    "ar": "فنار دمياط — رأس البر",
+    "en": "Damietta Lighthouse — Ras El-Bar"
+   },
+   "nearby": {
+    "ar": [
+     "اللسان",
+     "مصيف رأس البر",
+     "طابية عرابي"
+    ],
+    "en": [
+     "El-Lisan",
+     "Ras El-Bar Resort",
+     "Urabi Fortress"
+    ]
+   },
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/12/%D9%81%D9%86%D8%A7%D8%B1_%D8%B1%D8%A7%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1_%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%AF%D9%85%D9%8A%D8%A7%D8%B7.jpg",
+   "photoQuery": "Ras El-Bar lighthouse Damietta Egypt",
+   "photos": [
+    {
+     "author": "Mohamedwardany",
+     "file": "فنار راس البر بمحافظة دمياط.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%81%D9%86%D8%A7%D8%B1_%D8%B1%D8%A7%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1_%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%AF%D9%85%D9%8A%D8%A7%D8%B7.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/%D9%81%D9%86%D8%A7%D8%B1_%D8%B1%D8%A7%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1_%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%AF%D9%85%D9%8A%D8%A7%D8%B7.jpg/960px-%D9%81%D9%86%D8%A7%D8%B1_%D8%B1%D8%A7%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1_%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%AF%D9%85%D9%8A%D8%A7%D8%B7.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/%D9%81%D9%86%D8%A7%D8%B1_%D8%B1%D8%A7%D8%B3_%D8%A7%D9%84%D8%A8%D8%B1_%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%AF%D9%85%D9%8A%D8%A7%D8%B7.jpg"
+    }
+   ],
+   "priceChild": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "rating": null,
+   "reviews": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "source": "Wikipedia — List of lighthouses in Egypt",
+   "transport": null
+  },
+  {
+   "address": null,
+   "cat": "cultural",
+   "city": {
+    "ar": "البرلس",
+    "en": "Burullus"
+   },
+   "coordsSource": "Wikidata Q115161253 (Burullus Lighthouse); Wikipedia — List of lighthouses in Egypt (31°36′0″N 31°4′48″E)",
+   "coordsVerified": "verified",
+   "desc": {
+    "ar": "فنار البرلس على ساحل المتوسط في كفر الشيخ، أُنشئت محطته عام 1870 ضمن أربعة فنارات طلبها الخديوي إسماعيل من فرنسا مع افتتاح قناة السويس. البرج الحديدي الأصلي توقف عن العمل عام 1992، وحل محله برج جديد ارتفاعه 39 متراً ما زال يعمل.",
+    "en": "Burullus Lighthouse on the Mediterranean coast of Kafr El Sheikh: the station was established in 1870 as one of four lighthouses ordered from France by Khedive Ismail for the opening of the Suez Canal. The original 1870 cast-iron tower went out of service in 1992, replaced by a new 39-metre tower that is still active."
+   },
+   "duration": null,
+   "featured": false,
+   "gov": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr El Sheikh"
+   },
+   "hours": null,
+   "id": "burullus-lighthouse",
+   "img": null,
+   "lat": 31.6,
+   "lng": 31.08,
+   "name": {
+    "ar": "فنار البرلس",
+    "en": "Burullus Lighthouse"
+   },
+   "nearby": {
+    "ar": [
+     "بحيرة البرلس",
+     "مصيف بلطيم"
+    ],
+    "en": [
+     "Lake Burullus",
+     "Baltim Resort"
+    ]
+   },
+   "photo": null,
+   "photoQuery": "Burullus lighthouse Egypt",
+   "photos": [],
+   "priceChild": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "rating": null,
+   "reviews": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "source": "Wikipedia — List of lighthouses in Egypt",
+   "transport": null
+  },
+  {
+   "address": null,
+   "cat": "religious",
+   "city": {
+    "ar": "دمياط",
+    "en": "Damietta"
+   },
+   "coordsSource": "Wikidata Q138136103 (Al-Bahr Mosque in Damietta)",
+   "coordsVerified": "verified",
+   "desc": {
+    "ar": "مسجد البحر في دمياط، بُني عام 1373م / 775هـ وكان أول مسجد يُبنى على واجهة المدينة البحرية، ومنه جاء اسمه. أُدخلت في بنائه أعمدة من الجرانيت من العصر الروماني، وهو على الطراز الأندلسي بخمس قباب ومئذنتين، وظلت مئذنته الأطول في المدينة حتى عام 2003.",
+    "en": "Al-Bahr (Sea) Mosque in Damietta, built in 1373 AD / 775 AH as the first mosque on the city's seafront, which gave it its name. Roman-period granite columns were incorporated into its structure. Built in Andalusian style with five domes and two minarets, its minaret was the city's tallest until 2003."
+   },
+   "duration": null,
+   "featured": false,
+   "gov": {
+    "ar": "دمياط",
+    "en": "Damietta"
+   },
+   "hours": null,
+   "id": "al-bahr-mosque-damietta",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Al_Bahr_Mosque_Damietta.jpg/960px-Al_Bahr_Mosque_Damietta.jpg",
+   "lat": 31.4194564,
+   "lng": 31.8110147,
+   "name": {
+    "ar": "مسجد البحر — دمياط",
+    "en": "Al-Bahr Mosque — Damietta"
+   },
+   "nearby": {
+    "ar": [
+     "كورنيش دمياط",
+     "مسجد عمرو بن العاص"
+    ],
+    "en": [
+     "Damietta Corniche",
+     "Amr ibn al-As Mosque"
+    ]
+   },
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Al_Bahr_Mosque_Damietta.jpg",
+   "photoQuery": "Al-Bahr Mosque Damietta Egypt",
+   "photos": [
+    {
+     "author": "Tarekheikal",
+     "file": "Al Bahr Mosque Damietta.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Bahr_Mosque_Damietta.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Al_Bahr_Mosque_Damietta.jpg/960px-Al_Bahr_Mosque_Damietta.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Al_Bahr_Mosque_Damietta.jpg"
+    }
+   ],
+   "priceChild": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "rating": null,
+   "reviews": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "source": "Archnet — Al-Bahr Mosque",
+   "transport": null
+  },
+  {
+   "address": null,
+   "cat": "cultural",
+   "city": {
+    "ar": "فارسكور",
+    "en": "Faraskur"
+   },
+   "coordsSource": "Wikidata Q4166604 (Faraskur); Wikipedia — Battle of Fariskur (1250) coordinates",
+   "coordsVerified": "verified",
+   "desc": {
+    "ar": "مدينة فارسكور التاريخية على النيل في دمياط، على بعد نحو 16 كم من مدينة دمياط. شهدت معركتي فارسكور: في 29 أغسطس 1219 خلال الحملة الصليبية الخامسة، وفي 6 أبريل 1250 خلال الحملة الصليبية السابعة حيث أُسر الملك لويس التاسع. ويضم مسجد الحديدي الذي أُسس عام 1200هـ، من أقدم مساجد المحافظة.",
+    "en": "Historic Nile town of Faraskur in Damietta, about 16 km upriver from Damietta city. It was the site of two battles of Fariskur: on 29 August 1219 during the Fifth Crusade, and on 6 April 1250 during the Seventh Crusade, when King Louis IX was captured. Its Al-Hadidy Mosque, founded in 1200 AH, is one of the governorate's oldest mosques."
+   },
+   "duration": null,
+   "featured": false,
+   "gov": {
+    "ar": "دمياط",
+    "en": "Damietta"
+   },
+   "hours": null,
+   "id": "faraskur-historic-town",
+   "img": null,
+   "lat": 31.3297222,
+   "lng": 31.7147222,
+   "name": {
+    "ar": "مدينة فارسكور التاريخية",
+    "en": "Faraskur Historic Town"
+   },
+   "nearby": {
+    "ar": [
+     "مدينة دمياط",
+     "مسجد الحديدي"
+    ],
+    "en": [
+     "Damietta city",
+     "Al-Hadidy Mosque"
+    ]
+   },
+   "photo": null,
+   "photoQuery": "Faraskur Damietta Egypt",
+   "photos": [],
+   "priceChild": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "rating": null,
+   "reviews": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "source": "Wikipedia — Battle of Fariskur (1250); Battle of Fariskur (1219)",
+   "transport": null
+  },
+  {
+   "address": null,
+   "cat": "cultural",
+   "city": {
+    "ar": "سخا",
+    "en": "Sakha"
+   },
+   "coordsSource": "Wikidata Q1068140 (Xois, village and archaeological site in Egypt)",
+   "coordsVerified": "verified",
+   "desc": {
+    "ar": "تل سخا الأثري في كفر الشيخ، موقع مدينة خويس (Xois) القديمة، عاصمة الإقليم الرابع عشر في مصر السفلى وعاصمة الأسرة الرابعة عشرة في عصر الانتقال الثاني. التل الأثري يقع عند قرية سخا الحالية، وهو موقع مختلف عن كنيسة السيدة العذراء في سخا.",
+    "en": "Tell Sakha archaeological mound in Kafr El Sheikh, the site of ancient Xois, capital of the 14th nome of Lower Egypt and capital of the 14th Dynasty during the Second Intermediate Period. The mound stands at modern Sakha village; it is a different site from Sakha's Church of the Virgin Mary."
+   },
+   "duration": null,
+   "featured": false,
+   "gov": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr El Sheikh"
+   },
+   "hours": null,
+   "id": "xois-tell-sakha",
+   "img": null,
+   "lat": 31.0880556,
+   "lng": 30.9455556,
+   "name": {
+    "ar": "تل سخا — مدينة خويس الأثرية",
+    "en": "Tell Sakha — Ancient Xois"
+   },
+   "nearby": {
+    "ar": [
+     "كنيسة السيدة العذراء مريم — سخا",
+     "مدينة كفر الشيخ"
+    ],
+    "en": [
+     "Church of the Virgin Mary — Sakha",
+     "Kafr El Sheikh city"
+    ]
+   },
+   "photo": null,
+   "photoQuery": "Xois Sakha Egypt archaeological",
+   "photos": [],
+   "priceChild": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "rating": null,
+   "reviews": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "source": "Wikidata Q1068140 — Xois",
+   "transport": null
+  },
+  {
+   "address": null,
+   "cat": "entertainment",
+   "city": {
+    "ar": "دمياط الجديدة",
+    "en": "New Damietta"
+   },
+   "coordsSource": "Wikidata Q12211943 (New Damietta) city centre — beach lies on its Mediterranean shore; approximate",
+   "coordsVerified": "approximate",
+   "desc": {
+    "ar": "شاطئ دمياط الجديدة الرملي على المتوسط، في المدينة الساحلية الجديدة شرق دمياط، وتشتهر رماله بالأصداف التي يجرفها البحر إلى الشاطئ. بالقرب منه تل الدير الأثري، حيث كشفت البعثة المصرية عن عملات ذهبية بيزنطية وتماثيل أوشابتي من الأسرة السادسة والعشرين.",
+    "en": "New Damietta Beach, the sandy Mediterranean shore of the new coastal city east of Damietta, known for the seashells washed up on its sand. Nearby is Tell el-Deir, where the Egyptian mission uncovered Byzantine gold coins and 26th-Dynasty ushabti statues."
+   },
+   "duration": null,
+   "featured": false,
+   "gov": {
+    "ar": "دمياط",
+    "en": "Damietta"
+   },
+   "hours": null,
+   "id": "new-damietta-beach",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/New_Damietta_beach.jpg/960px-New_Damietta_beach.jpg",
+   "lat": 31.4368,
+   "lng": 31.667,
+   "name": {
+    "ar": "شاطئ دمياط الجديدة",
+    "en": "New Damietta Beach"
+   },
+   "nearby": {
+    "ar": [
+     "تل الدير",
+     "مدينة دمياط"
+    ],
+    "en": [
+     "Tell el-Deir",
+     "Damietta city"
+    ]
+   },
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b1/New_Damietta_beach.jpg",
+   "photoQuery": "New Damietta beach Egypt",
+   "photos": [
+    {
+     "author": "Elmosalamy",
+     "file": "New Damietta beach.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Damietta_beach.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/New_Damietta_beach.jpg/960px-New_Damietta_beach.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/New_Damietta_beach.jpg"
+    }
+   ],
+   "priceChild": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "rating": null,
+   "reviews": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "source": "Wikidata Q12211943 — New Damietta; Ministry of Tourism and Antiquities — Tell el-Deir discoveries",
+   "transport": null
+  },
+  {
+   "address": null,
+   "cat": "cultural",
+   "city": {
+    "ar": "إدكو",
+    "en": "Edku"
+   },
+   "coordsSource": "Wikidata Q2988951 (Idku, town in Beheira, Egypt)",
+   "coordsVerified": "verified",
+   "desc": {
+    "ar": "مدينة إدكو الساحلية التاريخية في البحيرة، على ساحل المتوسط غرب بحيرة إدكو. مدينة صيد قديمة تعيش على قوارب الصيد وأسواق السمك، بين البحيرة والبحر، وتحيط بها القصب والمياه الضحلة التي تجذب الطيور.",
+    "en": "Historic coastal fishing town of Edku in Beheira, on the Mediterranean west of Lake Idku. An old fishing town living from its boats and fish markets, set between the lake and the sea amid reeds and shallow waters that attract birds."
+   },
+   "duration": null,
+   "featured": false,
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "hours": null,
+   "id": "idku-town",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Idku_1999_01.jpg/960px-Idku_1999_01.jpg",
+   "lat": 31.3058333,
+   "lng": 30.2955556,
+   "name": {
+    "ar": "مدينة إدكو — بلدة الصيد التاريخية",
+    "en": "Edku — Historic Fishing Town"
+   },
+   "nearby": {
+    "ar": [
+     "بحيرة إدكو",
+     "مدينة رشيد"
+    ],
+    "en": [
+     "Lake Idku",
+     "Rosetta"
+    ]
+   },
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/18/Idku_1999_01.jpg",
+   "photoQuery": "Idku Edku Egypt fishing boats",
+   "photos": [
+    {
+     "author": "LBM1948",
+     "file": "Idku 1999 01.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Idku_1999_01.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Idku_1999_01.jpg/960px-Idku_1999_01.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Idku_1999_01.jpg"
+    }
+   ],
+   "priceChild": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "rating": null,
+   "reviews": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "source": "Wikidata Q2988951 — Idku",
+   "transport": null
+  },
+  {
+   "address": null,
+   "cat": "cultural",
+   "city": {
+    "ar": "كفر الدوار",
+    "en": "Kafr El-Dawwar"
+   },
+   "coordsSource": "Wikidata Q335769 (Kafr el-Dawwar, city)",
+   "coordsVerified": "verified",
+   "desc": {
+    "ar": "مدينة كفر الدوار في البحيرة، على ترعة المحمودية وخط سكة حديد القاهرة–الإسكندرية. في 5 أغسطس 1882 وقعت فيها معركة كفر الدوار بين جيش أحمد عرابي والقوات البريطانية بقيادة أليسون، فتخلى البريطانيون بعدها عن التقدم إلى القاهرة من جهة الإسكندرية. والمدينة معروفة أيضاً بصناعة الغزل والنسيج.",
+    "en": "Kafr El-Dawwar in Beheira, on the Mahmoudiyah Canal and the Cairo–Alexandria railway. On 5 August 1882 the Battle of Kafr El-Dawwar was fought here between Ahmed Urabi's Egyptian army and British forces under Alison, after which the British gave up advancing on Cairo from Alexandria. The town is also known for its textile industry."
+   },
+   "duration": null,
+   "featured": false,
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "hours": null,
+   "id": "kafr-el-dawwar",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Kafr_El-Dawar.JPG/960px-Kafr_El-Dawar.JPG",
+   "lat": 31.1338889,
+   "lng": 30.1297222,
+   "name": {
+    "ar": "كفر الدوار — مدينة معركة 1882",
+    "en": "Kafr El-Dawwar — 1882 Battle Town"
+   },
+   "nearby": {
+    "ar": [
+     "مدينة دمنهور",
+     "ترعة المحمودية"
+    ],
+    "en": [
+     "Damanhour city",
+     "Mahmoudiyah Canal"
+    ]
+   },
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Kafr_El-Dawar.JPG",
+   "photoQuery": "Kafr El-Dawwar Egypt",
+   "photos": [
+    {
+     "author": "Faris_knight",
+     "file": "Kafr El-Dawar.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kafr_El-Dawar.JPG",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Kafr_El-Dawar.JPG/960px-Kafr_El-Dawar.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Kafr_El-Dawar.JPG"
+    }
+   ],
+   "priceChild": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "rating": null,
+   "reviews": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "source": "Wikipedia — Anglo-Egyptian War (1882), Battle of Kafr El Dawwar",
+   "transport": null
+  },
+  {
+   "address": null,
+   "cat": "cultural",
+   "city": {
+    "ar": "سيدي سالم",
+    "en": "Sidi Salem"
+   },
+   "coordsSource": "Wikidata Q12217667 (Sidi Salem, city in Egypt)",
+   "coordsVerified": "verified",
+   "desc": {
+    "ar": "مدينة سيدي سالم في كفر الشيخ، عاصمة مركز سيدي سالم في شمال الدلتا. بلدة زراعية وسوق محلي ومركز إداري لمنطقة ريفية تحيط بها الحقول وقرى الدلتا.",
+    "en": "Sidi Salem in Kafr El Sheikh, capital of Sidi Salem markaz in the northern Delta. An agricultural town, local market and administrative centre for the surrounding rural area of fields and Delta villages."
+   },
+   "duration": null,
+   "featured": false,
+   "gov": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr El Sheikh"
+   },
+   "hours": null,
+   "id": "sidi-salem",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/SidiSalemCity-0.jpg/960px-SidiSalemCity-0.jpg",
+   "lat": 31.2713889,
+   "lng": 30.7861111,
+   "name": {
+    "ar": "مدينة سيدي سالم",
+    "en": "Sidi Salem Town"
+   },
+   "nearby": {
+    "ar": [
+     "مدينة كفر الشيخ",
+     "بحيرة البرلس"
+    ],
+    "en": [
+     "Kafr El Sheikh city",
+     "Lake Burullus"
+    ]
+   },
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/78/SidiSalemCity-0.jpg",
+   "photoQuery": "Sidi Salem Kafr El Sheikh Egypt",
+   "photos": [
+    {
+     "author": "Faris_knight",
+     "file": "SidiSalemCity-0.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SidiSalemCity-0.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/SidiSalemCity-0.jpg/960px-SidiSalemCity-0.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/SidiSalemCity-0.jpg"
+    }
+   ],
+   "priceChild": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "rating": null,
+   "reviews": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "source": "Wikidata Q12217667 — Sidi Salem",
+   "transport": null
+  },
+  {
+   "address": "Al-Bazaar Street, Al-Sharq District, Port Said, Egypt",
+   "cat": "entertainment",
+   "city": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "coordsSource": "approximate — point on Babel St (OSM way 88051525, 31.2617872, 32.3084910) at the Al-Bazaar St corner; bazaar building not mapped in OSM; corner location per terhalak.com (Al-Bazaar & Babel St, Al-Sharq district)",
+   "coordsVerified": "approximate",
+   "desc": {
+    "ar": "بازار عباس حلمي الثاني في حي الشرق، وهو أول سوق في بورسعيد، وتحمل بوابته تاريخ 1891. كان فناءً مكشوفًا تحيط به ثلاثة أجنحة، وفي الأسفل محال تبيع الخضروات والأسماك، وفي الأعلى فندق للتجار والبحارة، وما زالت عمارته الأوروبية بشرفاتها الخشبية شاهدًا على بورسعيد القديمة. يخضع حاليًا لمشروع ترميم وتوثيق بتمويل من المجلس الثقافي البريطاني وجامعة براندنبورغ.",
+    "en": "The Abbas Helmy II Bazaar in Al-Sharq district, the first market of Port Said, its gate dated 1891. It was an open courtyard ringed by three wings, with shops selling vegetables and fish below and a hotel for traders and sailors above, and its European architecture with timber verandas still witnesses old Port Said. It is now the subject of a restoration and documentation project funded by the British Council and Brandenburg University."
+   },
+   "duration": null,
+   "featured": false,
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "hours": null,
+   "id": "abbas-bazaar-port-said",
+   "img": null,
+   "lat": 31.2617872,
+   "lng": 32.308491,
+   "name": {
+    "ar": "بازار عباس ببورسعيد",
+    "en": "Abbas Bazaar, Port Said"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "photo": null,
+   "photoQuery": "Abbas Bazaar Port Said",
+   "photos": [],
+   "priceChild": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "rating": null,
+   "reviews": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "source": "British Council Cultural Protection Fund — Abbas Bazaar, Recovery Lab of Port Said — https://cultural-protection-fund.britishcouncil.org/projects/abbas-bazaar ; BabMsr — «بازار عباس».. هنا ما زالت بورسعيد القديمة تنبض بالحياة. Added without photo: no freely licensed photo of the bazaar found on Wikimedia Commons or Openverse.",
+   "transport": null
+  },
+  {
+   "address": "Al-Gomhouria Street, Port Said, Egypt",
+   "cat": "religious",
+   "city": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "coordsSource": "OSM Nominatim: way 1001860099 مسجد السلام, Al-Gomhouria St, Port Said",
+   "coordsVerified": "verified",
+   "desc": {
+    "ar": "مسجد كبير في شارع الجمهورية ببورسعيد، يتميز بمئذنتيه العاليتين وعمارته المزخرفة وساحته الخضراء، وهو من أبرز مساجد المدينة الحديثة ومعلم مميز في وسطها.",
+    "en": "A large mosque on Al-Gomhouria Street in Port Said, distinguished by its two tall minarets, ornate architecture and green courtyard, and one of the most prominent modern mosques and landmarks of the city centre."
+   },
+   "duration": null,
+   "featured": false,
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "hours": null,
+   "id": "al-salam-mosque-port-said",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Port_Said_Mosque.jpg/1280px-Port_Said_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lat": 31.2694677,
+   "lng": 32.3150956,
+   "name": {
+    "ar": "مسجد السلام ببورسعيد",
+    "en": "Al-Salam Mosque, Port Said"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Port_Said_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "photoQuery": "Al-Salam Mosque Port Said",
+   "photos": [
+    {
+     "author": "Enrico Strocchi",
+     "file": "Port Said Mosque.jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port_Said_Mosque.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Port_Said_Mosque.jpg/1280px-Port_Said_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Port_Said_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+   ],
+   "priceChild": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "rating": null,
+   "reviews": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "source": "OpenStreetMap way 1001860099 — مسجد السلام, Al-Gomhouria St, Port Said; Wikimedia Commons — File:Port Said Mosque.jpg (described as 'Mosque Al Salam').",
+   "transport": null
+  },
+  {
+   "address": "23 July Street, Port Said, Egypt",
+   "cat": "sports",
+   "city": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "coordsSource": "OSM way 97518836 ستاد النادي المصري; Wikidata Q1199860 Port Said Stadium (31.271111, 32.291389)",
+   "coordsVerified": "verified",
+   "desc": {
+    "ar": "ملعب النادي المصري في بورسعيد على شارع 23 يوليو، وهو الملعب الرئيسي لكرة القدم في المدينة ومقر مباريات النادي المصري، ويطل موقعه على مقربة من شاطئ بورسعيد.",
+    "en": "The Al Masry Club Stadium in Port Said on 23 July Street, the city's main football stadium and home ground of Al Masry Club, located a short distance from Port Said beach."
+   },
+   "duration": null,
+   "featured": false,
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "hours": null,
+   "id": "port-said-stadium",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/0e/%D8%B3%D8%AA%D8%A7%D8%AF_%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "lat": 31.2714106,
+   "lng": 32.2916201,
+   "name": {
+    "ar": "ستاد بورسعيد (ستاد النادي المصري)",
+    "en": "Port Said Stadium (Al Masry Club Stadium)"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/0e/%D8%B3%D8%AA%D8%A7%D8%AF_%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "photoQuery": "Port Said Stadium Al Masry",
+   "photos": [
+    {
+     "author": "ILevi53",
+     "file": "ستاد النادي المصري.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B3%D8%AA%D8%A7%D8%AF_%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0e/%D8%B3%D8%AA%D8%A7%D8%AF_%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/%D8%B3%D8%AA%D8%A7%D8%AF_%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+   ],
+   "priceChild": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "rating": null,
+   "reviews": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "source": "Wikidata Q1199860 — Port Said Stadium (football stadium in Port Said, Egypt); OpenStreetMap way 97518836 ستاد النادي المصري.",
+   "transport": null
+  },
+  {
+   "address": "El Nasr Salines, Port Fouad, Port Said, Egypt",
+   "cat": "entertainment",
+   "city": {
+    "ar": "بورفؤاد",
+    "en": "Port Fouad"
+   },
+   "coordsSource": "OSM Overpass: way 749422041 landuse=salt_pond, Port Fouad salterns",
+   "coordsVerified": "verified",
+   "desc": {
+    "ar": "تلال بيضاء من الملح الخام داخل ملاحات بورفؤاد على الضفة الشرقية لقناة السويس، وتصل إليها بالمعدية من بورسعيد في أقل من دقيقتين ثم شرقًا إلى الملاحات. تمتد الملاحات على أكثر من 6.8 مليون متر مربع وتنتج نحو 300 ألف طن من الملح سنويًا، وصارت تلالها البيضاء مقصدًا للزوار ومحبي التصوير لأنها تشبه جبال الثلج.",
+    "en": "White mounds of raw salt inside the Port Fouad salterns on the eastern bank of the Suez Canal, reached by ferry from Port Said in under two minutes, then east to the salterns. The salterns cover more than 6.8 million sqm and produce about 300,000 tonnes of salt a year, and their snow-white mounds have become a destination for visitors and photographers because they look like snowy mountains."
+   },
+   "duration": null,
+   "featured": false,
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "hours": null,
+   "id": "salt-mountains-port-fouad",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Salt_mountain.jpg/1280px-Salt_mountain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lat": 31.2318256,
+   "lng": 32.3325554,
+   "name": {
+    "ar": "جبال الملح ببورفؤاد",
+    "en": "Port Fouad Salt Mountains"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Salt_mountain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "photoQuery": "Port Fouad salt mountains",
+   "photos": [
+    {
+     "author": "Eman abdelkader",
+     "file": "Salt mountain.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salt_mountain.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Salt_mountain.jpg/1280px-Salt_mountain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Salt_mountain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+   ],
+   "priceChild": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "rating": null,
+   "reviews": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "source": "Al-Rahhala — جبال الملح في بورسعيد — https://al-rahhala.com/%d8%ac%d8%a8%d8%a7%d9%84-%d8%a7%d9%84%d9%85%d9%84%d8%ad-%d9%81%d9%8a-%d8%a8%d9%88%d8%b1%d9%81%d8%a4%d8%a7%d8%af/ ; OSM way 749422041 landuse=salt_pond.",
+   "transport": null
+  },
+  {
+   "address": "Abu Atwa village, 3 km south of Ismailia, Egypt",
+   "cat": "cultural",
+   "city": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia"
+   },
+   "coordsSource": "approximate — Wikivoyage Ismailia: 30°33′33″N 32°15′20″E (30.55917, 32.25556), 3 km south of Ismailia centre; no named OSM feature found for the museum",
+   "coordsVerified": "approximate",
+   "desc": {
+    "ar": "متحف مفتوح في قرية أبو عطوة على بعد 3 كم جنوب مدينة الإسماعيلية، تخليدًا لذكرى معركة الدبابات في 22 أكتوبر 1973، حين تصدت القوات المسلحة وأهالي الإسماعيلية للدبابات الإسرائيلية وأوقفت تقدمها نحو المدينة. تعرض دبابات إسرائيلية مدمرة على جانبي الطريق، وإلى جانبها لوحة رخامية بأسماء الجنود المصريين الذين استشهدوا، والدخول مجاني.",
+    "en": "An open-air museum in Abu Atwa village, 3 km south of Ismailia, commemorating the tank battle of 22 October 1973, when the armed forces and the people of Ismailia stopped the Israeli tanks advancing on the city. Destroyed Israeli tanks are displayed on both sides of the road, beside a marble memorial bearing the names of the fallen Egyptian soldiers; entry is free."
+   },
+   "duration": null,
+   "featured": false,
+   "gov": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia"
+   },
+   "hours": null,
+   "id": "abu-atwa-tank-museum",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Destroyed_Israeli_armor_near_Ismailia.jpg/1280px-Destroyed_Israeli_armor_near_Ismailia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lat": 30.5591667,
+   "lng": 32.2555556,
+   "name": {
+    "ar": "متحف دبابات أبو عطوة",
+    "en": "Abu Atwa Tank Museum"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Destroyed_Israeli_armor_near_Ismailia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "photoQuery": "Abu Atwa tank museum Ismailia",
+   "photos": [
+    {
+     "author": "Unknown author",
+     "file": "Destroyed Israeli armor near Ismailia.jpg",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/deed.en",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Destroyed_Israeli_armor_near_Ismailia.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Destroyed_Israeli_armor_near_Ismailia.jpg/1280px-Destroyed_Israeli_armor_near_Ismailia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Destroyed_Israeli_armor_near_Ismailia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+   ],
+   "priceChild": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "rating": null,
+   "reviews": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "source": "Wikivoyage — Ismailia, Abu Atwa Tank Museum (coords 30°33′33″N 32°15′20″E, free entry) — https://de.wikivoyage.org/wiki/Ismailia ; Kenanaonline — الإسماعيلية مدينة السحر والجمال.",
+   "transport": null
+  },
+  {
+   "address": "Corniche Road, Suez, Egypt",
+   "cat": "sports",
+   "city": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "coordsSource": "OSM way 604978811 ستاد السويس; Wikidata Q840778 Suez Stadium (29.9575, 32.5425)",
+   "coordsVerified": "verified",
+   "desc": {
+    "ar": "ملعب كرة القدم الرئيسي في مدينة السويس على طريق الكورنيش، يستضيف مباريات أندية السويس، وتظهر في مدرجاته لافتة «ستاد السويس» وألوان المدينة.",
+    "en": "The main football stadium of Suez city on the Corniche road, hosting matches of the Suez clubs, with the 'Suez Stadium' sign visible in its stands."
+   },
+   "duration": null,
+   "featured": false,
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "hours": null,
+   "id": "suez-stadium",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/db/Suez_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "lat": 29.9576452,
+   "lng": 32.5423754,
+   "name": {
+    "ar": "ستاد السويس",
+    "en": "Suez Stadium"
+   },
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/db/Suez_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "photoQuery": "Suez Stadium",
+   "photos": [
+    {
+     "author": "Crosskimo",
+     "file": "Suez Stadium.jpg",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/deed.en",
+     "score": 2,
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suez_Stadium.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/db/Suez_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Suez_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+   ],
+   "priceChild": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "rating": null,
+   "reviews": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "source": "Wikidata Q840778 — Suez Stadium; OpenStreetMap way 604978811 ستاد السويس, Corniche road, Suez.",
+   "transport": null
+  },
+  {
+   "id": "abusir-el-malaq",
+   "name": {
+    "ar": "أبو صير الملق",
+    "en": "Abusir el-Meleq"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "أبو صير الملق",
+    "en": "Abusir el-Meleq"
+   },
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "lat": 29.25167,
+   "lng": 31.09194,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q335383",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أبو صير الملق بلدة وموقع أثري في محافظة بني سويف على بعد 114 كم جنوب القاهرة، وتضم جبانة كبيرة كانت المقبرة الرئيسية لهيراكليوبوليس منذ عصر ما قبل الأسرات حتى نحو عام 700 م. اشتهرت مقبرتها من العصر الروماني ببورتريهات المومياوات المرسومة والكارتوناج المذهّب، واستُخدمت 151 مومياء من الموقع في دراسة للحمض النووي القديم عام 2017. وكشفت حفريات أوتو روبنزون لصالح المتحف المصري في برلين عن أكثر من 345 مقبرة تضم ما يزيد على 700 دفنة.",
+    "en": "Abusir el-Meleq is a town and archaeological site 114 km south of Cairo in Beni Suef Governorate, home to a large necropolis that served Herakleopolis from the Predynastic period through to about 700 CE. Its Roman-era cemetery is famous for painted mummy portraits and gilded cartonnage, and 151 mummies from the site were used in a 2017 ancient-DNA study. Excavations by Otto Rubensohn for the Berlin Egyptian Museum uncovered more than 345 graves with over 700 burials."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "هرم ميدوم",
+     "إهناسيا (هيراكليوبوليس)"
+    ],
+    "en": [
+     "Meidum Pyramid",
+     "Ehnasia (Herakleopolis)"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Abusir el-Meleq Egypt",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "el-hiba",
+   "name": {
+    "ar": "الحيبة",
+    "en": "El-Hiba"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "الحيبة",
+    "en": "El-Hiba"
+   },
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "lat": 28.8,
+   "lng": 30.91667,
+   "coordsVerified": "approximate",
+   "coordsSource": "Wikidata Q548805 — coords of El-Hiba village, where the ancient town site stands",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "الحيبة هي الاسم الحديث لمدينة تايو-جايت القديمة، وسُمّيت بهذا الاسم نسبة إلى الأسوار الضخمة التي ما زالت تسيطر على الموقع على الضفة الشرقية للنيل في محافظة بني سويف. وفي العصر اليوناني الروماني عُرفت باسم أنكيرونبوليس أي «مدينة المرساة» نسبة إلى المراسي الحجرية التي كانت تُنحت في محاجرها المجاورة. وكانت المدينة في الإقليم الثامن عشر من صعيد مصر، وعُرفت في القبطية باسم تيوغو.",
+    "en": "El-Hiba is the modern name of the ancient city of Tayu-djayet, named for the massive enclosure walls that still dominate the site on the east bank of the Nile in Beni Suef Governorate. In the Graeco-Roman period it was called Ancyronpolis, the 'anchor city', after the stone anchors cut in its nearby quarries. The city stood in the 18th nome of Upper Egypt and was known in Coptic as Teujo."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "إهناسيا (هيراكليوبوليس)",
+     "كهف وادي سنور"
+    ],
+    "en": [
+     "Ehnasia (Herakleopolis)",
+     "Wadi Sannur Cave"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "El Hiba Egypt ancient city",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "sannur-valley-protectorate",
+   "name": {
+    "ar": "محمية وادي سنور",
+    "en": "Wadi Sannur Protectorate"
+   },
+   "cat": "safari",
+   "city": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "lat": 28.61798,
+   "lng": 31.28327,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 773795759 (Wadi Sannur Cave Protectorate boundary)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "محمية وادي سنور محمية طبيعية في الصحراء الشرقية بمحافظة بني سويف، أُعلنت لحماية كهفها، وهو نظام كارستي تكوّن في الحجر الجيري الإيوسيني لهضبة الجلالة قبل نحو 65 مليون سنة. ويُعتقد أن الكهف هو الأطول في مصر، وتمتلئ قاعاته بالصواعد والهوابط المصنوعة من الألباستر. وتحمي المحمية تراثًا جيولوجيًا نادرًا في الصحراء شرق مدينة بني سويف.",
+    "en": "Wadi Sannur is a natural protectorate in the Eastern Desert of Beni Suef Governorate, declared to protect its cave, a karst system formed in the Eocene limestone of the Galala Plateau some 65 million years ago. The cave, believed to be the longest in Egypt, is filled with stalactites and stalagmites of alabaster. The reserve protects a rare geological heritage in the desert east of Beni Suef city."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "كهف وادي سنور",
+     "هرم ميدوم"
+    ],
+    "en": [
+     "Wadi Sannur Cave",
+     "Meidum Pyramid"
+    ]
+   },
+   "source": "Egyptian Environmental Affairs Agency (EEAA)",
+   "photoQuery": "Wadi Sannur Cave Egypt",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Sannur_valley_Cave_Entrance.jpg/1280px-Sannur_valley_Cave_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/58/Sannur_valley_Cave_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Sannur valley Cave Entrance.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Sannur_valley_Cave_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Sannur_valley_Cave_Entrance.jpg/1280px-Sannur_valley_Cave_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Ayman Fouad Khamis",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sannur_valley_Cave_Entrance.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "minya-corniche",
+   "name": {
+    "ar": "كورنيش المنيا",
+    "en": "Minya Corniche"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "lat": 28.10459,
+   "lng": 30.75536,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 951650977 (Corniche El-Minya Park)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كورنيش المنيا هو ممشى النيل في مدينة المنيا، طريق مزروع بالأشجار فيه حدائق ومقاعد ومقاهٍ على الضفة الغربية للنهر. وهو المكان الرئيسي للتنزه المسائي في المدينة، ويطل عبر النيل على الضفة الشرقية ومبنى متحف أخناتون. ويمتد الكورنيش عبر وسط المدينة بمحاذاة النيل.",
+    "en": "The Minya Corniche is the Nile-side promenade of Minya city, a landscaped walkway with gardens, benches and cafés along the west bank of the river. It is the city's main evening gathering place, with views across the Nile to the eastern bank and the Akhenaten Museum building opposite. The promenade runs through the city centre alongside the Nile."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "متحف ملوي",
+     "تل العمارنة"
+    ],
+    "en": [
+     "Mallawi Museum",
+     "Tell el-Amarna"
+    ]
+   },
+   "source": "OpenStreetMap",
+   "photoQuery": "Minya Corniche Nile Egypt",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/10/MinyaCorniche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/10/MinyaCorniche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "MinyaCorniche.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/MinyaCorniche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/10/MinyaCorniche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:MinyaCorniche.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "oxyrhynchus-el-bahnasa",
+   "name": {
+    "ar": "أوكسيرينخوس (البهنسا)",
+    "en": "Oxyrhynchus (El-Bahnasa)"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "البهنسا",
+    "en": "El-Bahnasa"
+   },
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "lat": 28.53611,
+   "lng": 30.65556,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q622640",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أوكسيرينخوس، واسمها الحديث البهنسا، مدينة قديمة في محافظة المنيا على بعد نحو 160 كم جنوب غرب القاهرة، وأحد أهم المواقع الأثرية في مصر. وتجري فيها حفريات شبه مستمرة منذ أواخر القرن التاسع عشر، أسفرت عن مجموعة ضخمة من نصوص البردي من العصرين البطلمي والروماني، منها أعمال من الأدب الكلاسيكي ونصوص مسيحية مبكرة. وتضم أطلالها معبدًا للأوزوريس يُعرف بالأوزيريون.",
+    "en": "Oxyrhynchus, modern El-Bahnasa, is an ancient city in Minya Governorate about 160 km south-southwest of Cairo and one of Egypt's most important archaeological sites. Excavated almost continuously since the late 19th century, it has yielded an enormous collection of papyrus texts from the Ptolemaic and Roman periods, including works of classical literature and early Christian texts. Its ruins include a temple of Osiris known as the Osireion."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "الأشمونين (هرموبوليس)",
+     "تونة الجبل"
+    ],
+    "en": [
+     "Hermopolis (Ashmunein)",
+     "Tuna el-Gebel"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Oxyrhynchus Egypt El-Bahnasa",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/33/Osireion_Oxyrhynchus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/33/Osireion_Oxyrhynchus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Osireion Oxyrhynchus.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Osireion_Oxyrhynchus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/33/Osireion_Oxyrhynchus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Bombaladan",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osireion_Oxyrhynchus.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "tihna-el-gebel-akoris",
+   "name": {
+    "ar": "طهنا الجبل (أكوريس)",
+    "en": "Tihna el-Gebel (Akoris)"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "طهنا الجبل",
+    "en": "Tihna el-Gebel"
+   },
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "lat": 28.18889,
+   "lng": 30.76944,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q741742",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أكوريس هو الاسم اليوناني للموقع القديم عند قرية طهنا الجبل الحديثة، على بعد نحو 12 كم شمال المنيا على الضفة الشرقية للنيل. ويضم الموقع مقابر منحوتة في الصخر ومعابد من عصر الدولة القديمة والدولة الوسطى، منها معبد لآمون، منحوتة في مواجهة الجبال. وكانت مقابر الموقع لحكام الإقليم في عصر الدولة الوسطى.",
+    "en": "Akoris is the Greek name for the ancient site at the modern village of Tihna el-Gebel, about 12 km north of Minya on the east bank of the Nile. The site preserves rock-cut tombs and temples of the Old and Middle Kingdoms, including a temple of Amun, cut into the cliffs. Its tombs belonged to the nomarchs who ruled the region in the Middle Kingdom."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "مقابر بني حسن",
+     "زاوية الأموات"
+    ],
+    "en": [
+     "Beni Hassan Tombs",
+     "Zawyet el-Amwat (City of the Dead)"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Akoris Egypt Tihna el-Gebel",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tihna_el-Gebel_04.JPG/1280px-Tihna_el-Gebel_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/13/Tihna_el-Gebel_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Tihna el-Gebel 04.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Tihna_el-Gebel_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tihna_el-Gebel_04.JPG/1280px-Tihna_el-Gebel_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Einsamer Schütze",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tihna_el-Gebel_04.JPG",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "deir-abu-hinnis",
+   "name": {
+    "ar": "دير أبو حنس",
+    "en": "Deir Abu Hinnis"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "دير أبو حنس",
+    "en": "Deir Abu Hinnis"
+   },
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "lat": 27.78639,
+   "lng": 30.905,
+   "coordsVerified": "approximate",
+   "coordsSource": "Wikidata Q12212278 — coords of Deir Abu Hinnis village, where the monastery stands",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "دير أبو حنس قرية على الضفة الشرقية للنيل في محافظة المنيا، قرب مدينة أنصينا القديمة، وفيها دير قبطي تاريخي. وتضم القرية موقعًا أثريًا فيه أكثر من مئتي محجر من الحجر الجيري، كانت تُستغل من عصر الدولة الوسطى حتى العصر القبطي. وتُعد محاجرها من أهم مصادر الحجر الجيري لآثار مصر الوسطى.",
+    "en": "Deir Abu Hinnis is a village on the east bank of the Nile in Minya Governorate, near the ancient city of Antinopolis, and home to a historic Coptic monastery. The village includes an archaeological site of more than two hundred limestone quarries, worked from the Middle Kingdom to the Coptic period. Its quarries were among the main sources of limestone for the monuments of Middle Egypt."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "أنصينا (أنتينوبوليس)",
+     "دير السيدة العذراء بجبل الطير"
+    ],
+    "en": [
+     "Antinopolis (Antinoöpolis)",
+     "Monastery of the Virgin Mary at Jabal el-Tair"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Deir Abu Hinnis Egypt monastery",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/12/DeirAbuHinnisChurch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/12/DeirAbuHinnisChurch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "DeirAbuHinnisChurch.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/DeirAbuHinnisChurch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/12/DeirAbuHinnisChurch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:DeirAbuHinnisChurch.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "assiut-corniche",
+   "name": {
+    "ar": "كورنيش أسيوط",
+    "en": "Assiut Corniche"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "أسيوط",
+    "en": "Assiut"
+   },
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "lat": 27.20647,
+   "lng": 31.18172,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 399904490 (شارع كورنيش النيل)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كورنيش أسيوط هو ممشى النيل في مدينة أسيوط، أكبر مدن صعيد مصر، ويمتد على الضفة الغربية للنهر عبر وسط المدينة. تصطف على جانبيه حدائق ومقاهٍ ومقاعد، وهو المكان الرئيسي للتنزه المسائي بإطلالة على النيل. ويقع الكورنيش قرب قناطر أسيوط ووسط المدينة.",
+    "en": "The Assiut Corniche is the Nile-side promenade of Assiut, the largest city of Upper Egypt, running along the west bank of the river through the city centre. Lined with gardens, cafés and seating, it is the city's main place for an evening stroll with views over the Nile. The promenade lies near the Assiut Barrage and the city centre."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "قناطر أسيوط",
+     "قصر ألكسان باشا"
+    ],
+    "en": [
+     "Asyut Barrage",
+     "Alexan Pasha Palace"
+    ]
+   },
+   "source": "OpenStreetMap",
+   "photoQuery": "Assiut Corniche Nile Egypt",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D9%86%D9%8A%D9%84_-_%D8%A3%D8%B3%D9%8A%D9%88%D8%B7_-_%D9%85%D8%B5%D8%B1_-_Nile_Corniche_-_%D9%90Assiut_-_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D9%86%D9%8A%D9%84_-_%D8%A3%D8%B3%D9%8A%D9%88%D8%B7_-_%D9%85%D8%B5%D8%B1_-_Nile_Corniche_-_%D9%90Assiut_-_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "كورنيش النيل - أسيوط - مصر - Nile Corniche - ِAssiut - Egypt.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D9%86%D9%8A%D9%84_-_%D8%A3%D8%B3%D9%8A%D9%88%D8%B7_-_%D9%85%D8%B5%D8%B1_-_Nile_Corniche_-_%D9%90Assiut_-_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D9%86%D9%8A%D9%84_-_%D8%A3%D8%B3%D9%8A%D9%88%D8%B7_-_%D9%85%D8%B5%D8%B1_-_Nile_Corniche_-_%D9%90Assiut_-_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Tour Mana Ali",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D9%86%D9%8A%D9%84_-_%D8%A3%D8%B3%D9%8A%D9%88%D8%B7_-_%D9%85%D8%B5%D8%B1_-_Nile_Corniche_-_%D9%90Assiut_-_Egypt.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "wadi-el-assiuti-protectorate",
+   "name": {
+    "ar": "محمية وادي الأسيوطي",
+    "en": "Wadi el-Assiuti Protectorate"
+   },
+   "cat": "safari",
+   "city": {
+    "ar": "أسيوط",
+    "en": "Assiut"
+   },
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "lat": 27.21222,
+   "lng": 31.33917,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia — Egyptian Protectorates (EEAA data)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "محمية وادي الأسيوطي محمية طبيعية في الصحراء الشرقية بمحافظة أسيوط، أُعلنت عام 1989 وتبلغ مساحتها 35 كم مربعًا. وتنقسم إلى قسم لتربية الحيوانات البرية في الأسر — الغزال المصري والماعز الجبلي والنعام والزواحف — وقسم لدراسة الجينات النباتية وزراعتها. ونشأت المحمية من مشروع بحثي مشترك بين جامعة أسيوط وجامعة أريزونا الأمريكية.",
+    "en": "Wadi el-Assiuti is a natural protectorate in the Eastern Desert of Assiut Governorate, declared in 1989 and covering 35 square kilometres. It is divided into a section for the captive breeding of wild animals — Egyptian gazelle, mountain goats, ostrich and reptiles — and a section for studying and cultivating plant genes. The reserve grew out of a joint research project between Assiut University and the University of Arizona."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "قناطر أسيوط",
+     "دير درنكة"
+    ],
+    "en": [
+     "Asyut Barrage",
+     "Monastery of the Holy Virgin at Durunka"
+    ]
+   },
+   "source": "Egyptian Environmental Affairs Agency (EEAA)",
+   "photoQuery": "Wadi el Assiuti protectorate Egypt",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "el-badari",
+   "name": {
+    "ar": "البداري",
+    "en": "El Badari"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "البداري",
+    "en": "El Badari"
+   },
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "lat": 26.9925,
+   "lng": 31.41556,
+   "coordsVerified": "approximate",
+   "coordsSource": "Wikidata Q5350647 — coords of El Badari town, type site of the Badari culture",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "البداري بلدة في محافظة أسيوط بين مطمر وقاو الكبير، اشتهرت بأنها الموقع النموذجي لحضارة البداري من عصر ما قبل الأسرات (نحو 4400–4000 ق.م). وكشفت حفريات جاي برونتون فيها في عشرينيات القرن العشرين عن مقابر ومستوطنات عرّفت واحدة من أقدم ثقافات الزراعة في وادي النيل. وعُرف أهل البداري بفخارهم الأحمر المغطى بالأسود وبالنحاس المبكر.",
+    "en": "El Badari is a town in Assiut Governorate between Matmar and Qaw el-Kebir, famous as the type site of the Badari culture of Predynastic Egypt (about 4400–4000 BCE). Excavations here in the 1920s by Guy Brunton uncovered the cemeteries and settlements that defined one of the earliest farming cultures of the Nile Valley. The Badari people are known for their fine black-topped red pottery and early copper working."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "مقابر مير",
+     "دير الجبراوي"
+    ],
+    "en": [
+     "Meir Tombs",
+     "Deir el-Gabrawi"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "El Badari Egypt Badari culture",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "deir-rifa",
+   "name": {
+    "ar": "دير ريفا",
+    "en": "Deir Rifa"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "دير ريفا",
+    "en": "Deir Rifa"
+   },
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "lat": 27.1,
+   "lng": 31.175,
+   "coordsVerified": "approximate",
+   "coordsSource": "Wikidata Q1686128 — coords of Rifeh village, whose nearby cemeteries are the site",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "دير ريفا، أو ريفا، قرية في محافظة أسيوط تقع قربها مقابر كانت مدافن لمدينة شاشوتب القديمة. وتعود المقابر إلى نهاية عصر الانتقال الأول حتى العصر الروماني، وأهمها مدافن عصر الدولة الوسطى. واشتهر الموقع بمقبرة الأخوين، وهما مومياءان من عصر الدولة الوسطى عُثر عليهما سليمتين في حفريات فلندرز بيتري عامي 1906–1907.",
+    "en": "Deir Rifa, or Rifeh, is a village in Assiut Governorate whose nearby cemeteries were the burial grounds of the ancient town of Shashotep. The tombs date from the end of the First Intermediate Period to the Roman period, with the Middle Kingdom burials the most important. The site is famous for the Tomb of the Two Brothers, two Middle Kingdom mummies found intact in Flinders Petrie's excavations of 1906–07."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "مقابر مير",
+     "دير المحرق"
+    ],
+    "en": [
+     "Meir Tombs",
+     "Monastery of Deir el-Muharraq"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Deir Rifa Rifeh Egypt tombs",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "el-hawawish-tombs",
+   "name": {
+    "ar": "مقابر الحواويش",
+    "en": "El Hawawish Tombs"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "الحواويش",
+    "en": "El Hawawish"
+   },
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "lat": 26.6,
+   "lng": 31.81667,
+   "coordsVerified": "approximate",
+   "coordsSource": "Wikidata Q5350657 — coords of El-Hawawish village; tombs lie in the desert cliffs east of the village",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "الحواويش هي الجبانة القديمة لمدينة أخميم في الإقليم التاسع من صعيد مصر، في محافظة سوهاج حاليًا. ونُحتت مئات المقابر الصخرية في منحدرات الصحراء شرق القرية، وكانت لكبار موظفي أخميم وكهنتها من عصر الدولة القديمة حتى عصر الانتقال الأول. وتحفظ المقابر المرسومة مشاهد من الحياة اليومية والزراعة والحرف.",
+    "en": "El Hawawish is the ancient necropolis of the city of Akhmim in the 9th nome of Upper Egypt, in modern Sohag Governorate. Hundreds of rock-cut tombs are carved into the desert cliffs east of the village, belonging to the officials and priests of Akhmim from the Old Kingdom through the First Intermediate Period. The painted tombs preserve scenes of daily life, farming and crafts."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "أخميم (معبد مين وتمثال ميريت آمون)",
+     "أتريب (وانينا)"
+    ],
+    "en": [
+     "Akhmim (Temple of Min and Statue of Meritamen)",
+     "Athribis (Wannina)"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "El Hawawish tombs Sohag Akhmim",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/27/HawawishRockTombs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/27/HawawishRockTombs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "HawawishRockTombs.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/HawawishRockTombs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/27/HawawishRockTombs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:HawawishRockTombs.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "shunet-el-zebib",
+   "name": {
+    "ar": "شونة الزبيب",
+    "en": "Shunet el-Zebib"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "أبيدوس",
+    "en": "Abydos"
+   },
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "lat": 26.18944,
+   "lng": 31.90778,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q7505051",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "شونة الزبيب مبنى ضخم من الطوب اللبن في أبيدوس، بناه الملك خع سخموي من الأسرة الثانية نحو عام 2700 ق.م. وهو من أقدم المباني القائمة من الطوب اللبن في العالم، وما زالت أسواره ترتفع إلى نحو 11 مترًا. ويُعرف المبنى أيضًا باسم الحصن الأوسط، ويقع جنوب معبد سيتي الأول في جبانة أبيدوس الصحراوية.",
+    "en": "Shunet el-Zebib is a large mudbrick enclosure at Abydos, built by King Khasekhemwy of the Second Dynasty, around 2700 BCE. It is one of the oldest standing mudbrick structures in the world, with walls that still rise to about 11 metres. The enclosure, also called the Middle Fort, lies south of the Temple of Seti I in the desert necropolis of Abydos."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "معبد أبيدوس (معبد سيتي الأول)",
+     "معبد رمسيس الثاني في أبيدوس"
+    ],
+    "en": [
+     "Abydos Temple (Temple of Seti I)",
+     "Temple of Ramesses II at Abydos"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Shunet el Zebib Abydos Khasekhemwy",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Khasekhemwy_Monument_%28I%29.jpg/1280px-Khasekhemwy_Monument_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Khasekhemwy_Monument_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Khasekhemwy Monument (I).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Khasekhemwy_Monument_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Khasekhemwy_Monument_%28I%29.jpg/1280px-Khasekhemwy_Monument_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "isawnyu",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khasekhemwy_Monument_%28I%29.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "ramesses-ii-temple-abydos",
+   "name": {
+    "ar": "معبد رمسيس الثاني في أبيدوس",
+    "en": "Temple of Ramesses II at Abydos"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "أبيدوس",
+    "en": "Abydos"
+   },
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "lat": 26.18644,
+   "lng": 31.91633,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q1881992",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "معبد رمسيس الثاني في أبيدوس يقع على بعد نحو 300 متر شمال غرب معبد سيتي الأول، معبد والده. ورغم أن ما بقي منه هو الأجزاء السفلى فقط من جدرانه الحجرية الجيرية، فإنها تحمل بعضًا من أجود نقوش عصر رمسيس الثاني، ومنها مشاهد معركة قادش. ويحفظ المعبد أيضًا تقويمًا للأعياد يسرد القرابين المقدمة في كل عيد.",
+    "en": "The Temple of Ramesses II at Abydos stands about 300 metres northwest of the great Temple of Seti I, his father's temple. Though only the lower parts of its limestone walls survive, they carry some of the finest reliefs of Ramesses II's reign, including scenes of the Battle of Kadesh. The temple also preserves a festival calendar listing the offerings for each feast day."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "معبد أبيدوس (معبد سيتي الأول)",
+     "شونة الزبيب"
+    ],
+    "en": [
+     "Abydos Temple (Temple of Seti I)",
+     "Shunet el-Zebib"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Temple of Ramesses II Abydos",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Abydos%2C_Temple_of_Ramses_II%2C_Temple_of_Ramses_II%2C_photo_4_of_16_-_Archivio_fotografico_Museo_Egizio%2C_Turin_C01167.jpg/1280px-Abydos%2C_Temple_of_Ramses_II%2C_Temple_of_Ramses_II%2C_photo_4_of_16_-_Archivio_fotografico_Museo_Egizio%2C_Turin_C01167.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Abydos%2C_Temple_of_Ramses_II%2C_Temple_of_Ramses_II%2C_photo_4_of_16_-_Archivio_fotografico_Museo_Egizio%2C_Turin_C01167.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Abydos, Temple of Ramses II, Temple of Ramses II, photo 4 of 16 - Archivio fotografico Museo Egizio, Turin C01167.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Abydos%2C_Temple_of_Ramses_II%2C_Temple_of_Ramses_II%2C_photo_4_of_16_-_Archivio_fotografico_Museo_Egizio%2C_Turin_C01167.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Abydos%2C_Temple_of_Ramses_II%2C_Temple_of_Ramses_II%2C_photo_4_of_16_-_Archivio_fotografico_Museo_Egizio%2C_Turin_C01167.jpg/1280px-Abydos%2C_Temple_of_Ramses_II%2C_Temple_of_Ramses_II%2C_photo_4_of_16_-_Archivio_fotografico_Museo_Egizio%2C_Turin_C01167.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Unknown author",
+     "license": "CC0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abydos%2C_Temple_of_Ramses_II%2C_Temple_of_Ramses_II%2C_photo_4_of_16_-_Archivio_fotografico_Museo_Egizio%2C_Turin_C01167.jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "beit-khallaf",
+   "name": {
+    "ar": "بيت خلاف",
+    "en": "Beit Khallaf"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "بيت خلاف",
+    "en": "Beit Khallaf"
+   },
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "lat": 26.3026,
+   "lng": 31.7941,
+   "coordsVerified": "approximate",
+   "coordsSource": "Wikidata Q803982 — coords of Beit Khallaf village; the mastabas lie near the village",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "بيت خلاف قرية تقع على بعد نحو 10 كم غرب جرجا في محافظة سوهاج، اشتهرت بمصاطبها الكبيرة من الأسرة الثالثة. وأكبرها المصطبة K1، المنسوبة إلى الملك زوسر أو سلفه سانخت، وهي من أكبر المصاطب في مصر. ويحمي الموقع وزارة السياحة والآثار بوصفه موقعًا أثريًا قديمًا.",
+    "en": "Beit Khallaf is a village about 10 km west of Girga in Sohag Governorate, known for its large Third Dynasty mastabas. The largest, Mastaba K1, is attributed to King Djoser or his predecessor Sanakht and is one of the biggest mastabas in Egypt. The site is protected by the Ministry of Tourism and Antiquities as an ancient archaeological site."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "أتريب (وانينا)",
+     "معبد أبيدوس (معبد سيتي الأول)"
+    ],
+    "en": [
+     "Athribis (Wannina)",
+     "Abydos Temple (Temple of Seti I)"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Beit Khallaf mastaba Djoser",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Beit_Khallaf._Mastaba_van_koning_Djoser%2C_GDE001742.jpg/1280px-Beit_Khallaf._Mastaba_van_koning_Djoser%2C_GDE001742.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Beit_Khallaf._Mastaba_van_koning_Djoser%2C_GDE001742.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Beit Khallaf. Mastaba van koning Djoser, GDE001742.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Beit_Khallaf._Mastaba_van_koning_Djoser%2C_GDE001742.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Beit_Khallaf._Mastaba_van_koning_Djoser%2C_GDE001742.jpg/1280px-Beit_Khallaf._Mastaba_van_koning_Djoser%2C_GDE001742.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Unknown author",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beit_Khallaf._Mastaba_van_koning_Djoser%2C_GDE001742.jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "al-amri-mosque-qus",
+   "name": {
+    "ar": "مسجد العمري في قوص",
+    "en": "Al-Amri Mosque in Qus"
+   },
+   "cat": "religious",
+   "city": {
+    "ar": "قوص",
+    "en": "Qus"
+   },
+   "gov": {
+    "ar": "قنا",
+    "en": "Qena"
+   },
+   "lat": 25.91548,
+   "lng": 32.76328,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12185314; OpenStreetMap node 1604955186 confirms 25.91542, 32.76331",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مسجد العمري في قوص مسجد فاطمي من العصر الفاطمي، تأسس عام 1083 (أو 1155–1156 وفق روايات أخرى)، في مدينة كانت ثاني أهم مدن مصر الإسلامية بعد القاهرة. واشتهر بمنبره الخشبي المنحوت، الذي يُعد من أقدم المنابر الخشبية في العالم. ويذكّر صحن المسجد ذو الأعمدة بزمن كانت فيه قوص ميناء النيل لتجارة إفريقيا والهند والجزيرة العربية.",
+    "en": "The Mosque of al-Amri in Qus is a Fatimid-era congregational mosque, founded in 1083 (or 1155–56 by other accounts), in what was then Egypt's second most important Islamic city after Cairo. It is best known for its carved wooden minbar, counted among the oldest wooden minbars in the world. The hypostyle prayer hall, with its rows of columns around an open courtyard, recalls the days when Qus was the Nile port for trade with Africa, India and Arabia."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "معبد مين في قفط",
+     "نقادة — موقع حضارة نقادة"
+    ],
+    "en": [
+     "Temple of Min at Qift",
+     "Naqada — Site of the Naqada Culture"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Al-Amri Mosque Qus Egypt",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Qus2.JPG/1280px-Qus2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/58/Qus2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Qus2.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Qus2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Qus2.JPG/1280px-Qus2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Orientalist",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qus2.JPG",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "hiw-diospolis-parva",
+   "name": {
+    "ar": "هيو (ديوسبوليس بارفا)",
+    "en": "Hiw (Diospolis Parva)"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "هيو",
+    "en": "Hiw"
+   },
+   "gov": {
+    "ar": "قنا",
+    "en": "Qena"
+   },
+   "lat": 26.01667,
+   "lng": 32.28333,
+   "coordsVerified": "approximate",
+   "coordsSource": "Wikidata Q1227091 — coords of Hu town, precision 0.0167°; ancient city stood at the town",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "هيو، واسمها القديم «حو»، كانت عاصمة الإقليم السابع من صعيد مصر، وعرفها اليونانيون باسم ديوسبوليس بارفا أي «مدينة زيوس الصغرى». وكانت المدينة على النيل في محافظة قنا حاليًا، ومركزًا مهمًا منذ عصر ما قبل الأسرات. وكشفت حفريات فلندرز بيتري في مقابر العبادلة وهو عامي 1898–1899 عن آثار من عصر ما قبل الأسرات حتى العصر الروماني.",
+    "en": "Hiw, ancient Hu, was the capital of the 7th nome of Upper Egypt, known to the Greeks as Diospolis Parva, the 'Little City of Zeus'. The town stood on the Nile in what is now Qena Governorate and was an important centre from the Predynastic period onward. Its cemeteries at Abadiya and Hu, excavated by Flinders Petrie in 1898–99, yielded finds from the Predynastic to the Roman periods."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "نقادة — موقع حضارة نقادة",
+     "معبد مين في قفط"
+    ],
+    "en": [
+     "Naqada — Site of the Naqada Culture",
+     "Temple of Min at Qift"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Hu Egypt Diospolis Parva",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Mosqu%C3%A9e_de_Haou_%28Diospolis_parva%29_MET_DP131849.jpg/1280px-Mosqu%C3%A9e_de_Haou_%28Diospolis_parva%29_MET_DP131849.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Mosqu%C3%A9e_de_Haou_%28Diospolis_parva%29_MET_DP131849.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Mosquée de Haou (Diospolis parva) MET DP131849.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Mosqu%C3%A9e_de_Haou_%28Diospolis_parva%29_MET_DP131849.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Mosqu%C3%A9e_de_Haou_%28Diospolis_parva%29_MET_DP131849.jpg/1280px-Mosqu%C3%A9e_de_Haou_%28Diospolis_parva%29_MET_DP131849.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Maxime Du Camp",
+     "license": "CC0",
+     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_de_Haou_%28Diospolis_parva%29_MET_DP131849.jpg",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "ras-nasrani",
+   "name": {
+    "ar": "رأس نصراني",
+    "en": "Ras Nasrani"
+   },
+   "cat": "sports",
+   "city": {
+    "ar": "شرم الشيخ",
+    "en": "Sharm El Sheikh"
+   },
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "lat": 27.96472,
+   "lng": 34.41611,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q14218642",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "رأس نصراني رأس يقع على الساحل الجنوبي الشرقي لشبه جزيرة سيناء مقابل مضيق تيران، وهو من أشهر مواقع الغوص في شرم الشيخ. تنحدر شعابه المرجانية إلى جدار مرجاني يجذب الغواصين من منتجعات شرم الشيخ التي تقع على بعد نحو 10 كم إلى الجنوب الغربي. ويقع مطار شرم الشيخ الدولي على بعد نحو 2 كم غرب الرأس.",
+    "en": "Ras Nasrani is a cape on the south-eastern coast of the Sinai Peninsula, facing the Strait of Tiran, and one of Sharm El Sheikh's best-known dive sites. Its reef slopes down to a wall with coral gardens that attract divers from the resorts of Sharm El Sheikh, about 10 km to the south-west. Sharm El Sheikh International Airport lies about 2 km to the west of the cape."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "محمية رأس محمد",
+     "شرم الشيخ — خليج نعمة"
+    ],
+    "en": [
+     "Ras Mohamed National Park",
+     "Sharm El Sheikh — Naama Bay"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Ras Nasrani Sharm El Sheikh diving",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "jackson-reef",
+   "name": {
+    "ar": "شعاب جاكسون",
+    "en": "Jackson Reef"
+   },
+   "cat": "sports",
+   "city": {
+    "ar": "شرم الشيخ",
+    "en": "Sharm El Sheikh"
+   },
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "lat": 28.00883,
+   "lng": 34.47325,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q14212223",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "شعاب جاكسون هي أقصى الشعاب الأربع في مضيق تيران شمالًا، قبالة ساحل سيناء قرب شرم الشيخ. جدرانها المرجانية الشديدة الانحدار وتياراتها القوية تجعلها من أشهر مواقع الغوص في البحر الأحمر، وتشتهر بأسماك القرش المرجانية وأسراب الأسماك. ويرقد حطام سفينة الشحن لارا، التي غرقت عام 1981، على الحافة الشمالية للشعاب.",
+    "en": "Jackson Reef is the northernmost of the four reefs in the Strait of Tiran, off the Sinai coast near Sharm El Sheikh. Its steep coral walls and strong currents make it one of the Red Sea's most famous dive sites, known for reef sharks and schooling fish. The wreck of the freighter Lara, which sank in 1981, lies on the reef's northern edge."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "جزيرة تيران",
+     "محمية رأس محمد"
+    ],
+    "en": [
+     "Tiran Island",
+     "Ras Mohamed National Park"
+    ]
+   },
+   "source": "Wikidata",
+   "photoQuery": "Jackson Reef Tiran Strait diving",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c4/JacksonReefCorals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c4/JacksonReefCorals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "JacksonReefCorals.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/JacksonReefCorals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/JacksonReefCorals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:JacksonReefCorals.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "tarabin-beach",
+   "name": {
+    "ar": "شاطئ ترابين",
+    "en": "Tarabin Beach"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "نويبع",
+    "en": "Nuweiba"
+   },
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "lat": 29.0410403,
+   "lng": 34.6603859,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "ترابين منطقة شاطئية على خليج العقبة شمال مدينة نويبع مباشرة، تصطف على شاطئها مخيمات بدوية وأكواخ من سعف النخيل. مياهها الهادئة الضحلة مناسبة للسباحة والغطس السطحي، وهي بديل هادئ للمنتجعات الواقعة جنوبًا. وتقدم المقاهي والمخيمات الصغيرة على الشاطئ إقامة بحرية بسيطة.",
+    "en": "Tarabin is a beach area on the Gulf of Aqaba just north of Nuweiba town, lined with Bedouin camps and palm huts. Its calm, shallow water is popular for swimming and snorkelling, and the beach is a quiet alternative to the resorts further south. Small cafés and camps along the shore offer a simple seaside stay."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "نويبع",
+     "جزيرة فرعون"
+    ],
+    "en": [
+     "Nuweiba",
+     "Pharaoh's Island"
+    ]
+   },
+   "source": "OpenStreetMap",
+   "photoQuery": "Tarabin Beach Nuweiba",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "wadi-mukattab",
+   "name": {
+    "ar": "وادي مُكَتَّب",
+    "en": "Wadi Mukattab"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "سانت كاترين",
+    "en": "Saint Catherine"
+   },
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "lat": 28.86167,
+   "lng": 33.42278,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q22935883",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "وادي مُكَتَّب، المعروف أيضًا باسم وادي النقوش، وادٍ في شبه جزيرة سيناء قرب دير سانت كاترين. يربط الطريق الرئيسي في وادي فيران بمنطقة تعدين الفيروز القديمة في وادي مغارة. وسُمّي الوادي بهذا الاسم نسبةً إلى كثرة النقوش الصخرية فيه، حيث تنتشر على صخوره النقوش النبطية واليونانية.",
+    "en": "Wadi Mukattab, the Valley of Inscriptions, is a wadi on the Sinai Peninsula near Saint Catherine's Monastery. It links the main road in Wadi Feiran with the ancient turquoise-mining area of Wadi Maghareh. The valley is named for its many rock inscriptions, with Nabataean and Greek petroglyphs abundant on its cliffs."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "دير سانت كاترين",
+     "وادي فيران"
+    ],
+    "en": [
+     "Saint Catherine's Monastery",
+     "Wadi Feiran"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Wadi Mukattab Sinai inscriptions",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wadi_Mukhateb_997009324627205171.jpg/1280px-Wadi_Mukhateb_997009324627205171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/77/Wadi_Mukhateb_997009324627205171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Wadi Mukhateb 997009324627205171.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Wadi_Mukhateb_997009324627205171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wadi_Mukhateb_997009324627205171.jpg/1280px-Wadi_Mukhateb_997009324627205171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Boris Carmi",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi%20Mukhateb%20997009324627205171.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "ras-katy",
+   "name": {
+    "ar": "رأس كاتي",
+    "en": "Ras Katy"
+   },
+   "cat": "sports",
+   "city": {
+    "ar": "شرم الشيخ",
+    "en": "Sharm El Sheikh"
+   },
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "lat": 27.8491351,
+   "lng": 34.3014102,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "رأس كاتي موقع غوص شاطئي على الساحل الجنوبي لشرم الشيخ قرب رأس أم السيد. تنحدر حدائقه المرجانية إلى منحدر عميق يشاهد فيه الغواصون ثعابين البحر وأسماك الشعاب. يُدخل الموقع من الشاطئ مباشرة، وهو شائع للغوص الهادئ والغطس السطحي.",
+    "en": "Ras Katy is a shore dive site on the southern coast of Sharm El Sheikh, near Ras Um Sid. Its coral gardens slope down to a drop-off where divers see moray eels and reef fish. The site is reached from the shore and is popular for relaxed dives and snorkelling."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "رأس أم السيد",
+     "شرم الشيخ — خليج نعمة"
+    ],
+    "en": [
+     "Ras Um Sid",
+     "Sharm El Sheikh — Naama Bay"
+    ]
+   },
+   "source": "OpenStreetMap",
+   "photoQuery": "Ras Katy Sharm El Sheikh diving",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Coral_%28Acropora_hemprichii%29%2C_Ras_Katy%2C_Sharm_el-Sheij%2C_Egipto%2C_2022-03-26%2C_DD_108.jpg/1280px-Coral_%28Acropora_hemprichii%29%2C_Ras_Katy%2C_Sharm_el-Sheij%2C_Egipto%2C_2022-03-26%2C_DD_108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Coral_%28Acropora_hemprichii%29%2C_Ras_Katy%2C_Sharm_el-Sheij%2C_Egipto%2C_2022-03-26%2C_DD_108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Coral (Acropora hemprichii), Ras Katy, Sharm el-Sheij, Egipto, 2022-03-26, DD 108.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Coral_%28Acropora_hemprichii%29%2C_Ras_Katy%2C_Sharm_el-Sheij%2C_Egipto%2C_2022-03-26%2C_DD_108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Coral_%28Acropora_hemprichii%29%2C_Ras_Katy%2C_Sharm_el-Sheij%2C_Egipto%2C_2022-03-26%2C_DD_108.jpg/1280px-Coral_%28Acropora_hemprichii%29%2C_Ras_Katy%2C_Sharm_el-Sheij%2C_Egipto%2C_2022-03-26%2C_DD_108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coral%20%28Acropora%20hemprichii%29%2C%20Ras%20Katy%2C%20Sharm%20el-Sheij%2C%20Egipto%2C%202022-03-26%2C%20DD%20108.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "samadai-reef",
+   "name": {
+    "ar": "شعاب صمداي",
+    "en": "Samadai Reef"
+   },
+   "cat": "sports",
+   "city": {
+    "ar": "مرسى علم",
+    "en": "Marsa Alam"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 24.9858047,
+   "lng": 34.9966045,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "شعاب صمداي، المعروفة أيضًا باسم بيت الدولفين، شعاب على شكل حدوة حصان قبالة ساحل مرسى علم في جنوب البحر الأحمر. تستريح الدلافين الدوّارة في بحيرتها المحمية، ويزورها الغواصون وهواة الغطس السطحي بالقوارب ضمن نظام منظم يحمي الحيوانات. وحدائقها المرجانية الضحلة تجعلها من أشهر الرحلات اليومية في مرسى علم.",
+    "en": "Samadai Reef, also known as Dolphin House, is a horseshoe-shaped reef off the Marsa Alam coast in the southern Red Sea. Spinner dolphins rest in its sheltered lagoon, and snorkellers and divers visit by boat under a managed system that protects the animals. Its shallow coral gardens make it one of Marsa Alam's most popular day trips."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "مرسى علم",
+     "خليج أبو دباب"
+    ],
+    "en": [
+     "Marsa Alam",
+     "Abu Dabbab Bay"
+    ]
+   },
+   "source": "OpenStreetMap",
+   "photoQuery": "Samadai Reef Marsa Alam dolphin house",
+   "featured": false,
+   "img": "https://live.staticflickr.com/30/54239454_f34c797446_b.jpg",
+   "photo": "https://live.staticflickr.com/30/54239454_f34c797446_b.jpg",
+   "address": null,
+   "photos": [
+    {
+     "file": "Coral reef near shore, Marsa Samadai",
+     "url": "https://live.staticflickr.com/30/54239454_f34c797446_b.jpg",
+     "thumb": "https://live.staticflickr.com/30/54239454_f34c797446_b.jpg",
+     "author": "Ruth and Dave",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+     "source": "Flickr via Openverse",
+     "sourceUrl": "https://www.flickr.com/photos/95142644@N00/54239454",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "sharm-el-naga",
+   "name": {
+    "ar": "شرم الناقة",
+    "en": "Sharm El Naga"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الغردقة",
+    "en": "Hurghada"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 26.90096,
+   "lng": 33.96174,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q14254772",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "شرم الناقة خليج محمي على ساحل البحر الأحمر جنوب الغردقة، به شاطئ رملي ومنتجع ومركز غوص يحمل الاسم نفسه. شعابه المرجانية القريبة من الشاطئ شائعة للغطس السطحي والغوص مباشرة من الشاطئ. والخليج محطة هادئة للرحلات اليومية بين الغردقة وسفاجا.",
+    "en": "Sharm El Naga is a sheltered bay on the Red Sea coast south of Hurghada, with a sandy beach and a resort and diving centre of the same name. Its house reef is popular for snorkelling and diving straight from the shore. The bay is a quiet day-trip stop between Hurghada and Safaga."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "خليج مكادي",
+     "سوما باي"
+    ],
+    "en": [
+     "Makadi Bay",
+     "Soma Bay"
+    ]
+   },
+   "source": "Wikidata",
+   "photoQuery": "Sharm El Naga Hurghada beach",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sharm_El_Naga.jpg/1280px-Sharm_El_Naga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Sharm_El_Naga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Sharm El Naga.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Sharm_El_Naga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sharm_El_Naga.jpg/1280px-Sharm_El_Naga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Miriambtzl",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sharm%20El%20Naga.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "marsa-shagra",
+   "name": {
+    "ar": "مرسى شقرا",
+    "en": "Marsa Shagra"
+   },
+   "cat": "sports",
+   "city": {
+    "ar": "مرسى علم",
+    "en": "Marsa Alam"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 25.24528,
+   "lng": 34.79437,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q111857829",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مرسى شقرا قرية غوص على ساحل البحر الأحمر شمال مرسى علم، بُنيت حول مركز غوص وشعاب قريبة من الشاطئ. يقيم الغواصون في شاليهات بسيطة ويغوصون في الشعاب والمواقع القريبة بالقارب أو من الشاطئ. وتشتهر القرية بأجوائها الهادئة الصديقة للبيئة بعيدًا عن المنتجعات الكبيرة.",
+    "en": "Marsa Shagra is a diving village on the Red Sea coast north of Marsa Alam, built around a dive centre and a house reef. Divers stay in simple chalets and dive the reef and nearby sites by boat or from the shore. The village is known for its relaxed, eco-friendly atmosphere far from the large resorts."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "مرسى علم",
+     "محمية وادي الجمال"
+    ],
+    "en": [
+     "Marsa Alam",
+     "Wadi El Gemal National Park"
+    ]
+   },
+   "source": "Wikidata",
+   "photoQuery": "Marsa Shagra diving village",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "mons-claudianus",
+   "name": {
+    "ar": "مونس كلوديانوس",
+    "en": "Mons Claudianus"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "الغردقة",
+    "en": "Hurghada"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 26.80917,
+   "lng": 33.48667,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q1146716",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مونس كلوديانوس محجر روماني في جبال الصحراء الشرقية، في منتصف الطريق تقريبًا بين البحر الأحمر وقنا. كان يضم حامية وموقع مقلع ومساكن للمدنيين والعمال، واستُخرج منه حجر الجرانوديوريت لصالح الإمبراطورية الرومانية. ويمكن للزوار اليوم رؤية شظايا الجرانيت وقطع أثرية مثل العمود المكسور، كما عُثر في الموقع على نصوص كثيرة مكتوبة على الفخار المكسور (الشقف).",
+    "en": "Mons Claudianus was a Roman quarry in the mountains of the Eastern Desert, about midway between the Red Sea and Qena. It held a garrison, a quarrying site and civilian and workers' quarters, and granodiorite was mined here for the Roman Empire. Visitors today can see granite fragments and artefacts such as a broken column, and many texts on broken pottery (ostraca) have been found at the site."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "جبل شايب البنات",
+     "الغردقة — شواطئ البحر الأحمر"
+    ],
+    "en": [
+     "Gabal Sha'ib El Banat",
+     "Hurghada — Red Sea Beaches"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Mons Claudianus Roman quarry",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/26967-_Mons_Claudianus_quarries.jpg/1280px-26967-_Mons_Claudianus_quarries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/37/26967-_Mons_Claudianus_quarries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "26967- Mons Claudianus quarries.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/26967-_Mons_Claudianus_quarries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/26967-_Mons_Claudianus_quarries.jpg/1280px-26967-_Mons_Claudianus_quarries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Panegyrics of Granovetter",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:26967-%20Mons%20Claudianus%20quarries.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "tobia-island",
+   "name": {
+    "ar": "جزيرة طوبيا",
+    "en": "Tobia Island"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "سفاجا",
+    "en": "Safaga"
+   },
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "lat": 26.8316747,
+   "lng": 33.9790289,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "جزيرة طوبيا جزيرة رملية صغيرة في البحر الأحمر قبالة ساحل سفاجا وسوما باي. تتوقف عندها القوارب في الرحلات اليومية للسباحة والغطس السطحي على الشعاب الضحلة المحيطة بها. والجزيرة بلا مبانٍ، فهي شريط رملي تحيط به مياه فيروزية صافية.",
+    "en": "Tobia Island is a small sandy islet in the Red Sea off the coast near Safaga and Soma Bay. Boats stop here on day trips for swimming and snorkelling on the surrounding shallow reef. With no buildings, the island is a bare sandbank surrounded by clear turquoise water."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "سفاجا — علاج الصدفية",
+     "سوما باي"
+    ],
+    "en": [
+     "Safaga — Psoriasis Treatment",
+     "Soma Bay"
+    ]
+   },
+   "source": "OpenStreetMap",
+   "photoQuery": "Tobia Island Safaga",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/ISS074-E-834655_-_View_of_Egypt_-_Red_Sea_-_Soma_Bay_-_Tobia_Island_-_Ras_Abu_Soma_-_Makadi_Bay_-_Mersa_Abu_Mokhadig_-_Sahl_Hasheesh_%28cropped%29.jpg/1280px-ISS074-E-834655_-_View_of_Egypt_-_Red_Sea_-_Soma_Bay_-_Tobia_Island_-_Ras_Abu_Soma_-_Makadi_Bay_-_Mersa_Abu_Mokhadig_-_Sahl_Hasheesh_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/da/ISS074-E-834655_-_View_of_Egypt_-_Red_Sea_-_Soma_Bay_-_Tobia_Island_-_Ras_Abu_Soma_-_Makadi_Bay_-_Mersa_Abu_Mokhadig_-_Sahl_Hasheesh_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "ISS074-E-834655 - View of Egypt - Red Sea - Soma Bay - Tobia Island - Ras Abu Soma - Makadi Bay - Mersa Abu Mokhadig - Sahl Hasheesh (cropped).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/ISS074-E-834655_-_View_of_Egypt_-_Red_Sea_-_Soma_Bay_-_Tobia_Island_-_Ras_Abu_Soma_-_Makadi_Bay_-_Mersa_Abu_Mokhadig_-_Sahl_Hasheesh_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/ISS074-E-834655_-_View_of_Egypt_-_Red_Sea_-_Soma_Bay_-_Tobia_Island_-_Ras_Abu_Soma_-_Makadi_Bay_-_Mersa_Abu_Mokhadig_-_Sahl_Hasheesh_%28cropped%29.jpg/1280px-ISS074-E-834655_-_View_of_Egypt_-_Red_Sea_-_Soma_Bay_-_Tobia_Island_-_Ras_Abu_Soma_-_Makadi_Bay_-_Mersa_Abu_Mokhadig_-_Sahl_Hasheesh_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS074-E-834655%20-%20View%20of%20Egypt%20-%20Red%20Sea%20-%20Soma%20Bay%20-%20Tobia%20Island%20-%20Ras%20Abu%20Soma%20-%20Makadi%20Bay%20-%20Mersa%20Abu%20Mokhadig%20-%20Sahl%20Hasheesh%20%28cropped%29.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "bir-wahed",
+   "name": {
+    "ar": "بير واحد",
+    "en": "Bir Wahed"
+   },
+   "cat": "therapeutic",
+   "city": {
+    "ar": "سيوة",
+    "en": "Siwa"
+   },
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "lat": 29.1222143,
+   "lng": 25.433604,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "بير واحد عين صحراوية في بحر الرمال الأعظم قرب سيوة، تضم عينًا ساخنة وأخرى باردة بين الكثبان. يقع المسبح الساخن وسط واحة نخيل، وهو محطة معتادة في رحلات سفاري سيوة الصحراوية، ويُصل إليه بسيارات الدفع الرباعي عبر الرمال. ويأتي الزوار للاستحمام في مياهه المعدنية الدافئة ومشاهدة الغروب فوق الكثبان.",
+    "en": "Bir Wahed is a desert spring in the Great Sand Sea near Siwa, with both a hot spring and a cold spring among the dunes. The hot pool sits in a palm grove and is a classic stop on Siwa desert safaris, reached by four-wheel drive over the sand. Bathers come for the warm mineral water and the sunset over the dunes."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "واحة سيوة — العيون الكبريتية",
+     "سفاري بحر الرمال الأعظم — سيوة"
+    ],
+    "en": [
+     "Siwa Oasis — Sulphur Springs",
+     "Great Sand Sea Safari — Siwa"
+    ]
+   },
+   "source": "OpenStreetMap",
+   "photoQuery": "Bir Wahed Siwa hot spring",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b1/SiwaBirWahid2011Pool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b1/SiwaBirWahid2011Pool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "SiwaBirWahid2011Pool.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/SiwaBirWahid2011Pool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b1/SiwaBirWahid2011Pool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SiwaBirWahid2011Pool.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "zawiet-umm-el-rakham",
+   "name": {
+    "ar": "زاوية أم الرخم",
+    "en": "Zawiet Umm el-Rakham"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "مرسى مطروح",
+    "en": "Marsa Matrouh"
+   },
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "lat": 31.3999779,
+   "lng": 27.025903,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "زاوية أم الرخم موقع أثري على الساحل الشمالي لمصر، على بعد 20 كم غرب مرسى مطروح ونحو 300 كم غرب الإسكندرية. كانت مدينة محصنة من عصر الرعامسة بُنيت في عهد رمسيس الثاني، تضم معبدًا وبقايا أسوار ومخازن. وكشفت الحفريات عن كتل حجرية منقوشة ومخطط مستوطنة حدودية كانت تحرس الحدود الغربية.",
+    "en": "Zawiet Umm el-Rakham is an archaeological site on Egypt's north coast, 20 km west of Marsa Matrouh and about 300 km west of Alexandria. It was a fortified Ramesside town built under Ramesses II, with a temple and the remains of its walls and storehouses. Excavations have uncovered inscribed stone blocks and the layout of a frontier settlement guarding the western border."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "شاطئ الأبيض",
+     "شاطئ عجيبة"
+    ],
+    "en": [
+     "Al-Abyad Beach",
+     "Agiba Beach"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Zawiyet Umm el-Rakham",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Zawiyet_Umm_el-Rakham_06.JPG/1280px-Zawiyet_Umm_el-Rakham_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/14/Zawiyet_Umm_el-Rakham_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Zawiyet Umm el-Rakham 06.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Zawiyet_Umm_el-Rakham_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Zawiyet_Umm_el-Rakham_06.JPG/1280px-Zawiyet_Umm_el-Rakham_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Einsamer Schütze",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zawiyet%20Umm%20el-Rakham%2006.JPG",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "amheida",
+   "name": {
+    "ar": "أمهيدا",
+    "en": "Amheida"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "موط",
+    "en": "Mut"
+   },
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "lat": 25.66778,
+   "lng": 28.87139,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q14202004",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أمهيدا موقع مدينة ترميثيس القديمة في واحة الداخلة، وكانت مركزًا حضريًا بارزًا في مصر الرومانية، مع استيطان أقدم يعود إلى الدولتين القديمة والحديثة. وفي العصر الروماني ضمت معابد وأحياء سكنية ومبانٍ عامة. وكشفت الحفريات عن منزل من القرن الرابع الميلادي يخص المستشار الثري سيرينوس، ومدرسة قديمة نادرة، ومجمع كنسي.",
+    "en": "Amheida is the site of the ancient city of Trimithis in the Dakhla Oasis, a prominent urban centre in Roman Egypt with earlier occupation dating back to the Old and New Kingdoms. Under Roman rule it had temples, residential areas and public buildings. Excavations have revealed a 4th-century house belonging to the wealthy councillor Serenos, a rare ancient school, and a church complex."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "قرية القصر الإسلامية",
+     "بلاط"
+    ],
+    "en": [
+     "Al-Qasr Islamic Village",
+     "Balat"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Amheida Trimithis Dakhla",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/79/Amheida02Landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/79/Amheida02Landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Amheida02Landscape.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Amheida02Landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/79/Amheida02Landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amheida02Landscape.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "kellis",
+   "name": {
+    "ar": "كليس",
+    "en": "Kellis"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "موط",
+    "en": "Mut"
+   },
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "lat": 25.51727,
+   "lng": 29.09718,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q3814386",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "كليس القديمة، المعروفة اليوم باسم إسمنت الخراب، كانت قرية في واحة الداخلة خلال العصور الهلنستية والرومانية والبيزنطية. تقع على بعد نحو 2.5 كم شرق-جنوب شرق إسمنت الحالية ونحو 11 كم شمال شرق موط، عاصمة الواحة. وتضم أطلالها من الطوب اللبن منازل ومعابد وكنائس تُظهر الحياة اليومية في قرية واحة من العصر المتأخر.",
+    "en": "Ancient Kellis, now known as Ismant el-Kharab, was a village in the Dakhla Oasis during the Hellenistic, Roman and Byzantine periods. It lay about 2.5 km east-south-east of present-day Ismant and about 11 km north-east of Mut, the capital of the oasis. Its mudbrick ruins include houses, temples and churches that show daily life in a late-antique oasis village."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "معبد موت بالخراب",
+     "قرية القصر الإسلامية"
+    ],
+    "en": [
+     "Temple of Mut at Mut el-Kharab",
+     "Al-Qasr Islamic Village"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Kellis Ismant el-Kharab Dakhla",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c7/IsmantKharab1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c7/IsmantKharab1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "IsmantKharab1.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/IsmantKharab1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c7/IsmantKharab1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:IsmantKharab1.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "ain-el-muftella",
+   "name": {
+    "ar": "معبد عين المفتلة",
+    "en": "Temple of Ain el-Muftella"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "باويطي",
+    "en": "Bawiti"
+   },
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "lat": 28.35692,
+   "lng": 28.84662,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q14223990",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "معبد عين المفتلة معبد في واحة البحرية قرب بلدة باويطي، كان في الماضي مركز مدينة القصر القديمة. بُني على الأرجح في عصر الأسرة السادسة والعشرين، وإن كانت بعض أجزائه قد تعود إلى الدولة الحديثة. ويضم الموقع أربع مقصورات اكتشفها عالم الآثار أحمد فخري عام 1939، مزينة بنقوش غائرة ملونة، وخُصصت إحداها للإلهة بس.",
+    "en": "The Temple of Ain el-Muftella is a temple in the Bahariya Oasis near the town of Bawiti, once the centre of the ancient city of El Qasr. It was probably built in the 26th Dynasty, although some parts may date back to the New Kingdom. The site holds four chapels discovered by the archaeologist Ahmed Fakhry in 1939, decorated with painted sunk relief, one of them dedicated to the goddess Bes."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "معبد الإسكندر الأكبر",
+     "الصحراء السوداء"
+    ],
+    "en": [
+     "Temple of Alexander the Great",
+     "Black Desert"
+    ]
+   },
+   "source": "Wikidata",
+   "photoQuery": "Temple of Ain el-Muftella Bahariya Oasis",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Temple_of_Ain_Al_Muftella%2C_Bahariya_Oasis%2C_Egypt_14.jpg/1280px-Temple_of_Ain_Al_Muftella%2C_Bahariya_Oasis%2C_Egypt_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Temple_of_Ain_Al_Muftella%2C_Bahariya_Oasis%2C_Egypt_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Temple of Ain Al Muftella, Bahariya Oasis, Egypt 14.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Temple_of_Ain_Al_Muftella%2C_Bahariya_Oasis%2C_Egypt_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Temple_of_Ain_Al_Muftella%2C_Bahariya_Oasis%2C_Egypt_14.jpg/1280px-Temple_of_Ain_Al_Muftella%2C_Bahariya_Oasis%2C_Egypt_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Viktor Lazić",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple%20of%20Ain%20Al%20Muftella%2C%20Bahariya%20Oasis%2C%20Egypt%2014.jpg",
+     "source": "Wikimedia Commons",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "wadi-el-arish",
+   "name": {
+    "ar": "وادي العريش",
+    "en": "Wadi al-Arish"
+   },
+   "cat": "safari",
+   "city": {
+    "ar": "العريش",
+    "en": "Al-Arish"
+   },
+   "gov": {
+    "ar": "شمال سيناء",
+    "en": "North Sinai"
+   },
+   "lat": 31.14571,
+   "lng": 33.80649,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q10719024",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "وادي العريش مجرى نهر جاف في شبه جزيرة سيناء، بلغ طوله نحو 250 كم عندما كان يجري، وكان يصب في البحر المتوسط قرب مدينة العريش. ويُعد عند بعض الباحثين، ومنهم الجغرافي إشْتوري هابَرخي، هو نهر مصر المذكور في الكتاب المقدس العبري والذي شكّل الحدّ الجنوبي لأرض العبرانيين. واليوم يمثل مجرى الوادي الرملي الواسع مشهدًا صحراويًا يعبره الطريق إلى العريش.",
+    "en": "Wadi al-Arish is a dry riverbed in the Sinai Peninsula, about 250 kilometres long when it flowed, reaching the Mediterranean Sea near the town of Al-Arish. It is considered by some, including the geographer Ishtori Haparchi, to be the Brook of Egypt mentioned in the Hebrew Bible, which formed the southernmost border of the Land of Israel. Today the wide, sandy wadi bed is a desert landscape crossed by the road into Al-Arish."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "شاطئ العريش",
+     "بحيرة البردويل"
+    ],
+    "en": [
+     "Al-Arish Beach",
+     "Lake Bardawil"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Wadi al-Arish",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b4/ISS030-E-5337_-_View_of_Egypt_-_Al-Arish_-_Mediterranean_Sea_-_Wadi_el-Arish_-_Jebel_el-Helal_%28Jabal_al_Halal%29_-_Wadi_Abu_Muzrayqat_-_Wadi_al_Qariya_-_Gebel_Gherim_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b4/ISS030-E-5337_-_View_of_Egypt_-_Al-Arish_-_Mediterranean_Sea_-_Wadi_el-Arish_-_Jebel_el-Helal_%28Jabal_al_Halal%29_-_Wadi_Abu_Muzrayqat_-_Wadi_al_Qariya_-_Gebel_Gherim_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "ISS030-E-5337 - View of Egypt - Al-Arish - Mediterranean Sea - Wadi el-Arish - Jebel el-Helal (Jabal al Halal) - Wadi Abu Muzrayqat - Wadi al Qariya - Gebel Gherim (cropped).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/ISS030-E-5337_-_View_of_Egypt_-_Al-Arish_-_Mediterranean_Sea_-_Wadi_el-Arish_-_Jebel_el-Helal_%28Jabal_al_Halal%29_-_Wadi_Abu_Muzrayqat_-_Wadi_al_Qariya_-_Gebel_Gherim_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b4/ISS030-E-5337_-_View_of_Egypt_-_Al-Arish_-_Mediterranean_Sea_-_Wadi_el-Arish_-_Jebel_el-Helal_%28Jabal_al_Halal%29_-_Wadi_Abu_Muzrayqat_-_Wadi_al_Qariya_-_Gebel_Gherim_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS030-E-5337%20-%20View%20of%20Egypt%20-%20Al-Arish%20-%20Mediterranean%20Sea%20-%20Wadi%20el-Arish%20-%20Jebel%20el-Helal%20%28Jabal%20al%20Halal%29%20-%20Wadi%20Abu%20Muzrayqat%20-%20Wadi%20al%20Qariya%20-%20Gebel%20Gherim%20%28cropped%29.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "qasr-el-sagha",
+   "name": {
+    "ar": "قصر الصاغة",
+    "en": "Qasr el-Sagha"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "الفيوم",
+    "en": "Fayoum"
+   },
+   "gov": {
+    "ar": "الفيوم",
+    "en": "Fayoum"
+   },
+   "lat": 29.595,
+   "lng": 30.67778,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q11944150",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "قصر الصاغة قصر أثري ومعبد مصري يقع على بعد 8 كم شمال بحيرة قارون بمحافظة الفيوم على نتوء منخفض عند سفح جبل قطراني. بُني من الحجر الجيري والرملي ويحتوي على سبعة مقصورات، وتبلغ مساحته نحو 180 مترًا، ويقع في الجنوب منه جبانة من عصر الدولة الوسطى. ويُعتقد أنه مخصص لسوبيك معبود التمساح عند قدماء المصريين.",
+    "en": "Qasr el-Sagha is an ancient temple and palace in Fayoum Governorate, 8 km north of Lake Qarun on a low rise at the foot of Gebel Qatrani. Built of limestone and sandstone, it has seven shrines and covers about 180 metres, with a Middle Kingdom cemetery to its south. It is believed to have been dedicated to Sobek, the crocodile god of the ancient Egyptians."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "بحيرة قارون",
+     "قرية تونس"
+    ],
+    "en": [
+     "Lake Qarun",
+     "Tunis Village"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Qasr el-Sagha Fayoum",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/13/QasrSaghaTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/13/QasrSaghaTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "QasrSaghaTemple.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/QasrSaghaTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/13/QasrSaghaTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:QasrSaghaTemple.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "tebtunis",
+   "name": {
+    "ar": "تبتونيس",
+    "en": "Tebtunis"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "طامية",
+    "en": "Tamiya"
+   },
+   "gov": {
+    "ar": "الفيوم",
+    "en": "Fayoum"
+   },
+   "lat": 29.10722,
+   "lng": 30.76111,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q1500580",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "تبتونيس كانت مدينة في الفيوم، أسسها نحو عام 1800 ق.م الملك أمنمحات الثالث من الأسرة الثانية عشرة في موقع تل أم البراجات الحالي. وضمت مبانٍ يونانية ورومانية كثيرة، وكانت مدينة ثرية ومركزًا إقليميًا مهمًا جدًا في العصر البطلمي. وقد أسفر معبد سوبك ومنازلها عن آلاف البرديات التي توثق الحياة اليومية في مصر اليونانية الرومانية.",
+    "en": "Tebtunis was a city in the Faiyum, founded in about 1800 BC by the Twelfth Dynasty king Amenemhat III at what is now Tell Umm el-Baragat. It had many Greek and Roman buildings and was a rich town and a very important regional centre during the Ptolemaic period. Its temple of Sobek and its houses have yielded thousands of papyri that document daily life in Graeco-Roman Egypt."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "مدينة ماضي الأثرية",
+     "بحيرة قارون"
+    ],
+    "en": [
+     "Medinet Madi",
+     "Lake Qarun"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Tebtunis Umm el-Baragat Fayoum",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/9a/UmmBurigatSobekTemple2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9a/UmmBurigatSobekTemple2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "UmmBurigatSobekTemple2.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/UmmBurigatSobekTemple2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9a/UmmBurigatSobekTemple2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:UmmBurigatSobekTemple2.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "soknopaiou-nesos",
+   "name": {
+    "ar": "سكنوبايو نيسوس",
+    "en": "Soknopaiou Nesos"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "الفيوم",
+    "en": "Fayoum"
+   },
+   "gov": {
+    "ar": "الفيوم",
+    "en": "Fayoum"
+   },
+   "lat": 29.5358741,
+   "lng": 30.6685887,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "سكنوبايو نيسوس مستوطنة قديمة في واحة الفيوم، على بعد بضعة كيلومترات شمال بحيرة قارون في الموقع المعروف اليوم باسم ديمة السباع. نشأت حول معبد الإله التمساح سكنوبايوس وسُكنت خلال العصرين البطلمي والروماني. وتقف أطلالها من الطوب اللبن في الصحراء شمال البحيرة، ويُصل إليها عبر الطريق الروماني القديم من شاطئ البحيرة.",
+    "en": "Soknopaiou Nesos was an ancient settlement in the Faiyum Oasis, a few kilometres north of Lake Qarun at the site now called Dimeh el-Sebaa. It grew around a temple of the crocodile god Soknopaios and was inhabited through the Ptolemaic and Roman periods. Its mudbrick ruins stand in the desert north of the lake, reached by the old Roman road from the lake shore."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [
+     "بحيرة قارون",
+     "معبد قصر قارون"
+    ],
+    "en": [
+     "Lake Qarun",
+     "Qasr Qarun Temple"
+    ]
+   },
+   "source": "Wikipedia",
+   "photoQuery": "Soknopaiou Nesos Dimeh Fayoum",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Soknopaiou_Nesos_DSC_0255.jpg/1280px-Soknopaiou_Nesos_DSC_0255.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/32/Soknopaiou_Nesos_DSC_0255.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Soknopaiou Nesos DSC 0255.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Soknopaiou_Nesos_DSC_0255.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Soknopaiou_Nesos_DSC_0255.jpg/1280px-Soknopaiou_Nesos_DSC_0255.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Bruno Bazzani",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soknopaiou%20Nesos%20DSC%200255.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "city-centre-almaza",
+   "name": {
+    "ar": "سيتي سنتر ألماظة",
+    "en": "City Centre Almaza"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.080716093691557,
+   "lng": 31.36498787097424,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q124435144 (https://www.wikidata.org/wiki/Q124435144)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مول تجاري حديث في حي ألماظة بمصر الجديدة، يضم متاجر عالمية ومطاعم وسينما، ويقصده سكان مصر الجديدة ومدينة نصر للتسوق والترفيه.",
+    "en": "A large modern shopping mall in the Almaza district of Heliopolis, with international shops, restaurants and a cinema, popular with residents of Heliopolis and Nasr City for shopping and leisure."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikidata — City Centre Almaza (Q124435144) (https://www.wikidata.org/wiki/Q124435144)",
+   "photoQuery": "City Centre Almaza Cairo",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "international-park-nasr-city",
+   "name": {
+    "ar": "الحديقة الدولية",
+    "en": "International Park"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0491519,
+   "lng": 31.3365538,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap — way 24784187 (https://www.openstreetmap.org/way/24784187)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "حديقة عامة كبيرة في مدينة نصر، تضم مساحات خضراء واسعة ونماذج مصغرة لمعالم من بلدان مختلفة، ومكان مفضل للنزهات العائلية.",
+    "en": "A large public park in Nasr City, with wide green lawns and miniature models of landmarks from different countries, a favourite spot for family picnics."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap — way 24784187 (https://www.openstreetmap.org/way/24784187)",
+   "photoQuery": "International Park Nasr City Cairo",
+   "featured": false,
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "الحديقة الدولية.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "AhmedGamal",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9.jpg",
+     "score": 2
+    },
+    {
+     "file": "Al Hadiqah Ad Dawleyah( national park) Cairo, Egypt.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Al_Hadiqah_Ad_Dawleyah%28_national_park%29_Cairo%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Al_Hadiqah_Ad_Dawleyah%28_national_park%29_Cairo%2C_Egypt.jpg/1280px-Al_Hadiqah_Ad_Dawleyah%28_national_park%29_Cairo%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Sunny lov cats",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAl_Hadiqah_Ad_Dawleyah%28_national_park%29_Cairo%2C_Egypt.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "fishawy-cafe",
+   "name": {
+    "ar": "مقهى الفيشاوي",
+    "en": "El Fishawy Café"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.047287,
+   "lng": 31.2622867,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap — node 6807931386 (https://www.openstreetmap.org/node/6807931386)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "أقدم مقاهي القاهرة، يعمل منذ عام 1773 في قلب خان الخليلي، بمراياه العتيقة وطاولاته النحاسية. كان ملتقى الكتّاب والفنانين، ومن أشهر رواده الأديب نجيب محفوظ، ويعمل على مدار الساعة.",
+    "en": "Cairo's oldest café, serving since 1773 in the heart of Khan El-Khalili, with its antique mirrors and brass tables. A haunt of writers and artists, most famously Nobel laureate Naguib Mahfouz, it stays open around the clock."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Egyptian Real Estate Platform (government blog) — The 10 Oldest Restaurants and Cafes in Cairo (https://blogs.realestate.gov.eg/the-10-oldest-restaurants-and-cafes-in-cairo/)",
+   "photoQuery": "El Fishawy Cafe Khan El Khalili",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Cairo_FishawyCaf%C3%A91_byDanielCsorfoly.JPG/1280px-Cairo_FishawyCaf%C3%A91_byDanielCsorfoly.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Cairo_FishawyCaf%C3%A91_byDanielCsorfoly.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": "Khan El-Khalili, Islamic Cairo, Egypt",
+   "photos": [
+    {
+     "file": "Cairo FishawyCafé1 byDanielCsorfoly.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Cairo_FishawyCaf%C3%A91_byDanielCsorfoly.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Cairo_FishawyCaf%C3%A91_byDanielCsorfoly.JPG/1280px-Cairo_FishawyCaf%C3%A91_byDanielCsorfoly.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Daniel Csörföly",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACairo_FishawyCaf%C3%A91_byDanielCsorfoly.JPG",
+     "score": 2
+    },
+    {
+     "file": "Cairo FishawyCafé2 byDanielCsorfoly.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Cairo_FishawyCaf%C3%A92_byDanielCsorfoly.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Cairo_FishawyCaf%C3%A92_byDanielCsorfoly.JPG/1280px-Cairo_FishawyCaf%C3%A92_byDanielCsorfoly.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Daniel Csörföly",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACairo_FishawyCaf%C3%A92_byDanielCsorfoly.JPG",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "cafe-riche",
+   "name": {
+    "ar": "مقهى ريش",
+    "en": "Café Riche"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0469677,
+   "lng": 31.2382388,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap — node 1262216203 (https://www.openstreetmap.org/node/1262216203)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مقهى تاريخي في شارع طلعت حرب بوسط البلد، افتُتح عام 1908، وكان ملتقى الأدباء والثوار، وشاهداً على أحداث القرن العشرين ومنها ثورة 1919. من أشهر رواده نجيب محفوظ وأم كلثوم.",
+    "en": "A historic café on Talaat Harb Street in Downtown Cairo, opened in 1908. It was a meeting place for writers and revolutionaries and witnessed the events of the 20th century, including the 1919 Revolution; Naguib Mahfouz and Umm Kulthum were among its patrons."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikipedia — Café Riche (https://en.wikipedia.org/wiki/Café_Riche)",
+   "photoQuery": "Cafe Riche Cairo",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cafe_Riche.jpg/1280px-Cafe_Riche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Cafe_Riche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": "Talaat Harb Street, Downtown Cairo, Egypt",
+   "photos": [
+    {
+     "file": "Cafe Riche.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Cafe_Riche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cafe_Riche.jpg/1280px-Cafe_Riche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Nableezy",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACafe_Riche.jpg",
+     "score": 2
+    },
+    {
+     "file": "CairoCafeRiche.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/CairoCafeRiche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/CairoCafeRiche.jpg/1280px-CairoCafeRiche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Roland Unger",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACairoCafeRiche.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "groppi-talaat-harb",
+   "name": {
+    "ar": "جروبي — ميدان طلعت حرب",
+    "en": "Groppi — Talaat Harb Square"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0476018,
+   "lng": 31.2380692,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap — node 1262216226 (https://www.openstreetmap.org/node/1262216226)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "حلواني ومقهى سويسري عريق في ميدان طلعت حرب، أسسه جياكومو جروبي عام 1909، واشتهر بالحلويات والآيس كريم والشوكولاتة. مبناه الدائري الأنيق من معالم وسط البلد.",
+    "en": "A historic Swiss patisserie and café on Talaat Harb Square, founded by Giacomo Groppi in 1909 and famed for its pastries, ice cream and chocolate. Its elegant round building is a Downtown landmark."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikipedia — Downtown Cairo (Groppi) (https://en.wikipedia.org/wiki/Downtown_Cairo)",
+   "photoQuery": "Groppi Talaat Harb Cairo",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/J.Groppi.JPG/1280px-J.Groppi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/74/J.Groppi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": "Talaat Harb Square, Downtown Cairo, Egypt",
+   "photos": [
+    {
+     "file": "J.Groppi.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/J.Groppi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/J.Groppi.JPG/1280px-J.Groppi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Maher27777",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AJ.Groppi.JPG",
+     "score": 2
+    },
+    {
+     "file": "Café Groppi - Inside 01.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Caf%C3%A9_Groppi_-_Inside_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Caf%C3%A9_Groppi_-_Inside_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Wilrooij",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACaf%C3%A9_Groppi_-_Inside_01.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "souk-el-gomaa",
+   "name": {
+    "ar": "سوق الجمعة",
+    "en": "Souk El-Gomaa (Friday Market)"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0165576,
+   "lng": 31.261395,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap — node 3376880854 (https://www.openstreetmap.org/node/3376880854)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "سوق الجمعة الشهير قرب السيدة عائشة، سوق أسبوعي ضخم يُقام يوم الجمعة، يباع فيه كل شيء تقريباً: المستعمل والتحف والحيوانات والأثاث.",
+    "en": "Cairo's famous Friday market near Sayyida Aisha, a huge weekly market held on Fridays, selling almost everything: second-hand goods, antiques, animals and furniture."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap — node 3376880854 (https://www.openstreetmap.org/node/3376880854)",
+   "photoQuery": "Souk El Gomaa Cairo Friday Market",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "wekala-el-balah",
+   "name": {
+    "ar": "وكالة البلح",
+    "en": "Wekala El-Balah Market"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0609441,
+   "lng": 31.2283884,
+   "coordsVerified": "approximate",
+   "coordsSource": "OpenStreetMap node 1133540892 (Wekala El-Balah church, market district) — approximate, market area (https://www.openstreetmap.org/node/1133540892)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "سوق تاريخي في بولاق، اشتهر بتجارة الملابس المستعملة والأقمشة بالجملة، وهو من أقدم أسواق القاهرة الشعبية.",
+    "en": "A historic market in Bulaq, famous for its wholesale trade in second-hand clothes and fabrics, and one of Cairo's oldest popular markets."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap — Wekala El-Balah district, Bulaq (node 1133540892) (https://www.openstreetmap.org/node/1133540892)",
+   "photoQuery": "Wekala El Balah Cairo market",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "dandy-mega-mall",
+   "name": {
+    "ar": "داندي ميجا مول",
+    "en": "Dandy Mega Mall"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الشيخ زايد",
+    "en": "Sheikh Zayed"
+   },
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "lat": 30.062486,
+   "lng": 31.0278229,
+   "coordsVerified": "approximate",
+   "coordsSource": "OpenStreetMap node 14087547733 (business inside Dandy Mega Mall) — approximate, mall location (https://www.openstreetmap.org/node/14087547733)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مول تجاري على طريق القاهرة–الإسكندرية الصحراوي قرب الشيخ زايد، يضم متاجر ومطاعم وأماكن ترفيه للعائلات.",
+    "en": "A shopping mall on the Cairo–Alexandria Desert Road near Sheikh Zayed, with shops, restaurants and family entertainment."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap — Dandy Mega Mall (node 14087547733) (https://www.openstreetmap.org/node/14087547733)",
+   "photoQuery": "Dandy Mega Mall Egypt",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Dandy_Mall_00.JPG/1280px-Dandy_Mall_00.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Dandy_Mall_00.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Dandy Mall 00.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Dandy_Mall_00.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Dandy_Mall_00.JPG/1280px-Dandy_Mall_00.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "لا روسا",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADandy_Mall_00.JPG",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "galleria-40",
+   "name": {
+    "ar": "جاليريا 40",
+    "en": "Galleria 40"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الشيخ زايد",
+    "en": "Sheikh Zayed"
+   },
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "lat": 30.0165435,
+   "lng": 31.0009942,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap — way 267086288 (https://www.openstreetmap.org/way/267086288)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مجمع تجاري مفتوح في الشيخ زايد على محور 26 يوليو، يضم متاجر ومقاهٍ ومطاعم في الهواء الطلق.",
+    "en": "An open-air shopping and dining complex in Sheikh Zayed on the 26th of July Corridor, with shops, cafés and restaurants."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap — way 267086288 (https://www.openstreetmap.org/way/267086288)",
+   "photoQuery": "Galleria 40 Sheikh Zayed",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "green-plaza-mall",
+   "name": {
+    "ar": "جرين بلازا مول",
+    "en": "Green Plaza Mall"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.2062331,
+   "lng": 29.9655916,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap — way 1228816426 (https://www.openstreetmap.org/way/1228816426)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مول تجاري في سموحة بالإسكندرية، بجوار فندق هيلتون جرين بلازا، يضم متاجر ومطاعم وأماكن ترفيه.",
+    "en": "A shopping mall in Smouha, Alexandria, next to the Hilton Alexandria Green Plaza hotel, with shops, restaurants and entertainment."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap — way 1228816426 (https://www.openstreetmap.org/way/1228816426)",
+   "photoQuery": "Green Plaza Mall Alexandria Smouha",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "zahran-city-mall",
+   "name": {
+    "ar": "زهران سيتي مول",
+    "en": "Zahran City Mall"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.211909,
+   "lng": 29.947564,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12214670 (https://www.wikidata.org/wiki/Q12214670)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مول تجاري في سموحة بالإسكندرية، يضم متاجر ومطاعم، ويقصده سكان شرق الإسكندرية للتسوق والترفيه.",
+    "en": "A shopping mall in Smouha, Alexandria, with shops and restaurants, popular with residents of eastern Alexandria for shopping and leisure."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikidata — Zahran City Mall (Q12214670) (https://www.wikidata.org/wiki/Q12214670)",
+   "photoQuery": "Zahran City Mall Alexandria",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "trianon-cafe-alexandria",
+   "name": {
+    "ar": "تريانون",
+    "en": "Trianon Café"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.2007616,
+   "lng": 29.9004926,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap — node 6591808485 (https://www.openstreetmap.org/node/6591808485)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مقهى وحلواني تاريخي في شارع سعد زغلول بوسط الإسكندرية، من أقدم مقاهي المدينة، يشتهر بالحلويات وإطلالته على خط الترام.",
+    "en": "A historic café and patisserie on Saad Zaghloul Street in central Alexandria, one of the city's oldest cafés, famed for its pastries and its view over the tram line."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap — node 6591808485 (https://www.openstreetmap.org/node/6591808485)",
+   "photoQuery": "Trianon Cafe Alexandria",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Trianon_interiors.jpg/1280px-Trianon_interiors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Trianon_interiors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": "Saad Zaghloul Street, Alexandria, Egypt",
+   "photos": [
+    {
+     "file": "Trianon interiors.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Trianon_interiors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Trianon_interiors.jpg/1280px-Trianon_interiors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Sohilaali869",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATrianon_interiors.jpg",
+     "score": 2
+    },
+    {
+     "file": "2010 Alexandria Egypt 4717664543.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/2010_Alexandria_Egypt_4717664543.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/87/2010_Alexandria_Egypt_4717664543.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Mohamed Adel from Alexandria, Egypt",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2010_Alexandria_Egypt_4717664543.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "delices-patisserie",
+   "name": {
+    "ar": "ديليس",
+    "en": "Délices Patisserie"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "lat": 31.200051,
+   "lng": 29.8997651,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap — node 5784653134 (https://www.openstreetmap.org/node/5784653134)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "حلواني تاريخي في ميدان سعد زغلول بالإسكندرية منذ عام 1922، يشتهر بالحلويات والشوكولاتة، وما زال يحتفظ بأجوائه الكلاسيكية.",
+    "en": "A historic patisserie on Saad Zaghloul Square in Alexandria, in business since 1922, famed for its pastries and chocolates and still keeping its classic atmosphere."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap — node 5784653134 (https://www.openstreetmap.org/node/5784653134)",
+   "photoQuery": "Delices Patisserie Alexandria",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/D%C3%A9lices_at_Saad_Zaghloul_square_in_Alexandria_01.jpg/1280px-D%C3%A9lices_at_Saad_Zaghloul_square_in_Alexandria_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/ca/D%C3%A9lices_at_Saad_Zaghloul_square_in_Alexandria_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": "Saad Zaghloul Square, Alexandria, Egypt",
+   "photos": [
+    {
+     "file": "Délices at Saad Zaghloul square in Alexandria 01.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/D%C3%A9lices_at_Saad_Zaghloul_square_in_Alexandria_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/D%C3%A9lices_at_Saad_Zaghloul_square_in_Alexandria_01.jpg/1280px-D%C3%A9lices_at_Saad_Zaghloul_square_in_Alexandria_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Marsupium",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AD%C3%A9lices_at_Saad_Zaghloul_square_in_Alexandria_01.jpg",
+     "score": 2
+    },
+    {
+     "file": "Délices at Saad Zaghloul square in Alexandria 02.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/D%C3%A9lices_at_Saad_Zaghloul_square_in_Alexandria_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/D%C3%A9lices_at_Saad_Zaghloul_square_in_Alexandria_02.jpg/1280px-D%C3%A9lices_at_Saad_Zaghloul_square_in_Alexandria_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Marsupium",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AD%C3%A9lices_at_Saad_Zaghloul_square_in_Alexandria_02.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "luxor-souq",
+   "name": {
+    "ar": "سوق الأقصر",
+    "en": "Luxor Souq"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "lat": 25.7005363,
+   "lng": 32.6418326,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap — way 1148809520 (https://www.openstreetmap.org/way/1148809520)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "السوق القديم في الأقصر قرب معبد الأقصر، سوق مسقوف بأقواس خشبية، تباع فيه التذكارات والتوابل والمنسوجات والمشغولات اليدوية.",
+    "en": "The old souq of Luxor near Luxor Temple, a covered market under wooden arches selling souvenirs, spices, textiles and handicrafts."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap — way 1148809520 (https://www.openstreetmap.org/way/1148809520)",
+   "photoQuery": "Luxor Souk market",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Luxor_Souk_R01.jpg/1280px-Luxor_Souk_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/61/Luxor_Souk_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Luxor Souk R01.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Luxor_Souk_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Luxor_Souk_R01.jpg/1280px-Luxor_Souk_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Marc Ryckaert (MJJR)",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALuxor_Souk_R01.jpg",
+     "score": 2
+    },
+    {
+     "file": "Luxor bazar.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Luxor_bazar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Luxor_bazar.JPG/1280px-Luxor_bazar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Rémih",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALuxor_bazar.JPG",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "aswan-souq",
+   "name": {
+    "ar": "سوق أسوان",
+    "en": "Aswan Souq"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "lat": 24.0978441,
+   "lng": 32.9011722,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap — node 5653713122 (https://www.openstreetmap.org/node/5653713122)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "شارع السوق الشهير في أسوان (شارع سعد زغلول)، سوق مسقوف تمتد محلاته من الكورنيش إلى البلدة القديمة، يباع فيه التوابل والمشغولات النوبية والمنسوجات والتذكارات.",
+    "en": "Aswan's famous market street (Sharia as-Souq / Saad Zaghloul Street), a covered bazaar running from the Corniche into the old town, selling spices, Nubian crafts, textiles and souvenirs."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap — Sharia as-Souq, Aswan (node 5653713122) (https://www.openstreetmap.org/node/5653713122)",
+   "photoQuery": "Aswan Souk market",
+   "featured": false,
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Aswan_souk_Egypt_2.jpg/1280px-Aswan_souk_Egypt_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/33/Aswan_souk_Egypt_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "address": null,
+   "photos": [
+    {
+     "file": "Aswan souk Egypt 2.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Aswan_souk_Egypt_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Aswan_souk_Egypt_2.jpg/1280px-Aswan_souk_Egypt_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Karelj",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAswan_souk_Egypt_2.jpg",
+     "score": 2
+    },
+    {
+     "file": "Aswan souk Egypt 4.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Aswan_souk_Egypt_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Aswan_souk_Egypt_4.jpg/1280px-Aswan_souk_Egypt_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Karelj",
+     "license": "Public domain",
+     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAswan_souk_Egypt_4.jpg",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "nile-museum-aswan",
+   "name": {
+    "ar": "متحف النيل",
+    "en": "Nile Museum"
+   },
+   "cat": "cultural",
+   "city": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "lat": 24.0408009,
+   "lng": 32.8839688,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap — node 4903927825 (https://www.openstreetmap.org/node/4903927825)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "متحف النيل في أسوان قرب الخزان، افتُتح عام 2016 ليوثّق تاريخ النهر ومشروعات الري والسد العالي، ويعرض ثقافات الدول الإحدى عشرة في حوض النيل.",
+    "en": "The Nile Museum in Aswan, near the old Aswan Reservoir, opened in 2016 to document the river's history, irrigation projects and the High Dam, and to present the cultures of the eleven Nile Basin countries."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "Wikipedia — Aswan (The Nile Museum) (https://en.wikipedia.org/wiki/Assouan)",
+   "photoQuery": "Nile Museum Aswan",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
+  },
+  {
+   "id": "tivoli-dome-heliopolis",
+   "name": {
+    "ar": "تيفولي دوم — مصر الجديدة",
+    "en": "Tivoli Dome — Heliopolis"
+   },
+   "cat": "entertainment",
+   "city": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "lat": 30.0861739,
+   "lng": 31.3479875,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap — node 7037815656 (https://www.openstreetmap.org/node/7037815656)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": null,
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "مجمع مطاعم وترفيه مفتوح في مصر الجديدة، يضم مطاعم ومقاهٍ حول ساحة مركزية، ومكان مفضل للسهرات العائلية.",
+    "en": "An open-air dining and entertainment complex in Heliopolis, with restaurants and cafés around a central plaza, a popular spot for family evenings out."
+   },
+   "transport": null,
+   "nearby": {
+    "ar": [],
+    "en": []
+   },
+   "source": "OpenStreetMap — node 7037815656 (https://www.openstreetmap.org/node/7037815656)",
+   "photoQuery": "Tivoli Dome Heliopolis Cairo",
+   "featured": false,
+   "img": null,
+   "photo": null,
+   "address": null,
+   "photos": []
   }
  ],
  "services": [
