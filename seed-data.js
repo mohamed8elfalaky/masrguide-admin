@@ -109,9 +109,9 @@ window.MG_SEED = {
    "cat": "religious",
    "rating": 4.8,
    "reviews": 9800,
-   "priceEg": 300,
+   "priceEg": 60,
    "priceForeign": 550,
-   "priceStudent": 150,
+   "priceStudent": 275,
    "priceChild": 0,
    "name": {
     "ar": "مسجد محمد علي",
@@ -126,8 +126,8 @@ window.MG_SEED = {
     "en": "Cairo"
    },
    "hours": {
-    "ar": "يومياً 8 ص – 5 م",
-    "en": "Daily 8 AM – 5 PM"
+    "ar": "يوميًا 8:00 صباحًا–5:00 مساءً (ساعات القلعة)",
+    "en": "Daily 8:00 AM–5:00 PM (Citadel hours)"
    },
    "duration": {
     "ar": "ساعة إلى ساعتين",
@@ -222,8 +222,8 @@ window.MG_SEED = {
     "en": "Cairo"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM – 5 PM"
+    "ar": "يومياً 9 ص – 4 م",
+    "en": "Daily 9 AM – 4 PM"
    },
    "duration": {
     "ar": "ساعة",
@@ -321,8 +321,8 @@ window.MG_SEED = {
     "en": "South Sinai"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 12 م (الدير)، والجبل ليلاً للصعود",
-    "en": "Daily 9 AM – 12 PM (monastery); the mountain at night for the climb"
+    "ar": "يومياً 8:45 ص – 12:45 م، مغلق الأحد",
+    "en": "Daily 8:45 AM – 12:45 PM, closed Sunday"
    },
    "duration": {
     "ar": "نصف يوم + صعود الجبل ليلاً",
@@ -404,9 +404,9 @@ window.MG_SEED = {
    "featured": true,
    "rating": 4.9,
    "reviews": 45200,
-   "priceEg": 200,
+   "priceEg": 60,
    "priceForeign": 700,
-   "priceStudent": 100,
+   "priceStudent": 350,
    "priceChild": 0,
    "name": {
     "ar": "أهرامات الجيزة وأبو الهول",
@@ -421,8 +421,8 @@ window.MG_SEED = {
     "en": "Giza"
    },
    "hours": {
-    "ar": "يومياً 8 ص – 5 م (صيفاً حتى 6 م)",
-    "en": "Daily 8 AM – 5 PM (6 PM in summer)"
+    "ar": "يوميًا من 7:00 صباحًا، آخر دخول 4:00 مساءً (رمضان: 8:00 صباحًا، آخر دخول 3:30 مساءً)",
+    "en": "Daily from 7:00 AM, last entry 4:00 PM (Ramadan: 8:00 AM, last entry 3:30 PM)"
    },
    "duration": {
     "ar": "نصف يوم",
@@ -489,9 +489,9 @@ window.MG_SEED = {
    "cat": "cultural",
    "rating": 4.8,
    "reviews": 32100,
-   "priceEg": 200,
+   "priceEg": 30,
    "priceForeign": 550,
-   "priceStudent": 100,
+   "priceStudent": 275,
    "priceChild": 0,
    "name": {
     "ar": "المتحف المصري بالتحرير",
@@ -583,8 +583,8 @@ window.MG_SEED = {
     "en": "Giza"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 6 م",
-    "en": "Daily 9 AM – 6 PM"
+    "ar": "المجمّع: الأحد والاثنين والثلاثاء والخميس والجمعة 8:30 صباحًا–7:00 مساءً، السبت والأربعاء حتى 10:00 مساءً؛ القاعات 9:00 صباحًا–6:00 مساءً (السبت والأربعاء حتى 9:00 مساءً)؛ آخر دخول قبل إغلاق القاعات بساعة",
+    "en": "Complex: Sun/Mon/Tue/Thu/Fri 8:30 AM–7:00 PM, Sat/Wed until 10:00 PM; galleries 9:00 AM–6:00 PM (Sat/Wed until 9:00 PM); last entry 1 hour before galleries close"
    },
    "duration": {
     "ar": "4 – 5 ساعات",
@@ -652,9 +652,9 @@ window.MG_SEED = {
    "featured": true,
    "rating": 4.9,
    "reviews": 21400,
-   "priceEg": 300,
+   "priceEg": 40,
    "priceForeign": 600,
-   "priceStudent": 150,
+   "priceStudent": 300,
    "priceChild": 0,
    "name": {
     "ar": "معبد الكرنك",
@@ -669,8 +669,8 @@ window.MG_SEED = {
     "en": "Luxor"
    },
    "hours": {
-    "ar": "يومياً 6 ص – 5:30 م",
-    "en": "Daily 6 AM – 5:30 PM"
+    "ar": "يوميًا من 6:00 صباحًا، آخر دخول 4:00 مساءً (يُغلق 5:00 مساءً)",
+    "en": "Daily from 6:00 AM, last entry 4:00 PM (closes 5:00 PM)"
    },
    "duration": {
     "ar": "3 ساعات",
@@ -737,7 +737,7 @@ window.MG_SEED = {
    "cat": "cultural",
    "rating": 4.8,
    "reviews": 18900,
-   "priceEg": 300,
+   "priceEg": 60,
    "priceForeign": 750,
    "priceStudent": 375,
    "priceChild": 0,
@@ -754,8 +754,8 @@ window.MG_SEED = {
     "en": "Luxor"
    },
    "hours": {
-    "ar": "يومياً 6 ص – 5 م",
-    "en": "Daily 6 AM – 5 PM"
+    "ar": "يوميًا من 6:00 صباحًا، آخر دخول 5:00 مساءً صيفًا و4:00 مساءً شتاءً ورمضان",
+    "en": "Daily from 6:00 AM, last entry 5:00 PM in summer, 4:00 PM in winter and Ramadan"
    },
    "duration": {
     "ar": "3 – 4 ساعات",
@@ -832,9 +832,9 @@ window.MG_SEED = {
    "cat": "cultural",
    "rating": 4.9,
    "reviews": 16700,
-   "priceEg": 300,
-   "priceForeign": 600,
-   "priceStudent": 150,
+   "priceEg": 30,
+   "priceForeign": 750,
+   "priceStudent": 375,
    "priceChild": 0,
    "name": {
     "ar": "معبدا أبو سمبل",
@@ -849,8 +849,8 @@ window.MG_SEED = {
     "en": "Aswan"
    },
    "hours": {
-    "ar": "يومياً 5 ص – 6 م",
-    "en": "Daily 5 AM – 6 PM"
+    "ar": "يوميًا 6:00 صباحًا–5:00 مساءً",
+    "en": "Daily 6:00 AM–5:00 PM"
    },
    "duration": {
     "ar": "نصف يوم (رحلة من أسوان)",
@@ -908,9 +908,9 @@ window.MG_SEED = {
    "cat": "cultural",
    "rating": 4.7,
    "reviews": 14300,
-   "priceEg": 300,
+   "priceEg": 60,
    "priceForeign": 550,
-   "priceStudent": 150,
+   "priceStudent": 275,
    "priceChild": 0,
    "name": {
     "ar": "قلعة صلاح الدين الأيوبي",
@@ -925,8 +925,8 @@ window.MG_SEED = {
     "en": "Cairo"
    },
    "hours": {
-    "ar": "يومياً 8 ص – 5 م",
-    "en": "Daily 8 AM – 5 PM"
+    "ar": "يوميًا 8:00 صباحًا–5:00 مساءً",
+    "en": "Daily 8:00 AM–5:00 PM"
    },
    "duration": {
     "ar": "2 – 3 ساعات",
@@ -1004,9 +1004,9 @@ window.MG_SEED = {
    "cat": "cultural",
    "rating": 4.7,
    "reviews": 11200,
-   "priceEg": 100,
-   "priceForeign": 300,
-   "priceStudent": 50,
+   "priceEg": 60,
+   "priceForeign": 200,
+   "priceStudent": 100,
    "priceChild": 0,
    "name": {
     "ar": "قلعة قايتباي",
@@ -1021,8 +1021,8 @@ window.MG_SEED = {
     "en": "Alexandria"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM – 5 PM"
+    "ar": "يومياً 9 ص – 6 م",
+    "en": "Daily 9 AM – 6 PM"
    },
    "duration": {
     "ar": "ساعتان",
@@ -1399,7 +1399,7 @@ window.MG_SEED = {
    "reviews": 19800,
    "priceEg": 300,
    "priceForeign": 300,
-   "priceStudent": 300,
+   "priceStudent": 250,
    "priceChild": 200,
    "name": {
     "ar": "دريم بارك",
@@ -1414,8 +1414,8 @@ window.MG_SEED = {
     "en": "Giza"
    },
    "hours": {
-    "ar": "يومياً 10 ص – 10 م",
-    "en": "Daily 10 AM – 10 PM"
+    "ar": "يوميًا 10:00 صباحًا–7:00 مساءً، الجمعة حتى 9:00 مساءً",
+    "en": "Daily 10:00 AM–7:00 PM, Friday until 9:00 PM"
    },
    "duration": {
     "ar": "يوم كامل",
@@ -2981,8 +2981,8 @@ window.MG_SEED = {
     "en": "Cairo"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM – 5 PM"
+    "ar": "يومياً 9 ص – 5 م (آخر دخول 4 م)",
+    "en": "Daily 9 AM – 5 PM (last entry 4 PM)"
    },
    "id": "coptic-museum",
    "lat": 30.0058,
@@ -3004,10 +3004,10 @@ window.MG_SEED = {
     ]
    },
    "photoQuery": "Coptic Museum Cairo",
-   "priceChild": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceChild": 0,
+   "priceEg": 20,
+   "priceForeign": 280,
+   "priceStudent": 140,
    "rating": 4.7,
    "reviews": null,
    "season": {
@@ -3477,8 +3477,8 @@ window.MG_SEED = {
     "en": "Giza"
    },
    "hours": {
-    "ar": "يومياً 8 ص – 4 م",
-    "en": "Daily 8 AM – 4 PM"
+    "ar": "يومياً 8 ص – 4 م (آخر دخول 4 م)",
+    "en": "Daily 8 AM – 4 PM (last entry 4 PM)"
    },
    "id": "saqqara",
    "lat": 29.8713,
@@ -3500,7 +3500,7 @@ window.MG_SEED = {
     ]
    },
    "photoQuery": "Step Pyramid of Djoser Saqqara",
-   "priceChild": null,
+   "priceChild": 0,
    "priceEg": 30,
    "priceForeign": 600,
    "priceStudent": 300,
@@ -4102,8 +4102,8 @@ window.MG_SEED = {
     "en": "Cairo"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م (خارج أوقات الصلاة)",
-    "en": "Daily 9 AM – 5 PM (outside prayer times)"
+    "ar": "يومياً 9 ص – 5 م (آخر دخول 4 م، خارج أوقات الصلاة)",
+    "en": "Daily 9 AM – 5 PM (last entry 4 PM, outside prayer times)"
    },
    "id": "sultan-hassan-mosque",
    "lat": 30.0322,
@@ -4127,8 +4127,8 @@ window.MG_SEED = {
    "photoQuery": "Sultan Hassan Mosque Cairo",
    "priceChild": 0,
    "priceEg": 0,
-   "priceForeign": 0,
-   "priceStudent": 0,
+   "priceForeign": 220,
+   "priceStudent": 110,
    "rating": 4.8,
    "reviews": null,
    "season": {
@@ -4221,8 +4221,8 @@ window.MG_SEED = {
    "photoQuery": "Al-Rifa'i Mosque Cairo",
    "priceChild": 0,
    "priceEg": 0,
-   "priceForeign": 0,
-   "priceStudent": 0,
+   "priceForeign": 220,
+   "priceStudent": 110,
    "rating": 4.7,
    "reviews": null,
    "season": {
@@ -4710,8 +4710,8 @@ window.MG_SEED = {
     "en": "Cairo"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM – 5 PM"
+    "ar": "يومياً 9 ص – 4 م",
+    "en": "Daily 9 AM – 4 PM"
    },
    "id": "abu-serga-church",
    "lat": 30.0056,
@@ -6203,8 +6203,8 @@ window.MG_SEED = {
    "priceStudent": 250,
    "priceChild": 0,
    "hours": {
-    "ar": "يومياً 6 ص – 7 م",
-    "en": "Daily 6 AM – 7 PM"
+    "ar": "يومياً 6 ص – 7 م (آخر دخول 7 م)",
+    "en": "Daily 6 AM – 7 PM (last entry 7 PM)"
    },
    "duration": {
     "ar": "ساعة إلى ساعتين",
@@ -6277,8 +6277,8 @@ window.MG_SEED = {
    "priceStudent": 220,
    "priceChild": 0,
    "hours": {
-    "ar": "يومياً 6 ص – 5 م",
-    "en": "Daily 6 AM – 5 PM"
+    "ar": "يومياً 6 ص، آخر دخول 5 م صيفاً و4 م شتاءً",
+    "en": "Daily from 6 AM, last entry 5 PM summer / 4 PM winter"
    },
    "duration": {
     "ar": "ساعة إلى ساعتين",
@@ -6369,13 +6369,13 @@ window.MG_SEED = {
    },
    "rating": 4.8,
    "reviews": null,
-   "priceEg": null,
+   "priceEg": 20,
    "priceForeign": 220,
    "priceStudent": 110,
    "priceChild": 0,
    "hours": {
-    "ar": "يومياً 6 ص – 5 م",
-    "en": "Daily 6 AM – 5 PM"
+    "ar": "يومياً 6 ص، آخر دخول 5 م صيفاً و4 م شتاءً",
+    "en": "Daily from 6 AM, last entry 5 PM summer / 4 PM winter"
    },
    "duration": {
     "ar": "ساعتان",
@@ -7612,8 +7612,8 @@ window.MG_SEED = {
    "priceStudent": 275,
    "priceChild": 0,
    "hours": {
-    "ar": "يومياً 7 ص – 4 م",
-    "en": "Daily 7 AM – 4 PM"
+    "ar": "يومياً 7 ص – 4 م (آخر دخول 3 م)",
+    "en": "Daily 7 AM – 4 PM (last entry 3 PM)"
    },
    "duration": {
     "ar": "ساعتان",
@@ -7709,8 +7709,8 @@ window.MG_SEED = {
    "priceStudent": 275,
    "priceChild": 0,
    "hours": {
-    "ar": "يومياً 7 ص – 4 م",
-    "en": "Daily 7 AM – 4 PM"
+    "ar": "يومياً 7 ص – 4 م (الأحد والأربعاء من 6 ص)",
+    "en": "Daily 7 AM – 4 PM (Sun & Wed from 6 AM)"
    },
    "duration": {
     "ar": "ساعتان",
@@ -9644,7 +9644,7 @@ window.MG_SEED = {
    "priceChild": 0,
    "priceEg": 10,
    "priceForeign": 150,
-   "priceStudent": 5,
+   "priceStudent": 20,
    "rating": 4.8,
    "reviews": 25400,
    "season": {
@@ -9713,7 +9713,7 @@ window.MG_SEED = {
    },
    "hours": {
     "ar": "الأحد–الخميس 9 ص – 5 م، الجمعة والسبت 9 ص – 8 م",
-    "en": "Sun–Thu 9 AM–5 PM, Fri–Sat 9 AM–8 PM"
+    "en": "Sun–Thu 9 AM – 5 PM, Fri–Sat 9 AM – 8 PM"
    },
    "id": "graeco-roman-museum",
    "lat": 31.1993,
@@ -9738,7 +9738,7 @@ window.MG_SEED = {
    "priceChild": 0,
    "priceEg": 40,
    "priceForeign": 400,
-   "priceStudent": 20,
+   "priceStudent": 200,
    "rating": 4.7,
    "reviews": 9800,
    "season": {
@@ -9786,8 +9786,8 @@ window.MG_SEED = {
     "en": "Alexandria"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM–5 PM"
+    "ar": "يوميًا 9:00 صباحًا–5:00 مساءً",
+    "en": "Daily 9:00 AM–5:00 PM"
    },
    "id": "alexandria-national-museum",
    "lat": 31.1996,
@@ -9812,7 +9812,7 @@ window.MG_SEED = {
    "priceChild": 0,
    "priceEg": 20,
    "priceForeign": 220,
-   "priceStudent": 5,
+   "priceStudent": 110,
    "rating": 4.7,
    "reviews": 11200,
    "season": {
@@ -9881,7 +9881,7 @@ window.MG_SEED = {
    },
    "hours": {
     "ar": "يومياً 9 ص – 5 م (آخر دخول 4 م)",
-    "en": "Daily 9 AM–5 PM (last entry 4 PM)"
+    "en": "Daily 9 AM – 5 PM (last entry 4 PM)"
    },
    "id": "catacombs-kom-el-shoqafa",
    "lat": 31.1789,
@@ -9906,7 +9906,7 @@ window.MG_SEED = {
    "priceChild": 0,
    "priceEg": 30,
    "priceForeign": 200,
-   "priceStudent": 10,
+   "priceStudent": 100,
    "rating": 4.7,
    "reviews": 8900,
    "season": {
@@ -9978,7 +9978,7 @@ window.MG_SEED = {
    },
    "hours": {
     "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM–5 PM"
+    "en": "Daily 9 AM – 5 PM"
    },
    "id": "pompeys-pillar",
    "lat": 31.1814,
@@ -10003,7 +10003,7 @@ window.MG_SEED = {
    "priceChild": 0,
    "priceEg": 20,
    "priceForeign": 200,
-   "priceStudent": 10,
+   "priceStudent": 100,
    "rating": 4.6,
    "reviews": 7400,
    "season": {
@@ -10062,7 +10062,7 @@ window.MG_SEED = {
    },
    "hours": {
     "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM–5 PM"
+    "en": "Daily 9 AM – 5 PM"
    },
    "id": "roman-amphitheatre-kom-el-dikka",
    "lat": 31.1944658,
@@ -10087,7 +10087,7 @@ window.MG_SEED = {
    "priceChild": 0,
    "priceEg": 20,
    "priceForeign": 200,
-   "priceStudent": 10,
+   "priceStudent": 100,
    "rating": 4.6,
    "reviews": 6800,
    "season": {
@@ -10159,7 +10159,7 @@ window.MG_SEED = {
    },
    "hours": {
     "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM–5 PM"
+    "en": "Daily 9 AM – 5 PM"
    },
    "id": "royal-jewelry-museum",
    "lat": 31.240778,
@@ -10184,7 +10184,7 @@ window.MG_SEED = {
    "priceChild": 0,
    "priceEg": 30,
    "priceForeign": 220,
-   "priceStudent": 10,
+   "priceStudent": 110,
    "rating": 4.7,
    "reviews": 6200,
    "season": {
@@ -10232,8 +10232,8 @@ window.MG_SEED = {
     "en": "Alexandria"
    },
    "hours": {
-    "ar": "",
-    "en": ""
+    "ar": "الثلاثاء–الأحد 10 ص – 5 م، مغلق الاثنين",
+    "en": "Tue–Sun 10 AM – 5 PM, closed Monday"
    },
    "id": "cavafy-museum",
    "lat": 31.1976064,
@@ -10789,8 +10789,8 @@ window.MG_SEED = {
     ]
    },
    "photoQuery": "Alexandria Aquarium Anfushi",
-   "priceChild": null,
-   "priceEg": null,
+   "priceChild": 10,
+   "priceEg": 30,
    "priceForeign": null,
    "priceStudent": null,
    "rating": 4.4,
@@ -11128,8 +11128,8 @@ window.MG_SEED = {
     "en": "Alexandria"
    },
    "hours": {
-    "ar": "رحلات الغوص 8 ص – 4 م (بتصريح مسبق)",
-    "en": "Dive trips 8 AM–4 PM (prior permit required)"
+    "ar": "يومياً 9 ص – 5 م",
+    "en": "Daily 9 AM – 5 PM"
    },
    "id": "underwater-ruins-diving",
    "lat": 31.199,
@@ -11152,9 +11152,9 @@ window.MG_SEED = {
    },
    "photoQuery": "Underwater archaeology Alexandria Eastern Harbour",
    "priceChild": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 35,
+   "priceForeign": 180,
+   "priceStudent": 90,
    "rating": 4.8,
    "reviews": 3200,
    "season": {
@@ -11516,8 +11516,8 @@ window.MG_SEED = {
     "en": "Matrouh"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM–5 PM"
+    "ar": "يومياً 9 ص – 3 م",
+    "en": "Daily 9 AM – 3 PM"
    },
    "id": "rommel-museum",
    "lat": 31.36562,
@@ -11540,9 +11540,9 @@ window.MG_SEED = {
    },
    "photoQuery": "Rommel Museum Marsa Matrouh",
    "priceChild": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 10,
+   "priceForeign": 100,
+   "priceStudent": 50,
    "rating": 4.5,
    "reviews": 4100,
    "season": {
@@ -11665,8 +11665,8 @@ window.MG_SEED = {
     "en": "Matrouh"
    },
    "hours": {
-    "ar": "يومياً 8 ص – 5 م",
-    "en": "Daily 8 AM–5 PM"
+    "ar": "يومياً 7 ص – 5 م",
+    "en": "Daily 7 AM – 5 PM"
    },
    "id": "el-alamein-war-cemetery",
    "lat": 30.8376027,
@@ -12185,8 +12185,8 @@ window.MG_SEED = {
     "en": "Beheira"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM–5 PM"
+    "ar": "يومياً 8 ص – 5 م",
+    "en": "Daily 8 AM – 5 PM"
    },
    "id": "monastery-saint-macarius",
    "lat": 30.2916131,
@@ -12282,8 +12282,8 @@ window.MG_SEED = {
     "en": "Beheira"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM–5 PM"
+    "ar": "يومياً 8 ص – 5 م",
+    "en": "Daily 8 AM – 5 PM"
    },
    "id": "monastery-saint-bishoy",
    "lat": 30.310277777778,
@@ -12379,8 +12379,8 @@ window.MG_SEED = {
     "en": "Beheira"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM–5 PM"
+    "ar": "يومياً 8 ص – 5 م",
+    "en": "Daily 8 AM – 5 PM"
    },
    "id": "monastery-syrians",
    "lat": 30.3188438,
@@ -12476,8 +12476,8 @@ window.MG_SEED = {
     "en": "Beheira"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM–5 PM"
+    "ar": "يومياً 8 ص – 5 م",
+    "en": "Daily 8 AM – 5 PM"
    },
    "id": "monastery-baramus",
    "lat": 30.357,
@@ -12570,8 +12570,8 @@ window.MG_SEED = {
     "en": "Beheira"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM–5 PM"
+    "ar": "يومياً 8:30 ص – 4 م",
+    "en": "Daily 8:30 AM – 4 PM"
    },
    "id": "fort-julien-rosetta",
    "lat": 31.439647,
@@ -12594,9 +12594,9 @@ window.MG_SEED = {
    },
    "photoQuery": "Fort Julien Rosetta Egypt",
    "priceChild": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 10,
+   "priceForeign": 30,
+   "priceStudent": 15,
    "rating": 4.5,
    "reviews": 1900,
    "season": {
@@ -12654,8 +12654,8 @@ window.MG_SEED = {
     "en": "Beheira"
    },
    "hours": {
-    "ar": "يومياً 9 ص – 5 م",
-    "en": "Daily 9 AM–5 PM"
+    "ar": "يومياً 8:30 ص – 4 م",
+    "en": "Daily 8:30 AM – 4 PM"
    },
    "id": "rosetta-national-museum",
    "lat": 31.4048922,
@@ -12678,9 +12678,9 @@ window.MG_SEED = {
    },
    "photoQuery": "Rosetta National Museum Egypt",
    "priceChild": null,
-   "priceEg": null,
-   "priceForeign": null,
-   "priceStudent": null,
+   "priceEg": 10,
+   "priceForeign": 120,
+   "priceStudent": 60,
    "rating": 4.4,
    "reviews": 1500,
    "season": {
@@ -59029,6 +59029,166 @@ window.MG_SEED = {
     "routeOptimized": {
      "text": "تم تحسين ترتيب المحطات",
      "status": "approved"
+    },
+    "tdTitle": {
+     "text": "عايز أخرج النهارده",
+     "status": "approved"
+    },
+    "tdSub": {
+     "text": "٣ أسئلة بس وهنرشحلك أحسن ٣ أماكن للنهارده",
+     "status": "approved"
+    },
+    "tdStart": {
+     "text": "يلا نخرج",
+     "status": "approved"
+    },
+    "tdQPeople": {
+     "text": "خارج مع كام واحد؟",
+     "status": "approved"
+    },
+    "tdQBudget": {
+     "text": "ميزانية التذاكر للفرد كام؟",
+     "status": "approved"
+    },
+    "tdQCity": {
+     "text": "فين؟",
+     "status": "approved"
+    },
+    "tdQTime": {
+     "text": "وقت قد إيه معاك؟",
+     "status": "approved"
+    },
+    "tdAnywhere": {
+     "text": "أي مكان في مصر",
+     "status": "approved"
+    },
+    "tdP1": {
+     "text": "لوحدي",
+     "status": "approved"
+    },
+    "tdP2": {
+     "text": "اتنين",
+     "status": "approved"
+    },
+    "tdP35": {
+     "text": "٣ – ٥",
+     "status": "approved"
+    },
+    "tdP6": {
+     "text": "٦ أو أكتر",
+     "status": "approved"
+    },
+    "tdBudgetFree": {
+     "text": "مجاني بس",
+     "status": "approved"
+    },
+    "tdBudget100": {
+     "text": "أقل من 100 جنيه",
+     "status": "approved"
+    },
+    "tdBudget300": {
+     "text": "100 – 300 جنيه",
+     "status": "approved"
+    },
+    "tdBudget1000": {
+     "text": "300 – 1000 جنيه",
+     "status": "approved"
+    },
+    "tdBudgetAny": {
+     "text": "أي ميزانية",
+     "status": "approved"
+    },
+    "tdTime2": {
+     "text": "ساعتين",
+     "status": "approved"
+    },
+    "tdTimeHalf": {
+     "text": "نصف يوم",
+     "status": "approved"
+    },
+    "tdTimeFull": {
+     "text": "يوم كامل",
+     "status": "approved"
+    },
+    "tdResults": {
+     "text": "ترشيحات النهارده ليك",
+     "status": "approved"
+    },
+    "tdWhy": {
+     "text": "ليه ده؟",
+     "status": "approved"
+    },
+    "tdCost": {
+     "text": "التكلفة",
+     "status": "approved"
+    },
+    "tdCostUnknown": {
+     "text": "غير مؤكد",
+     "status": "approved"
+    },
+    "tdDurationUnknown": {
+     "text": "غير معروفة",
+     "status": "approved"
+    },
+    "tdNearby": {
+     "text": "خدمات قريبة",
+     "status": "approved"
+    },
+    "tdNearbyEmpty": {
+     "text": "مفيش خدمات قريبة مسجلة هنا",
+     "status": "approved"
+    },
+    "tdAlt": {
+     "text": "بديل تاني",
+     "status": "approved"
+    },
+    "tdRestart": {
+     "text": "من الأول",
+     "status": "approved"
+    },
+    "tdNoMatch": {
+     "text": "مفيش أماكن مطابقة — جرّب توسّع الميزانية أو غيّر المحافظة",
+     "status": "approved"
+    },
+    "tdStep": {
+     "text": "سؤال {n} من 3",
+     "status": "approved"
+    },
+    "tdShowResults": {
+     "text": "شوف الترشيحات",
+     "status": "approved"
+    },
+    "tdWhyGov": {
+     "text": "في {gov}",
+     "status": "approved"
+    },
+    "tdWhyRating": {
+     "text": "تقييم {r} من 5",
+     "status": "approved"
+    },
+    "tdWhyPrice": {
+     "text": "تذكرته {p} جنيه وتناسب ميزانيتك",
+     "status": "approved"
+    },
+    "tdWhyFree": {
+     "text": "دخوله مجاني",
+     "status": "approved"
+    },
+    "tdWhyDuration": {
+     "text": "مدته {d} وتناسب وقتك",
+     "status": "approved"
+    },
+    "tdWhyFeatured": {
+     "text": "مكان مميز",
+     "status": "approved"
+    },
+    "tdWhyTop": {
+     "text": "من أعلى الأماكن تقييمًا",
+     "status": "approved"
+    },
+    "tdTotal": {
+     "text": "الإجمالي",
+     "status": "approved"
     }
    }
   },
@@ -60026,6 +60186,166 @@ window.MG_SEED = {
     },
     "routeOptimized": {
      "text": "Route optimized",
+     "status": "approved"
+    },
+    "tdTitle": {
+     "text": "Going out today?",
+     "status": "approved"
+    },
+    "tdSub": {
+     "text": "Just 3 questions and we'll suggest the best 3 places for today",
+     "status": "approved"
+    },
+    "tdStart": {
+     "text": "Let's go out",
+     "status": "approved"
+    },
+    "tdQPeople": {
+     "text": "How many people are going?",
+     "status": "approved"
+    },
+    "tdQBudget": {
+     "text": "What is the ticket budget per person?",
+     "status": "approved"
+    },
+    "tdQCity": {
+     "text": "Where?",
+     "status": "approved"
+    },
+    "tdQTime": {
+     "text": "How much time do you have?",
+     "status": "approved"
+    },
+    "tdAnywhere": {
+     "text": "Anywhere in Egypt",
+     "status": "approved"
+    },
+    "tdP1": {
+     "text": "Just me",
+     "status": "approved"
+    },
+    "tdP2": {
+     "text": "Two of us",
+     "status": "approved"
+    },
+    "tdP35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "tdP6": {
+     "text": "6 or more",
+     "status": "approved"
+    },
+    "tdBudgetFree": {
+     "text": "Free only",
+     "status": "approved"
+    },
+    "tdBudget100": {
+     "text": "Under 100 EGP",
+     "status": "approved"
+    },
+    "tdBudget300": {
+     "text": "100 – 300 EGP",
+     "status": "approved"
+    },
+    "tdBudget1000": {
+     "text": "300 – 1000 EGP",
+     "status": "approved"
+    },
+    "tdBudgetAny": {
+     "text": "Any budget",
+     "status": "approved"
+    },
+    "tdTime2": {
+     "text": "2 hours",
+     "status": "approved"
+    },
+    "tdTimeHalf": {
+     "text": "Half a day",
+     "status": "approved"
+    },
+    "tdTimeFull": {
+     "text": "A full day",
+     "status": "approved"
+    },
+    "tdResults": {
+     "text": "Today's picks for you",
+     "status": "approved"
+    },
+    "tdWhy": {
+     "text": "Why this one?",
+     "status": "approved"
+    },
+    "tdCost": {
+     "text": "Cost",
+     "status": "approved"
+    },
+    "tdCostUnknown": {
+     "text": "Not confirmed",
+     "status": "approved"
+    },
+    "tdDurationUnknown": {
+     "text": "Unknown",
+     "status": "approved"
+    },
+    "tdNearby": {
+     "text": "Nearby services",
+     "status": "approved"
+    },
+    "tdNearbyEmpty": {
+     "text": "No nearby services recorded here",
+     "status": "approved"
+    },
+    "tdAlt": {
+     "text": "Another option",
+     "status": "approved"
+    },
+    "tdRestart": {
+     "text": "Start over",
+     "status": "approved"
+    },
+    "tdNoMatch": {
+     "text": "No matching places — try a bigger budget or another governorate",
+     "status": "approved"
+    },
+    "tdStep": {
+     "text": "Question {n} of 3",
+     "status": "approved"
+    },
+    "tdShowResults": {
+     "text": "Show my picks",
+     "status": "approved"
+    },
+    "tdWhyGov": {
+     "text": "in {gov}",
+     "status": "approved"
+    },
+    "tdWhyRating": {
+     "text": "rated {r} out of 5",
+     "status": "approved"
+    },
+    "tdWhyPrice": {
+     "text": "its ticket is {p} EGP and fits your budget",
+     "status": "approved"
+    },
+    "tdWhyFree": {
+     "text": "free entry",
+     "status": "approved"
+    },
+    "tdWhyDuration": {
+     "text": "it takes {d} and fits your time",
+     "status": "approved"
+    },
+    "tdWhyFeatured": {
+     "text": "a featured place",
+     "status": "approved"
+    },
+    "tdWhyTop": {
+     "text": "one of the top-rated places",
+     "status": "approved"
+    },
+    "tdTotal": {
+     "text": "Total",
      "status": "approved"
     }
    }
@@ -61025,6 +61345,166 @@ window.MG_SEED = {
     "routeOptimized": {
      "text": "Ordre des étapes optimisé",
      "status": "approved"
+    },
+    "tdTitle": {
+     "text": "Envie de sortir aujourd'hui ?",
+     "status": "approved"
+    },
+    "tdSub": {
+     "text": "3 questions seulement et nous vous proposerons les 3 meilleurs endroits pour aujourd'hui",
+     "status": "approved"
+    },
+    "tdStart": {
+     "text": "C'est parti !",
+     "status": "approved"
+    },
+    "tdQPeople": {
+     "text": "Vous êtes combien ?",
+     "status": "approved"
+    },
+    "tdQBudget": {
+     "text": "Quel budget par personne pour les billets ?",
+     "status": "approved"
+    },
+    "tdQCity": {
+     "text": "Où ?",
+     "status": "approved"
+    },
+    "tdQTime": {
+     "text": "Combien de temps avez-vous ?",
+     "status": "approved"
+    },
+    "tdAnywhere": {
+     "text": "N'importe où en Égypte",
+     "status": "approved"
+    },
+    "tdP1": {
+     "text": "Seul(e)",
+     "status": "approved"
+    },
+    "tdP2": {
+     "text": "À deux",
+     "status": "approved"
+    },
+    "tdP35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "tdP6": {
+     "text": "6 ou plus",
+     "status": "approved"
+    },
+    "tdBudgetFree": {
+     "text": "Gratuit seulement",
+     "status": "approved"
+    },
+    "tdBudget100": {
+     "text": "Moins de 100 EGP",
+     "status": "approved"
+    },
+    "tdBudget300": {
+     "text": "100 – 300 EGP",
+     "status": "approved"
+    },
+    "tdBudget1000": {
+     "text": "300 – 1000 EGP",
+     "status": "approved"
+    },
+    "tdBudgetAny": {
+     "text": "Tous budgets",
+     "status": "approved"
+    },
+    "tdTime2": {
+     "text": "2 heures",
+     "status": "approved"
+    },
+    "tdTimeHalf": {
+     "text": "Une demi-journée",
+     "status": "approved"
+    },
+    "tdTimeFull": {
+     "text": "Une journée entière",
+     "status": "approved"
+    },
+    "tdResults": {
+     "text": "Nos choix du jour pour vous",
+     "status": "approved"
+    },
+    "tdWhy": {
+     "text": "Pourquoi celui-ci ?",
+     "status": "approved"
+    },
+    "tdCost": {
+     "text": "Coût",
+     "status": "approved"
+    },
+    "tdCostUnknown": {
+     "text": "Non confirmé",
+     "status": "approved"
+    },
+    "tdDurationUnknown": {
+     "text": "Inconnue",
+     "status": "approved"
+    },
+    "tdNearby": {
+     "text": "Services à proximité",
+     "status": "approved"
+    },
+    "tdNearbyEmpty": {
+     "text": "Aucun service à proximité enregistré ici",
+     "status": "approved"
+    },
+    "tdAlt": {
+     "text": "Une autre option",
+     "status": "approved"
+    },
+    "tdRestart": {
+     "text": "Recommencer",
+     "status": "approved"
+    },
+    "tdNoMatch": {
+     "text": "Aucun lieu correspondant — essayez un budget plus large ou un autre gouvernorat",
+     "status": "approved"
+    },
+    "tdStep": {
+     "text": "Question {n} sur 3",
+     "status": "approved"
+    },
+    "tdShowResults": {
+     "text": "Voir mes choix",
+     "status": "approved"
+    },
+    "tdWhyGov": {
+     "text": "à {gov}",
+     "status": "approved"
+    },
+    "tdWhyRating": {
+     "text": "noté {r} sur 5",
+     "status": "approved"
+    },
+    "tdWhyPrice": {
+     "text": "son billet coûte {p} EGP et correspond à votre budget",
+     "status": "approved"
+    },
+    "tdWhyFree": {
+     "text": "entrée gratuite",
+     "status": "approved"
+    },
+    "tdWhyDuration": {
+     "text": "la visite dure {d} et correspond à votre temps",
+     "status": "approved"
+    },
+    "tdWhyFeatured": {
+     "text": "un lieu à la une",
+     "status": "approved"
+    },
+    "tdWhyTop": {
+     "text": "l'un des lieux les mieux notés",
+     "status": "approved"
+    },
+    "tdTotal": {
+     "text": "Total",
+     "status": "approved"
     }
    }
   },
@@ -62022,6 +62502,166 @@ window.MG_SEED = {
     },
     "routeOptimized": {
      "text": "Reihenfolge der Stationen optimiert",
+     "status": "approved"
+    },
+    "tdTitle": {
+     "text": "Heute raus?",
+     "status": "approved"
+    },
+    "tdSub": {
+     "text": "Nur 3 Fragen — wir schlagen dir die 3 besten Orte für heute vor",
+     "status": "approved"
+    },
+    "tdStart": {
+     "text": "Los geht's",
+     "status": "approved"
+    },
+    "tdQPeople": {
+     "text": "Wie viele Personen seid ihr?",
+     "status": "approved"
+    },
+    "tdQBudget": {
+     "text": "Wie hoch ist das Ticketbudget pro Person?",
+     "status": "approved"
+    },
+    "tdQCity": {
+     "text": "Wo?",
+     "status": "approved"
+    },
+    "tdQTime": {
+     "text": "Wie viel Zeit hast du?",
+     "status": "approved"
+    },
+    "tdAnywhere": {
+     "text": "Irgendwo in Ägypten",
+     "status": "approved"
+    },
+    "tdP1": {
+     "text": "Allein",
+     "status": "approved"
+    },
+    "tdP2": {
+     "text": "Zu zweit",
+     "status": "approved"
+    },
+    "tdP35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "tdP6": {
+     "text": "6 oder mehr",
+     "status": "approved"
+    },
+    "tdBudgetFree": {
+     "text": "Nur kostenlos",
+     "status": "approved"
+    },
+    "tdBudget100": {
+     "text": "Unter 100 EGP",
+     "status": "approved"
+    },
+    "tdBudget300": {
+     "text": "100 – 300 EGP",
+     "status": "approved"
+    },
+    "tdBudget1000": {
+     "text": "300 – 1000 EGP",
+     "status": "approved"
+    },
+    "tdBudgetAny": {
+     "text": "Jedes Budget",
+     "status": "approved"
+    },
+    "tdTime2": {
+     "text": "2 Stunden",
+     "status": "approved"
+    },
+    "tdTimeHalf": {
+     "text": "Einen halben Tag",
+     "status": "approved"
+    },
+    "tdTimeFull": {
+     "text": "Einen ganzen Tag",
+     "status": "approved"
+    },
+    "tdResults": {
+     "text": "Unsere Tipps für heute",
+     "status": "approved"
+    },
+    "tdWhy": {
+     "text": "Warum dieser Ort?",
+     "status": "approved"
+    },
+    "tdCost": {
+     "text": "Kosten",
+     "status": "approved"
+    },
+    "tdCostUnknown": {
+     "text": "Nicht bestätigt",
+     "status": "approved"
+    },
+    "tdDurationUnknown": {
+     "text": "Unbekannt",
+     "status": "approved"
+    },
+    "tdNearby": {
+     "text": "Services in der Nähe",
+     "status": "approved"
+    },
+    "tdNearbyEmpty": {
+     "text": "Keine Dienste in der Nähe registriert",
+     "status": "approved"
+    },
+    "tdAlt": {
+     "text": "Eine weitere Option",
+     "status": "approved"
+    },
+    "tdRestart": {
+     "text": "Neu starten",
+     "status": "approved"
+    },
+    "tdNoMatch": {
+     "text": "Keine passenden Orte — versuchen Sie ein größeres Budget oder ein anderes Gouvernement",
+     "status": "approved"
+    },
+    "tdStep": {
+     "text": "Frage {n} von 3",
+     "status": "approved"
+    },
+    "tdShowResults": {
+     "text": "Meine Tipps ansehen",
+     "status": "approved"
+    },
+    "tdWhyGov": {
+     "text": "in {gov}",
+     "status": "approved"
+    },
+    "tdWhyRating": {
+     "text": "Bewertung {r} von 5",
+     "status": "approved"
+    },
+    "tdWhyPrice": {
+     "text": "das Ticket kostet {p} EGP und passt zu deinem Budget",
+     "status": "approved"
+    },
+    "tdWhyFree": {
+     "text": "freier Eintritt",
+     "status": "approved"
+    },
+    "tdWhyDuration": {
+     "text": "dauert {d} und passt in deine Zeit",
+     "status": "approved"
+    },
+    "tdWhyFeatured": {
+     "text": "ein empfohlener Ort",
+     "status": "approved"
+    },
+    "tdWhyTop": {
+     "text": "einer der bestbewerteten Orte",
+     "status": "approved"
+    },
+    "tdTotal": {
+     "text": "Gesamt",
      "status": "approved"
     }
    }
@@ -63021,6 +63661,166 @@ window.MG_SEED = {
     "routeOptimized": {
      "text": "Orden de paradas optimizado",
      "status": "approved"
+    },
+    "tdTitle": {
+     "text": "¿Quieres salir hoy?",
+     "status": "approved"
+    },
+    "tdSub": {
+     "text": "Solo 3 preguntas y te sugeriremos los 3 mejores lugares para hoy",
+     "status": "approved"
+    },
+    "tdStart": {
+     "text": "¡Vamos!",
+     "status": "approved"
+    },
+    "tdQPeople": {
+     "text": "¿Cuántas personas van?",
+     "status": "approved"
+    },
+    "tdQBudget": {
+     "text": "¿Cuál es el presupuesto de entradas por persona?",
+     "status": "approved"
+    },
+    "tdQCity": {
+     "text": "¿Dónde?",
+     "status": "approved"
+    },
+    "tdQTime": {
+     "text": "¿Cuánto tiempo tienes?",
+     "status": "approved"
+    },
+    "tdAnywhere": {
+     "text": "Cualquier lugar de Egipto",
+     "status": "approved"
+    },
+    "tdP1": {
+     "text": "Solo yo",
+     "status": "approved"
+    },
+    "tdP2": {
+     "text": "Dos personas",
+     "status": "approved"
+    },
+    "tdP35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "tdP6": {
+     "text": "6 o más",
+     "status": "approved"
+    },
+    "tdBudgetFree": {
+     "text": "Solo gratis",
+     "status": "approved"
+    },
+    "tdBudget100": {
+     "text": "Menos de 100 EGP",
+     "status": "approved"
+    },
+    "tdBudget300": {
+     "text": "100 – 300 EGP",
+     "status": "approved"
+    },
+    "tdBudget1000": {
+     "text": "300 – 1000 EGP",
+     "status": "approved"
+    },
+    "tdBudgetAny": {
+     "text": "Cualquier presupuesto",
+     "status": "approved"
+    },
+    "tdTime2": {
+     "text": "2 horas",
+     "status": "approved"
+    },
+    "tdTimeHalf": {
+     "text": "Medio día",
+     "status": "approved"
+    },
+    "tdTimeFull": {
+     "text": "Un día entero",
+     "status": "approved"
+    },
+    "tdResults": {
+     "text": "Nuestras recomendaciones de hoy para ti",
+     "status": "approved"
+    },
+    "tdWhy": {
+     "text": "¿Por qué este?",
+     "status": "approved"
+    },
+    "tdCost": {
+     "text": "Coste",
+     "status": "approved"
+    },
+    "tdCostUnknown": {
+     "text": "Sin confirmar",
+     "status": "approved"
+    },
+    "tdDurationUnknown": {
+     "text": "Desconocida",
+     "status": "approved"
+    },
+    "tdNearby": {
+     "text": "Servicios cercanos",
+     "status": "approved"
+    },
+    "tdNearbyEmpty": {
+     "text": "No hay servicios cercanos registrados aquí",
+     "status": "approved"
+    },
+    "tdAlt": {
+     "text": "Otra opción",
+     "status": "approved"
+    },
+    "tdRestart": {
+     "text": "Empezar de nuevo",
+     "status": "approved"
+    },
+    "tdNoMatch": {
+     "text": "No hay lugares coincidentes: prueba con un presupuesto mayor u otra gobernación",
+     "status": "approved"
+    },
+    "tdStep": {
+     "text": "Pregunta {n} de 3",
+     "status": "approved"
+    },
+    "tdShowResults": {
+     "text": "Ver mis recomendaciones",
+     "status": "approved"
+    },
+    "tdWhyGov": {
+     "text": "en {gov}",
+     "status": "approved"
+    },
+    "tdWhyRating": {
+     "text": "valoración de {r} sobre 5",
+     "status": "approved"
+    },
+    "tdWhyPrice": {
+     "text": "su entrada cuesta {p} EGP y se ajusta a tu presupuesto",
+     "status": "approved"
+    },
+    "tdWhyFree": {
+     "text": "entrada gratuita",
+     "status": "approved"
+    },
+    "tdWhyDuration": {
+     "text": "dura {d} y se ajusta a tu tiempo",
+     "status": "approved"
+    },
+    "tdWhyFeatured": {
+     "text": "un lugar destacado",
+     "status": "approved"
+    },
+    "tdWhyTop": {
+     "text": "uno de los lugares mejor valorados",
+     "status": "approved"
+    },
+    "tdTotal": {
+     "text": "Total",
+     "status": "approved"
     }
    }
   },
@@ -64018,6 +64818,166 @@ window.MG_SEED = {
     },
     "routeOptimized": {
      "text": "Ordine delle tappe ottimizzato",
+     "status": "approved"
+    },
+    "tdTitle": {
+     "text": "Vuoi uscire oggi?",
+     "status": "approved"
+    },
+    "tdSub": {
+     "text": "Solo 3 domande e ti suggeriremo i 3 posti migliori per oggi",
+     "status": "approved"
+    },
+    "tdStart": {
+     "text": "Usciamo!",
+     "status": "approved"
+    },
+    "tdQPeople": {
+     "text": "Quante persone siete?",
+     "status": "approved"
+    },
+    "tdQBudget": {
+     "text": "Qual è il budget dei biglietti a persona?",
+     "status": "approved"
+    },
+    "tdQCity": {
+     "text": "Dove?",
+     "status": "approved"
+    },
+    "tdQTime": {
+     "text": "Quanto tempo hai?",
+     "status": "approved"
+    },
+    "tdAnywhere": {
+     "text": "Ovunque in Egitto",
+     "status": "approved"
+    },
+    "tdP1": {
+     "text": "Da solo",
+     "status": "approved"
+    },
+    "tdP2": {
+     "text": "In due",
+     "status": "approved"
+    },
+    "tdP35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "tdP6": {
+     "text": "6 o più",
+     "status": "approved"
+    },
+    "tdBudgetFree": {
+     "text": "Solo gratis",
+     "status": "approved"
+    },
+    "tdBudget100": {
+     "text": "Meno di 100 EGP",
+     "status": "approved"
+    },
+    "tdBudget300": {
+     "text": "100 – 300 EGP",
+     "status": "approved"
+    },
+    "tdBudget1000": {
+     "text": "300 – 1000 EGP",
+     "status": "approved"
+    },
+    "tdBudgetAny": {
+     "text": "Qualsiasi budget",
+     "status": "approved"
+    },
+    "tdTime2": {
+     "text": "2 ore",
+     "status": "approved"
+    },
+    "tdTimeHalf": {
+     "text": "Mezza giornata",
+     "status": "approved"
+    },
+    "tdTimeFull": {
+     "text": "Un'intera giornata",
+     "status": "approved"
+    },
+    "tdResults": {
+     "text": "Le nostre scelte di oggi per te",
+     "status": "approved"
+    },
+    "tdWhy": {
+     "text": "Perché questo?",
+     "status": "approved"
+    },
+    "tdCost": {
+     "text": "Costo",
+     "status": "approved"
+    },
+    "tdCostUnknown": {
+     "text": "Non confermato",
+     "status": "approved"
+    },
+    "tdDurationUnknown": {
+     "text": "Sconosciuta",
+     "status": "approved"
+    },
+    "tdNearby": {
+     "text": "Servizi vicini",
+     "status": "approved"
+    },
+    "tdNearbyEmpty": {
+     "text": "Nessun servizio vicino registrato qui",
+     "status": "approved"
+    },
+    "tdAlt": {
+     "text": "Un'altra opzione",
+     "status": "approved"
+    },
+    "tdRestart": {
+     "text": "Ricomincia",
+     "status": "approved"
+    },
+    "tdNoMatch": {
+     "text": "Nessun luogo corrispondente — prova un budget maggiore o un altro governatorato",
+     "status": "approved"
+    },
+    "tdStep": {
+     "text": "Domanda {n} di 3",
+     "status": "approved"
+    },
+    "tdShowResults": {
+     "text": "Vedi le mie scelte",
+     "status": "approved"
+    },
+    "tdWhyGov": {
+     "text": "a {gov}",
+     "status": "approved"
+    },
+    "tdWhyRating": {
+     "text": "valutazione {r} su 5",
+     "status": "approved"
+    },
+    "tdWhyPrice": {
+     "text": "il biglietto costa {p} EGP e rientra nel tuo budget",
+     "status": "approved"
+    },
+    "tdWhyFree": {
+     "text": "ingresso gratuito",
+     "status": "approved"
+    },
+    "tdWhyDuration": {
+     "text": "dura {d} e si adatta al tuo tempo",
+     "status": "approved"
+    },
+    "tdWhyFeatured": {
+     "text": "un luogo in evidenza",
+     "status": "approved"
+    },
+    "tdWhyTop": {
+     "text": "uno dei luoghi più votati",
+     "status": "approved"
+    },
+    "tdTotal": {
+     "text": "Totale",
      "status": "approved"
     }
    }
@@ -65017,6 +65977,166 @@ window.MG_SEED = {
     "routeOptimized": {
      "text": "Порядок остановок оптимизирован",
      "status": "approved"
+    },
+    "tdTitle": {
+     "text": "Хотите выйти сегодня?",
+     "status": "approved"
+    },
+    "tdSub": {
+     "text": "Всего 3 вопроса — и мы предложим 3 лучших места на сегодня",
+     "status": "approved"
+    },
+    "tdStart": {
+     "text": "Поехали!",
+     "status": "approved"
+    },
+    "tdQPeople": {
+     "text": "Сколько вас человек?",
+     "status": "approved"
+    },
+    "tdQBudget": {
+     "text": "Какой бюджет на билеты на человека?",
+     "status": "approved"
+    },
+    "tdQCity": {
+     "text": "Где?",
+     "status": "approved"
+    },
+    "tdQTime": {
+     "text": "Сколько у вас времени?",
+     "status": "approved"
+    },
+    "tdAnywhere": {
+     "text": "Где угодно в Египте",
+     "status": "approved"
+    },
+    "tdP1": {
+     "text": "Один",
+     "status": "approved"
+    },
+    "tdP2": {
+     "text": "Вдвоём",
+     "status": "approved"
+    },
+    "tdP35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "tdP6": {
+     "text": "6 и больше",
+     "status": "approved"
+    },
+    "tdBudgetFree": {
+     "text": "Только бесплатно",
+     "status": "approved"
+    },
+    "tdBudget100": {
+     "text": "До 100 фунтов",
+     "status": "approved"
+    },
+    "tdBudget300": {
+     "text": "100 – 300 фунтов",
+     "status": "approved"
+    },
+    "tdBudget1000": {
+     "text": "300 – 1000 фунтов",
+     "status": "approved"
+    },
+    "tdBudgetAny": {
+     "text": "Любой бюджет",
+     "status": "approved"
+    },
+    "tdTime2": {
+     "text": "2 часа",
+     "status": "approved"
+    },
+    "tdTimeHalf": {
+     "text": "Полдня",
+     "status": "approved"
+    },
+    "tdTimeFull": {
+     "text": "Целый день",
+     "status": "approved"
+    },
+    "tdResults": {
+     "text": "Наши рекомендации на сегодня",
+     "status": "approved"
+    },
+    "tdWhy": {
+     "text": "Почему этот?",
+     "status": "approved"
+    },
+    "tdCost": {
+     "text": "Стоимость",
+     "status": "approved"
+    },
+    "tdCostUnknown": {
+     "text": "Не подтверждено",
+     "status": "approved"
+    },
+    "tdDurationUnknown": {
+     "text": "Неизвестна",
+     "status": "approved"
+    },
+    "tdNearby": {
+     "text": "Сервисы поблизости",
+     "status": "approved"
+    },
+    "tdNearbyEmpty": {
+     "text": "Поблизости нет зарегистрированных сервисов",
+     "status": "approved"
+    },
+    "tdAlt": {
+     "text": "Другой вариант",
+     "status": "approved"
+    },
+    "tdRestart": {
+     "text": "Начать заново",
+     "status": "approved"
+    },
+    "tdNoMatch": {
+     "text": "Подходящих мест нет — попробуйте увеличить бюджет или выбрать другую мухафазу",
+     "status": "approved"
+    },
+    "tdStep": {
+     "text": "Вопрос {n} из 3",
+     "status": "approved"
+    },
+    "tdShowResults": {
+     "text": "Показать рекомендации",
+     "status": "approved"
+    },
+    "tdWhyGov": {
+     "text": "в {gov}",
+     "status": "approved"
+    },
+    "tdWhyRating": {
+     "text": "рейтинг {r} из 5",
+     "status": "approved"
+    },
+    "tdWhyPrice": {
+     "text": "билет стоит {p} фунтов и подходит под ваш бюджет",
+     "status": "approved"
+    },
+    "tdWhyFree": {
+     "text": "вход бесплатный",
+     "status": "approved"
+    },
+    "tdWhyDuration": {
+     "text": "занимает {d} и подходит под ваше время",
+     "status": "approved"
+    },
+    "tdWhyFeatured": {
+     "text": "избранное место",
+     "status": "approved"
+    },
+    "tdWhyTop": {
+     "text": "одно из мест с самым высоким рейтингом",
+     "status": "approved"
+    },
+    "tdTotal": {
+     "text": "Итого",
+     "status": "approved"
     }
    }
   },
@@ -66014,6 +67134,166 @@ window.MG_SEED = {
     },
     "routeOptimized": {
      "text": "站点顺序已优化",
+     "status": "approved"
+    },
+    "tdTitle": {
+     "text": "今天想出门？",
+     "status": "approved"
+    },
+    "tdSub": {
+     "text": "只需回答 3 个问题，我们就为您推荐今天最好的 3 个地方",
+     "status": "approved"
+    },
+    "tdStart": {
+     "text": "出发吧",
+     "status": "approved"
+    },
+    "tdQPeople": {
+     "text": "一共几个人去？",
+     "status": "approved"
+    },
+    "tdQBudget": {
+     "text": "每人门票预算是多少？",
+     "status": "approved"
+    },
+    "tdQCity": {
+     "text": "去哪里？",
+     "status": "approved"
+    },
+    "tdQTime": {
+     "text": "你有多少时间？",
+     "status": "approved"
+    },
+    "tdAnywhere": {
+     "text": "埃及任何地方",
+     "status": "approved"
+    },
+    "tdP1": {
+     "text": "就我一人",
+     "status": "approved"
+    },
+    "tdP2": {
+     "text": "两个人",
+     "status": "approved"
+    },
+    "tdP35": {
+     "text": "3 – 5 人",
+     "status": "approved"
+    },
+    "tdP6": {
+     "text": "6 人或以上",
+     "status": "approved"
+    },
+    "tdBudgetFree": {
+     "text": "仅免费",
+     "status": "approved"
+    },
+    "tdBudget100": {
+     "text": "100 埃镑以下",
+     "status": "approved"
+    },
+    "tdBudget300": {
+     "text": "100 – 300 埃镑",
+     "status": "approved"
+    },
+    "tdBudget1000": {
+     "text": "300 – 1000 埃镑",
+     "status": "approved"
+    },
+    "tdBudgetAny": {
+     "text": "任何预算",
+     "status": "approved"
+    },
+    "tdTime2": {
+     "text": "2 小时",
+     "status": "approved"
+    },
+    "tdTimeHalf": {
+     "text": "半天",
+     "status": "approved"
+    },
+    "tdTimeFull": {
+     "text": "一整天",
+     "status": "approved"
+    },
+    "tdResults": {
+     "text": "今天为您推荐",
+     "status": "approved"
+    },
+    "tdWhy": {
+     "text": "为什么选这个？",
+     "status": "approved"
+    },
+    "tdCost": {
+     "text": "费用",
+     "status": "approved"
+    },
+    "tdCostUnknown": {
+     "text": "未确认",
+     "status": "approved"
+    },
+    "tdDurationUnknown": {
+     "text": "未知",
+     "status": "approved"
+    },
+    "tdNearby": {
+     "text": "附近服务",
+     "status": "approved"
+    },
+    "tdNearbyEmpty": {
+     "text": "此处没有登记的附近服务",
+     "status": "approved"
+    },
+    "tdAlt": {
+     "text": "另一个选择",
+     "status": "approved"
+    },
+    "tdRestart": {
+     "text": "重新开始",
+     "status": "approved"
+    },
+    "tdNoMatch": {
+     "text": "没有匹配的景点——请尝试放宽预算或更换省份",
+     "status": "approved"
+    },
+    "tdStep": {
+     "text": "第 {n} 个问题，共 3 个",
+     "status": "approved"
+    },
+    "tdShowResults": {
+     "text": "查看推荐",
+     "status": "approved"
+    },
+    "tdWhyGov": {
+     "text": "位于{gov}",
+     "status": "approved"
+    },
+    "tdWhyRating": {
+     "text": "评分 {r}（满分 5）",
+     "status": "approved"
+    },
+    "tdWhyPrice": {
+     "text": "门票 {p} 埃镑，符合您的预算",
+     "status": "approved"
+    },
+    "tdWhyFree": {
+     "text": "免费入场",
+     "status": "approved"
+    },
+    "tdWhyDuration": {
+     "text": "耗时 {d}，符合您的时间安排",
+     "status": "approved"
+    },
+    "tdWhyFeatured": {
+     "text": "精选景点",
+     "status": "approved"
+    },
+    "tdWhyTop": {
+     "text": "评分最高的景点之一",
+     "status": "approved"
+    },
+    "tdTotal": {
+     "text": "总计",
      "status": "approved"
     }
    }
@@ -67013,6 +68293,166 @@ window.MG_SEED = {
     "routeOptimized": {
      "text": "ストップの順序を最適化しました",
      "status": "approved"
+    },
+    "tdTitle": {
+     "text": "今日お出かけ？",
+     "status": "approved"
+    },
+    "tdSub": {
+     "text": "3つの質問に答えるだけで、今日のおすすめスポット3選をご提案します",
+     "status": "approved"
+    },
+    "tdStart": {
+     "text": "出かけよう！",
+     "status": "approved"
+    },
+    "tdQPeople": {
+     "text": "何人で行きますか？",
+     "status": "approved"
+    },
+    "tdQBudget": {
+     "text": "1人あたりのチケット予算は？",
+     "status": "approved"
+    },
+    "tdQCity": {
+     "text": "どこへ？",
+     "status": "approved"
+    },
+    "tdQTime": {
+     "text": "時間はどれくらいありますか？",
+     "status": "approved"
+    },
+    "tdAnywhere": {
+     "text": "エジプトのどこでも",
+     "status": "approved"
+    },
+    "tdP1": {
+     "text": "1人",
+     "status": "approved"
+    },
+    "tdP2": {
+     "text": "2人",
+     "status": "approved"
+    },
+    "tdP35": {
+     "text": "3～5人",
+     "status": "approved"
+    },
+    "tdP6": {
+     "text": "6人以上",
+     "status": "approved"
+    },
+    "tdBudgetFree": {
+     "text": "無料のみ",
+     "status": "approved"
+    },
+    "tdBudget100": {
+     "text": "100 EGP未満",
+     "status": "approved"
+    },
+    "tdBudget300": {
+     "text": "100～300 EGP",
+     "status": "approved"
+    },
+    "tdBudget1000": {
+     "text": "300～1000 EGP",
+     "status": "approved"
+    },
+    "tdBudgetAny": {
+     "text": "予算は問わない",
+     "status": "approved"
+    },
+    "tdTime2": {
+     "text": "2時間",
+     "status": "approved"
+    },
+    "tdTimeHalf": {
+     "text": "半日",
+     "status": "approved"
+    },
+    "tdTimeFull": {
+     "text": "1日",
+     "status": "approved"
+    },
+    "tdResults": {
+     "text": "今日のおすすめ",
+     "status": "approved"
+    },
+    "tdWhy": {
+     "text": "なぜここ？",
+     "status": "approved"
+    },
+    "tdCost": {
+     "text": "料金",
+     "status": "approved"
+    },
+    "tdCostUnknown": {
+     "text": "未確認",
+     "status": "approved"
+    },
+    "tdDurationUnknown": {
+     "text": "不明",
+     "status": "approved"
+    },
+    "tdNearby": {
+     "text": "近くのサービス",
+     "status": "approved"
+    },
+    "tdNearbyEmpty": {
+     "text": "ここに登録された近くのサービスはありません",
+     "status": "approved"
+    },
+    "tdAlt": {
+     "text": "別の選択肢",
+     "status": "approved"
+    },
+    "tdRestart": {
+     "text": "最初から",
+     "status": "approved"
+    },
+    "tdNoMatch": {
+     "text": "一致する場所がありません——予算を増やすか、別の県を試してください",
+     "status": "approved"
+    },
+    "tdStep": {
+     "text": "3問中 {n}問目",
+     "status": "approved"
+    },
+    "tdShowResults": {
+     "text": "おすすめを見る",
+     "status": "approved"
+    },
+    "tdWhyGov": {
+     "text": "{gov}にある",
+     "status": "approved"
+    },
+    "tdWhyRating": {
+     "text": "評価 {r}／5",
+     "status": "approved"
+    },
+    "tdWhyPrice": {
+     "text": "チケットは {p} EGP で予算に合います",
+     "status": "approved"
+    },
+    "tdWhyFree": {
+     "text": "入場無料",
+     "status": "approved"
+    },
+    "tdWhyDuration": {
+     "text": "所要時間 {d} で時間に合います",
+     "status": "approved"
+    },
+    "tdWhyFeatured": {
+     "text": "注目のスポット",
+     "status": "approved"
+    },
+    "tdWhyTop": {
+     "text": "評価の高いスポットのひとつ",
+     "status": "approved"
+    },
+    "tdTotal": {
+     "text": "合計",
+     "status": "approved"
     }
    }
   },
@@ -68011,6 +69451,166 @@ window.MG_SEED = {
     "routeOptimized": {
      "text": "Durak sırası optimize edildi",
      "status": "approved"
+    },
+    "tdTitle": {
+     "text": "Bugün çıkmak mı istiyorsun?",
+     "status": "approved"
+    },
+    "tdSub": {
+     "text": "Sadece 3 soru ve bugün için en iyi 3 yeri önereceğiz",
+     "status": "approved"
+    },
+    "tdStart": {
+     "text": "Hadi çıkalım",
+     "status": "approved"
+    },
+    "tdQPeople": {
+     "text": "Kaç kişisiniz?",
+     "status": "approved"
+    },
+    "tdQBudget": {
+     "text": "Kişi başı bilet bütçesi ne kadar?",
+     "status": "approved"
+    },
+    "tdQCity": {
+     "text": "Nerede?",
+     "status": "approved"
+    },
+    "tdQTime": {
+     "text": "Ne kadar zamanın var?",
+     "status": "approved"
+    },
+    "tdAnywhere": {
+     "text": "Mısır'da herhangi bir yer",
+     "status": "approved"
+    },
+    "tdP1": {
+     "text": "Tek başıma",
+     "status": "approved"
+    },
+    "tdP2": {
+     "text": "İki kişi",
+     "status": "approved"
+    },
+    "tdP35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "tdP6": {
+     "text": "6 veya daha fazla",
+     "status": "approved"
+    },
+    "tdBudgetFree": {
+     "text": "Sadece ücretsiz",
+     "status": "approved"
+    },
+    "tdBudget100": {
+     "text": "100 EGP altı",
+     "status": "approved"
+    },
+    "tdBudget300": {
+     "text": "100 – 300 EGP",
+     "status": "approved"
+    },
+    "tdBudget1000": {
+     "text": "300 – 1000 EGP",
+     "status": "approved"
+    },
+    "tdBudgetAny": {
+     "text": "Herhangi bir bütçe",
+     "status": "approved"
+    },
+    "tdTime2": {
+     "text": "2 saat",
+     "status": "approved"
+    },
+    "tdTimeHalf": {
+     "text": "Yarım gün",
+     "status": "approved"
+    },
+    "tdTimeFull": {
+     "text": "Tam gün",
+     "status": "approved"
+    },
+    "tdResults": {
+     "text": "Bugün için önerilerimiz",
+     "status": "approved"
+    },
+    "tdWhy": {
+     "text": "Neden burası?",
+     "status": "approved"
+    },
+    "tdCost": {
+     "text": "Maliyet",
+     "status": "approved"
+    },
+    "tdCostUnknown": {
+     "text": "Doğrulanmadı",
+     "status": "approved"
+    },
+    "tdDurationUnknown": {
+     "text": "Bilinmiyor",
+     "status": "approved"
+    },
+    "tdNearby": {
+     "text": "Yakındaki hizmetler",
+     "status": "approved"
+    },
+    "tdNearbyEmpty": {
+     "text": "Burada kayıtlı yakında hizmet yok",
+     "status": "approved"
+    },
+    "tdAlt": {
+     "text": "Başka bir seçenek",
+     "status": "approved"
+    },
+    "tdRestart": {
+     "text": "Baştan başla",
+     "status": "approved"
+    },
+    "tdNoMatch": {
+     "text": "Eşleşen yer yok — bütçeyi artırın veya başka bir il deneyin",
+     "status": "approved"
+    },
+    "tdStep": {
+     "text": "3 sorudan {n}.",
+     "status": "approved"
+    },
+    "tdShowResults": {
+     "text": "Önerilerimi göster",
+     "status": "approved"
+    },
+    "tdWhyGov": {
+     "text": "{gov} içinde",
+     "status": "approved"
+    },
+    "tdWhyRating": {
+     "text": "{r} / 5 puan",
+     "status": "approved"
+    },
+    "tdWhyPrice": {
+     "text": "bileti {p} EGP ve bütçenize uyuyor",
+     "status": "approved"
+    },
+    "tdWhyFree": {
+     "text": "giriş ücretsiz",
+     "status": "approved"
+    },
+    "tdWhyDuration": {
+     "text": "{d} sürüyor ve zamanınıza uyuyor",
+     "status": "approved"
+    },
+    "tdWhyFeatured": {
+     "text": "öne çıkan bir yer",
+     "status": "approved"
+    },
+    "tdWhyTop": {
+     "text": "en yüksek puanlı yerlerden biri",
+     "status": "approved"
+    },
+    "tdTotal": {
+     "text": "Toplam",
+     "status": "approved"
     }
    }
   },
@@ -69008,6 +70608,166 @@ window.MG_SEED = {
     },
     "routeOptimized": {
      "text": "Ordem das paragens otimizada",
+     "status": "approved"
+    },
+    "tdTitle": {
+     "text": "Queres sair hoje?",
+     "status": "approved"
+    },
+    "tdSub": {
+     "text": "Apenas 3 perguntas e sugeriremos os 3 melhores locais para hoje",
+     "status": "approved"
+    },
+    "tdStart": {
+     "text": "Vamos sair!",
+     "status": "approved"
+    },
+    "tdQPeople": {
+     "text": "Quantas pessoas vão?",
+     "status": "approved"
+    },
+    "tdQBudget": {
+     "text": "Qual é o orçamento de bilhetes por pessoa?",
+     "status": "approved"
+    },
+    "tdQCity": {
+     "text": "Onde?",
+     "status": "approved"
+    },
+    "tdQTime": {
+     "text": "Quanto tempo tens?",
+     "status": "approved"
+    },
+    "tdAnywhere": {
+     "text": "Qualquer lugar no Egito",
+     "status": "approved"
+    },
+    "tdP1": {
+     "text": "Só eu",
+     "status": "approved"
+    },
+    "tdP2": {
+     "text": "Duas pessoas",
+     "status": "approved"
+    },
+    "tdP35": {
+     "text": "3 – 5",
+     "status": "approved"
+    },
+    "tdP6": {
+     "text": "6 ou mais",
+     "status": "approved"
+    },
+    "tdBudgetFree": {
+     "text": "Só grátis",
+     "status": "approved"
+    },
+    "tdBudget100": {
+     "text": "Menos de 100 EGP",
+     "status": "approved"
+    },
+    "tdBudget300": {
+     "text": "100 – 300 EGP",
+     "status": "approved"
+    },
+    "tdBudget1000": {
+     "text": "300 – 1000 EGP",
+     "status": "approved"
+    },
+    "tdBudgetAny": {
+     "text": "Qualquer orçamento",
+     "status": "approved"
+    },
+    "tdTime2": {
+     "text": "2 horas",
+     "status": "approved"
+    },
+    "tdTimeHalf": {
+     "text": "Meio dia",
+     "status": "approved"
+    },
+    "tdTimeFull": {
+     "text": "Um dia inteiro",
+     "status": "approved"
+    },
+    "tdResults": {
+     "text": "As nossas sugestões de hoje para ti",
+     "status": "approved"
+    },
+    "tdWhy": {
+     "text": "Porquê este?",
+     "status": "approved"
+    },
+    "tdCost": {
+     "text": "Custo",
+     "status": "approved"
+    },
+    "tdCostUnknown": {
+     "text": "Não confirmado",
+     "status": "approved"
+    },
+    "tdDurationUnknown": {
+     "text": "Desconhecida",
+     "status": "approved"
+    },
+    "tdNearby": {
+     "text": "Serviços próximos",
+     "status": "approved"
+    },
+    "tdNearbyEmpty": {
+     "text": "Não há serviços próximos registados aqui",
+     "status": "approved"
+    },
+    "tdAlt": {
+     "text": "Outra opção",
+     "status": "approved"
+    },
+    "tdRestart": {
+     "text": "Começar de novo",
+     "status": "approved"
+    },
+    "tdNoMatch": {
+     "text": "Nenhum local correspondente — tente um orçamento maior ou outra província",
+     "status": "approved"
+    },
+    "tdStep": {
+     "text": "Pergunta {n} de 3",
+     "status": "approved"
+    },
+    "tdShowResults": {
+     "text": "Ver as minhas sugestões",
+     "status": "approved"
+    },
+    "tdWhyGov": {
+     "text": "em {gov}",
+     "status": "approved"
+    },
+    "tdWhyRating": {
+     "text": "avaliação de {r} em 5",
+     "status": "approved"
+    },
+    "tdWhyPrice": {
+     "text": "o bilhete custa {p} EGP e cabe no seu orçamento",
+     "status": "approved"
+    },
+    "tdWhyFree": {
+     "text": "entrada gratuita",
+     "status": "approved"
+    },
+    "tdWhyDuration": {
+     "text": "demora {d} e cabe no seu tempo",
+     "status": "approved"
+    },
+    "tdWhyFeatured": {
+     "text": "um local em destaque",
+     "status": "approved"
+    },
+    "tdWhyTop": {
+     "text": "um dos locais melhor avaliados",
+     "status": "approved"
+    },
+    "tdTotal": {
+     "text": "Total",
      "status": "approved"
     }
    }
