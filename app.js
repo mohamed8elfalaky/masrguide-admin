@@ -1061,9 +1061,9 @@ function postLoginErrText(err){
 function setConnStatus(state){
   var el = $('#conn-status');
   if(!el) return;
-  if(state === 'online'){ el.textContent = T('connOnline'); el.style.color = '#15803d'; }
-  else if(state === 'offline'){ el.textContent = T('connOffline'); el.style.color = '#b91c1c'; }
-  else { el.textContent = T('connChecking'); el.style.color = ''; }
+  if(state === 'online'){ el.textContent = T('connOnline'); el.style.color = '#15803d'; el.style.cursor = ''; el.onclick = null; }
+  else if(state === 'offline'){ el.textContent = T('connOffline'); el.style.color = '#b91c1c'; el.style.cursor = 'pointer'; el.title = 'اضغط لإعادة المحاولة'; el.onclick = function(){ location.reload(); }; }
+  else { el.textContent = T('connChecking'); el.style.color = ''; el.style.cursor = ''; el.onclick = null; }
 }
 function bindAuth(){
   $('#btn-login').addEventListener('click', function(){
@@ -3752,7 +3752,12 @@ function boot(){
     return;
   }
   setConnStatus('checking');
+  // If the Firebase SDK imports (gstatic) hang, do not leave the status
+  // stuck on "connecting" forever: after 10s report offline. If the
+  // imports settle later, the .then below still overrides with online.
+  var connTimer = setTimeout(function(){ setConnStatus('offline'); }, 10000);
   initFirebase().then(function(ok){
+    clearTimeout(connTimer);
     if(!ok){ setConnStatus('offline'); return; } // login view stays; login attempts report fbUnavailable
     setConnStatus('online');
     loadLoginSettings();
