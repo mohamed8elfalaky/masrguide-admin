@@ -50244,10 +50244,10 @@ window.MG_SEED = {
     "ar": "منتجع موفنبيك — العين السخنة",
     "en": "Mövenpick Resort El Sokhna"
    },
-   "lat": null,
-   "lng": null,
-   "coordsVerified": "none",
-   "coordsSource": "map.geocode: DISTRICT rel 38 — Returned Ain Sokhna district point only, not the hotel (KM 64 Suez–Zaafarana Road). No coords rather than a wrong point.",
+   "lat": 29.5485937,
+   "lng": 32.3658704,
+   "coordsVerified": "approximate",
+   "coordsSource": "OSM way 254762983 (resort grounds, landuse=grass) — centroid inside resort grounds",
    "address": "Mövenpick Resort El Sokhna, KM 64 Suez–Zaafarana Road, Ain Sokhna, Suez, Egypt",
    "phone": "+20 62 339 0800",
    "phoneSource": "https://www.bayut.eg/mybayut/en/day-use-in-ain-el-sokhna-prices-hotels-beach-resorts/",
@@ -50386,6 +50386,7559 @@ window.MG_SEED = {
    "phoneVerified": true,
    "phoneNote": "hotline",
    "source": "map.geocode FULL_ADDRESS rel 100 — El Ezaby Pharmacy, Luxor Street, Qena (place-level match)"
+  },
+  {
+   "id": "svc-rh-ramada-mansoura",
+   "type": "hotel",
+   "city": "المنصورة",
+   "gov": {
+    "ar": "الدقهلية",
+    "en": "Dakahlia"
+   },
+   "name": {
+    "ar": "فندق رمادا",
+    "en": "Ramada Hotel"
+   },
+   "lat": 31.044884,
+   "lng": 31.351623,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 773668076 — فندق رمادا (Ramada Hotel), شارع الجمهورية, طلخا, الدقهلية (building=hotel)",
+   "address": "شارع الجمهورية, طلخا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/773668076",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-madina-munawara-desouk",
+   "type": "hotel",
+   "city": "دسوق",
+   "gov": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr El Sheikh"
+   },
+   "name": {
+    "ar": "فندق المدينة المنورة",
+    "en": "Al-Madina Al-Munawara Hotel"
+   },
+   "lat": 31.134027,
+   "lng": 30.642262,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 236022000 — فندق المدينة المنورة (Al-Madina Al-Munawara), شارع الخشاب, دسوق, كفر الشيخ (tourism=hotel, 3 stars)",
+   "address": "شارع الخشاب, دسوق",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/236022000",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-alnasr-raselbar",
+   "type": "hotel",
+   "city": "رأس البر",
+   "gov": {
+    "ar": "دمياط",
+    "en": "Damietta"
+   },
+   "name": {
+    "ar": "فندق النصر",
+    "en": "Al Nasr Hotel"
+   },
+   "lat": 31.521884,
+   "lng": 31.841332,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 10899712522 — alnasr hotel, شارع كورنيش النيل, رأس البر, دمياط (tourism=hotel)",
+   "address": "شارع كورنيش النيل, رأس البر",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/10899712522",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-kfc-zagazig",
+   "type": "restaurant",
+   "city": "الزقازيق",
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "name": {
+    "ar": "مطعم كنتاكي — الزقازيق",
+    "en": "KFC — Zagazig"
+   },
+   "lat": 30.592125,
+   "lng": 31.487187,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 14060490895 — كنتاكي (KFC), شارع دكتور طلبه عويضه, الزقازيق, الشرقية",
+   "address": "شارع دكتور طلبه عويضه, الزقازيق",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/14060490895",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-elsharkawy-zagazig",
+   "type": "restaurant",
+   "city": "الزقازيق",
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "name": {
+    "ar": "مطعم الشرقاوى",
+    "en": "El Sharkawy Restaurant"
+   },
+   "lat": 30.586497,
+   "lng": 31.50487,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 2374951201 — مطعم الشرقاوى, شارع عباس الاعصر, الزقازيق, الشرقية",
+   "address": "شارع عباس الاعصر, الزقازيق",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/2374951201",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-gomaa-crepe-zagazig",
+   "type": "restaurant",
+   "city": "الزقازيق",
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "name": {
+    "ar": "مطعم جمعه كريب",
+    "en": "Gomaa Crepe Restaurant"
+   },
+   "lat": 30.588534,
+   "lng": 31.488862,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4658648289 — مطعم جمعه كريب, شارع مؤمن, الزقازيق, الشرقية",
+   "address": "شارع مؤمن, الزقازيق",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4658648289",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-buffalo-zagazig",
+   "type": "restaurant",
+   "city": "الزقازيق",
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "name": {
+    "ar": "بافلو برجر — الزقازيق",
+    "en": "Buffalo Burger — Zagazig"
+   },
+   "lat": 30.587613,
+   "lng": 31.490722,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 14122368564 — Buffalo Burger - Zagazig, شارع الفتح, الزقازيق, الشرقية",
+   "address": "شارع الفتح, الزقازيق",
+   "phone": "19914",
+   "phoneSource": "https://buffaloburger.com/",
+   "phoneVerified": true,
+   "phoneNote": "hotline",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/14122368564",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-fan-elshawy-deyarb",
+   "type": "restaurant",
+   "city": "ديرب نجم",
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "name": {
+    "ar": "مطعم فن الشوي",
+    "en": "The Art of Barbecue Restaurant"
+   },
+   "lat": 30.749562,
+   "lng": 31.45952,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 10065115153 — مطعم فن الشوي, شارع حسني عمره, ديرب نجم, الشرقية",
+   "address": "شارع حسني عمره, ديرب نجم",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/10065115153",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-buffalo-tanta",
+   "type": "restaurant",
+   "city": "طنطا",
+   "gov": {
+    "ar": "الغربية",
+    "en": "Gharbia"
+   },
+   "name": {
+    "ar": "بافلو برجر — طنطا",
+    "en": "Buffalo Burger — Tanta"
+   },
+   "lat": 30.797867,
+   "lng": 30.997548,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 14118563482 — Buffalo Burger - Tanta, شارع الجيش 45, طنطا, الغربية",
+   "address": "شارع الجيش 45, طنطا",
+   "phone": "19914",
+   "phoneSource": "https://buffaloburger.com/",
+   "phoneVerified": true,
+   "phoneNote": "hotline",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/14118563482",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-buffalo-tanta-mall",
+   "type": "restaurant",
+   "city": "طنطا",
+   "gov": {
+    "ar": "الغربية",
+    "en": "Gharbia"
+   },
+   "name": {
+    "ar": "بافلو برجر — مول طنطا",
+    "en": "Buffalo Burger — Tanta Mall"
+   },
+   "lat": 30.842475,
+   "lng": 31.018762,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 14118603016 — Buffalo Burger - Tanta Mall, Sebrbay, Qotour Road, طنطا, الغربية",
+   "address": "Sebrbay, Qotour Road, طنطا",
+   "phone": "19914",
+   "phoneSource": "https://buffaloburger.com/",
+   "phoneVerified": true,
+   "phoneNote": "hotline",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/14118603016",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-tazbeita-mahalla",
+   "type": "restaurant",
+   "city": "المحلة الكبرى",
+   "gov": {
+    "ar": "الغربية",
+    "en": "Gharbia"
+   },
+   "name": {
+    "ar": "مطعم تظبيطه",
+    "en": "Tazbeita Restaurant"
+   },
+   "lat": 30.980859,
+   "lng": 31.172823,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 8022947289 — مطعم تظبيطه (Tazbeita Restaurant), شارع الجلاء, المحلة الكبرى, الغربية",
+   "address": "شارع الجلاء, المحلة الكبرى",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/8022947289",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-buffalo-mansoura-gomhouria",
+   "type": "restaurant",
+   "city": "المنصورة",
+   "gov": {
+    "ar": "الدقهلية",
+    "en": "Dakahlia"
+   },
+   "name": {
+    "ar": "بافلو برجر — المنصورة (الجمهورية)",
+    "en": "Buffalo Burger — Mansoura Gomhouria"
+   },
+   "lat": 31.04572,
+   "lng": 31.354073,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 3116650274 — Buffalo Burger - Mansoura Gomhouria, شارع الجمهورية, المنصورة, الدقهلية",
+   "address": "شارع الجمهورية, المنصورة",
+   "phone": "19914",
+   "phoneSource": "https://buffaloburger.com/",
+   "phoneVerified": true,
+   "phoneNote": "hotline",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/3116650274",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-elbaghl-mansoura",
+   "type": "restaurant",
+   "city": "المنصورة",
+   "gov": {
+    "ar": "الدقهلية",
+    "en": "Dakahlia"
+   },
+   "name": {
+    "ar": "مطاعم البغل الكبرى",
+    "en": "El Baghl El Kobra Restaurants"
+   },
+   "lat": 31.040824,
+   "lng": 31.365127,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 3118641497 — مطاعم البغل الكبرى (El Baghl El Kobra Restaurants), شارع الجلاء, المنصورة, الدقهلية",
+   "address": "شارع الجلاء, المنصورة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/3118641497",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-buffalo-mansoura-gehan",
+   "type": "restaurant",
+   "city": "المنصورة",
+   "gov": {
+    "ar": "الدقهلية",
+    "en": "Dakahlia"
+   },
+   "name": {
+    "ar": "بافلو برجر — المنصورة (جيهان)",
+    "en": "Buffalo Burger — Mansoura Gehan"
+   },
+   "lat": 31.03459,
+   "lng": 31.358325,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 14135001322 — Buffalo Burger - Mansoura Gehan, شارع جيهان السادات, المنصورة, الدقهلية",
+   "address": "شارع جيهان السادات, المنصورة",
+   "phone": "19914",
+   "phoneSource": "https://buffaloburger.com/",
+   "phoneVerified": true,
+   "phoneNote": "hotline",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/14135001322",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-om-kalthoum-mansoura",
+   "type": "restaurant",
+   "city": "المنصورة",
+   "gov": {
+    "ar": "الدقهلية",
+    "en": "Dakahlia"
+   },
+   "name": {
+    "ar": "مطعم ام كلثوم",
+    "en": "Om Kalthoum Restaurant"
+   },
+   "lat": 31.044774,
+   "lng": 31.38784,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 1419948607 — مطعم ام كلثوم, شارع جامعه الدول العربية, المنصورة, الدقهلية (building=yes, name only — no amenity tag)",
+   "address": "شارع جامعه الدول العربية, المنصورة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1419948607",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-abu-sinna-sinbillawin",
+   "type": "restaurant",
+   "city": "السنبلاوين",
+   "gov": {
+    "ar": "الدقهلية",
+    "en": "Dakahlia"
+   },
+   "name": {
+    "ar": "مطعم أبو سنه للمشويات والمأكولات البحرية",
+    "en": "Abu Sinna — Grills & Seafood"
+   },
+   "lat": 30.890401,
+   "lng": 31.456221,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5555433587 — مطعم أبو سنه للمشويات والمأكولات البحرية, شارع صبرى ابو علم, السنبلاوين, الدقهلية",
+   "address": "شارع صبرى ابو علم, السنبلاوين",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/5555433587",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-sheikh-ahmed-shebin",
+   "type": "restaurant",
+   "city": "شبين الكوم",
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "name": {
+    "ar": "الشيخ احمد",
+    "en": "Al Sheikh Ahmed Restaurant"
+   },
+   "lat": 30.549505,
+   "lng": 31.009086,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 11470557170 — الشيخ احمد (Al sheikh ahmed), شارع السراجية, شبين الكوم, المنوفية",
+   "address": "شارع السراجية, شبين الكوم",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/11470557170",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-volcano-berket",
+   "type": "restaurant",
+   "city": "بركة السبع",
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "name": {
+    "ar": "مطعم فولكانو",
+    "en": "Volcano Restaurant"
+   },
+   "lat": 30.633868,
+   "lng": 31.087324,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13621731512 — مطعم فولكانو, شارع بورسعيد, محافظة المنوفية",
+   "address": "شارع بورسعيد, بركة السبع",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/13621731512",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-amo-fouad-10th",
+   "type": "restaurant",
+   "city": "مدينة العاشر من رمضان",
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "name": {
+    "ar": "مطعم عمو فؤاد",
+    "en": "Amo Fouad Restaurant"
+   },
+   "lat": 30.310478,
+   "lng": 31.697253,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 10597039842 — مطعم عمو فؤاد (Amou Faud Restuarant), طريق مصر النور, مدينة العاشر من رمضان, الشرقية",
+   "address": "طريق مصر النور, مدينة العاشر من رمضان",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/10597039842",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-taha-rosetta",
+   "type": "restaurant",
+   "city": "رشيد",
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "name": {
+    "ar": "مطعم طه",
+    "en": "Taha Restaurant"
+   },
+   "lat": 31.405024,
+   "lng": 30.420859,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13148128801 — مطعم طه, شارع الجيش, رشيد, البحيرة",
+   "address": "شارع الجيش, رشيد",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/13148128801",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-pizza-school-kafr",
+   "type": "restaurant",
+   "city": "كفر الدوار",
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "name": {
+    "ar": "مطعم بيتزا سكول",
+    "en": "Pizza School"
+   },
+   "lat": 31.139461,
+   "lng": 30.12603,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 7532817985 — مطعم بيتزا سكول (Pizza school), شارع المستقبل, كفر الدوار, البحيرة",
+   "address": "شارع المستقبل, كفر الدوار",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/7532817985",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-hifive-kafr",
+   "type": "restaurant",
+   "city": "كفر الدوار",
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "name": {
+    "ar": "مطعم هاي فايف للبيتزا الايطالية",
+    "en": "Hi Five Pizza"
+   },
+   "lat": 31.139362,
+   "lng": 30.124001,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 14261074572 — مطعم هاي فايف للبيتزا الايطالية (Pizza hi 5), شارع الحدائق, كفر الدوار, البحيرة",
+   "address": "شارع الحدائق, كفر الدوار",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/14261074572",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-theburger-kafr",
+   "type": "restaurant",
+   "city": "كفر الدوار",
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "name": {
+    "ar": "مطعم ذا برجر",
+    "en": "The Burger Restaurant"
+   },
+   "lat": 31.139633,
+   "lng": 30.123974,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 14261198416 — مطعم ذا برجر (The burger restaurant), شارع الحدائق, كفر الدوار, البحيرة",
+   "address": "شارع الحدائق, كفر الدوار",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/14261198416",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-ohdonuts-kafr",
+   "type": "restaurant",
+   "city": "كفر الدوار",
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "name": {
+    "ar": "مطعم وكافية اوه دونتس",
+    "en": "Oh Donuts"
+   },
+   "lat": 31.139712,
+   "lng": 30.123973,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 14261142887 — مطعم وكافية اوه دونتس (Oh dounts), شارع الحدائق, كفر الدوار, البحيرة",
+   "address": "شارع الحدائق, كفر الدوار",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/14261142887",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-abukhatar-shubra",
+   "type": "restaurant",
+   "city": "شبرا الخيمة",
+   "gov": {
+    "ar": "القليوبية",
+    "en": "Qalyubia"
+   },
+   "name": {
+    "ar": "مطعم أبو خاطر",
+    "en": "Abou Khater Restaurant"
+   },
+   "lat": 30.126176,
+   "lng": 31.293921,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5108363021 — مطعم أبو خاطر (Abou khater), شارع عبد العظيم بكري, شبرا الخيمة, القليوبية",
+   "address": "شارع عبد العظيم بكري, شبرا الخيمة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/5108363021",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-buffalo-raselbar",
+   "type": "restaurant",
+   "city": "رأس البر",
+   "gov": {
+    "ar": "دمياط",
+    "en": "Damietta"
+   },
+   "name": {
+    "ar": "بافلو برجر — رأس البر",
+    "en": "Buffalo Burger — Ras El Bar"
+   },
+   "lat": 31.522199,
+   "lng": 31.839773,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 14125282553 — Buffalo Burger - Ras El-bar, شارع محمد متولي, رأس البر, دمياط",
+   "address": "شارع محمد متولي, رأس البر",
+   "phone": "19914",
+   "phoneSource": "https://buffaloburger.com/",
+   "phoneVerified": true,
+   "phoneNote": "hotline",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/14125282553",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh2-horus-minya",
+   "type": "hotel",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "فندق حورس",
+    "en": "Horus Hotel"
+   },
+   "lat": 28.1155533,
+   "lng": 30.7504572,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 100024703 — Horus, شارع السكه الحديد, الاخصاص, المنيا, 61516, مصر",
+   "address": "شارع السكة الحديد, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/way/100024703"
+  },
+  {
+   "id": "svc-rh2-nefertiti-minya",
+   "type": "hotel",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "فندق نفرتيتي",
+    "en": "Siva Nefertiti Hotel"
+   },
+   "lat": 28.1138628,
+   "lng": 30.7494306,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 178807988 — Siva Nefertiti Hotel, شارع كورنيش النيل, سيد جلال, المنيا, 61516, مصر",
+   "address": "شارع كورنيش النيل, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/way/178807988"
+  },
+  {
+   "id": "svc-rh2-grand-aton-minya",
+   "type": "hotel",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "فندق جراند أتون",
+    "en": "Grand Aton Hotel"
+   },
+   "lat": 28.1136196,
+   "lng": 30.7511855,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 100024735 — Aton, شارع كورنيش النيل, سيد جلال, المنيا, 61516, مصر",
+   "address": "شارع كورنيش النيل, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/way/100024735"
+  },
+  {
+   "id": "svc-rh2-ikhnaton-minya",
+   "type": "hotel",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "فندق إخناتون",
+    "en": "Ikhnaton Hotel"
+   },
+   "lat": 28.0991703,
+   "lng": 30.7590355,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 1892479020 — Ikhnaton Hotel | فندق اخناتون, شارع الحريه, سيد جلال, المنيا, 61512, مصر",
+   "address": "شارع الحرية, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/1892479020"
+  },
+  {
+   "id": "svc-rh2-ibn-khasib-minya",
+   "type": "hotel",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "فندق ابن خصيب",
+    "en": "Ibn Khasib Hotel"
+   },
+   "lat": 28.0969662,
+   "lng": 30.7552796,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5372741521 — Ibn Khasib, شارع محمود حسين, سيد جلال, المنيا, 61512, مصر",
+   "address": "شارع محمود حسين, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/5372741521"
+  },
+  {
+   "id": "svc-rh2-minya-beach-minya",
+   "type": "hotel",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "فندق مينيا بيتش",
+    "en": "Minya Beach Hotel"
+   },
+   "lat": 28.0994894,
+   "lng": 30.7583799,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6182226368 — Minya Beach Hotel, شارع الجمهوريه, سيد جلال, المنيا, 61512, مصر",
+   "address": "شارع الجمهورية, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/6182226368"
+  },
+  {
+   "id": "svc-rh2-minya-univ-minya",
+   "type": "hotel",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "فندق جامعة المنيا",
+    "en": "Minya University Hotel"
+   },
+   "lat": 28.1151959,
+   "lng": 30.7441884,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 962859052 — Minya University Hotel, طريق القاهرة, اسيوط الزراعى, شاكر سيحه, المنيا, 61516, مصر",
+   "address": "طريق القاهرة, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/way/962859052"
+  },
+  {
+   "id": "svc-rh2-assiut-hotel",
+   "type": "hotel",
+   "city": "أسيوط",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "فندق أسيوط",
+    "en": "Assiut Hotel"
+   },
+   "lat": 27.1789455,
+   "lng": 31.1890716,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 2520822582 — أسيوط, شارع محمد فريد, أسيوط, 71511, مصر",
+   "address": "شارع محمد فريد, أسيوط",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/2520822582"
+  },
+  {
+   "id": "svc-rh2-alhussein-asyut",
+   "type": "hotel",
+   "city": "أسيوط",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "فندق الحسين",
+    "en": "Al-Hussein Hotel"
+   },
+   "lat": 27.1807551,
+   "lng": 31.182473,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6137372585 — فندق الحسين, شارع محمد على مكارم, أسيوط, 71516, مصر",
+   "address": "شارع محمد علي مكارم, أسيوط",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/6137372585"
+  },
+  {
+   "id": "svc-rh2-albadr-asyut",
+   "type": "hotel",
+   "city": "أسيوط",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "فندق البدر",
+    "en": "Al Badr Hotel"
+   },
+   "lat": 27.1806151,
+   "lng": 31.1888981,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 10316835977 — Al Badr, شارع السكه الحديد, سابع, أسيوط, 71511, مصر",
+   "address": "شارع السكة الحديد, أسيوط",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/10316835977"
+  },
+  {
+   "id": "svc-rh2-agyad-asyut",
+   "type": "hotel",
+   "city": "أسيوط",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "فندق أجياد",
+    "en": "Agyad Hotel"
+   },
+   "lat": 27.1796725,
+   "lng": 31.1853202,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13321815608 — Agyad, شارع النور, سادس, أسيوط, 71511, مصر",
+   "address": "شارع النور, أسيوط",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13321815608"
+  },
+  {
+   "id": "svc-rh2-amoun-asyut",
+   "type": "hotel",
+   "city": "أسيوط",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "فندق آمون",
+    "en": "Amoun Hotel"
+   },
+   "lat": 27.1808487,
+   "lng": 31.1872214,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13326423601 — Amoun, شارع بين الجناين, سادس, أسيوط, 71511, مصر",
+   "address": "شارع بين الجناين, أسيوط",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13326423601"
+  },
+  {
+   "id": "svc-rh2-univ-guesthouse-asyut",
+   "type": "hotel",
+   "city": "أسيوط",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "دار ضيافة الجامعة — أسيوط",
+    "en": "University Guest House — Asyut"
+   },
+   "lat": 27.1887498,
+   "lng": 31.1722029,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4192304192 — University Guest House, طريق اسوان الزراعى الغربى, أسيوط, 71515, مصر",
+   "address": "طريق أسيوط الزراعي الغربي, أسيوط",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/4192304192"
+  },
+  {
+   "id": "svc-rh2-elsalam-sohag",
+   "type": "hotel",
+   "city": "سوهاج",
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "name": {
+    "ar": "فندق السلام — سوهاج",
+    "en": "El Salam Hotel — Sohag"
+   },
+   "lat": 26.5502233,
+   "lng": 31.6999617,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6133229185 — فندق السلام, شارع المحطة, مازن, سوهاج, 82629, مصر",
+   "address": "شارع المحطة, سوهاج",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/6133229185"
+  },
+  {
+   "id": "svc-rh2-dahab-sohag",
+   "type": "hotel",
+   "city": "سوهاج",
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "name": {
+    "ar": "فندق دهب — سوهاج",
+    "en": "Dahab Hotel — Sohag"
+   },
+   "lat": 26.5511421,
+   "lng": 31.7000784,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5250772521 — فندق دهب, حارة بولس, الكبش, سوهاج, 82629, مصر",
+   "address": "حارة بولس, سوهاج",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/5250772521"
+  },
+  {
+   "id": "svc-rh2-alandalus-sohag",
+   "type": "hotel",
+   "city": "سوهاج",
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "name": {
+    "ar": "فندق الأندلس — سوهاج",
+    "en": "Al Andalus Hotel — Sohag"
+   },
+   "lat": 26.5507538,
+   "lng": 31.6990896,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4575796894 — فندق الاندلس, شارع المحطة, مازن, سوهاج, 82629, مصر",
+   "address": "شارع المحطة, سوهاج",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/4575796894"
+  },
+  {
+   "id": "svc-rh2-merit-amun-sohag",
+   "type": "hotel",
+   "city": "سوهاج",
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "name": {
+    "ar": "فندق ميريت آمون",
+    "en": "Merit Amun Hotel"
+   },
+   "lat": 26.5592661,
+   "lng": 31.7087548,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13414360116 — فندق ميريت امون, طريق سوهاج, اخميم, ناصر, سوهاج, 82516, مصر",
+   "address": "طريق سوهاج, سوهاج",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13414360116"
+  },
+  {
+   "id": "svc-rh2-alfanar-azur-sohag",
+   "type": "hotel",
+   "city": "سوهاج",
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "name": {
+    "ar": "فندق الفنار أزور",
+    "en": "Alfanar Azur Hotel"
+   },
+   "lat": 26.5482505,
+   "lng": 31.7027272,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13319214302 — Alfanar Azur, شارع كورنيش النيل, ابراهيم فرج, سوهاج, 82629, مصر",
+   "address": "شارع كورنيش النيل, سوهاج",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13319214302"
+  },
+  {
+   "id": "svc-rh2-aman-palace-sohag",
+   "type": "hotel",
+   "city": "سوهاج",
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "name": {
+    "ar": "فندق أمان بالاس",
+    "en": "Aman Palace Hotel"
+   },
+   "lat": 26.551407,
+   "lng": 31.7002838,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13320380801 — Aman Palace Hotel, حارة بولس, الكبش, سوهاج, 82629, مصر",
+   "address": "حارة بولس, سوهاج",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13320380801"
+  },
+  {
+   "id": "svc-rh2-makkah-qena",
+   "type": "hotel",
+   "city": "قنا",
+   "gov": {
+    "ar": "قنا",
+    "en": "Qena"
+   },
+   "name": {
+    "ar": "فندق مكة — قنا",
+    "en": "Makkah Hotel — Qena"
+   },
+   "lat": 26.1607663,
+   "lng": 32.7250108,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13313726404 — فندق مكة, شارع الجمهوريه, قنا, مصر",
+   "address": "شارع الجمهورية, قنا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13313726404"
+  },
+  {
+   "id": "svc-rh2-dream-qena",
+   "type": "hotel",
+   "city": "قنا",
+   "gov": {
+    "ar": "قنا",
+    "en": "Qena"
+   },
+   "name": {
+    "ar": "فندق دريم — قنا",
+    "en": "Dream Hotel — Qena"
+   },
+   "lat": 26.1611979,
+   "lng": 32.7258809,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13313723721 — Dream Hotel, شارع الجمهوريه, قنا, مصر",
+   "address": "شارع الجمهورية, قنا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13313723721"
+  },
+  {
+   "id": "svc-rh2-grand-qena",
+   "type": "hotel",
+   "city": "قنا",
+   "gov": {
+    "ar": "قنا",
+    "en": "Qena"
+   },
+   "name": {
+    "ar": "فندق جراند — قنا",
+    "en": "Grand Hotel — Qena"
+   },
+   "lat": 26.1606424,
+   "lng": 32.7247858,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13313724811 — Grand Hotel, شارع الجمهوريه, قنا, مصر",
+   "address": "شارع الجمهورية, قنا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13313724811"
+  },
+  {
+   "id": "svc-rh2-elyasmene-qena",
+   "type": "hotel",
+   "city": "قنا",
+   "gov": {
+    "ar": "قنا",
+    "en": "Qena"
+   },
+   "name": {
+    "ar": "فندق الياسمين — قنا",
+    "en": "El Yasmene Hotel — Qena"
+   },
+   "lat": 26.1589486,
+   "lng": 32.7226577,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13316555301 — El Yasmene, شارع 23 يوليو, قنا, مصر",
+   "address": "شارع 23 يوليو, قنا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13316555301"
+  },
+  {
+   "id": "svc-rh2-kfc-benisuef",
+   "type": "restaurant",
+   "city": "بني سويف",
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "name": {
+    "ar": "كنتاكي — بني سويف",
+    "en": "KFC — Beni Suef"
+   },
+   "lat": 29.0788119,
+   "lng": 31.0996572,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4487414589 — KFC, شارع بورسعيد, المرماح بحرى, بنى سويف, 62515, مصر",
+   "address": "شارع بورسعيد, بني سويف",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/4487414589"
+  },
+  {
+   "id": "svc-rh2-alajmi-benisuef",
+   "type": "restaurant",
+   "city": "بني سويف",
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "name": {
+    "ar": "مطعم العجمي",
+    "en": "Al-Ajmi Restaurant"
+   },
+   "lat": 29.0757626,
+   "lng": 31.1020047,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5531838622 — مطعم العجمي, شارع 23 يوليو, المولد النبوى, بنى سويف, 62515, مصر",
+   "address": "شارع 23 يوليو, بني سويف",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/5531838622"
+  },
+  {
+   "id": "svc-rh2-albakry-benisuef",
+   "type": "restaurant",
+   "city": "بني سويف",
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "name": {
+    "ar": "مطعم كشري البكري",
+    "en": "Koshari Al-Bakry"
+   },
+   "lat": 29.0811886,
+   "lng": 31.1031844,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13646165501 — مطعم كشرى البكرى, شارع حسن, مقبل, بنى سويف, 62515, مصر",
+   "address": "شارع حسن, بني سويف",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13646165501"
+  },
+  {
+   "id": "svc-rh2-aldimashqi-benisuef",
+   "type": "restaurant",
+   "city": "بني سويف",
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "name": {
+    "ar": "مطعم الدمشقي",
+    "en": "Al-Dimashqi Restaurant"
+   },
+   "lat": 29.0683664,
+   "lng": 31.1018431,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5531828523 — مطعم الدمشقي, شارع محمد محمد عرفه, الجزيرة بحرى, بنى سويف, 62513, مصر",
+   "address": "شارع محمد محمد عرفة, بني سويف",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/5531828523"
+  },
+  {
+   "id": "svc-rh2-oozy-benisuef",
+   "type": "restaurant",
+   "city": "بني سويف",
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "name": {
+    "ar": "مطعم أوزي",
+    "en": "Oozy Restaurant"
+   },
+   "lat": 29.0705346,
+   "lng": 31.0987069,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5473052722 — مطعم أوزي, شارع الشهيد وليد حسام الدين يحيي, الجزيرة بحرى, بنى سويف, 62513, مصر",
+   "address": "شارع الشهيد وليد حسام الدين يحيى, بني سويف",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/5473052722"
+  },
+  {
+   "id": "svc-rh2-italiano-benisuef",
+   "type": "restaurant",
+   "city": "بني سويف",
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "name": {
+    "ar": "مطعم إيتاليانو",
+    "en": "Italiano Restaurant"
+   },
+   "lat": 29.0783513,
+   "lng": 31.1035371,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4492364794 — Italiano, شارع محمود كامل, مقبل, بنى سويف, 62515, مصر",
+   "address": "شارع محمود كامل, بني سويف",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/4492364794"
+  },
+  {
+   "id": "svc-rh2-friends-benisuef",
+   "type": "restaurant",
+   "city": "بني سويف",
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "name": {
+    "ar": "مطعم فريندز",
+    "en": "Friends Restaurant"
+   },
+   "lat": 29.0783902,
+   "lng": 31.1033819,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4492364793 — فريندز, شارع اسماعيل, مقبل, بنى سويف, 62515, مصر",
+   "address": "شارع إسماعيل, بني سويف",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/4492364793"
+  },
+  {
+   "id": "svc-rh2-alhalawani-benisuef",
+   "type": "restaurant",
+   "city": "بني سويف",
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "name": {
+    "ar": "مطعم الحلواني",
+    "en": "El Halawani Restaurant"
+   },
+   "lat": 29.0807891,
+   "lng": 31.1030594,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4492365190 — الحلواني, شارع ابو المجد, مقبل, بنى سويف, 62515, مصر",
+   "address": "شارع أبو المجد, بني سويف",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/4492365190"
+  },
+  {
+   "id": "svc-rh2-kazameeza-benisuef",
+   "type": "restaurant",
+   "city": "بني سويف",
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "name": {
+    "ar": "مطعم كذا ميزة",
+    "en": "Kaza Meeza Restaurant"
+   },
+   "lat": 29.0817093,
+   "lng": 31.0908438,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4487157292 — كذا ميزة, شارع الإمام الشافعى, المرماح قبلى, بنى سويف, 62514, مصر",
+   "address": "شارع الإمام الشافعي, بني سويف",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/4487157292"
+  },
+  {
+   "id": "svc-rh2-belcanto-benisuef",
+   "type": "restaurant",
+   "city": "بني سويف",
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "name": {
+    "ar": "مطعم بيل كانتو",
+    "en": "Bel Canto Restaurant"
+   },
+   "lat": 29.0712481,
+   "lng": 31.1023515,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5531838623 — Bel Canto, شارع الجيار, المولد النبوى, بنى سويف, 62513, مصر",
+   "address": "شارع الجيار, بني سويف",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/5531838623"
+  },
+  {
+   "id": "svc-rh2-awlad-geneidy-benisuef",
+   "type": "restaurant",
+   "city": "بني سويف",
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "name": {
+    "ar": "مطعم أولاد جنيدي",
+    "en": "Awlad Geneidy"
+   },
+   "lat": 29.0717491,
+   "lng": 31.1089884,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 10943568479 — اولاد جنيدي, شارع عبدالسلام عارف, مساكن الشرطة العسكرية, الجزيرة بحرى, بنى سويف, 62513, مصر",
+   "address": "شارع عبد السلام عارف, بني سويف",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/10943568479"
+  },
+  {
+   "id": "svc-rh2-sultan-elsham-benisuef",
+   "type": "restaurant",
+   "city": "بني سويف",
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "name": {
+    "ar": "مطعم سلطان الشام",
+    "en": "Sultan ElSham Restaurant"
+   },
+   "lat": 29.0675245,
+   "lng": 31.1085205,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13605593801 — سلطان الشام, شارع المستشار جنيدي الوكيل, الجزيرة بحرى, بنى سويف, 62513, مصر",
+   "address": "شارع المستشار جنيدي الوكيل, بني سويف",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13605593801"
+  },
+  {
+   "id": "svc-rh2-mcdonalds-minya",
+   "type": "restaurant",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "ماكدونالدز — المنيا",
+    "en": "McDonald's — Minya"
+   },
+   "lat": 28.1134969,
+   "lng": 30.7501252,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13911370672 — ماكدونالدز, شارع 21, سيد جلال, المنيا, 61516, مصر",
+   "address": "شارع 21, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13911370672"
+  },
+  {
+   "id": "svc-rh2-burgerking-minya",
+   "type": "restaurant",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "برجر كنج — المنيا",
+    "en": "Burger King — Minya"
+   },
+   "lat": 28.1133419,
+   "lng": 30.7502454,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13911370673 — Burger King, شارع كورنيش النيل, سيد جلال, المنيا, 61516, مصر",
+   "address": "شارع كورنيش النيل, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13911370673"
+  },
+  {
+   "id": "svc-rh2-orkeed-minya",
+   "type": "restaurant",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "مطعم أوركيد",
+    "en": "Orkeed Restaurant"
+   },
+   "lat": 28.11124,
+   "lng": 30.75137,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5612252223 — Orkeed Restaurant, شارع كورنيش النيل, سيد جلال, المنيا, 61516, مصر",
+   "address": "شارع كورنيش النيل, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/5612252223"
+  },
+  {
+   "id": "svc-rh2-bondoaa-minya",
+   "type": "restaurant",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "مطعم بندقة للمشويات",
+    "en": "Bondo'aa — Grills"
+   },
+   "lat": 28.1084338,
+   "lng": 30.7514904,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 1889173614 — Bondo'aa, شارع طه حسين, سيد جلال, المنيا, 61516, مصر",
+   "address": "شارع طه حسين, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/1889173614"
+  },
+  {
+   "id": "svc-rh2-crepiano-minya",
+   "type": "restaurant",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "مطعم كريبيانو",
+    "en": "Crepiano"
+   },
+   "lat": 28.1068165,
+   "lng": 30.7522328,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6177248044 — Crepiano, شارع طه حسين, سيد جلال, المنيا, 61516, مصر",
+   "address": "شارع طه حسين, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/6177248044"
+  },
+  {
+   "id": "svc-rh2-tweety-minya",
+   "type": "restaurant",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "تويتي فاست فود",
+    "en": "Tweety Fast Food"
+   },
+   "lat": 28.1068155,
+   "lng": 30.7521449,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 1889173574 — Tweety fast food, شارع طه حسين, سيد جلال, المنيا, 61516, مصر",
+   "address": "شارع طه حسين, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/1889173574"
+  },
+  {
+   "id": "svc-rh2-titanic-minya",
+   "type": "restaurant",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "مطعم تيتانيك",
+    "en": "Titanic Restaurant"
+   },
+   "lat": 28.1019073,
+   "lng": 30.758153,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13514638402 — Titanic, شارع كورنيش النيل, سيد جلال, المنيا, 61516, مصر",
+   "address": "شارع كورنيش النيل, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13514638402"
+  },
+  {
+   "id": "svc-rh2-cboat-minya",
+   "type": "restaurant",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "مطعم سي بوت",
+    "en": "C-Boat Restaurant"
+   },
+   "lat": 28.101963,
+   "lng": 30.7581059,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13514638601 — C-Boat, شارع كورنيش النيل, سيد جلال, المنيا, 61516, مصر",
+   "address": "شارع كورنيش النيل, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13514638601"
+  },
+  {
+   "id": "svc-rh2-mermaid-minya",
+   "type": "restaurant",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "مطعم ميرميد",
+    "en": "Mermaid Restaurant"
+   },
+   "lat": 28.1020055,
+   "lng": 30.7580748,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13514640301 — Mermaid Restaurant, شارع كورنيش النيل, سيد جلال, المنيا, 61516, مصر",
+   "address": "شارع كورنيش النيل, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13514640301"
+  },
+  {
+   "id": "svc-rh2-setelsham-minya",
+   "type": "restaurant",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "مطعم ست الشام",
+    "en": "Set El Sham"
+   },
+   "lat": 28.1171952,
+   "lng": 30.7404682,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13608738011 — set el sham, شارع كليه الاداب, شاكر سيحه, المنيا, 61516, مصر",
+   "address": "شارع كلية الآداب, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13608738011"
+  },
+  {
+   "id": "svc-rh2-freeka-minya",
+   "type": "restaurant",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "مطعم فريكة",
+    "en": "Freeka"
+   },
+   "lat": 28.1017243,
+   "lng": 30.7542643,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13911370678 — Freeka, شارع بورسعيد, سيد جلال, المنيا, 61512, مصر",
+   "address": "شارع بورسعيد, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13911370678"
+  },
+  {
+   "id": "svc-rh2-kazameeza-minya",
+   "type": "restaurant",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "مطعم كذا ميزة — المنيا",
+    "en": "Kaza Meeza Restaurant — Minya"
+   },
+   "lat": 28.1164412,
+   "lng": 30.7692584,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 1176542031 — مطعم كذا ميزة, الشرفا - نزلة حسين, المنيا, 61516, مصر",
+   "address": "الشرفا — نزلة حسين, المنيا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/way/1176542031"
+  },
+  {
+   "id": "svc-rh2-pronto-asyut",
+   "type": "restaurant",
+   "city": "أسيوط",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "مطعم برونتو",
+    "en": "Pronto Restaurant"
+   },
+   "lat": 27.1880973,
+   "lng": 31.1923082,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 2315239325 — Pronto, شارع صلاح الدين الايوبى, أسيوط, 71525, مصر",
+   "address": "شارع صلاح الدين الأيوبي, أسيوط",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/2315239325"
+  },
+  {
+   "id": "svc-rh2-fatatri-zaim-asyut",
+   "type": "restaurant",
+   "city": "أسيوط",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "فطاطري الزعيم وحواوشي",
+    "en": "Fatatri El Za'im"
+   },
+   "lat": 27.1770238,
+   "lng": 31.1848571,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4842408421 — فطاطري الزعيم وحواوشي, شارع سعد زغلول, سادس, أسيوط, 71511, مصر",
+   "address": "شارع سعد زغلول, أسيوط",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/4842408421"
+  },
+  {
+   "id": "svc-rh2-alazhar-sandwich-asyut",
+   "type": "restaurant",
+   "city": "أسيوط",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "ساندوتش الأزهر",
+    "en": "Al-Azhar Sandwich"
+   },
+   "lat": 27.1789601,
+   "lng": 31.1869744,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4842427121 — ساندوتش الأزهر, شارع سعد زغلول, أسيوط, 71511, مصر",
+   "address": "شارع سعد زغلول, أسيوط",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/4842427121"
+  },
+  {
+   "id": "svc-rh2-aboammar-asyut",
+   "type": "restaurant",
+   "city": "أسيوط",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "كشري أبو عمار",
+    "en": "Abo Ammar Koshari"
+   },
+   "lat": 27.1833648,
+   "lng": 31.1754969,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5334408622 — كشري ابو عمار, شارع الجامعه, الخامسة, أسيوط, 71515, مصر",
+   "address": "شارع الجامعة, أسيوط",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/5334408622"
+  },
+  {
+   "id": "svc-rh2-alshabrawy-asyut",
+   "type": "restaurant",
+   "city": "أسيوط",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "الشبراوي",
+    "en": "Alshabrawy"
+   },
+   "lat": 27.1846966,
+   "lng": 31.1753817,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5334429921 — الشبراوي, شارع الجامعه, سادس, أسيوط, 71515, مصر",
+   "address": "شارع الجامعة, أسيوط",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/5334429921"
+  },
+  {
+   "id": "svc-rh2-almadina2-asyut",
+   "type": "restaurant",
+   "city": "أسيوط",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "كشري المدينة ٢",
+    "en": "Koshary Al Madina 2"
+   },
+   "lat": 27.2090671,
+   "lng": 31.1942442,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 10776024447 — كشري المدينة ٢, شارع الملجأ, مدينه الفتح, الناصرية, أسيوط, 71785, مصر",
+   "address": "شارع الملجأ, أسيوط",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/10776024447"
+  },
+  {
+   "id": "svc-rh2-kamouna-asyut",
+   "type": "restaurant",
+   "city": "أسيوط",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "مطعم كمونة",
+    "en": "Kamouna"
+   },
+   "lat": 27.1853266,
+   "lng": 31.1782574,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13322682709 — Kamouna, شارع محمد على مكارم, سادس, أسيوط, 71516, مصر",
+   "address": "شارع محمد علي مكارم, أسيوط",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13322682709"
+  },
+  {
+   "id": "svc-rh2-buffalo-asyut",
+   "type": "restaurant",
+   "city": "أسيوط",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "بافلو برجر — أسيوط",
+    "en": "Buffalo Burger — Asyut"
+   },
+   "lat": 27.191965,
+   "lng": 31.185561,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 14107267295 — Buffalo Burger - Assiut, شارع احمد على علوبه, أسيوط, 71525, مصر",
+   "address": "شارع أحمد علي علوبة, أسيوط",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/14107267295"
+  },
+  {
+   "id": "svc-rh2-sheikh-hassan-manqabad",
+   "type": "restaurant",
+   "city": "منقباد",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "مطعم الشيخ حسن — فول وطعمية",
+    "en": "Sheikh Hassan — Foul & Ta'ameya"
+   },
+   "lat": 27.206671,
+   "lng": 31.1039767,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4558822389 — مطعم الشيخ حسن - فول وطعمية, شارع الوحدة المحلية بمنقباد, أسيوط, 71754, مصر",
+   "address": "شارع الوحدة المحلية بمنقباد, منقباد",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/4558822389"
+  },
+  {
+   "id": "svc-rh2-hawawshi-qena",
+   "type": "restaurant",
+   "city": "قنا",
+   "gov": {
+    "ar": "قنا",
+    "en": "Qena"
+   },
+   "name": {
+    "ar": "حواوشي الإسكندراني",
+    "en": "Hawawshi El Eskandarani"
+   },
+   "lat": 26.1600635,
+   "lng": 32.7232468,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5784657051 — حواوشي الاسكندراني, شارع الجمهوريه, قنا, مصر",
+   "address": "شارع الجمهورية, قنا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/5784657051"
+  },
+  {
+   "id": "svc-rh2-hassanein-qena",
+   "type": "restaurant",
+   "city": "قنا",
+   "gov": {
+    "ar": "قنا",
+    "en": "Qena"
+   },
+   "name": {
+    "ar": "حسنين للمأكولات السورية",
+    "en": "Hassanein Syrian Food"
+   },
+   "lat": 26.1624608,
+   "lng": 32.7258303,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 8450217944 — حسنين للمأكولات السوريه, شارع المحطة, قنا, مصر",
+   "address": "شارع المحطة, قنا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/8450217944"
+  },
+  {
+   "id": "svc-rh2-rezo-qena",
+   "type": "restaurant",
+   "city": "قنا",
+   "gov": {
+    "ar": "قنا",
+    "en": "Qena"
+   },
+   "name": {
+    "ar": "مطعم ريزو",
+    "en": "Rezo"
+   },
+   "lat": 26.1615269,
+   "lng": 32.7264013,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13313724815 — Rezo, شارع الجمهوريه, قنا, مصر",
+   "address": "شارع الجمهورية, قنا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/13313724815"
+  },
+  {
+   "id": "svc-rh2-shaaban-sadfa",
+   "type": "restaurant",
+   "city": "صدفا",
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "name": {
+    "ar": "مطعم شعبان",
+    "en": "Shaaban Restaurant"
+   },
+   "lat": 26.9367993,
+   "lng": 31.4065646,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5134667536 — مطعم شعبان, طريق اسوان الزراعى الغربى, مدينه صدفا, سوهاج, 71751, مصر",
+   "address": "طريق أسوان الزراعي الغربي, صدفا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "listingLevel": "free",
+   "source": "https://www.openstreetmap.org/node/5134667536"
+  },
+  {
+   "id": "svc-rixos-sharm",
+   "type": "hotel",
+   "city": "شرم الشيخ",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "ريكسوس شرم الشيخ",
+    "en": "Rixos Sharm El Sheikh"
+   },
+   "lat": 28.0289539,
+   "lng": 34.4388187,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 303546240 — Rixos Sharm El Sheikh, طريق السلام, النبق, خليج نبق, جنوب سيناء, 46921, مصر",
+   "address": "طريق السلام, النبق, خليج نبق",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/303546240",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-four-seasons-sharm",
+   "type": "hotel",
+   "city": "شرم الشيخ",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "منتجع فورسيزونز شرم الشيخ",
+    "en": "Four Seasons Resort Sharm El Sheikh"
+   },
+   "lat": 27.9565827,
+   "lng": 34.3927207,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap relation 12249529 — Four Seasons Sharm, شارع الشيخ زايد, النبق, خليج القرش, شرم الشيخ, رأس أم سد, جنوب سيناء, 46921, مصر",
+   "address": "شارع الشيخ زايد, النبق, خليج القرش",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/relation/12249529",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-steigenberger-alcazar-sharm",
+   "type": "hotel",
+   "city": "شرم الشيخ",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "شتيجنبرجر ألكازار شرم الشيخ",
+    "en": "Steigenberger Alcazar Sharm El Sheikh"
+   },
+   "lat": 28.0611892,
+   "lng": 34.433541,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5603948727 — Steigenberger Alcazar, طريق السلام, النبق, خليج نبق, جنوب سيناء, 46921, مصر",
+   "address": "طريق السلام, النبق, خليج نبق",
+   "phone": "+20 69 3710 950",
+   "phoneSource": "https://www.steigenberger.com/en/hotels/all-hotels/egypt/sharm-el-sheikh/steigenberger-alcazar",
+   "phoneVerified": true,
+   "phoneNote": "hotel direct",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/5603948727",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-baron-resort-sharm",
+   "type": "hotel",
+   "city": "شرم الشيخ",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "بارون ريزورت شرم الشيخ",
+    "en": "Baron Resort Sharm El Sheikh"
+   },
+   "lat": 27.9721705,
+   "lng": 34.4203386,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 788156074 — Baron Resort Sharm el Sheikh, Baron Boulvard, النبق, رأس نصراني, شرم الشيخ, رأس أم سد, جنوب سيناء, 46921, مصر",
+   "address": "Baron Boulevard, النبق, رأس نصراني",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/788156074",
+   "listingLevel": "free",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Approach_%40_Baron_Resort%2C_Sharm_El_Sheikh%2C_Egypt.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Approach_%40_Baron_Resort%2C_Sharm_El_Sheikh%2C_Egypt.jpg/500px-Approach_%40_Baron_Resort%2C_Sharm_El_Sheikh%2C_Egypt.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Approach_@_Baron_Resort,_Sharm_El_Sheikh,_Egypt.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "author": "timparkinson"
+   }
+  },
+  {
+   "id": "svc-movenpick-sharm",
+   "type": "hotel",
+   "city": "شرم الشيخ",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "موفنبيك شرم الشيخ",
+    "en": "Mövenpick Resort Sharm El Sheikh"
+   },
+   "lat": 27.9135608,
+   "lng": 34.3401511,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap relation 12204073 — Mövenpick Resort Sharm el Sheikh, طريق السلام, Neema Bay, Naama Bay, شرم الشيخ, رأس أم سد, جنوب سيناء, 46619, مصر",
+   "address": "طريق السلام, Naama Bay",
+   "phone": "+20 69 360 0081",
+   "phoneSource": "https://movenpick.accor.com/en/africa/egypt/sharm-el-sheikh/resort-sharm-el-sheikh.html",
+   "phoneVerified": true,
+   "phoneNote": "hotel direct",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/relation/12204073",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-maritim-jolie-ville-sharm",
+   "type": "hotel",
+   "city": "شرم الشيخ",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "ماريتيم جولي فيل شرم الشيخ",
+    "en": "Maritim Jolie Ville Resort Sharm El Sheikh"
+   },
+   "lat": 27.9116454,
+   "lng": 34.3233445,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 185274596 — Maritim Jolie Ville Resort, شارع سلطان قابوس, Neema Bay, Naama Bay, شرم الشيخ, رأس أم سد, جنوب سيناء, 46911, مصر",
+   "address": "شارع سلطان قابوس, Naama Bay",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/185274596",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-safir-sharm-waterfalls",
+   "type": "hotel",
+   "city": "شرم الشيخ",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "سفير شرم ووترفولز",
+    "en": "Safir Sharm Waterfalls Resort"
+   },
+   "lat": 27.8557843,
+   "lng": 34.3152527,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 99376243 — Safir Sharm Waterfalls Resort, شارع الفنار, Hadabat Om Al Sayed, برج, شرم الشيخ, رأس أم سد, جنوب سيناء, 46619, مصر",
+   "address": "شارع الفنار, Hadabat Om Al Sayed",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/99376243",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-hyatt-regency-sharm",
+   "type": "hotel",
+   "city": "شرم الشيخ",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "حياة ريجنسي شرم الشيخ",
+    "en": "Hyatt Regency Sharm El Sheikh"
+   },
+   "lat": 27.91697,
+   "lng": 34.3498156,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 25687905 — فندق حياة ريجنسي, طريق السلام, Neema Bay, Naama Bay, شرم الشيخ, رأس أم سد, جنوب سيناء, 46628, مصر",
+   "address": "طريق السلام, Naama Bay",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/25687905",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-ritz-carlton-sharm",
+   "type": "hotel",
+   "city": "شرم الشيخ",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "ريتز كارلتون شرم الشيخ",
+    "en": "The Ritz-Carlton Sharm El Sheikh"
+   },
+   "lat": 27.8663025,
+   "lng": 34.3201881,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 99430294 — ريتز كارلتون, شارع صلاح طاهر, Hadabat Om Al Sayed, برج, شرم الشيخ, رأس أم سد, جنوب سيناء, 46619, مصر",
+   "address": "شارع صلاح طاهر, Hadabat Om Al Sayed",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/99430294",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-le-meridien-dahab",
+   "type": "hotel",
+   "city": "دهب",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "لو ميريديان دهب",
+    "en": "Le Méridien Dahab Resort"
+   },
+   "lat": 28.4696175,
+   "lng": 34.4772351,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 7667065504 — Le Méridien Dahab Resort, شارع التحرير, مدينه دهب, Medina, دهب, جنوب سيناء, 46617, مصر",
+   "address": "شارع التحرير, دهب",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/7667065504",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-swiss-inn-dahab",
+   "type": "hotel",
+   "city": "دهب",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "سويس إن دهب",
+    "en": "Swiss Inn Resort Dahab"
+   },
+   "lat": 28.4807068,
+   "lng": 34.4940693,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 443889517 — Swiss Inn Resort Dahab, شارع التحرير, مدينه دهب, Medina, دهب, جنوب سيناء, 46617, مصر",
+   "address": "شارع التحرير, دهب",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/443889517",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-tropitel-dahab-oasis",
+   "type": "hotel",
+   "city": "دهب",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "تروبيتل دهب أواسيس",
+    "en": "Tropitel Dahab Oasis"
+   },
+   "lat": 28.5515856,
+   "lng": 34.5174124,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 1008204509 — تروبيتل دهب اواسيز, طريق السلام, عصلة, دهب, جنوب سيناء, 45214, مصر",
+   "address": "طريق السلام, عصلة, دهب",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1008204509",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-jaz-dahabeya",
+   "type": "hotel",
+   "city": "دهب",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "جاز دهبية",
+    "en": "Jaz Dahabeya"
+   },
+   "lat": 28.4801968,
+   "lng": 34.4904174,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 683440374 — Jaz Dahabeya, شارع التحرير, مدينه دهب, Medina, دهب, جنوب سيناء, 46617, مصر",
+   "address": "شارع التحرير, دهب",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/683440374",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-coral-coast-dahab",
+   "type": "hotel",
+   "city": "دهب",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "كورال كوست دهب",
+    "en": "Coral Coast Hotel Dahab"
+   },
+   "lat": 28.5035393,
+   "lng": 34.5198316,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 33755093 — Coral Coast Hotel, شارع المنيل, عصلة, دهب, جنوب سيناء, 45214, مصر",
+   "address": "شارع المنيل, عصلة, دهب",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/33755093",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-porto-sokhna",
+   "type": "hotel",
+   "city": "العين السخنة",
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "name": {
+    "ar": "بورتو السخنة بيتش ريزورت",
+    "en": "Porto Sokhna Beach Resort"
+   },
+   "lat": 29.437716,
+   "lng": 32.4778779,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 307003058 — بورتو السخنة, طريق العين السخنه, الزعفرانه, السويس, 43552, مصر",
+   "address": "طريق العين السخنة, الزعفرانة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/307003058",
+   "listingLevel": "free",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Egypt_Porto_Sokhna.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Egypt_Porto_Sokhna.jpg/500px-Egypt_Porto_Sokhna.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egypt_Porto_Sokhna.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Rebeccananonof"
+   }
+  },
+  {
+   "id": "svc-stella-di-mare-sea-club",
+   "type": "hotel",
+   "city": "العين السخنة",
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "name": {
+    "ar": "ستيلا دي ماري سي كلوب العين السخنة",
+    "en": "Stella Di Mare Sea Club Ain Sokhna"
+   },
+   "lat": 29.6711338,
+   "lng": 32.3551983,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 1917052942 — فندق استيلا دي ماري نادي البحر, طريق السويس, العين السخنه الجانبي, Ain Sokhna, السويس, مصر",
+   "address": "طريق السويس, العين السخنة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/1917052942",
+   "listingLevel": "free",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Stella_Di_Mare_Sea_Club_Hotel_-_Poolside_-_panoramio.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Stella_Di_Mare_Sea_Club_Hotel_-_Poolside_-_panoramio.jpg/500px-Stella_Di_Mare_Sea_Club_Hotel_-_Poolside_-_panoramio.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stella_Di_Mare_Sea_Club_Hotel_-_Poolside_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "Tammer Salem"
+   }
+  },
+  {
+   "id": "svc-grand-stella-di-mare",
+   "type": "hotel",
+   "city": "العين السخنة",
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "name": {
+    "ar": "جراند ستيلا دي ماري",
+    "en": "Grand Stella Di Mare"
+   },
+   "lat": 29.6718276,
+   "lng": 32.3574172,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4881073625 — فندق غراند استيلا دي ماري, طريق السويس, العين السخنه الجانبي, Ain Sokhna, السويس, مصر",
+   "address": "طريق السويس, العين السخنة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4881073625",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-fanar-de-luna",
+   "type": "hotel",
+   "city": "العين السخنة",
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "name": {
+    "ar": "فنار دي لونا ريزورت",
+    "en": "Fanar de Luna Resort"
+   },
+   "lat": 29.3016213,
+   "lng": 32.6006439,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13067732928 — Fanar de Luna Resort, طريق العين السخنه, الزعفرانه, Mountain View Sokhna 1, السويس, مصر",
+   "address": "طريق العين السخنة, الزعفرانة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/13067732928",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-cancun-sokhna",
+   "type": "hotel",
+   "city": "العين السخنة",
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "name": {
+    "ar": "كانكون السخنة",
+    "en": "Cancun Sokhna Resort"
+   },
+   "lat": 29.2849503,
+   "lng": 32.6033633,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 1243685912 — كانكون, طريق العين السخنه, الزعفرانه, Mountain View Sokhna 1, السويس, مصر",
+   "address": "طريق العين السخنة, الزعفرانة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1243685912",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-hotel-de-la-poste-portsaid",
+   "type": "hotel",
+   "city": "بورسعيد",
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "name": {
+    "ar": "فندق دي لا بوست بورسعيد",
+    "en": "Hotel De La Poste Port Said"
+   },
+   "lat": 31.2628239,
+   "lng": 32.3103358,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6150551985 — Hotel De La Poste, شارع محمد مرسى, ابراهيم حسنين, سيريا, بورسعيد, 42529, مصر",
+   "address": "شارع محمد مرسى, بورسعيد",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/6150551985",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-new-continental-portsaid",
+   "type": "hotel",
+   "city": "بورسعيد",
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "name": {
+    "ar": "فندق الكونتيننتال الجديد بورسعيد",
+    "en": "The New Continental Hotel Port Said"
+   },
+   "lat": 31.2612616,
+   "lng": 32.3092056,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4769001026 — The New Continental Hotel, شارع الجمهوريه, ابراهيم حسنين, سيريا, بورسعيد, 42529, مصر",
+   "address": "شارع الجمهورية, بورسعيد",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4769001026",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-riviera-portsaid",
+   "type": "hotel",
+   "city": "بورسعيد",
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "name": {
+    "ar": "فندق ريفيرا بورسعيد",
+    "en": "Riviera Hotel Port Said"
+   },
+   "lat": 31.2597196,
+   "lng": 32.3062854,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 1182110109 — فندق ريفيرا, شارع الطور, ابراهيم حسنين, سيريا, بورسعيد, 42531, مصر",
+   "address": "شارع الطور, بورسعيد",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1182110109",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-tiba-qantara",
+   "type": "hotel",
+   "city": "القنطرة غرب",
+   "gov": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia"
+   },
+   "name": {
+    "ar": "فندق طيبة القنطرة غرب",
+    "en": "Tiba Hotel El Qantara West"
+   },
+   "lat": 30.8548875,
+   "lng": 32.3113155,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5134665952 — فندق طيبة, شارع التحرير, القنطرة غرب, الإسماعيلية, 41524, مصر",
+   "address": "شارع التحرير, القنطرة غرب",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/5134665952",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-marjan-fayed",
+   "type": "hotel",
+   "city": "فايد",
+   "gov": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia"
+   },
+   "name": {
+    "ar": "فندق المرجان فايد",
+    "en": "El Marjan Hotel Fayed"
+   },
+   "lat": 30.3043776,
+   "lng": 32.3316851,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4710639490 — فندق المرجان, طريق بورسعيد, قناه السويس, مدينه فايد, أبو زيد حسن, الإسماعيلية, 41617, مصر",
+   "address": "طريق بورسعيد, فايد",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4710639490",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-tolip-fayed",
+   "type": "hotel",
+   "city": "فايد",
+   "gov": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia"
+   },
+   "name": {
+    "ar": "فندق توليب فايد",
+    "en": "Tolip Fayed Hotel"
+   },
+   "lat": 30.3980121,
+   "lng": 32.3088065,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4401851495 — فندق توليب فايد الجيش, طريق بورسعيد, قناه السويس, مدينه فايد, أبو زيد حسن, الإسماعيلية, 41617, مصر",
+   "address": "طريق بورسعيد, فايد",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4401851495",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-red-sea-suez",
+   "type": "hotel",
+   "city": "السويس",
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "name": {
+    "ar": "فندق البحر الأحمر السويس",
+    "en": "Red Sea Hotel Suez"
+   },
+   "lat": 29.9472149,
+   "lng": 32.5707592,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5195251521 — فندق رد سى, شارع الزهراء, مساكن هيئة قناة السويس, السويس, 43522, مصر",
+   "address": "شارع الزهراء, السويس",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/5195251521",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-hilton-taba",
+   "type": "hotel",
+   "city": "طابا",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "هيلتون طابا",
+    "en": "Hilton Taba Resort & Nelson Village"
+   },
+   "lat": 29.4907429,
+   "lng": 34.8998784,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 99868515 — Hilton Taba Resort & Nelson Village, طريق نويبع, طابا, مدينه طابا, طابا, جنوب سيناء, 46621, مصر",
+   "address": "طريق نويبع, طابا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/99868515",
+   "listingLevel": "free",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Hilton_Taba.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Hilton_Taba.JPG/500px-Hilton_Taba.JPG",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hilton_Taba.JPG",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "author": "NYC2TLV"
+   }
+  },
+  {
+   "id": "svc-movenpick-taba",
+   "type": "hotel",
+   "city": "طابا",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "موفنبيك طابا",
+    "en": "Mövenpick Resort Taba"
+   },
+   "lat": 29.4912826,
+   "lng": 34.8950612,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 99868522 — Mövenpick Taba, طريق نويبع, طابا, مدينه طابا, طابا, جنوب سيناء, مصر",
+   "address": "طريق نويبع, طابا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/99868522",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-strand-beach-taba-heights",
+   "type": "hotel",
+   "city": "طابا",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "ستراند بيتش طابا هايتس",
+    "en": "Strand Beach & Golf Resort Taba Heights"
+   },
+   "lat": 29.3797724,
+   "lng": 34.8023139,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 92969195 — Strand Beach & Golf Resort, Promenade, مدينه طابا, Taba Heights, جنوب سيناء, مصر",
+   "address": "Promenade, Taba Heights",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/92969195",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-swisscare-nuweiba",
+   "type": "hotel",
+   "city": "نويبع",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "سويس كير نويبع ريزورت",
+    "en": "Swisscare Nuweiba Resort Hotel"
+   },
+   "lat": 28.9956874,
+   "lng": 34.6839795,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 292932084 — Swisscare Nuweiba Resort Hotel, 5, شارع نويبع, واسط, نويبع, جنوب سيناء, 46618, مصر",
+   "address": "شارع نويبع, نويبع",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/292932084",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-ciao-nuweiba",
+   "type": "hotel",
+   "city": "نويبع",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "فندق تشاو نويبع",
+    "en": "Ciao Hotel Nuweiba"
+   },
+   "lat": 29.012841,
+   "lng": 34.6834743,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 1072627131 — Ciao Hotel, شارع نويبع, واسط, نويبع, جنوب سيناء, 46618, مصر",
+   "address": "شارع نويبع, نويبع",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/1072627131",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-hilton-nuweiba-coral",
+   "type": "hotel",
+   "city": "نويبع",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "منتجع مرجان هيلتون نويبع",
+    "en": "Hilton Nuweiba Coral Resort"
+   },
+   "lat": 28.9776166,
+   "lng": 34.6760169,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 25285112 — منتجع مرجان هيلتون نويبع, شارع نويبع, واسط, نويبع, جنوب سيناء, 46618, مصر",
+   "address": "شارع نويبع, نويبع",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/25285112",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-daniella-catherine",
+   "type": "hotel",
+   "city": "سانت كاترين",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "فندق دانييلا سانت كاترين",
+    "en": "Daniella Hotel Saint Catherine"
+   },
+   "lat": 28.5646191,
+   "lng": 33.951286,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 264473067 — فندق دانيلا, طريق منطقه الشاميه, القديسة كاترين, جنوب سيناء, 46616, مصر",
+   "address": "طريق منطقة الشامية, سانت كاترين",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/264473067",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-abu-ali-sharm",
+   "type": "restaurant",
+   "city": "شرم الشيخ",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "مطعم أبو علي شرم الشيخ",
+    "en": "Abu Ali Restaurant Sharm El Sheikh"
+   },
+   "lat": 27.9418085,
+   "lng": 34.3814656,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 1230789427 — ابو على, شارع الشيخ زايد, النبق, خليج القرش, شرم الشيخ, رأس أم سد, جنوب سيناء, 46921, مصر",
+   "address": "شارع الشيخ زايد, النبق, خليج القرش",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1230789427",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-felucca-sharm",
+   "type": "restaurant",
+   "city": "شرم الشيخ",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "مطعم فلوكا شرم الشيخ",
+    "en": "Felucca Restaurant Sharm El Sheikh"
+   },
+   "lat": 27.9420032,
+   "lng": 34.3854882,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 1230789441 — مطعم فلوكا, شارع الشيخ زايد, النبق, خليج القرش, شرم الشيخ, رأس أم سد, جنوب سيناء, 46921, مصر",
+   "address": "شارع الشيخ زايد, النبق, خليج القرش",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1230789441",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-sahraya-sharm",
+   "type": "restaurant",
+   "city": "شرم الشيخ",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "مطعم سهراية شرم الشيخ",
+    "en": "Sahraya Restaurant Sharm El Sheikh"
+   },
+   "lat": 27.8845197,
+   "lng": 34.2975997,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 9418929817 — حاتم مطعم سهرايه, شارع الموقف, شرم الشيخ, رأس أم سد, جنوب سيناء, 46614, مصر",
+   "address": "شارع الموقف, شرم الشيخ",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/9418929817",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-blue-star-dahab",
+   "type": "restaurant",
+   "city": "دهب",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "مطعم بلو ستار دهب",
+    "en": "Blue Star Restaurant Dahab"
+   },
+   "lat": 28.5729634,
+   "lng": 34.5373915,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 10702670501 — مطعم بلو ستار, طريق السلام, دهب, جنوب سيناء, مصر",
+   "address": "طريق السلام, دهب",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/10702670501",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-shader-el-samak-dahab",
+   "type": "restaurant",
+   "city": "دهب",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "مطعم شادر السمك دهب",
+    "en": "Shader El Samak Restaurant Dahab"
+   },
+   "lat": 28.4906761,
+   "lng": 34.5152263,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 12959857101 — مطعم شادر السمك, شارع المشربيه, مدينه دهب, مشربة, دهب, جنوب سيناء, 55555, مصر",
+   "address": "شارع المشربية, دهب",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/12959857101",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-portsaid-restaurant-dahab",
+   "type": "restaurant",
+   "city": "دهب",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "مطعم بورسعيد دهب",
+    "en": "Portsaid Restaurant Dahab"
+   },
+   "lat": 28.4927926,
+   "lng": 34.515918,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4359241696 — Portsaid restaurant, شارع المشربيه, مشربة, دهب, جنوب سيناء, 55555, مصر",
+   "address": "شارع المشربية, دهب",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4359241696",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-ralphs-bakery-dahab",
+   "type": "restaurant",
+   "city": "دهب",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "مخبز رالف الألماني دهب",
+    "en": "Ralph's German Bakery Dahab"
+   },
+   "lat": 28.4887545,
+   "lng": 34.5148695,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 9697096417 — Ralph's German Bakery, شارع المشربيه, مدينه دهب, مشربة, دهب, جنوب سيناء, 55555, مصر",
+   "address": "شارع المشربية, دهب",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/9697096417",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-hadramout-ismailia",
+   "type": "restaurant",
+   "city": "الإسماعيلية",
+   "gov": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia"
+   },
+   "name": {
+    "ar": "مطعم حضرموت الإسماعيلية",
+    "en": "Hadramout Restaurant Ismailia"
+   },
+   "lat": 30.5863948,
+   "lng": 32.257381,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 9261518464 — مطعم حضرموت, شارع ترعه بورسعيد, الإسماعيلية, 41511, مصر",
+   "address": "شارع ترعة بورسعيد, الإسماعيلية",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/9261518464",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-hassan-abu-ali-ismailia",
+   "type": "restaurant",
+   "city": "الإسماعيلية",
+   "gov": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia"
+   },
+   "name": {
+    "ar": "حسن أبو علي للمأكولات البحرية",
+    "en": "Hassan Abu Ali Seafood Restaurant Ismailia"
+   },
+   "lat": 30.5867066,
+   "lng": 32.2609446,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4716966890 — حسن أبو على للمأكولات البحرية, شارع ثروت, الإسماعيلية, 41511, مصر",
+   "address": "شارع ثروت, الإسماعيلية",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4716966890",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-arous-el-bahr-suez",
+   "type": "restaurant",
+   "city": "السويس",
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "name": {
+    "ar": "مطعم عروس البحر السويس",
+    "en": "Arous El Bahr Restaurant Suez"
+   },
+   "lat": 29.9564722,
+   "lng": 32.5407337,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4787164324 — مطعم عروس البحر, طريق الكورنيش, القلزم, السويس, 43211, مصر",
+   "address": "طريق الكورنيش, السويس",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4787164324",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-el-swesy-suez",
+   "type": "restaurant",
+   "city": "السويس",
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "name": {
+    "ar": "مطعم أسماك السويسي",
+    "en": "El Swesy Seafood Restaurant Suez"
+   },
+   "lat": 29.9639332,
+   "lng": 32.5563724,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 7539191250 — El swesy seafood restaurant-مطعم اسماك السويسي, 298, شارع 23 يوليو, حى الرياض, القلزم, السويس, 43511, مصر",
+   "address": "298 شارع 23 يوليو, حي الرياض, السويس",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/7539191250",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-abu-haneen-sokhna",
+   "type": "restaurant",
+   "city": "العين السخنة",
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "name": {
+    "ar": "مطعم أبو حنين للأسماك",
+    "en": "Abu Haneen Fresh Fish Restaurant Ain Sokhna"
+   },
+   "lat": 29.3522316,
+   "lng": 32.5827751,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 14311753801 — Abu haneen fresh fish and resturant ( Egyptian brake fasting ), Parking H5, السويس, مصر",
+   "address": "Parking H5, طريق العين السخنة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/14311753801",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-ravenna-sokhna",
+   "type": "restaurant",
+   "city": "العين السخنة",
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "name": {
+    "ar": "مطعم وكافيه رافينا",
+    "en": "Ravenna Cafe & Restaurant Ain Sokhna"
+   },
+   "lat": 29.3256077,
+   "lng": 32.5977624,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13408851101 — Ravenna Cafe & Restaurant, طريق العين السخنه, الزعفرانه, Mountain View Sokhna 1, السويس, مصر",
+   "address": "طريق العين السخنة, الزعفرانة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/13408851101",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-hekaya-portsaid",
+   "type": "restaurant",
+   "city": "بورسعيد",
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "name": {
+    "ar": "مطعم حكاية بورسعيد",
+    "en": "Hekaya Restaurant Port Said"
+   },
+   "lat": 31.2612138,
+   "lng": 32.271372,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 97838013 — مطعم حكايه, شارع العبور, الزهور, مساكن ٥٠٠٠, بورسعيد, 42615, مصر",
+   "address": "شارع العبور, الزهور, بورسعيد",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/97838013",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-shorouk-portsaid",
+   "type": "restaurant",
+   "city": "بورسعيد",
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "name": {
+    "ar": "مطعم شروق بورسعيد",
+    "en": "Shorouk Restaurant Port Said"
+   },
+   "lat": 31.2698106,
+   "lng": 32.2648545,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 8944574835 — مطعم شروق, شارع محمد حسن المناخلي, الزهور, مساكن ٥٠٠٠, بورسعيد, 42615, مصر",
+   "address": "شارع محمد حسن المناخلي, الزهور, بورسعيد",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/8944574835",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-mohamed-salem-catherine",
+   "type": "restaurant",
+   "city": "سانت كاترين",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "مطعم محمد سالم سانت كاترين",
+    "en": "Mohamed Salem Restaurant Saint Catherine"
+   },
+   "lat": 28.5599005,
+   "lng": 33.9468579,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 266620645 — مطعم محمد سالم, طريق الطور, سانت كاترين, القديسة كاترين, جنوب سيناء, 46616, مصر",
+   "address": "طريق الطور, سانت كاترين",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/266620645",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h01",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق ماريوت القاهرة",
+    "en": "Cairo Marriott Hotel & Omar Khayyam Casino"
+   },
+   "lat": 30.0568203,
+   "lng": 31.2244824,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 213182648 — ماريوت القاهرة, 16, شارع زكريا رزق, الجزيره, القاهرة, 11211, مصر",
+   "address": "شارع زكريا رزق، الجزيره، القاهرة",
+   "phone": "+20 2 27283000",
+   "phoneSource": "https://www.marriott.com/en-us/hotels/caieg-cairo-marriott-hotel-and-omar-khayyam-casino/overview/",
+   "phoneVerified": true,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/213182648",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Cairo_Marriott_Hotel.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Cairo_Marriott_Hotel.jpg/960px-Cairo_Marriott_Hotel.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairo_Marriott_Hotel.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "timsdad"
+   },
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h02",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق كمبينسكي النيل القاهرة",
+    "en": "Kempinski Nile Hotel Cairo"
+   },
+   "lat": 30.0387215,
+   "lng": 31.2308501,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap relation 10736855 — فندق كمبنسكي النيل القاهرة, 12, شارع الامير سيف الدين, جاردن سيتى, القاهرة, 11241, مصر; Wikidata Q63384061 coords 30.038755, 31.230601 agree within ~25 m",
+   "address": "شارع الامير سيف الدين، جاردن سيتى، باب اللوق، القاهرة",
+   "phone": "+20 2 27980000",
+   "phoneSource": "https://www.kempinski.com/en/nile-hotel",
+   "phoneVerified": true,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/relation/10736855",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h03",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق سميراميس إنتركونتيننتال القاهرة",
+    "en": "InterContinental Cairo Semiramis"
+   },
+   "lat": 30.0428649,
+   "lng": 31.2322607,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 768018735 — إنتركونتيننتال سميراميس, شارع كمال الدين حسين, قصر الدوباره, القاهرة, 11519, مصر",
+   "address": "شارع كمال الدين حسين، قصر الدوباره، باب اللوق، القاهرة",
+   "phone": "+20 2 27988000",
+   "phoneSource": "https://www.ihg.com/intercontinental/hotels/us/en/cairo/croha/hoteldetail",
+   "phoneVerified": true,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/768018735",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Cairo_-_Garden_City_-_Semiramis_InterContinental_Cairo.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Cairo_-_Garden_City_-_Semiramis_InterContinental_Cairo.JPG/960px-Cairo_-_Garden_City_-_Semiramis_InterContinental_Cairo.JPG",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairo_-_Garden_City_-_Semiramis_InterContinental_Cairo.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Daniel Mayer"
+   },
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h04",
+   "type": "hotel",
+   "city": "الجيزة",
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "name": {
+    "ar": "فندق مينا هاوس",
+    "en": "Marriott Mena House, Cairo"
+   },
+   "lat": 29.9858579,
+   "lng": 31.1327491,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 7666925600 — Marriott Mena House, Cairo, 6, طريق القاهرة, الاسكندرية الصحراوي, كفرة نصار, الجيزة, 12556, مصر",
+   "address": "Cairo، طريق القاهرة، الاسكندرية الصحراوي، كوم الأخضر، كفرة نصار، الجيزة",
+   "phone": "+20 2 33773222",
+   "phoneSource": "https://www.marriott.com/en-us/hotels/caimn-marriott-mena-house-cairo/overview/",
+   "phoneVerified": true,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/7666925600",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/2._Mena_House_Hotel_1_C.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/2._Mena_House_Hotel_1_C.jpg/960px-2._Mena_House_Hotel_1_C.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2._Mena_House_Hotel_1_C.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "Gerhard Haubold"
+   },
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h05",
+   "type": "hotel",
+   "city": "الجيزة",
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "name": {
+    "ar": "فندق شتيجنبرجر الأهرامات",
+    "en": "Steigenberger Pyramids Hotel"
+   },
+   "lat": 29.9938693,
+   "lng": 31.1252611,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 1181891972 — Steigenberger Pyramids Cairo, طريق القاهرة, الاسكندرية الصحراوي, كفرة نصار, الجيزة, 12556, مصر",
+   "address": "طريق القاهرة، الاسكندرية الصحراوي، كفرة نصار، الجيزة",
+   "phone": "+20 2 25993999",
+   "phoneSource": "https://hrewards.com/en/steigenberger-pyramids-cairo",
+   "phoneVerified": true,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/1181891972",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h06",
+   "type": "hotel",
+   "city": "الجيزة",
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "name": {
+    "ar": "فندق فورسيزونز فيرست ريزيدنس",
+    "en": "Four Seasons Hotel Cairo at The First Residence"
+   },
+   "lat": 30.0241863,
+   "lng": 31.2172562,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap relation 19531723 — فور سيزونز, شارع الرائد راويه عطيه, الدقى, الجيزة, 11555, مصر (Four Seasons First Residence, Dokki, Giza)",
+   "address": "شارع الرائد راويه عطيه، الدقى، الجيزة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/relation/19531723",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h07",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق فيرمونت نايل سيتي",
+    "en": "Fairmont Nile City"
+   },
+   "lat": 30.0719545,
+   "lng": 31.2278767,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 273246248 — Fairmont Nile City Hotel, Cairo, شارع كورنيش النيل, السبتية, القاهرة, 11631, مصر",
+   "address": "Cairo، شارع كورنيش النيل، السبتيه، السبتية، القاهرة",
+   "phone": "+20 2 24619494",
+   "phoneSource": "https://www.fairmont.com/en/hotels/cairo/fairmont-nile-city.html",
+   "phoneVerified": true,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/273246248",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Fairmont_Nile_City_Exterior.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Fairmont_Nile_City_Exterior.jpg/960px-Fairmont_Nile_City_Exterior.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fairmont_Nile_City_Exterior.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "OmarMFaroukk"
+   },
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h08",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق سوفيتيل كايرو داون تاون",
+    "en": "Sofitel Cairo Downtown"
+   },
+   "lat": 30.0654238,
+   "lng": 31.228192,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 97937694 — فندق سوفيتل كايرو داون تاون, 1191, شارع كورنيش النيل, السبتية, القاهرة, 11221, مصر; OSM reverse-geocode of Wikidata Q62068054 (Conrad Cairo) coords 30.065482, 31.22764 returns this Sofitel — the 1191 Corniche property is now Sofitel",
+   "address": "شارع كورنيش النيل، سوق العصر، السبتية، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/97937694",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h09",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق هيلتون رمسيس",
+    "en": "Ramses Hilton"
+   },
+   "lat": 30.0505484,
+   "lng": 31.2318298,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap relation 19531749 — Ramses Hilton, 1115, شارع الغلال, بولاق, القاهرة, 12344, مصر",
+   "address": "شارع الغلال، شركس، بولاق، القاهرة",
+   "phone": "+20 2 25777444",
+   "phoneSource": "https://www.hilton.com/en/hotels/cairhtw-ramses-hilton/",
+   "phoneVerified": true,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/relation/19531749",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Ramses_Hilton_2021.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ramses_Hilton_2021.jpg/960px-Ramses_Hilton_2021.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramses_Hilton_2021.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Marsupium"
+   },
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h10",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق لو ميريديان مطار القاهرة",
+    "en": "Le Méridien Cairo Airport"
+   },
+   "lat": 30.1137185,
+   "lng": 31.3953464,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 3887776725 — Le Méridien Cairo Airport, الهبوط, القاهرة, 11351, مصر",
+   "address": "الهبوط، القاهرة",
+   "phone": "+20 2 22659600",
+   "phoneSource": "https://www.marriott.com/en-us/hotels/caiam-le-meridien-cairo-airport/overview/",
+   "phoneVerified": true,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/3887776725",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h11",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق إنتركونتيننتال سيتي ستارز",
+    "en": "InterContinental Cairo Citystars"
+   },
+   "lat": 30.0724962,
+   "lng": 31.3472887,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 284336566 — فندق إنتركونتننتال, شارع عمر بن الخطاب, مدينة نصر, القاهرة, 11391, مصر; Wikidata Q111400595 coords 30.07232, 31.3473 agree within ~20 m",
+   "address": "شارع عمر بن الخطاب، مساكن المهندسين، مدينة نصر، القاهرة",
+   "phone": "+20 2 24800100",
+   "phoneSource": "https://www.ihg.com/intercontinental/hotels/us/en/cairo/crohc/hoteldetail",
+   "phoneVerified": true,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/284336566",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h12",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق هوليداي إن سيتي ستارز",
+    "en": "Holiday Inn Cairo Citystars"
+   },
+   "lat": 30.0738016,
+   "lng": 31.3439109,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 284336559 — فندق هوليداي إن, امتداد شارع مكرم عبيد, مدينة نصر, القاهرة, 10506, مصر (Holiday Inn Cairo Citystars)",
+   "address": "امتداد شارع مكرم عبيد، مساكن المهندسين، مدينة نصر، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/284336559",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h13",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق هوليداي إن المعادي",
+    "en": "Holiday Inn Cairo Maadi"
+   },
+   "lat": 29.9610003,
+   "lng": 31.2482246,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 305528992 — Holiday Inn Maadi Cairo, 29A, شارع حسين احمد عثمان, معادي الخبيري, القاهرة, 11431, مصر",
+   "address": "29A، شارع حسين احمد عثمان، معادي الخبيري، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/305528992",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h14",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق جي دبليو ماريوت القاهرة",
+    "en": "JW Marriott Hotel Cairo"
+   },
+   "lat": 30.0720694,
+   "lng": 31.4346965,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 353489222 — JW Marriott Hotel Cairo, الطريق الدائري, مدينة ميراج, مدينة القاهرة الجديدة, القاهرة, 11528, مصر",
+   "address": "الطريق الدائري، مدينة ميراج، مدينة القاهرة الجديدة، القاهرة",
+   "phone": "+20 2 24115588",
+   "phoneSource": "https://www.marriott.com/en-us/hotels/caijw-jw-marriott-hotel-cairo/overview/",
+   "phoneVerified": true,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/353489222",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h15",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق دوسيت ثاني ليك فيو القاهرة",
+    "en": "Dusit Thani LakeView Cairo"
+   },
+   "lat": 30.0261004,
+   "lng": 31.4544339,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 198679735 (tourism/hotel) — Dusit Thani Hotel, شارع التسعين الجنوبي الجانبى, مدينة القاهرة الجديدة, القاهرة, 11853, مصر; Wikidata Q111400593 coords 30.02553, 31.45608 (same resort grounds)",
+   "address": "شارع التسعين الجنوبي الجانبى، القطاع الثانى، مدينة القاهرة الجديدة، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/198679735",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h16",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق رينيسانس ميراج سيتي القاهرة",
+    "en": "Renaissance Cairo Mirage City Hotel"
+   },
+   "lat": 30.074631,
+   "lng": 31.4394323,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4612718896 — فندق رينيسانس كورت يارد, محور عباس العقاد, مدينة ميراج, مدينة القاهرة الجديدة, القاهرة, 11865, مصر; Wikidata Q111400598 (Renaissance Cairo Mirage City Hotel) coords 30.07465, 31.43943 agree within ~2 m — the OSM Arabic name is a garbled rendering of the same property",
+   "address": "محور عباس العقاد، مدينة ميراج، مدينة القاهرة الجديدة، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/4612718896",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h17",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق رويال مكسيم بالاس كمبينسكي",
+    "en": "Royal Maxim Palace Kempinski"
+   },
+   "lat": 30.0603804,
+   "lng": 31.419057,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 375519597 — Royal Maxim Palace Kempinski, شارع 9, مدينة القاهرة الجديدة, القاهرة, 11528, مصر",
+   "address": "شارع 9، مدينة القاهرة الجديدة، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/375519597",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h18",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق شتيجنبرجر التحرير القاهرة",
+    "en": "Steigenberger Hotel El Tahrir Cairo"
+   },
+   "lat": 30.047163,
+   "lng": 31.2355616,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 505207330 — Steigenberger Hotel El Tahrir Cairo, 2, شارع شمبليون, الأزبكية, القاهرة, 11956, مصر; Wikidata Q47429618 coords 30.047318, 31.235665 agree within ~20 m",
+   "address": "شارع شمبليون، الإسماعيلية، الأزبكية، القاهرة",
+   "phone": "+20 2 25750777",
+   "phoneSource": "https://hrewards.com/en/steigenberger-hotel-el-tahrir-cairo",
+   "phoneVerified": true,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/505207330",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h19",
+   "type": "hotel",
+   "city": "6 أكتوبر",
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "name": {
+    "ar": "فندق هيلتون بيراميدز جولف",
+    "en": "Hilton Pyramids Golf"
+   },
+   "lat": 29.963,
+   "lng": 31.0443997,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 98575613 — Hilton Pyramids Golf, طريق الواحات, السادس من أكتوبر, الجيزة, 33660, مصر; Wikidata Q41300192 coords 29.9638056, 31.0451389 (same resort)",
+   "address": "طريق الواحات، بلوك 3، قرية جاردينيا بارك، السادس من أكتوبر، الجيزة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/98575613",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h20",
+   "type": "hotel",
+   "city": "العاصمة الإدارية الجديدة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق سانت ريجيس الماسة",
+    "en": "The St. Regis Almasa"
+   },
+   "lat": 30.0061842,
+   "lng": 31.7232747,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 661381377 — فندق سانت ريجيس الماسة، القاهرة, محور الشيخ محمد بن زايد الشمالى, العاصمة الجديدة, القاهرة, 11845, مصر",
+   "address": "محور الشيخ محمد بن زايد الشمالى، العاصمة الجديدة، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/661381377",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h21",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق والدورف أستوريا هليوبوليس",
+    "en": "Waldorf Astoria Cairo Heliopolis"
+   },
+   "lat": 30.1071834,
+   "lng": 31.3660454,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 34206875 — Waldorf Astoria Cairo Heliopolis, شارع الشهيد سيد زكريا خليل, شيراتون, القاهرة, 11736, مصر",
+   "address": "شارع الشهيد سيد زكريا خليل، شيراتون، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/34206875",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h22",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق هيلتون هليوبوليس",
+    "en": "Hilton Cairo Heliopolis"
+   },
+   "lat": 30.1062196,
+   "lng": 31.3645596,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 183820456 — Hilton Cairo Heliopolis, شارع العروبه, مصر الجديدة, القاهرة, 11311, مصر",
+   "address": "شارع العروبه، مساكن صقر قريش، مصر الجديدة، القاهرة",
+   "phone": "+20 2 22677730",
+   "phoneSource": "https://www.hilton.com/en/hotels/caihehi-hilton-cairo-heliopolis/",
+   "phoneVerified": true,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/183820456",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h23",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق سونستا تاور القاهرة",
+    "en": "Sonesta Hotel Tower & Casino Cairo"
+   },
+   "lat": 30.0788657,
+   "lng": 31.3175932,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 34208695 — فندق وكازينو سونيستا, 3, شارع الطيران, مدينة نصر, القاهرة, 11765, مصر",
+   "address": "شارع الطيران، مدينة نصر، القاهرة",
+   "phone": "+20 2 22641111",
+   "phoneSource": "https://www.sonesta.com/hotels/egy002-sonesta-hotel-tower-casino-cairo",
+   "phoneVerified": true,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/34208695",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h24",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق تريومف لكشري القاهرة",
+    "en": "Triumph Luxury Hotel"
+   },
+   "lat": 30.0039584,
+   "lng": 31.4011998,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap relation 15021690 — Triumph Luxury Hotel, شارع البطل عادل القرش, مدينة القاهرة الجديدة, القاهرة, 11936, مصر",
+   "address": "شارع البطل عادل القرش، المشتل، مدينة القاهرة الجديدة، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/relation/15021690",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h25",
+   "type": "hotel",
+   "city": "6 أكتوبر",
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "name": {
+    "ar": "فندق نوفوتيل 6 أكتوبر",
+    "en": "Novotel Cairo 6th of October"
+   },
+   "lat": 29.9965261,
+   "lng": 30.9687805,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap relation 9042752 — فندق نوفوتيل, شارع جامعه مصر, السادس من أكتوبر, الجيزة, 12568, مصر; Wikidata Q111400713 coords 29.99672, 30.96891 agree within ~25 m; OSM reverse-geocode of Wikidata coords returns نوفوتل (tourism/hotel)",
+   "address": "شارع جامعه مصر، السادس من أكتوبر، الجيزة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/relation/9042752",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h26",
+   "type": "hotel",
+   "city": "الجيزة",
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "name": {
+    "ar": "فندق شيراتون القاهرة",
+    "en": "Sheraton Cairo Hotel & Casino"
+   },
+   "lat": 30.0390204,
+   "lng": 31.2199471,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 97833850 — فندق شيراتون القاهرة, نفق العجوزه, الدقى, الجيزة, 12612, مصر",
+   "address": "نفق العجوزه، الدقى، القاهرة، الجيزة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/97833850",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h27",
+   "type": "hotel",
+   "city": "الجيزة",
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "name": {
+    "ar": "فندق سفير القاهرة",
+    "en": "Safir Hotel Cairo"
+   },
+   "lat": 30.0351353,
+   "lng": 31.213403,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 1230228193 — Safir Hotel, شارع رفاعه, الدقى, الجيزة, 12612, مصر; Wikidata Q111400557 coords 30.035225, 31.213747 agree within ~35 m",
+   "address": "شارع رفاعه، الدقى، الجيزة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/1230228193",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h28",
+   "type": "hotel",
+   "city": "الجيزة",
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "name": {
+    "ar": "فندق بيراميدز القاهرة",
+    "en": "Cairo Pyramids Hotel"
+   },
+   "lat": 29.9929105,
+   "lng": 31.126265,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 34879875 — Cairo Pyramids Hotel, شارع حدائق الاهرام القديمه, كفرة نصار, الجيزة, 12571, مصر",
+   "address": "شارع حدائق الاهرام القديمه، كفرة نصار، الجيزة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/34879875",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h29",
+   "type": "hotel",
+   "city": "الجيزة",
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "name": {
+    "ar": "فندق بيراميدز بارك",
+    "en": "Pyramids Park Resort Cairo"
+   },
+   "lat": 30.0006064,
+   "lng": 31.1160362,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 10968927505 — Pyramids Park Resort Cairo, طريق القاهرة, الاسكندرية الصحراوي, كفرة نصار, الجيزة, 12556, مصر",
+   "address": "طريق القاهرة، الاسكندرية الصحراوي، كفرة نصار، الجيزة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/10968927505",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h30",
+   "type": "hotel",
+   "city": "6 أكتوبر",
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "name": {
+    "ar": "فندق شيراتون دريم لاند",
+    "en": "Sheraton Dream Land"
+   },
+   "lat": 29.9651096,
+   "lng": 31.0212474,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 3106812017 — شيراتون دريم لاند, طريق الواحات, السادس من أكتوبر, الجيزة, 33660, مصر; OSM reverse-geocode of Wikidata Q111400710 (Mövenpick Media City) coords 29.96542, 31.02072 also returns شيراتون دريم لاند at this spot",
+   "address": "طريق الواحات، بلوك 3، قرية جاردينيا بارك، السادس من أكتوبر، الجيزة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/3106812017",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h31",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فيلا بيل إيبوك",
+    "en": "Villa Belle Epoque"
+   },
+   "lat": 29.9595817,
+   "lng": 31.2631143,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6594875119 (tourism/hotel) — Villa Belle Epoque, 63, شارع 13, الفاروقية (المعادي), القاهرة, 11728, مصر",
+   "address": "شارع 13، الفاروقية، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/6594875119",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h32",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق نايل ريتز كارلتون القاهرة",
+    "en": "The Nile Ritz-Carlton, Cairo"
+   },
+   "lat": 30.04608,
+   "lng": 31.23256,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q54887660 (Nile Ritz Carlton, hotel in Cairo) coords 30.04608, 31.23256 + OSM way 30925785 named النيل (tourism/hotel) at 30.0458564, 31.2323645 — same building, ~25 m apart; OSM reverse-geocode of the Wikidata coords returns the same address",
+   "address": "شارع وسيم حسن، الإسماعيلية، باب اللوق، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.wikidata.org/wiki/Q54887660",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h33",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق سانت ريجيس القاهرة",
+    "en": "The St. Regis Cairo"
+   },
+   "lat": 30.06299,
+   "lng": 31.22734,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q63358384 (St. Regis Cairo, hotel in Boulaq) coords 30.06299, 31.22734 + OSM Nominatim reverse-geocode of the same coords returns The St. Regis Cairo (tourism/hotel), 1189, شارع كورنيش النيل, السبتية, القاهرة, 11221, مصر",
+   "address": "شارع كورنيش النيل، سوق العصر، السبتية، القاهرة",
+   "phone": "+20 2 25979000",
+   "phoneSource": "https://www.marriott.com/en-us/hotels/caixr-the-st-regis-cairo/overview/",
+   "phoneVerified": true,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.wikidata.org/wiki/Q63358384",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r01",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "زوبا",
+    "en": "Zooba"
+   },
+   "lat": 30.0609991,
+   "lng": 31.2192755,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 964316376 — Zööba, 16, شارع الصالح ايوب, الجبلايه, الزمالك, القاهرة, 11568, مصر",
+   "address": "شارع الصالح ايوب، الجبلايه، الزمالك، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/964316376",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r02",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "مقهى الفيشاوي",
+    "en": "El Fishawy Café"
+   },
+   "lat": 30.047287,
+   "lng": 31.2622867,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6807931386 (amenity/cafe) — ElFishawy, سكه خان الخليلي, خان الخليلى, القاهرة الإسلامية, القاهرة, 11261, مصر; Wikidata Q12244698 (El Fishawy café) coords 30.04746, 31.262265 agree within ~20 m",
+   "address": "سكه خان الخليلي، خان الخليلى، القاهرة الإسلامية، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/6807931386",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Cairo_FishawyCaf%C3%A91_byDanielCsorfoly.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Cairo_FishawyCaf%C3%A91_byDanielCsorfoly.JPG/960px-Cairo_FishawyCaf%C3%A91_byDanielCsorfoly.JPG",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairo_FishawyCafé1_byDanielCsorfoly.JPG",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "author": "Daniel Csörföly"
+   },
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r03",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "ذا سموكري",
+    "en": "The Smokery"
+   },
+   "lat": 29.993201,
+   "lng": 31.414256,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 3200188961 — The Smokery, محور جمال عبد الناصر, كمبوند القطاميه هايتس, مدينة القاهرة الجديدة, القاهرة, 11936, مصر",
+   "address": "محور جمال عبد الناصر، كمبوند القطاميه هايتس، مدينة القاهرة الجديدة، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/3200188961",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r04",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "كايرو كيتشن",
+    "en": "Cairo Kitchen"
+   },
+   "lat": 30.0599981,
+   "lng": 31.2210828,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 2189631914 — مطعم كايرو كيتشن Cairo Kitchen, 118, شارع العزيز عثمان, الجبلايه, الزمالك, القاهرة, 11211, مصر",
+   "address": "شارع العزيز عثمان، الجبلايه، الزمالك، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/2189631914",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r05",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "عثمانلي",
+    "en": "Osmanly"
+   },
+   "lat": 30.0386178,
+   "lng": 31.2303088,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6856077185 — Osmanly, شارع الامير سيف الدين, جاردن سيتى, القاهرة, 11241, مصر",
+   "address": "شارع الامير سيف الدين، جاردن سيتى، باب اللوق، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/6856077185",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r06",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "الشبراوي",
+    "en": "El Shabrawy"
+   },
+   "lat": 30.1038917,
+   "lng": 31.3692846,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13322674393 — مطعم الشبراوي, شارع كمال حسن على, بلوك 1119, القاهرة, 11799, مصر",
+   "address": "شارع كمال حسن على، بلوك 1119، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/13322674393",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r07",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "أبو شقرة",
+    "en": "Abu Shakra"
+   },
+   "lat": 30.0600951,
+   "lng": 31.3450925,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 442349872 (amenity/fast_food) — أبو شقراء, شارع مكرم عبيد, المنطقة السادسة, مدينة نصر, القاهرة, 11391, مصر",
+   "address": "شارع مكرم عبيد، المنطقة السادسة، مدينة نصر، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/442349872",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r08",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "الجحش",
+    "en": "El Gahsh"
+   },
+   "lat": 30.0305878,
+   "lng": 31.245065,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 2955198268 — الجحش, شارع عبد المجيد اللبان, درب الجماميز, السيدة زينب, القاهرة, 11622, مصر",
+   "address": "شارع عبد المجيد اللبان، درب الجماميز، السيدة زينب، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/2955198268",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r09",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "لوبيرجين",
+    "en": "L'Aubergine"
+   },
+   "lat": 30.0604147,
+   "lng": 31.2228379,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 12279353599 — L'Aubergine, شارع السيد البكري, محمد مظهر, الزمالك, القاهرة, 11211, مصر",
+   "address": "شارع السيد البكري، محمد مظهر، الزمالك، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/12279353599",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r10",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "موري سوشي",
+    "en": "Mori Sushi"
+   },
+   "lat": 30.0579481,
+   "lng": 31.2176353,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5990086671 — Mori Sushi, شارع بهاء الدين قراقوش, الجبلايه, الزمالك, القاهرة, 11211, مصر",
+   "address": "شارع بهاء الدين قراقوش، الجبلايه، الزمالك، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/5990086671",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r11",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "مشويات أبو علي الطرش",
+    "en": "Abu Ali El Tarsh — Grills"
+   },
+   "lat": 30.043812,
+   "lng": 31.2401391,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 12309799401 — مشويات ابو على الطرش, شارع منصور, الدواوين, باب اللوق, القاهرة, 11513, مصر",
+   "address": "شارع منصور، الدواوين، باب اللوق، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/12309799401",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r12",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "كشري زيزو",
+    "en": "Koshary Zizo"
+   },
+   "lat": 30.0699157,
+   "lng": 31.343388,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 9823151458 — كشرى زيزو, طريق النصر, مساكن المهندسين, مدينة نصر, القاهرة, 10506, مصر",
+   "address": "طريق النصر، مساكن المهندسين، مدينة نصر، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/9823151458",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r13",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "ميزون توماس",
+    "en": "Maison Thomas"
+   },
+   "lat": 30.0591691,
+   "lng": 31.2241754,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 366467852 — Maison Thomas, شارع 26 يوليو, محمد مظهر, الزمالك, القاهرة, 11211, مصر",
+   "address": "شارع 26 يوليو، محمد مظهر، الزمالك، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/366467852",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r14",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "مطعم محمد رفاعي الكبابجي",
+    "en": "Mohamed Refaei El Kababgy"
+   },
+   "lat": 30.0326408,
+   "lng": 31.2422852,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13196461401 — مطعم محمد رفاعي الكبابجي, شارع حسني الكاشف, الدرب الجديد, السيدة زينب, القاهرة, 11617, مصر",
+   "address": "شارع حسني الكاشف، الدرب الجديد، السيدة زينب، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/13196461401",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r15",
+   "type": "restaurant",
+   "city": "الجيزة",
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "name": {
+    "ar": "أندريا المريوطية",
+    "en": "Andrea El Mariouteya"
+   },
+   "lat": 29.9994195,
+   "lng": 31.141951,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 1618861653 — Andrea, شارع ترعه المريوطية, كوم الأخضر, كفرة نصار, الجيزة, 12512, مصر",
+   "address": "شارع ترعه المريوطية، كوم الأخضر، كفرة نصار، الجيزة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/1618861653",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r16",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "تابولا",
+    "en": "Taboula"
+   },
+   "lat": 30.0397534,
+   "lng": 31.2329114,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6832607385 — تبولة, شارع المستشار محمد فهمي السيد, قصر الدوباره, القاهرة, 11241, مصر",
+   "address": "شارع المستشار محمد فهمي السيد، قصر الدوباره، باب اللوق، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/6832607385",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r17",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "ساتشي",
+    "en": "Sachi"
+   },
+   "lat": 30.0881147,
+   "lng": 31.3250202,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 8092233430 — Sachi, 3, شارع كيلوباترا, قسم مصر الجديدة, مصر الجديدة, القاهرة, 11737, مصر",
+   "address": "شارع كيلوباترا، قسم مصر الجديدة، مصر الجديدة، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/8092233430",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r18",
+   "type": "restaurant",
+   "city": "الجيزة",
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "name": {
+    "ar": "ستوديو مصر",
+    "en": "Studio Misr Restaurant"
+   },
+   "lat": 30.0294622,
+   "lng": 31.0202194,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 902602729 — ستوديو مصر, محور 26 يوليو الجانبى, رويال سيتى, الجيزة, 12511, مصر",
+   "address": "محور 26 يوليو الجانبى، رويال سيتى، الجيزة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/902602729",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r19",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "عيش وملح",
+    "en": "Eish & Malh"
+   },
+   "lat": 30.0510222,
+   "lng": 31.2436954,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4674795492 — Eish wa Malh, ممر كوداك, الفواله, الأزبكية, القاهرة, 11956, مصر",
+   "address": "ممر كوداك، الفواله، الأزبكية، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/4674795492",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r20",
+   "type": "restaurant",
+   "city": "الجيزة",
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "name": {
+    "ar": "كشري التحرير",
+    "en": "Koshary El Tahrir"
+   },
+   "lat": 30.0005139,
+   "lng": 31.165898,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 10266038726 — كشري التحرير, شارع وصفى, كوم الأخضر, الجيزة, 12111, مصر",
+   "address": "شارع وصفى، كوم الأخضر، الجيزة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/10266038726",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r21",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "كريف",
+    "en": "Crave"
+   },
+   "lat": 29.9603998,
+   "lng": 31.2773125,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13186101295 — Crave, 8, شارع 213, مساكن نيركو, الفاروقية (المعادي), القاهرة, 11728, مصر",
+   "address": "شارع 213، مساكن نيركو، الفاروقية، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/13186101295",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r22",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "التابعي الدمياطي",
+    "en": "El Tabei El Domyati"
+   },
+   "lat": 29.9599897,
+   "lng": 31.258656,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13120648005 (amenity/fast_food) — التابعي الدمياطي, شارع 9, معادي الخبيري, القاهرة, 11728, مصر",
+   "address": "شارع 9، معادي الخبيري، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/13120648005",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-r23",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "البرنس",
+    "en": "El Prince"
+   },
+   "lat": 30.0469148,
+   "lng": 31.2414334,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 1259516982 — مطعم البرنس, شارع علوي, باب اللوق, القاهرة, 42801, مصر",
+   "address": "شارع علوي، باب اللوق، باب اللوق، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/node/1259516982",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh4-h34",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق هيلتون القاهرة الزمالك ريزيدنسز",
+    "en": "Hilton Cairo Zamalek Residences"
+   },
+   "lat": 30.0676653,
+   "lng": 31.2225725,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 241108720 — Hilton Cairo Zamalek Residences, 21, شارع محمد مظهر, محمد مظهر, الزمالك, القاهرة, 11568, مصر",
+   "address": "21، شارع محمد مظهر، محمد مظهر، الزمالك، القاهرة، 11568",
+   "phone": "+20 2 27370055",
+   "phoneSource": "https://www.hilton.com/en/hotels/caizrhi-hilton-cairo-zamalek-residences/",
+   "phoneVerified": true,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "https://www.openstreetmap.org/way/241108720",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-four-seasons-alex",
+   "type": "hotel",
+   "city": "الإسكندرية",
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "name": {
+    "ar": "فندق فورسيزونز سان ستيفانو",
+    "en": "Four Seasons Hotel Alexandria at San Stefano"
+   },
+   "lat": 31.2457369,
+   "lng": 29.9661752,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Four Seasons, طريق الجيش, الإسكندرية, 61411, مصر",
+   "address": "طريق الجيش، سان ستيفانو، الإسكندرية",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/12293781534",
+   "listingLevel": "free",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Four_Seasons_Hotel_San_Stefano%2C_Alexandria.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Four_Seasons_Hotel_San_Stefano%2C_Alexandria.jpg/960px-Four_Seasons_Hotel_San_Stefano%2C_Alexandria.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_San_Stefano,_Alexandria.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Heba GadALLAH"
+   }
+  },
+  {
+   "id": "svc-rh5-cecil-alex",
+   "type": "hotel",
+   "city": "الإسكندرية",
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "name": {
+    "ar": "فندق شتيجنبرجر سيسيل",
+    "en": "Steigenberger Cecil Hotel Alexandria"
+   },
+   "lat": 31.2007101,
+   "lng": 29.8984296,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: شتيجنبرجر سيسيل الإسكندرية, شارع جمال الدين ياسين, المسله غرب و شريف باشا, الإسكندرية, 21563, مصر",
+   "address": "شارع جمال الدين ياسين، محطة الرمل، الإسكندرية",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/110658142",
+   "listingLevel": "free",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Cecil_Hotel_-_Alexandria_-_entrance.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Cecil_Hotel_-_Alexandria_-_entrance.jpg/960px-Cecil_Hotel_-_Alexandria_-_entrance.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cecil_Hotel_-_Alexandria_-_entrance.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "author": "Marsupium"
+   }
+  },
+  {
+   "id": "svc-rh5-hilton-corniche-alex",
+   "type": "hotel",
+   "city": "الإسكندرية",
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "name": {
+    "ar": "فندق هيلتون كورنيش الإسكندرية",
+    "en": "Hilton Alexandria Corniche"
+   },
+   "lat": 31.2616287,
+   "lng": 29.9837414,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Hilton Alexandria Corniche, 544, طريق الجيش, الإسكندرية, 21611, مصر",
+   "address": "544 طريق الجيش، سيدي بشر، الإسكندرية",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/352807222",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-tolip-alex",
+   "type": "hotel",
+   "city": "الإسكندرية",
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "name": {
+    "ar": "فندق توليب الإسكندرية",
+    "en": "Tolip Hotel Alexandria"
+   },
+   "lat": 31.2313733,
+   "lng": 29.946654,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: توليب الاسكندريه, شارع 14, مساكن الضباط, الإسكندرية, 25221, مصر",
+   "address": "شارع 14، مساكن الضباط، الإسكندرية",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/8665850421",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-golden-jewel-alex",
+   "type": "hotel",
+   "city": "الإسكندرية",
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "name": {
+    "ar": "فندق جولدن جويل",
+    "en": "Golden Jewel Hotel Alexandria"
+   },
+   "lat": 31.2290873,
+   "lng": 29.9411031,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: جولدن جويل مصطفى كامل, شارع 22, مساكن الضباط, الإسكندرية, 21523, مصر",
+   "address": "شارع 22، مساكن الضباط، مصطفى كامل، الإسكندرية",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1474347944",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-paradise-inn-alex",
+   "type": "hotel",
+   "city": "الإسكندرية",
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "name": {
+    "ar": "فندق بارادايس إن — المعمورة",
+    "en": "Paradise Inn Alexandria"
+   },
+   "lat": 31.2887715,
+   "lng": 30.0247143,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Paradise Inn, طريق الكورنيش, المعمورة الشاطئ, أبو قير, الإسكندرية, 21919, مصر",
+   "address": "طريق الكورنيش، المعمورة الشاطئ، أبو قير، الإسكندرية",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/1886637198",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-med-azur-alex",
+   "type": "hotel",
+   "city": "الإسكندرية",
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "name": {
+    "ar": "فندق ميديترينيان أزور",
+    "en": "Mediterranean Azur Hotel Alexandria"
+   },
+   "lat": 31.233575,
+   "lng": 29.9459148,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: فندق ميديترينيان أزور, شارع المقدم مدحت المليجى, الإسكندرية, 21531, مصر",
+   "address": "شارع المقدم مدحت المليجي، الإسكندرية",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1470909528",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-delta-alex",
+   "type": "hotel",
+   "city": "الإسكندرية",
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "name": {
+    "ar": "فندق دلتا الإسكندرية",
+    "en": "Delta Hotel Alexandria"
+   },
+   "lat": 31.2040869,
+   "lng": 29.9068522,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: فندق دلتا, شارع عمر لطفي, المسله شرق, الشاطبى, الإسكندرية, 21526, مصر",
+   "address": "شارع عمر لطفي، الشاطبي، الإسكندرية",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/9349213287",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-rixos-alamein",
+   "type": "hotel",
+   "city": "العلمين",
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "name": {
+    "ar": "منتجع ريكسوس بريميوم العلمين",
+    "en": "Rixos Premium Alamein"
+   },
+   "lat": 30.8524704,
+   "lng": 28.9503104,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: ريكسوس بريميوم العلمين, الطريق الساحلى الدولى, مارينا العلمين السياحيه, سيدى عبد الرحمن, مطروح, مصر",
+   "address": "الطريق الساحلي الدولي، مارينا العلمين، سيدي عبد الرحمن، العلمين",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1530042524",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-dream-lodge-siwa",
+   "type": "hotel",
+   "city": "سيوة",
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "name": {
+    "ar": "نزل دريم لوج سيوة",
+    "en": "Dream Lodge Siwa"
+   },
+   "lat": 29.210095,
+   "lng": 25.5279634,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: دريم لوج, طريق اغورى, واحة سيوة, مطروح, مصر",
+   "address": "طريق أغورمي، واحة سيوة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/6119790827",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-taziry-siwa",
+   "type": "hotel",
+   "city": "سيوة",
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "name": {
+    "ar": "نزل تازيري البيئي — سيوة",
+    "en": "Taziry Ecolodge Siwa"
+   },
+   "lat": 29.2168852,
+   "lng": 25.4229619,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: لوج تازيري, مطروح, واحة سيوة, مطروح, 99999, مصر",
+   "address": "واحة سيوة، مطروح",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4614436430",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-belle-vue-matrouh",
+   "type": "hotel",
+   "city": "مرسى مطروح",
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "name": {
+    "ar": "فندق بيل فيو — مرسى مطروح",
+    "en": "Belle Vue Hotel Marsa Matrouh"
+   },
+   "lat": 31.3617267,
+   "lng": 27.221477,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Belle Vue, شارع البوسيت, محدرة, مرسى مطروح, مطروح, 51511, مصر",
+   "address": "شارع البوسيت، مرسى مطروح",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/364741970",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-sheraton-miramar-gouna",
+   "type": "hotel",
+   "city": "الجونة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "منتجع شيراتون ميرامار الجونة",
+    "en": "Sheraton Miramar Resort El Gouna"
+   },
+   "lat": 27.4047786,
+   "lng": 33.6780205,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: شراتون الجونة, شارع محمد ابراهيم كمال, Sheraton Miramar, الجونة, البحر الأحمر, 84513, مصر",
+   "address": "شارع محمد إبراهيم كمال، الجونة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/493161457",
+   "listingLevel": "free",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/El_Gouna_Sheraton_02.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/El_Gouna_Sheraton_02.jpg/960px-El_Gouna_Sheraton_02.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Gouna_Sheraton_02.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "author": "Marc Ryckaert"
+   }
+  },
+  {
+   "id": "svc-rh5-casa-cook-gouna",
+   "type": "hotel",
+   "city": "الجونة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "فندق كازا كوك الجونة",
+    "en": "Casa Cook El Gouna"
+   },
+   "lat": 27.4250338,
+   "lng": 33.6672703,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Casa Cook El Gouna, شارع عمرو خليل, الجونة, البحر الأحمر, 84513, مصر",
+   "address": "شارع عمرو خليل، الجونة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/752990050",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-three-corners-gouna",
+   "type": "hotel",
+   "city": "الجونة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "فندق ثري كورنرز أوشن فيو الجونة",
+    "en": "Three Corners Ocean View El Gouna"
+   },
+   "lat": 27.4073526,
+   "lng": 33.6774923,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Three Corners Ocean View, شارع احمد رجب, Abu Tig Marina, الجونة, البحر الأحمر, 84513, مصر",
+   "address": "شارع أحمد رجب، أبو تيج مارينا، الجونة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/258689867",
+   "listingLevel": "free",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/El_Gouna_TTC_Ocean_View_R02.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/El_Gouna_TTC_Ocean_View_R02.jpg/960px-El_Gouna_TTC_Ocean_View_R02.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Gouna_TTC_Ocean_View_R02.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Marc Ryckaert"
+   }
+  },
+  {
+   "id": "svc-rh5-marriott-hurghada",
+   "type": "hotel",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "منتجع ماريوت الغردقة الشاطئي",
+    "en": "Hurghada Marriott Beach Resort"
+   },
+   "lat": 27.197235,
+   "lng": 33.8445323,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Hurghada Marriott Beach Resort, شارع الشيراتون, القرى السياحية, الفرسان, الغردقة, البحر الأحمر, 84955, مصر",
+   "address": "شارع الشيراتون، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/99771307",
+   "listingLevel": "free",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Marriott_Hurghada_Hotel_1_-_panoramio.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Marriott_Hurghada_Hotel_1_-_panoramio.jpg/960px-Marriott_Hurghada_Hotel_1_-_panoramio.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marriott_Hurghada_Hotel_1_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "author": "Hassan Gaafar"
+   }
+  },
+  {
+   "id": "svc-rh5-hilton-plaza-hurghada",
+   "type": "hotel",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "فندق هيلتون الغردقة بلازا",
+    "en": "Hilton Hurghada Plaza"
+   },
+   "lat": 27.2580507,
+   "lng": 33.8308358,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Hilton Hurghada Plaza, شارع البحر, الدهار, Arabia, الغردقة, البحر الأحمر, 84935, مصر",
+   "address": "شارع البحر، الدهار، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/99870854",
+   "listingLevel": "free",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Hilton_Hurghada_Plaza%2C_New_Year%2C_2010-2011_-_panoramio.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Hilton_Hurghada_Plaza%2C_New_Year%2C_2010-2011_-_panoramio.jpg/960px-Hilton_Hurghada_Plaza%2C_New_Year%2C_2010-2011_-_panoramio.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hilton_Hurghada_Plaza,_New_Year,_2010-2011_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "anagh"
+   }
+  },
+  {
+   "id": "svc-rh5-titanic-palace-hurghada",
+   "type": "hotel",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "منتجع تيتانيك بالاس الغردقة",
+    "en": "Titanic Palace Hurghada"
+   },
+   "lat": 27.0912353,
+   "lng": 33.8491708,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Titanic Palace, طريق سهل حشيش, Sahl Hasheesh, الغردقة, البحر الأحمر, مصر",
+   "address": "طريق سهل حشيش، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/171497285",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-sunrise-crystal-bay",
+   "type": "hotel",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "منتجع صن رايز كريستال باي الغردقة",
+    "en": "Sunrise Crystal Bay Resort Hurghada"
+   },
+   "lat": 27.1015605,
+   "lng": 33.8279638,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Sunrise Crystal Bay Resort, طريق سهل حشيش, الغردقة, البحر الأحمر, 84517, مصر",
+   "address": "طريق سهل حشيش، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/99750702",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-continental-hurghada",
+   "type": "hotel",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "فندق كونتيننتال الغردقة",
+    "en": "Continental Hotel Hurghada"
+   },
+   "lat": 27.1612591,
+   "lng": 33.8273898,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Continental, شارع يوسف عفيفى, القرى السياحية, البلدة الجديدة, الغردقة, البحر الأحمر, 84111, مصر",
+   "address": "شارع يوسف عفيفي، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/13977958164",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-sindbad-club-hurghada",
+   "type": "hotel",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "فندق سندباد كلوب الغردقة",
+    "en": "Sindbad Club Hurghada"
+   },
+   "lat": 27.1893094,
+   "lng": 33.8313398,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Sindbad Club, شارع يوسف عفيفى, القرى السياحية, الغردقة, البحر الأحمر, 54811, مصر",
+   "address": "شارع يوسف عفيفي، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/9839515842",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-pickalbatros-palace",
+   "type": "hotel",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "منتجع بيك الباتروس بالاس الغردقة",
+    "en": "Pickalbatros Palace Resort Hurghada"
+   },
+   "lat": 27.1205076,
+   "lng": 33.8265247,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Pickalbatros Palace Resort, شارع النصر, إسكان مبارك 8, Sakkala, الهضبة, البحر الأحمر, 84111, مصر",
+   "address": "شارع النصر، سكالا، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/171496460",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-novo-marsaalam",
+   "type": "hotel",
+   "city": "مرسى علم",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "منتجع نوفوتيل مرسى علم",
+    "en": "Novotel Marsa Alam Beach Resort"
+   },
+   "lat": 25.9547022,
+   "lng": 34.3785654,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Novotel Marsa Alam Beach Resort, طريق القصير, مرسى علم, Madinat Coraya, البحر الأحمر, 84721, مصر",
+   "address": "طريق القصير، مرسى علم",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1193391044",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-jaz-grand-marsa",
+   "type": "hotel",
+   "city": "مرسى علم",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "منتجع جاز جراند مرسى علم",
+    "en": "JAZ Grand Marsa Alam"
+   },
+   "lat": 25.5960266,
+   "lng": 34.6119955,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: JAZ Grand Marsa, طريق القصير, مرسى علم, Madinat Coraya, البحر الأحمر, مصر",
+   "address": "طريق القصير، مرسى علم",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1520153929",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-malikia-abu-dabbab",
+   "type": "hotel",
+   "city": "مرسى علم",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "منتجع مالكيا أبو دباب",
+    "en": "Malikia Resort Abu Dabbab"
+   },
+   "lat": 25.3337884,
+   "lng": 34.7393986,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Malikia Resort Abu Dabbab, طريق القصير, مرسى علم, البحر الأحمر, مصر",
+   "address": "طريق القصير، أبو دباب، مرسى علم",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/301641824",
+   "listingLevel": "free",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Marsa_Alam_El_Malikia_Resort_Abu_Dabbab_R02.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Marsa_Alam_El_Malikia_Resort_Abu_Dabbab_R02.jpg/960px-Marsa_Alam_El_Malikia_Resort_Abu_Dabbab_R02.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marsa_Alam_El_Malikia_Resort_Abu_Dabbab_R02.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "author": "Marc Ryckaert"
+   }
+  },
+  {
+   "id": "svc-rh5-amarina-abu-soma",
+   "type": "hotel",
+   "city": "سفاجا",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "منتجع أمارينا أبو سوما",
+    "en": "Amarina Abu Soma Resort & Aquapark"
+   },
+   "lat": 26.7971598,
+   "lng": 33.9416469,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Amarina Abu Soma Resort & Aquapark, طريق الغردقة, سفاجا, Soma Bay, سفاجا, البحر الأحمر, مصر",
+   "address": "طريق الغردقة، سوما باي، سفاجا",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/99861803",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-chez-gaby-alex",
+   "type": "restaurant",
+   "city": "الإسكندرية",
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "name": {
+    "ar": "مطعم شي جابي",
+    "en": "Chez Gaby au Ritrovo"
+   },
+   "lat": 31.1969893,
+   "lng": 29.9023916,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Chez Gaby au Ritrovo, 22, شارع البخت, المسله شرق, الإسكندرية, 21521, مصر",
+   "address": "22 شارع البخت، محطة الرمل، الإسكندرية",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/9392047217",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-mohamed-ahmed-alex",
+   "type": "restaurant",
+   "city": "الإسكندرية",
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "name": {
+    "ar": "مطعم محمد أحمد — فول وطعمية",
+    "en": "Mohamed Ahmed Restaurant"
+   },
+   "lat": 31.2001582,
+   "lng": 29.9006059,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: أحمد محمد فول, شارع المهندس عبد الفتاح الحضرى, المسله شرق, الإسكندرية, 21521, مصر",
+   "address": "شارع المهندس عبد الفتاح الحضري، محطة الرمل، الإسكندرية",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/2284013278",
+   "listingLevel": "free",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Foul_Mohamed_Ahmed_-_foul.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Foul_Mohamed_Ahmed_-_foul.jpg/960px-Foul_Mohamed_Ahmed_-_foul.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foul_Mohamed_Ahmed_-_foul.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Marsupium"
+   }
+  },
+  {
+   "id": "svc-rh5-balbaa-alex",
+   "type": "restaurant",
+   "city": "الإسكندرية",
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "name": {
+    "ar": "قرية بلبع للمشويات — سيدي بشر",
+    "en": "Balbaa Village — Sidi Bishr"
+   },
+   "lat": 31.2548538,
+   "lng": 29.9903192,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: قرية بلبع للمشويات - فرع سيدي بشر, شارع ملك حفنى بحرى, الإسكندرية, 21221, مصر",
+   "address": "شارع ملك حفني بحري، سيدي بشر، الإسكندرية",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/6121710486",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-little-buddha-hurghada",
+   "type": "restaurant",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "مطعم ليتل بوذا الغردقة",
+    "en": "Little Buddha Hurghada"
+   },
+   "lat": 27.1877167,
+   "lng": 33.8310362,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Little Buddha Hurghada, شارع يوسف عفيفى, القرى السياحية, الغردقة, البحر الأحمر, 84521, مصر",
+   "address": "شارع يوسف عفيفي، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/9836743114",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-moby-dick-hurghada",
+   "type": "restaurant",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "مطعم موبي ديك الغردقة",
+    "en": "Moby Dick Hurghada"
+   },
+   "lat": 27.2205941,
+   "lng": 33.8372738,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Moby Dick, Shery street, Sakkala, الهضبة, البحر الأحمر, 84532, مصر",
+   "address": "شارع شيري، سكالا، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/5258059811",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-gad-hurghada",
+   "type": "restaurant",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "مطعم جاد الغردقة",
+    "en": "GAD Hurghada"
+   },
+   "lat": 27.1910056,
+   "lng": 33.8339478,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: GAD, شارع يوسف عفيفى, القرى السياحية, الغردقة, البحر الأحمر, 54811, مصر",
+   "address": "شارع يوسف عفيفي، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/3205040390",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-al-dente-hurghada",
+   "type": "restaurant",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "مطعم أل دينتي الغردقة",
+    "en": "Al Dente Hurghada"
+   },
+   "lat": 27.0816171,
+   "lng": 33.858203,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Al`dente, طريق سهل حشيش, Sahl Hasheesh, الغردقة, البحر الأحمر, 84511, مصر",
+   "address": "طريق سهل حشيش، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/10649628818",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-felfela-hurghada",
+   "type": "restaurant",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "مطعم فلفلة الغردقة",
+    "en": "Felfela Hurghada"
+   },
+   "lat": 27.2059327,
+   "lng": 33.8484062,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Felfela, شارع الشيراتون, Sakkala, الغردقة, البحر الأحمر, 84532, مصر",
+   "address": "شارع الشيراتون، سكالا، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/188324779",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-white-elephant-hurghada",
+   "type": "restaurant",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "مطعم وايت إليفانت الغردقة",
+    "en": "White Elephant Hurghada"
+   },
+   "lat": 27.1631841,
+   "lng": 33.8236142,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: White Elephant, شارع يوسف عفيفى, القرى السياحية, البلدة الجديدة, الغردقة, البحر الأحمر, 84111, مصر",
+   "address": "شارع يوسف عفيفي، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/6275175580",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-the-heaven-hurghada",
+   "type": "restaurant",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "مطعم ذا هيفن — مارينا الغردقة",
+    "en": "The Heaven Hurghada"
+   },
+   "lat": 27.2255072,
+   "lng": 33.8408726,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: The Heaven, شارع الشهداء, الميناء, مارينا الغردقة, الغردقة, البحر الأحمر, 84532, مصر",
+   "address": "شارع الشهداء، مارينا الغردقة، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/12318639317",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-nubian-hurghada",
+   "type": "restaurant",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "مطعم نوبيان الغردقة",
+    "en": "Nubian Restaurant Hurghada"
+   },
+   "lat": 27.160329,
+   "lng": 33.8246222,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Nubian, شارع يوسف عفيفى, القرى السياحية, البلدة الجديدة, الغردقة, البحر الأحمر, 84111, مصر",
+   "address": "شارع يوسف عفيفي، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/6402580885",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-abu-omar-hurghada",
+   "type": "restaurant",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "مطعم أبو عمر — حواوشي",
+    "en": "Abu Omar Hawawshi Hurghada"
+   },
+   "lat": 27.2178607,
+   "lng": 33.8371161,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Abu Omar Hawawshi, شارع حسن محمد الشاظى, ´Hadaba, Sakkala, الهضبة, البحر الأحمر, 84532, مصر",
+   "address": "شارع حسن محمد الشاطئ، الهضبة، سكالا، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/8480157296",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-the-lodge-hurghada",
+   "type": "restaurant",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "مطعم ذا لودج — مارينا الغردقة",
+    "en": "The Lodge Hurghada"
+   },
+   "lat": 27.2256845,
+   "lng": 33.8408876,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: The Lodge, شارع الشهداء, الميناء, مارينا الغردقة, الغردقة, البحر الأحمر, 84532, مصر",
+   "address": "شارع الشهداء، مارينا الغردقة، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/12318639316",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh5-sofra-hurghada",
+   "type": "restaurant",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "مطعم صفرة الغردقة",
+    "en": "Sofra Restaurant Hurghada"
+   },
+   "lat": 27.0929242,
+   "lng": 33.8483012,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap Nominatim: Sofra, طريق سهل حشيش, Sahl Hasheesh, الغردقة, البحر الأحمر, مصر",
+   "address": "طريق سهل حشيش، الغردقة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/13980782378",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-luxor-hilton",
+   "type": "hotel",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "فندق هيلتون الأقصر",
+    "en": "Hilton Luxor Resort & Spa"
+   },
+   "lat": 25.730308,
+   "lng": 32.6561413,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 476973486 — Hilton Luxor Resort & Spa, شارع فندق فرعون, نجع التحتاني, الكرنك الجديدة, الأقصر, 85954, مصر",
+   "address": "شارع فندق فرعون، الكرنك، الأقصر",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/476973486",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-luxor-jolieville",
+   "type": "hotel",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "فندق جولي فيل الأقصر",
+    "en": "Jolie Ville Hotel & Spa Luxor"
+   },
+   "lat": 25.6658745,
+   "lng": 32.620904,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 256308447 — فندق ماريتيم جولي, شارع الجزيرة, جزيرة العوامية, الأقصر, 85957, مصر",
+   "address": "شارع الجزيرة، جزيرة العوامية، الأقصر",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/256308447",
+   "listingLevel": "free",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Luxor_Jolie_Ville_Hotel_R20.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Luxor_Jolie_Ville_Hotel_R20.jpg/500px-Luxor_Jolie_Ville_Hotel_R20.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luxor_Jolie_Ville_Hotel_R20.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Marc Ryckaert"
+   }
+  },
+  {
+   "id": "svc-rh6-luxor-iberotel",
+   "type": "hotel",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "فندق إيبيروتل الأقصر",
+    "en": "Iberotel Luxor"
+   },
+   "lat": 25.6945266,
+   "lng": 32.635044,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 477084366 — Iberotel luxor, شارع خالد بن الوليد, مدينه الاقصر, نجع الخطبة, الأقصر, 85111, مصر",
+   "address": "شارع خالد بن الوليد، الأقصر",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/477084366",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-luxor-achti",
+   "type": "hotel",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "فندق شتيجنبرجر أختي الأقصر",
+    "en": "Steigenberger Achti Resort Luxor"
+   },
+   "lat": 25.6820659,
+   "lng": 32.627646,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 477387125 — شتايجنبرجر ريزورت اشتي, شارع شيراتون الاقصر, مدينه الاقصر, جزيرة العوامية, الأقصر, 85111, مصر",
+   "address": "شارع شيراتون، الأقصر",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/477387125",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-luxor-eatabe",
+   "type": "hotel",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "فندق أراكان إيتاب الأقصر",
+    "en": "Aracan Eatabe Luxor Hotel"
+   },
+   "lat": 25.7043645,
+   "lng": 32.6424654,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 476631065 — Eatabe Luxor Hotel, شارع كورنيش النيل, مدينه الاقصر, الأقصر, 85951, مصر",
+   "address": "شارع كورنيش النيل، الأقصر",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/476631065",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-aswan-basma",
+   "type": "hotel",
+   "city": "أسوان",
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "name": {
+    "ar": "فندق بسمة — أسوان",
+    "en": "Basma Hotel — Aswan"
+   },
+   "lat": 24.0779213,
+   "lng": 32.8875375,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 1086451856 — Basma Hotel, شارع الفنادق, نجع المحطة, أسوان, 81529, مصر",
+   "address": "شارع الفنادق، أسوان",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1086451856",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-aswan-tolip",
+   "type": "hotel",
+   "city": "أسوان",
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "name": {
+    "ar": "فندق توليب أسوان",
+    "en": "Tolip Hotel Aswan"
+   },
+   "lat": 24.1095182,
+   "lng": 32.90132,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 3558871305 — Tolip Hotel Aswan, شارع كورنيش النيل, صالح جاهين, أسوان, 81543, مصر",
+   "address": "شارع كورنيش النيل، أسوان",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/3558871305",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-aswan-philae",
+   "type": "hotel",
+   "city": "أسوان",
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "name": {
+    "ar": "فندق فيلة أسوان",
+    "en": "Philae Hotel — Aswan"
+   },
+   "lat": 24.0890859,
+   "lng": 32.894454,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 3746091612 — Philae Hotel, 79, شارع كورنيش النيل, أسوان, 81511, مصر",
+   "address": "شارع كورنيش النيل، أسوان",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/3746091612",
+   "listingLevel": "free",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Flickr_-_schmuela_-_fabulous_Philae_Hotel_in_Aswan.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Flickr_-_schmuela_-_fabulous_Philae_Hotel_in_Aswan.jpg/500px-Flickr_-_schmuela_-_fabulous_Philae_Hotel_in_Aswan.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_schmuela_-_fabulous_Philae_Hotel_in_Aswan.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "author": "Karen Green"
+   }
+  },
+  {
+   "id": "svc-rh6-aswan-pyramisa",
+   "type": "hotel",
+   "city": "أسوان",
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "name": {
+    "ar": "فندق بيراميزا إيزيس كورنيش — أسوان",
+    "en": "Pyramisa Isis Corniche Hotel — Aswan"
+   },
+   "lat": 24.0922884,
+   "lng": 32.8953416,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 540655301 — إزيس بيراميزا كورنيش, شارع كورنيش النيل, عثمان احمد ابراهيم, أسوان, 81543, مصر",
+   "address": "شارع كورنيش النيل، أسوان",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/540655301",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-fayoum-byoum",
+   "type": "hotel",
+   "city": "الفيوم",
+   "gov": {
+    "ar": "الفيوم",
+    "en": "Fayoum"
+   },
+   "name": {
+    "ar": "فندق بيوم ليكسايد — الفيوم",
+    "en": "Byoum Lakeside Hotel — Fayoum"
+   },
+   "lat": 29.4194903,
+   "lng": 30.4611261,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 490527343 — فندق بيوم ليكسايد, طريق بحيرة قارون, مدينه يوسف الصديق, الفيوم, مصر",
+   "address": "طريق بحيرة قارون، الفيوم",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/490527343",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-fayoum-palace",
+   "type": "hotel",
+   "city": "الفيوم",
+   "gov": {
+    "ar": "الفيوم",
+    "en": "Fayoum"
+   },
+   "name": {
+    "ar": "فندق بالاس — الفيوم",
+    "en": "Hotel Palace — Fayoum"
+   },
+   "lat": 29.3081066,
+   "lng": 30.8437023,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 710658106 — هوتيل بالاس, شارع الحريه, قسم رابع, الفيوم, 63519, مصر",
+   "address": "شارع الحرية، الفيوم",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/710658106",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-kharga-bagawat",
+   "type": "hotel",
+   "city": "الخارجة",
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "name": {
+    "ar": "فندق قصر البجوات — الخارجة",
+    "en": "Qasr El Bagawat Hotel — Kharga"
+   },
+   "lat": 25.4850889,
+   "lng": 30.5627369,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4531725989 — Qasr El Bagawat Hotel, طريق اسيوط, الخارجه, مدينه الخارجه, الوادي الجديد, 72511, مصر",
+   "address": "طريق أسيوط، الخارجة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4531725989",
+   "listingLevel": "free",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/QasrElBagawatBungalows.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/QasrElBagawatBungalows.jpg/500px-QasrElBagawatBungalows.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:QasrElBagawatBungalows.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Roland Unger"
+   }
+  },
+  {
+   "id": "svc-rh6-mut-forsan",
+   "type": "hotel",
+   "city": "موط",
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "name": {
+    "ar": "فندق الفرسان — موط",
+    "en": "El Forsan Hotel — Mut"
+   },
+   "lat": 25.4875716,
+   "lng": 28.9772358,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 895241083 — El Forsan Hotel, طريق العوينات, الواحات الداخلة, موط, الوادي الجديد, 72711, مصر",
+   "address": "طريق العوينات، موط",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/895241083",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-mut-negoom",
+   "type": "hotel",
+   "city": "موط",
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "name": {
+    "ar": "فندق النجوم — موط",
+    "en": "El-Negoom Hotel — Mut"
+   },
+   "lat": 25.4991704,
+   "lng": 28.9803662,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 3400207280 — El-Negoom Hotel, طريق العوينة, الهنداوي, موط, الوادي الجديد, 72711, مصر",
+   "address": "طريق العوينة، الهنداوي، موط",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/3400207280",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-luxor-mcdonalds",
+   "type": "restaurant",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "ماكدونالدز — الأقصر",
+    "en": "McDonald's — Luxor"
+   },
+   "lat": 25.6985459,
+   "lng": 32.6400857,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4701241177 — ماكدونالدز, شارع معبد الاقصر, مدينه الاقصر, الأقصر, 85951, مصر",
+   "address": "شارع معبد الأقصر، الأقصر",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4701241177",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-luxor-kfc",
+   "type": "restaurant",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "كنتاكي — الأقصر",
+    "en": "KFC — Luxor"
+   },
+   "lat": 25.6850255,
+   "lng": 32.6300036,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4704609230 — دجاج كنتاكي, شارع خالد بن الوليد, مدينه الاقصر, نجع الخطبة, الأقصر, 85111, مصر",
+   "address": "شارع خالد بن الوليد، الأقصر",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4704609230",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-luxor-elhussein",
+   "type": "restaurant",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "مطعم الحسين — الأقصر",
+    "en": "El Hussein Restaurant — Luxor"
+   },
+   "lat": 25.7058644,
+   "lng": 32.633175,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 11483372998 — El Hussein Restaurant, طريق القرنة, الجزيرة الوسطى, قريه البعيرات, Al-Qarnah, الأقصر, 85951, مصر",
+   "address": "طريق القرنة، البعيرات، الأقصر",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/11483372998",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-luxor-jamboree",
+   "type": "restaurant",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "مطعم جامبوري — الأقصر",
+    "en": "Jamboree Restaurant — Luxor"
+   },
+   "lat": 25.7011892,
+   "lng": 32.6426272,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6981429086 — Jamboree Restaurant, شارع عبد الحميد طه سعودى, Souk de Louxor, مدينه الاقصر, الأقصر, 85951, مصر",
+   "address": "شارع عبد الحميد طه سعودي، الأقصر",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/6981429086",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-luxor-thebes",
+   "type": "restaurant",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "مطعم طيبة — الأقصر",
+    "en": "THEBES Restaurant — Luxor"
+   },
+   "lat": 25.7019412,
+   "lng": 32.6332095,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 10133143317 — THEBES Restaurant, Rue Jean-François Champollion, الجزيرة الوسطى, قريه البعيرات, Al-Qarnah, الأقصر, 85951, مصر",
+   "address": "شارع جان فرانسوا شامبليون، البعيرات، الأقصر",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/10133143317",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-luxor-panorama",
+   "type": "restaurant",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "مطعم بانوراما — الأقصر",
+    "en": "Panorama Restaurant & Coffee — Luxor"
+   },
+   "lat": 25.7300187,
+   "lng": 32.6143532,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6158688092 — Panorama Restaurant & Coffee, شارع عزبة الورد, LX_NW_P008, مدينه القرنة الجديدة, Al-Qarnah, الأقصر, 85958, مصر",
+   "address": "شارع عزبة الورد، القرنة الجديدة، الأقصر",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/6158688092",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-luxor-alladin",
+   "type": "restaurant",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "مطعم علاء الدين — الأقصر",
+    "en": "Alladin's Restaurant — Luxor"
+   },
+   "lat": 25.6862829,
+   "lng": 32.6214526,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 9194184719 — Alladin's Restaurant, طريق ترعه جوده, LX_SW_P001, الجزيرة الوسطى, قريه البعيرات, Al-Qarnah, الأقصر, 85958, مصر",
+   "address": "طريق ترعة جودة، البعيرات، الأقصر",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/9194184719",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-luxor-nilerose",
+   "type": "restaurant",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "مطعم نايل روز — الأقصر",
+    "en": "Nile Rose Café Restaurant — Luxor"
+   },
+   "lat": 25.6994094,
+   "lng": 32.6317498,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 12633873602 — Nile Rose Café Restaurant, Rue Jean-François Champollion, الجزيرة الوسطى, قريه البعيرات, Al-Qarnah, الأقصر, 85951, مصر",
+   "address": "شارع جان فرانسوا شامبليون، البعيرات، الأقصر",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/12633873602",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-aswan-panorama",
+   "type": "restaurant",
+   "city": "أسوان",
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "name": {
+    "ar": "مطعم بانوراما — أسوان",
+    "en": "Panorama Restaurant — Aswan"
+   },
+   "lat": 24.0860309,
+   "lng": 32.8916496,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 2691796234 — Panorama, شارع كورنيش النيل, عبد العظيم حسن, أسوان, 81543, مصر",
+   "address": "شارع كورنيش النيل، أسوان",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/2691796234",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-aswan-mcdonalds",
+   "type": "restaurant",
+   "city": "أسوان",
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "name": {
+    "ar": "ماكدونالدز — أسوان",
+    "en": "McDonald's — Aswan"
+   },
+   "lat": 24.0952309,
+   "lng": 32.8968573,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 263548643 — ماكدونالدز, شارع كورنيش النيل, شريف سليمان, أسوان, 81543, مصر",
+   "address": "شارع كورنيش النيل، أسوان",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/263548643",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-aswan-nubianhouse",
+   "type": "restaurant",
+   "city": "أسوان",
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "name": {
+    "ar": "مطعم بيت النوبة — أسوان",
+    "en": "Nubian House Restaurant — Aswan"
+   },
+   "lat": 24.0810903,
+   "lng": 32.8875969,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 1041548450 — Nubian house, طريق محطة المياه, جبل تقوق, أسوان, 81529, مصر",
+   "address": "طريق محطة المياه، جبل تقوق، أسوان",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/1041548450",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-aswan-abeer",
+   "type": "restaurant",
+   "city": "أسوان",
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "name": {
+    "ar": "مطعم عبير — أسوان",
+    "en": "Abeer Restaurant — Aswan"
+   },
+   "lat": 24.0991194,
+   "lng": 32.9007941,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 8497660918 — Abeer Restaurant, شارع ابطال التحرير, صالح جاهين, أسوان, 81543, مصر",
+   "address": "شارع أبطال التحرير، أسوان",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/8497660918",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-aswan-africanclub",
+   "type": "restaurant",
+   "city": "أسوان",
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "name": {
+    "ar": "مطعم النادي الأفريقي — أسوان",
+    "en": "The African Club Restaurant and Cafe — Aswan"
+   },
+   "lat": 24.0631753,
+   "lng": 32.8854747,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 10737066105 — The African club restaurant and cafe, شارع المساكن, نجع المحطة, أسوان, 81531, مصر",
+   "address": "شارع المساكن، أسوان",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/10737066105",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-aswan-cheapfish",
+   "type": "restaurant",
+   "city": "أسوان",
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "name": {
+    "ar": "مطعم تشيب فيش — أسوان",
+    "en": "Cheap Fish Restaurant — Aswan"
+   },
+   "lat": 24.0903892,
+   "lng": 32.8995387,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 7124837887 — Cheap Fish Restaurant, شارع الشيخ ابراهيم, نجم الدين, أسوان, 81511, مصر",
+   "address": "شارع الشيخ إبراهيم، أسوان",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/7124837887",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-aswan-soliah",
+   "type": "restaurant",
+   "city": "أسوان",
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "name": {
+    "ar": "مطعم صوليا — أسوان",
+    "en": "Soliah Restaurant — Aswan"
+   },
+   "lat": 24.0231607,
+   "lng": 32.8829807,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 10827544505 — Soliah Restaurant, 25, قرية شاش, أسوان, 81531, مصر",
+   "address": "قرية شاش، أسوان",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/10827544505",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh6-kharga-grill",
+   "type": "restaurant",
+   "city": "الخارجة",
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "name": {
+    "ar": "مطعم مشويات — الخارجة",
+    "en": "Grill Restaurant — Kharga"
+   },
+   "lat": 25.4412468,
+   "lng": 30.5455242,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4634543594 — مطعم مشويات, شارع مساكن المروة, حي الصفا, مدينه الخارجه, الوادي الجديد, 72511, مصر",
+   "address": "شارع مساكن المروة، الخارجة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4634543594",
+   "listingLevel": "free"
+  },
+  {
+   "id": "svc-rh-grand-nile-tower",
+   "type": "hotel",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فندق جراند نايل تاور",
+    "en": "Grand Nile Tower Hotel"
+   },
+   "rating": null,
+   "hours": null,
+   "dist": null,
+   "lat": 30.0348,
+   "lng": 31.2276,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q5594835",
+   "address": "",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "listingLevel": "free",
+   "listingPrice": null,
+   "listingStartDate": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q5594835"
+  },
+  {
+   "id": "svc-rh-cafe-riche",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "قهوة ريش",
+    "en": "Cafe Riche"
+   },
+   "rating": null,
+   "hours": null,
+   "dist": null,
+   "lat": 30.0469677,
+   "lng": 31.2382388,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 1262216203 — قهوة ريش (amenity=cafe), شارع طلعت حرب",
+   "address": "شارع طلعت حرب، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "listingLevel": "free",
+   "listingPrice": null,
+   "listingStartDate": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/1262216203"
+  },
+  {
+   "id": "svc-rh-groppi-garden",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "جروبي جاردن",
+    "en": "Groppi Garden"
+   },
+   "rating": null,
+   "hours": null,
+   "dist": null,
+   "lat": 30.0507411,
+   "lng": 31.2451889,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 1559977522 — Groppi Garden - Tharwat (amenity=cafe)",
+   "address": "شارع عبد الخالق ثروت، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "listingLevel": "free",
+   "listingPrice": null,
+   "listingStartDate": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1559977522"
+  },
+  {
+   "id": "svc-rh-kazaz",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "كزاز",
+    "en": "Kazaz"
+   },
+   "rating": null,
+   "hours": null,
+   "dist": null,
+   "lat": 30.0470866,
+   "lng": 31.2392351,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 98246970 — Kazaz (amenity=fast_food)",
+   "address": "شارع البستان، القاهرة",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "listingLevel": "free",
+   "listingPrice": null,
+   "listingStartDate": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/98246970"
+  },
+  {
+   "id": "svc-rh-sonesta-st-george",
+   "type": "hotel",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "سونستا سانت جورج",
+    "en": "Sonesta St. George Hotel"
+   },
+   "rating": null,
+   "hours": null,
+   "dist": null,
+   "lat": 25.6875194,
+   "lng": 32.6308823,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 476622605 — SONESTA ST GEORGE HOTEL (tourism=hotel)",
+   "address": "شارع خالد بن الوليد، الأقصر",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "listingLevel": "free",
+   "listingPrice": null,
+   "listingStartDate": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/476622605"
+  },
+  {
+   "id": "svc-rh-pavillon-winter",
+   "type": "hotel",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "بافليون وينتر",
+    "en": "Pavillon Winter Luxor"
+   },
+   "rating": null,
+   "hours": null,
+   "dist": null,
+   "lat": 25.6967712,
+   "lng": 32.6387755,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 149903599 — Pavillon Winter Luxor (tourism=hotel)",
+   "address": "شارع معبد الأقصر، الأقصر",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "listingLevel": "free",
+   "listingPrice": null,
+   "listingStartDate": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/149903599"
+  },
+  {
+   "id": "svc-rh-kfc-aswan",
+   "type": "restaurant",
+   "city": "أسوان",
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "name": {
+    "ar": "كنتاكي",
+    "en": "KFC"
+   },
+   "rating": null,
+   "hours": null,
+   "dist": null,
+   "lat": 24.0881264,
+   "lng": 32.8932372,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 11559550289 — دجاج كنتاكي (amenity=fast_food)",
+   "address": "شارع كورنيش النيل، أسوان",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "listingLevel": "free",
+   "listingPrice": null,
+   "listingStartDate": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/11559550289"
+  },
+  {
+   "id": "svc-rh-ali-baba-dahab",
+   "type": "restaurant",
+   "city": "دهب",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "علي بابا",
+    "en": "Ali Baba Restaurant"
+   },
+   "rating": null,
+   "hours": null,
+   "dist": null,
+   "lat": 28.4973497,
+   "lng": 34.5169401,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 1762657596 — Ali Baba (amenity=restaurant)",
+   "address": "شارع المسبط، دهب",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "listingLevel": "free",
+   "listingPrice": null,
+   "listingStartDate": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/1762657596"
+  },
+  {
+   "id": "svc-rh-panorama-port-said",
+   "type": "hotel",
+   "city": "بورسعيد",
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "name": {
+    "ar": "فندق بانوراما",
+    "en": "Panorama Hotel"
+   },
+   "rating": null,
+   "hours": null,
+   "dist": null,
+   "lat": 31.2680759,
+   "lng": 32.3146508,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4972248225 — Panorama Hotel (tourism=hotel)",
+   "address": "شارع الجمهورية، بورسعيد",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "listingLevel": "free",
+   "listingPrice": null,
+   "listingStartDate": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4972248225"
+  },
+  {
+   "id": "svc-rh-ibis-fayoum",
+   "type": "restaurant",
+   "city": "تونس",
+   "gov": {
+    "ar": "الفيوم",
+    "en": "Fayoum"
+   },
+   "name": {
+    "ar": "مطعم إيبيس",
+    "en": "Ibis Restaurant"
+   },
+   "rating": null,
+   "hours": null,
+   "dist": null,
+   "lat": 29.4054183,
+   "lng": 30.4834141,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6908731485 — Ibis restaurant & Cooking school (amenity=restaurant)",
+   "address": "Evelyn Street، تونس، الفيوم",
+   "phone": null,
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "listingLevel": "free",
+   "listingPrice": null,
+   "listingStartDate": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/6908731485"
   }
  ],
  "categories": [
