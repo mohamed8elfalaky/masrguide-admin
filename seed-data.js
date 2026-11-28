@@ -60,7 +60,7 @@ window.MG_SEED = {
    },
    "lat": 30.04545,
    "lng": 31.26239,
-   "source": "MasrGuide v1 — seed data",
+   "source": "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
    "photoQuery": "Al-Azhar Mosque Egypt",
    "featured": false,
    "photos": [
@@ -159,7 +159,7 @@ window.MG_SEED = {
    },
    "lat": 30.02888,
    "lng": 31.25992,
-   "source": "MasrGuide v1 — seed data",
+   "source": "https://en.wikipedia.org/wiki/Muhammad_Ali_Mosque",
    "photoQuery": "Muhammad Ali Mosque Egypt",
    "featured": false,
    "photos": [
@@ -255,7 +255,7 @@ window.MG_SEED = {
    },
    "lat": 30.00501,
    "lng": 31.22988,
-   "source": "MasrGuide v1 — seed data",
+   "source": "https://en.wikipedia.org/wiki/Hanging_Church",
    "photoQuery": "The Hanging Church Egypt",
    "featured": false,
    "photos": [
@@ -352,9 +352,9 @@ window.MG_SEED = {
      "Saint Catherine Protectorate"
     ]
    },
-   "lat": 28.56135,
-   "lng": 33.94909,
-   "source": "MasrGuide v1 — seed data",
+   "lat": 28.55555556,
+   "lng": 33.97611111,
+   "source": "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery",
    "photoQuery": "Saint Catherine's Monastery Egypt",
    "featured": false,
    "photos": [
@@ -393,8 +393,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Saint_Catherine%27s_Monastery_in_Sinai_surrounded_by_mountains_mentioned_in_the_Bible_when_the_People_of_Israel_left_Egypt_%28FL45952482%29.jpg/1280px-Saint_Catherine%27s_Monastery_in_Sinai_surrounded_by_mountains_mentioned_in_the_Bible_when_the_People_of_Israel_left_Egypt_%28FL45952482%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "map.geocode: CITY rel 56 — Retry still town-level only; geocoder has no monastery POI. Town coords stored as approximate pin (~2.5km from monastery); directions use search link.",
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia - Saint Catherine's Monastery",
    "address": "Saint Catherine, Egypt"
   },
   {
@@ -454,7 +454,7 @@ window.MG_SEED = {
    },
    "lat": 29.97946,
    "lng": 31.13447,
-   "source": "MasrGuide v1 — seed data",
+   "source": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
    "photoQuery": "Giza Pyramids & the Sphinx Egypt",
    "photos": [
     {
@@ -539,7 +539,7 @@ window.MG_SEED = {
    },
    "lat": 30.0478,
    "lng": 31.23363,
-   "source": "MasrGuide v1 — seed data",
+   "source": "https://en.wikipedia.org/wiki/Egyptian_Museum",
    "photoQuery": "Egyptian Museum, Tahrir Egypt",
    "featured": false,
    "photos": [
@@ -616,7 +616,7 @@ window.MG_SEED = {
    },
    "lat": 29.98908,
    "lng": 31.11831,
-   "source": "MasrGuide v1 — seed data",
+   "source": "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
    "photoQuery": "Grand Egyptian Museum (GEM) Egypt",
    "photos": [
     {
@@ -702,7 +702,7 @@ window.MG_SEED = {
    },
    "lat": 25.71855,
    "lng": 32.65193,
-   "source": "MasrGuide v1 — seed data",
+   "source": "https://en.wikipedia.org/wiki/Karnak",
    "photoQuery": "Karnak Temple Egypt",
    "photos": [
     {
@@ -785,9 +785,9 @@ window.MG_SEED = {
      "Deir el-Medina"
     ]
    },
-   "lat": null,
-   "lng": null,
-   "source": "Ministry of Tourism and Antiquities (price list Nov 2026)",
+   "lat": 25.74083,
+   "lng": 32.60222,
+   "source": "https://en.wikipedia.org/wiki/Kings_Valley",
    "photoQuery": "Valley of the Kings Egypt",
    "featured": false,
    "photos": [
@@ -823,8 +823,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/-Valley_of_the_Kings%2C_Thebes-_MET_DP116369.jpg/1280px--Valley_of_the_Kings%2C_Thebes-_MET_DP116369.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Retry returned the same wrong Luxor-city street point ~6km SE of the valley. Geocoder has no valley POI. No coords stored; directions use name+city search link."
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia Valley of the Kings 25.74083N 32.60222E; UNESCO WHS 'Ancient Thebes with its Necropolis' (1979); OSM way 115773400"
   },
   {
    "id": "abu-simbel",
@@ -880,9 +880,9 @@ window.MG_SEED = {
      "High Dam"
     ]
    },
-   "lat": 22.38569,
-   "lng": 31.59318,
-   "source": "MasrGuide v1 — seed data",
+   "lat": 22.33694444,
+   "lng": 31.62555556,
+   "source": "https://en.wikipedia.org/wiki/Abu_Simbel",
    "photoQuery": "Abu Simbel Temples Egypt",
    "featured": false,
    "photos": [
@@ -898,8 +898,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://live.staticflickr.com/3784/9794521783_881d45a57f_b.jpg",
-   "coordsVerified": "approximate",
-   "coordsSource": "map.geocode: DISTRICT rel 74 — Retry: district-level town point ~6km N of the temples. Stored as approximate pin; directions use search link.",
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia - Abu Simbel",
    "address": "Abu Simbel, Markaz Abu Simbel, Egypt"
   },
   {
@@ -958,7 +958,7 @@ window.MG_SEED = {
    },
    "lat": 30.02901,
    "lng": 31.2599,
-   "source": "MasrGuide v1 — seed data",
+   "source": "https://en.wikipedia.org/wiki/Cairo_Citadel",
    "photoQuery": "Saladin Citadel Egypt",
    "featured": false,
    "photos": [
@@ -1054,7 +1054,7 @@ window.MG_SEED = {
    },
    "lat": 31.21318,
    "lng": 29.88551,
-   "source": "MasrGuide v1 — seed data",
+   "source": "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay",
    "photoQuery": "Qaitbay Citadel Egypt",
    "featured": false,
    "photos": [
@@ -1149,9 +1149,9 @@ window.MG_SEED = {
      "Old Market"
     ]
    },
-   "lat": 27.86957,
-   "lng": 34.30423,
-   "source": "MasrGuide v1 — seed data",
+   "lat": 27.915,
+   "lng": 34.3275,
+   "source": "https://en.wikipedia.org/wiki/Sharm_El_Sheikh",
    "photoQuery": "Sharm El Sheikh — Naama Bay Egypt",
    "photos": [
     {
@@ -1189,8 +1189,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sharm_el-Sheikh_-_Naama_bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "approximate",
-   "coordsSource": "map.geocode: DISTRICT rel 70 — District-level (town centre); Naama Bay is an area, not a single POI. Town coords as approximate pin; directions use search link.",
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia - Sharm El Sheikh",
    "address": "Sharm El Sheikh, Egypt"
   },
   {
@@ -1247,9 +1247,9 @@ window.MG_SEED = {
      "El Gouna"
     ]
    },
-   "lat": 27.19416,
-   "lng": 33.82992,
-   "source": "MasrGuide v1 — seed data",
+   "lat": 27.25777778,
+   "lng": 33.81166667,
+   "source": "https://en.wikipedia.org/wiki/Hurghada",
    "photoQuery": "Hurghada — Red Sea Beaches Egypt",
    "featured": false,
    "photos": [
@@ -1288,8 +1288,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hurghada%2C_Qesm_Hurghada%2C_Red_Sea_Governorate%2C_Egypt_-_panoramio_%28161%29.jpg/1280px-Hurghada%2C_Qesm_Hurghada%2C_Red_Sea_Governorate%2C_Egypt_-_panoramio_%28161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 84 — Area-type place (Red Sea beaches); returned point is a generic Hurghada-area point, not a specific beach POI. Stored as approximate.",
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia - Hurghada",
    "address": "Hurghada Redsea, Hurghada, El Bahr El Ahmar, Egypt"
   },
   {
@@ -1346,9 +1346,9 @@ window.MG_SEED = {
      "Coloured Canyon"
     ]
    },
-   "lat": 28.51448,
-   "lng": 34.51263,
-   "source": "MasrGuide v1 — seed data",
+   "lat": 28.49305556,
+   "lng": 34.50472222,
+   "source": "https://en.wikipedia.org/wiki/Dahab",
    "photoQuery": "Dahab — Blue Hole & Laguna Egypt",
    "featured": false,
    "photos": [
@@ -1387,8 +1387,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Blue_Whole%2C_Dahab.jpg/1280px-Blue_Whole%2C_Dahab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "map.geocode: DISTRICT rel 83 — District-level town point; place is an area (Blue Hole & Laguna), not a single POI.",
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia - Dahab",
    "address": "Dahab, Egypt"
   },
   {
@@ -1447,7 +1447,7 @@ window.MG_SEED = {
    },
    "lat": 29.95754,
    "lng": 31.06052,
-   "source": "MasrGuide v1 — seed data",
+   "source": "https://www.dreamparkegypt.com/",
    "photoQuery": "Dream Park Egypt",
    "featured": false,
    "photos": [
@@ -1546,7 +1546,7 @@ window.MG_SEED = {
    },
    "lat": 30.04074,
    "lng": 31.26475,
-   "source": "MasrGuide v1 — seed data",
+   "source": "https://en.wikipedia.org/wiki/Al-Azhar_Park",
    "photoQuery": "Al-Azhar Park Egypt",
    "featured": false,
    "photos": [
@@ -1643,9 +1643,9 @@ window.MG_SEED = {
      "Wadi El Natrun monasteries"
     ]
    },
-   "lat": 29.67491,
-   "lng": 32.33721,
-   "source": "MasrGuide v1 — seed data",
+   "lat": 29.6,
+   "lng": 32.3167,
+   "source": "https://en.wikipedia.org/wiki/Ain_Sokhna",
    "photoQuery": "Ain Sokhna Egypt",
    "featured": false,
    "photos": [
@@ -1661,8 +1661,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ain_Sokhna%2C_Egypt_%28Unsplash%29.jpg/1280px-Ain_Sokhna%2C_Egypt_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "map.geocode: DISTRICT rel 52 — District-level, low relevance; resort strip area, not a single POI.",
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia - Ain Sokhna",
    "address": "El Ain El Sokhna, Ataqa, Egypt"
   },
   {
@@ -1720,9 +1720,9 @@ window.MG_SEED = {
      "Siwa Salt Lake"
     ]
    },
-   "lat": 29.20283,
-   "lng": 25.51974,
-   "source": "MasrGuide v1 — seed data",
+   "lat": 29.20527778,
+   "lng": 25.51944444,
+   "source": "https://en.wikipedia.org/wiki/Siwa_Oasis",
    "photoQuery": "Siwa Oasis — Sulphur Springs Egypt",
    "photos": [
     {
@@ -1760,8 +1760,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Siwa_Oasis%2C_Cleopatra%27s_Bath%2C_Egypt.jpg/1280px-Siwa_Oasis%2C_Cleopatra%27s_Bath%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "map.geocode: DISTRICT rel 73 — District-level town point; place is an oasis area (sulphur springs), not a single POI.",
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia - Siwa Oasis",
    "address": "Siwa, Egypt"
   },
   {
@@ -1818,9 +1818,9 @@ window.MG_SEED = {
      "Safaga coral reefs"
     ]
    },
-   "lat": 26.74685,
-   "lng": 33.94031,
-   "source": "MasrGuide v1 — seed data",
+   "lat": 26.7575,
+   "lng": 33.93666667,
+   "source": "https://en.wikipedia.org/wiki/Safaga",
    "photoQuery": "Safaga — Psoriasis Treatment Egypt",
    "featured": false,
    "photos": [
@@ -1859,8 +1859,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Safaga_Red_Sea.jpg/1280px-Safaga_Red_Sea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 95 — Town point, relevance 95, but place is an area (psoriasis treatment) not a single facility. Stored as approximate.",
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia - Safaga",
    "address": "Safaga City / Red Sea / Egypt, Safaga, El Bahr El Ahmar, Egypt"
   },
   {
@@ -1917,9 +1917,9 @@ window.MG_SEED = {
      "Golden Mummies Museum"
     ]
    },
-   "lat": 28.34604,
-   "lng": 28.86341,
-   "source": "MasrGuide v1 — seed data",
+   "lat": 28.35148889,
+   "lng": 28.862375,
+   "source": "https://en.wikipedia.org/wiki/Bahariya_Oasis",
    "photoQuery": "Bahariya Oasis — Hot Springs Egypt",
    "featured": false,
    "photos": [
@@ -1958,8 +1958,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/BawitiIntlHotSpringBungalows.jpg/1280px-BawitiIntlHotSpringBungalows.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 62 — Safari-company point in Bawiti town; place is an oasis area (hot springs). Stored as approximate.",
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia - Bahariya Oasis",
    "address": "Bahariya Oasis Safari, El Wahat, Giza, Egypt"
   },
   {
@@ -2016,9 +2016,9 @@ window.MG_SEED = {
      "Dakhla Museum"
     ]
    },
-   "lat": null,
-   "lng": null,
-   "source": "MasrGuide v1 — seed data",
+   "lat": 25.49156,
+   "lng": 28.97922,
+   "source": "https://en.wikipedia.org/wiki/Dakhla_Oasis",
    "photoQuery": "Dakhla Oasis — Hot Springs Egypt",
    "featured": false,
    "photos": [
@@ -2057,8 +2057,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Dakhla_Oasis_view_%28May_2007%29.jpg/1280px-Dakhla_Oasis_view_%28May_2007%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "map.geocode: NONE rel 0 — Empty result on both queries. Geocoder has no Dakhla Oasis entry. No coords stored; search link."
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia Dakhla Oasis 25.49156N 28.97922E, New Valley Governorate, capital Mut"
   },
   {
    "id": "ras-mohamed-diving",
@@ -2116,7 +2116,7 @@ window.MG_SEED = {
    },
    "lat": 27.79385,
    "lng": 34.17806,
-   "source": "MasrGuide v1 — seed data",
+   "source": "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
    "photoQuery": "Diving in Ras Mohamed Egypt",
    "featured": false,
    "photos": [
@@ -2191,9 +2191,9 @@ window.MG_SEED = {
      "Hurghada"
     ]
    },
-   "lat": 27.39722,
-   "lng": 33.67469,
-   "source": "MasrGuide v1 — seed data",
+   "lat": 27.385,
+   "lng": 33.67916667,
+   "source": "https://en.wikipedia.org/wiki/El_Gouna",
    "photoQuery": "El Gouna — Kitesurfing Egypt",
    "featured": false,
    "photos": [
@@ -2221,8 +2221,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/El_Gouna_R11.jpg/1280px-El_Gouna_R11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 79 — Town point; place is a resort activity, not a specific kite-beach POI. Stored as approximate.",
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia - El Gouna",
    "address": "El Gouna, Enas El Deghidy Street, Hurghada, Egypt"
   },
   {
@@ -2281,7 +2281,7 @@ window.MG_SEED = {
    },
    "lat": 28.48699,
    "lng": 34.51153,
-   "source": "MasrGuide v1 — seed data",
+   "source": "https://en.wikipedia.org/wiki/Blue_Hole_(Red_Sea)",
    "photoQuery": "Blue Hole Diving — Dahab Egypt",
    "featured": false,
    "photos": [
@@ -2367,7 +2367,7 @@ window.MG_SEED = {
    },
    "lat": 29.23256,
    "lng": 30.40952,
-   "source": "MasrGuide v1 — seed data",
+   "source": "https://en.wikipedia.org/wiki/Faiyum",
    "photoQuery": "Sandboarding — Wadi El Rayan Egypt",
    "featured": false,
    "photos": [
@@ -2466,7 +2466,7 @@ window.MG_SEED = {
    },
    "lat": 27.05842,
    "lng": 27.9696,
-   "source": "MasrGuide v1 — seed data",
+   "source": "https://en.wikipedia.org/wiki/White_Desert_National_Park",
    "photoQuery": "White Desert Egypt",
    "featured": false,
    "photos": [
@@ -2563,9 +2563,9 @@ window.MG_SEED = {
      "Lake Qarun"
     ]
    },
-   "lat": null,
-   "lng": null,
-   "source": "MasrGuide v1 — seed data",
+   "lat": 29.27083,
+   "lng": 30.02361,
+   "source": "https://en.wikipedia.org/wiki/Wadi_al_Hitan",
    "photoQuery": "Wadi El Hitan Egypt",
    "featured": false,
    "photos": [
@@ -2604,8 +2604,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Dorudon_atrox_fossil_at_Wadi_El-Hitan%2C_Egypt%2C_March_2008.jpg/1280px-Dorudon_atrox_fossil_at_Wadi_El-Hitan%2C_Egypt%2C_March_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "map.geocode: CITY rel 50 — Only match was Fayoum CITY, ~150km from Wadi El Hitan. Storing it would be actively misleading, so no coords stored; search link."
+   "coordsVerified": "verified",
+   "coordsSource": "Fossil/mangrove site measured at 29.27083N 30.02361E (Egypt. J. Exp. Biol. (Bot.) 14(1) 2018); park entrance 29.26754,30.02251. NOTE: UNESCO property coordinate 29.333,30.183 is the NE corner of the 200 km2 inscribed area, ~17 km from the fossils, NOT used."
   },
   {
    "id": "sinai-climb",
@@ -2661,9 +2661,9 @@ window.MG_SEED = {
      "Mount Catherine"
     ]
    },
-   "lat": 28.56135,
-   "lng": 33.94909,
-   "source": "MasrGuide v1 — seed data",
+   "lat": 28.53941667,
+   "lng": 33.97541667,
+   "source": "https://en.wikipedia.org/wiki/Mount_Sinai",
    "photoQuery": "Mount Sinai Climb Egypt",
    "featured": false,
    "photos": [
@@ -2691,8 +2691,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Ascent_of_the_lower_ranges_of_Mount_Sinai._Coloured_lithogra_Wellcome_V0049447.jpg/1280px-Ascent_of_the_lower_ranges_of_Mount_Sinai._Coloured_lithogra_Wellcome_V0049447.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "map.geocode: CITY rel 71 — Town point ~3km west of Mount Sinai (~28.539,33.975). Stored as approximate; search link for directions.",
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia - Mount Sinai",
    "address": "Saint Catherine, Egypt"
   },
   {
@@ -2751,7 +2751,7 @@ window.MG_SEED = {
    },
    "lat": 29.20155,
    "lng": 25.51957,
-   "source": "MasrGuide v1 — seed data",
+   "source": "https://en.wikipedia.org/wiki/Great_Sand_Sea",
    "photoQuery": "Great Sand Sea Safari — Siwa Egypt",
    "featured": false,
    "photos": [
@@ -2861,7 +2861,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Cairo_Tower_in_2025.jpg/1280px-Cairo_Tower_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Cairo_Tower_in_2025.jpg/1280px-Cairo_Tower_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/767933342 'Cairo Tower' 0.025 km"
   },
   {
    "cat": "cultural",
@@ -2915,7 +2917,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://egymonuments.gov.eg/en/museums/national-museum-of-egyptian-civilization-nmec",
    "transport": {
     "ar": "مترو مار جرجس ثم تاكسي 10 دقائق، أو أوبر إلى الفسطاط.",
     "en": "Metro to Mar Girgis, then a 10-minute taxi, or Uber to Fustat."
@@ -2956,7 +2958,9 @@ window.MG_SEED = {
      "score": 4
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/National_Museum_of_Egyptian_Civilization_%28NMEC%29_in_Cairo%2C_Egypt_05.jpg/1280px-National_Museum_of_Egyptian_Civilization_%28NMEC%29_in_Cairo%2C_Egypt_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/National_Museum_of_Egyptian_Civilization_%28NMEC%29_in_Cairo%2C_Egypt_05.jpg/1280px-National_Museum_of_Egyptian_Civilization_%28NMEC%29_in_Cairo%2C_Egypt_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/400424568 'National Museum of Egyptian Civilization' 0.059 km"
   },
   {
    "cat": "cultural",
@@ -3010,7 +3014,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://egymonuments.gov.eg/en/subportals-group/coptic-museum",
    "transport": {
     "ar": "مترو مار جرجس (الخط الأول) — المتحف أمام المحطة.",
     "en": "Metro to Mar Girgis (Line 1) — the museum is in front of the station."
@@ -3028,7 +3032,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/76/Coptic_museum3crop.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/76/Coptic_museum3crop.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/215304755 'The Coptic Museum' 0.058 km"
   },
   {
    "cat": "cultural",
@@ -3082,7 +3088,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Abdeen_Palace",
    "transport": {
     "ar": "مترو محمد نجيب أو العتبة ثم تاكسي إلى ميدان عابدين.",
     "en": "Metro to Mohamed Naguib or Attaba, then a taxi to Abdeen Square."
@@ -3100,7 +3106,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/77/Abdeenpalace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/77/Abdeenpalace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:relation/16734517 'Abdeen Palace' 0.261 km"
   },
   {
    "cat": "cultural",
@@ -3154,7 +3162,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://egymonuments.gov.eg/en/subportals-group/manial-palace-museum",
    "transport": {
     "ar": "مترو السيدة زينب ثم تاكسي، أو أوبر إلى المنيل.",
     "en": "Metro to Sayyida Zeinab, then a taxi, or Uber to Manial."
@@ -3172,7 +3180,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://live.staticflickr.com/65535/47859629452_78dafb1026_b.jpg"
+   "img": "https://live.staticflickr.com/65535/47859629452_78dafb1026_b.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/25011349 'Manial Palace and Museum' 0.423 km"
   },
   {
    "cat": "cultural",
@@ -3226,7 +3236,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Bayt_al-Suhaymi",
    "transport": {
     "ar": "مترو العتبة ثم مشي في شارع المعز.",
     "en": "Metro to Attaba, then walk along Al-Muizz Street."
@@ -3256,7 +3266,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/4/4f/El_Cairo%2C_Bayt_al-Suhaymi_1999_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/4f/El_Cairo%2C_Bayt_al-Suhaymi_1999_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:relation/16794597 'Bayt Al-Suhaymi' 0.313 km"
   },
   {
    "cat": "cultural",
@@ -3310,7 +3322,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Museum_of_Islamic_Art%2C_Cairo",
    "transport": {
     "ar": "مترو محمد نجيب ثم مشي قصير.",
     "en": "Metro to Mohamed Naguib, then a short walk."
@@ -3348,7 +3360,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/64/Museum_of_Islamic_Art%2C_Cairo_%E2%80%93_International_Museum_Day_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/64/Museum_of_Islamic_Art%2C_Cairo_%E2%80%93_International_Museum_Day_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/46579853 'Museum of Islamic Art' 0.376 km"
   },
   {
    "cat": "cultural",
@@ -3402,7 +3416,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://egymonuments.gov.eg/museums/gayer-anderson-museum/",
    "transport": {
     "ar": "مترو السيدة زينب أو سعد زغلول ثم تاكسي.",
     "en": "Metro to Sayyida Zeinab or Saad Zaghloul, then a taxi."
@@ -3440,7 +3454,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Gayer-Anderson_Museum%2C_Cairo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Gayer-Anderson_Museum%2C_Cairo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/328965969 'Gayer-Anderson Museum' 0.012 km"
   },
   {
    "cat": "cultural",
@@ -3494,7 +3510,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Saqqara",
    "transport": {
     "ar": "سيارة أو أوبر من القاهرة (40 دقيقة)، أو جولة منظمة من الجيزة.",
     "en": "Car or Uber from Cairo (40 minutes), or an organised tour from Giza."
@@ -3512,7 +3528,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Saqqara%2C_Pyramid_of_Djoser_and_nearby_tombs%2C_Pictures%2C_photo_6_of_8_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV87_002.jpg/1280px-Saqqara%2C_Pyramid_of_Djoser_and_nearby_tombs%2C_Pictures%2C_photo_6_of_8_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV87_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Saqqara%2C_Pyramid_of_Djoser_and_nearby_tombs%2C_Pictures%2C_photo_6_of_8_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV87_002.jpg/1280px-Saqqara%2C_Pyramid_of_Djoser_and_nearby_tombs%2C_Pictures%2C_photo_6_of_8_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV87_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/331877485 'Saqqara' 2.598 km"
   },
   {
    "cat": "cultural",
@@ -3566,7 +3584,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Memphis%2C_Egypt",
    "transport": {
     "ar": "سيارة من القاهرة أو الجيزة (ساعة)، وغالباً تُزار مع سقارة.",
     "en": "Car from Cairo or Giza (1 hour), usually visited together with Saqqara."
@@ -3596,7 +3614,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Memphis%2C_Ramses_II%2C_Ancient_Egypt.jpg/1280px-Memphis%2C_Ramses_II%2C_Ancient_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Memphis%2C_Ramses_II%2C_Ancient_Egypt.jpg/1280px-Memphis%2C_Ramses_II%2C_Ancient_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/653703867 'Memphis' 0.939 km"
   },
   {
    "cat": "cultural",
@@ -3650,7 +3670,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Dahshur",
    "transport": {
     "ar": "سيارة من القاهرة (ساعة)، وغالباً تُزار مع سقارة.",
     "en": "Car from Cairo (1 hour), usually visited together with Saqqara."
@@ -3668,7 +3688,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Miscellanea%2C_Dahshur%2C_The_Bent_Pyramid%2C_1870%2C_photo_1_of_1_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_009.jpg/1280px-Miscellanea%2C_Dahshur%2C_The_Bent_Pyramid%2C_1870%2C_photo_1_of_1_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Miscellanea%2C_Dahshur%2C_The_Bent_Pyramid%2C_1870%2C_photo_1_of_1_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_009.jpg/1280px-Miscellanea%2C_Dahshur%2C_The_Bent_Pyramid%2C_1870%2C_photo_1_of_1_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/868233671 'Dahshur' 1.134 km"
   },
   {
    "cat": "cultural",
@@ -3722,7 +3744,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://egymonuments.gov.eg/en/monuments/baron-empain-palace/",
    "transport": {
     "ar": "مترو هليوبوليس (الخط الثالث) ثم مشي قصير.",
     "en": "Metro to Heliopolis (Line 3), then a short walk."
@@ -3740,7 +3762,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Baron_Empain_Palace_in_Late_2024.jpg/1280px-Baron_Empain_Palace_in_Late_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Baron_Empain_Palace_in_Late_2024.jpg/1280px-Baron_Empain_Palace_in_Late_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/24886453 'Baron Empain Palace' 0.008 km"
   },
   {
    "cat": "cultural",
@@ -3794,7 +3818,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D9%85%D8%AE%D8%AA%D8%A7%D8%B1",
    "transport": {
     "ar": "مترو الأوبرا ثم مشي قصير.",
     "en": "Metro to Opera station, then a short walk."
@@ -3812,7 +3836,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cairo_Museum_of_Modern_Art_Mahmoud_Mokhtar_Bride_of_the_Nile.jpg/1280px-Cairo_Museum_of_Modern_Art_Mahmoud_Mokhtar_Bride_of_the_Nile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cairo_Museum_of_Modern_Art_Mahmoud_Mokhtar_Bride_of_the_Nile.jpg/1280px-Cairo_Museum_of_Modern_Art_Mahmoud_Mokhtar_Bride_of_the_Nile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/775152514 'Mahmoud Mukhtar Museum' 0.282 km"
   },
   {
    "cat": "cultural",
@@ -3866,7 +3892,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9_%D8%A8%D8%A8%D9%88%D9%84%D8%A7%D9%82_%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
    "transport": {
     "ar": "مترو ماسبيرو ثم مشي قصير.",
     "en": "Metro to Maspero, then a short walk."
@@ -3884,7 +3910,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9.jpg/1280px-%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9.jpg/1280px-%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/97937687 'Royal Carriages Museum' 0.893 km"
   },
   {
    "cat": "cultural",
@@ -3938,7 +3966,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Umm_Kulthum_Museum",
    "transport": {
     "ar": "مترو السيدة زينب ثم تاكسي إلى المنيل.",
     "en": "Metro to Sayyida Zeinab, then a taxi to Manial."
@@ -3976,7 +4004,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Umm_Kulthum_Museum%2C_World_Heritage_Day%2C_Cairo_01.jpg/1280px-Umm_Kulthum_Museum%2C_World_Heritage_Day%2C_Cairo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Umm_Kulthum_Museum%2C_World_Heritage_Day%2C_Cairo_01.jpg/1280px-Umm_Kulthum_Museum%2C_World_Heritage_Day%2C_Cairo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/670115369 'Om Kalthom Museum' 2.366 km (geocoder found only Umm Kulthum street 2.2 km away)"
   },
   {
    "cat": "cultural",
@@ -4030,7 +4060,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Wikala_of_al-Ghuri",
    "transport": {
     "ar": "مترو العتبة ثم مشي في شارع الأزهر.",
     "en": "Metro to Attaba, then walk along Al-Azhar Street."
@@ -4049,7 +4079,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Stalactites_In_Cairo_%28153404121%29.jpeg/1280px-Stalactites_In_Cairo_%28153404121%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Stalactites_In_Cairo_%28153404121%29.jpeg/1280px-Stalactites_In_Cairo_%28153404121%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/29973724 'Wekalat El Sultan Al-Ghoury' 0.157 km"
   },
   {
    "cat": "religious",
@@ -4103,7 +4135,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Sultan_Hassan_Mosque",
    "transport": {
     "ar": "مترو سعد زغلول ثم تاكسي إلى ميدان القلعة.",
     "en": "Metro to Saad Zaghloul, then a taxi to the Citadel square."
@@ -4141,7 +4173,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Sultan_Hassan_Mosque%2C_Cairo%2C_Egypt_11.jpg/1280px-Sultan_Hassan_Mosque%2C_Cairo%2C_Egypt_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Sultan_Hassan_Mosque%2C_Cairo%2C_Egypt_11.jpg/1280px-Sultan_Hassan_Mosque%2C_Cairo%2C_Egypt_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/24908268 'Sultan Hassan Mosque' 0.028 km"
   },
   {
    "cat": "religious",
@@ -4195,7 +4229,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://egymonuments.gov.eg/monuments/al-rifa-i-mosque/",
    "transport": {
     "ar": "مترو سعد زغلول ثم تاكسي إلى ميدان القلعة.",
     "en": "Metro to Saad Zaghloul, then a taxi to the Citadel square."
@@ -4233,7 +4267,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Al-Rifa%27i_Mosque%2C_Cairo_03.jpg/1280px-Al-Rifa%27i_Mosque%2C_Cairo_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Al-Rifa%27i_Mosque%2C_Cairo_03.jpg/1280px-Al-Rifa%27i_Mosque%2C_Cairo_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/24908256 'Al-Rifa'i Mosque' 0.039 km"
   },
   {
    "cat": "religious",
@@ -4287,7 +4323,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
    "transport": {
     "ar": "مترو السيدة زينب ثم تاكسي.",
     "en": "Metro to Sayyida Zeinab, then a taxi."
@@ -4325,7 +4361,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://images.metmuseum.org/CRDImages/is/original/3991.jpg"
+   "img": "https://images.metmuseum.org/CRDImages/is/original/3991.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:relation/74081 'Mosque of Ahmed Ibn Tulun' 0.019 km"
   },
   {
    "cat": "religious",
@@ -4379,7 +4417,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Al-Hakim_Mosque",
    "transport": {
     "ar": "مترو باب الشعرية أو العتبة ثم مشي.",
     "en": "Metro to Bab El Shaaria or Attaba, then walk."
@@ -4397,7 +4435,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Mosque_of_Sultan_al-Hakim%2C_Cairo_-_MET_DP-13897-115.jpg/1280px-Mosque_of_Sultan_al-Hakim%2C_Cairo_-_MET_DP-13897-115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Mosque_of_Sultan_al-Hakim%2C_Cairo_-_MET_DP-13897-115.jpg/1280px-Mosque_of_Sultan_al-Hakim%2C_Cairo_-_MET_DP-13897-115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:relation/445498 'Mosque Al HakIm Bi Amr Allah' 0.518 km"
   },
   {
    "cat": "religious",
@@ -4451,7 +4491,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Al-Hussein_Mosque",
    "transport": {
     "ar": "مترو العتبة ثم مشي إلى ميدان الحسين.",
     "en": "Metro to Attaba, then walk to Hussein Square."
@@ -4479,7 +4519,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Al-Hussein_Mosque_Cairo_%289797478445%29.jpg/1280px-Al-Hussein_Mosque_Cairo_%289797478445%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Al-Hussein_Mosque_Cairo_%289797478445%29.jpg/1280px-Al-Hussein_Mosque_Cairo_%289797478445%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/24748791 'Hussein Mosque' 0.083 km"
   },
   {
    "cat": "religious",
@@ -4533,7 +4575,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Al-Sayeda_Zaynab_Mosque",
    "transport": {
     "ar": "مترو السيدة زينب (الخط الأول) — المسجد أمام المحطة.",
     "en": "Metro to Sayyida Zeinab (Line 1) — the mosque is in front of the station."
@@ -4551,7 +4593,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Mosque_of_Sayeda_Zainab2026_10.jpg/1280px-Mosque_of_Sayeda_Zainab2026_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Mosque_of_Sayeda_Zainab2026_10.jpg/1280px-Mosque_of_Sayeda_Zainab2026_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/29974177 'El-Sayeda Zeinab Mosque' 0.088 km"
   },
   {
    "cat": "religious",
@@ -4605,7 +4649,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Mosque_of_Amr_ibn_al-As",
    "transport": {
     "ar": "مترو مار جرجس ثم مشي قصير.",
     "en": "Metro to Mar Girgis, then a short walk."
@@ -4643,7 +4687,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c9/December_photowalk_-_inside_%27Amr_ibn_al-%27As_mosque_1.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c9/December_photowalk_-_inside_%27Amr_ibn_al-%27As_mosque_1.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/28827688 'Amr Ibn Al-As' 0.213 km"
   },
   {
    "cat": "religious",
@@ -4697,7 +4743,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Church_of_Saints_Sergius_and_Bacchus",
    "transport": {
     "ar": "مترو مار جرجس (الخط الأول).",
     "en": "Metro to Mar Girgis (Line 1)."
@@ -4738,7 +4784,9 @@ window.MG_SEED = {
      "score": 5
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Interior_of_the_Church_of_Saints_Sergius_and_Bacchus_%28Abu_Serga%29%2C_Cairo%2C_2020.jpg/1280px-Interior_of_the_Church_of_Saints_Sergius_and_Bacchus_%28Abu_Serga%29%2C_Cairo%2C_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Interior_of_the_Church_of_Saints_Sergius_and_Bacchus_%28Abu_Serga%29%2C_Cairo%2C_2020.jpg/1280px-Interior_of_the_Church_of_Saints_Sergius_and_Bacchus_%28Abu_Serga%29%2C_Cairo%2C_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode كنيسة القديس سرجيوس وباخوس (Church of St Sergius and Bacchus) rel 71, 0.082 km"
   },
   {
    "cat": "religious",
@@ -4792,7 +4840,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
    "transport": {
     "ar": "مترو مار جرجس (الخط الأول).",
     "en": "Metro to Mar Girgis (Line 1)."
@@ -4830,7 +4878,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Ben_ezra_6.png"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Ben_ezra_6.png",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1240459640 'Ben Ezra Synagogue' 0.053 km"
   },
   {
    "cat": "religious",
@@ -4884,7 +4934,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Al-Aqmar_Mosque",
    "transport": {
     "ar": "مترو العتبة ثم مشي في شارع المعز.",
     "en": "Metro to Attaba, then walk along Al-Muizz Street."
@@ -4925,7 +4975,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Al-Aqmar_Mosque_-_entrance_and_minaret_Cairo_Egypt.jpg/1280px-Al-Aqmar_Mosque_-_entrance_and_minaret_Cairo_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Al-Aqmar_Mosque_-_entrance_and_minaret_Cairo_Egypt.jpg/1280px-Al-Aqmar_Mosque_-_entrance_and_minaret_Cairo_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/34204833 'Al-Aqmar Mosque' 0.326 km"
   },
   {
    "cat": "entertainment",
@@ -4979,7 +5031,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Khan_el-Khalili",
    "transport": {
     "ar": "مترو العتبة ثم مشي إلى ميدان الحسين.",
     "en": "Metro to Attaba, then walk to Hussein Square."
@@ -5007,7 +5059,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Khan_el-Khalili%2C_Old_Cairo%2C_al-Q%C4%81hirah%2C_CG%2C_EGY_%2840944891953%29.jpg/1280px-Khan_el-Khalili%2C_Old_Cairo%2C_al-Q%C4%81hirah%2C_CG%2C_EGY_%2840944891953%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Khan_el-Khalili%2C_Old_Cairo%2C_al-Q%C4%81hirah%2C_CG%2C_EGY_%2840944891953%29.jpg/1280px-Khan_el-Khalili%2C_Old_Cairo%2C_al-Q%C4%81hirah%2C_CG%2C_EGY_%2840944891953%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/34204980 'Khan el-Khalili' 0.136 km"
   },
   {
    "cat": "entertainment",
@@ -5061,7 +5115,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Felucca",
    "transport": {
     "ar": "مترو الأوبرا ثم مشي إلى كورنيش النيل.",
     "en": "Metro to Opera station, then walk to the Nile corniche."
@@ -5089,7 +5143,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Felucca_on_the_Nile_in_Cairo_2008-08-14.jpg/1280px-Felucca_on_the_Nile_in_Cairo_2008-08-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Felucca_on_the_Nile_in_Cairo_2008-08-14.jpg/1280px-Felucca_on_the_Nile_in_Cairo_2008-08-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "geocode كا فيلوكا felucca operator on Nile Corniche rel 95, 7.558 km (activity with no fixed POI)"
   },
   {
    "cat": "entertainment",
@@ -5161,7 +5217,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Gateway%2C_Egyptian_Opera_House%2C_al-Q%C4%81hirah%2C_CG%2C_EGY_%2847122113564%29.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Gateway%2C_Egyptian_Opera_House%2C_al-Q%C4%81hirah%2C_CG%2C_EGY_%2847122113564%29.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:relation/2844528 'Cairo Opera House' 0.024 km"
   },
   {
    "cat": "entertainment",
@@ -5215,7 +5273,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83",
    "transport": {
     "ar": "مترو الأوبرا ثم مشي قصير.",
     "en": "Metro to Opera station, then a short walk."
@@ -5253,7 +5311,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Aquarium_Grotto_Garden%2C_Zamalek%2C_Cairo%2C_Egypt._02.jpg/1280px-Aquarium_Grotto_Garden%2C_Zamalek%2C_Cairo%2C_Egypt._02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Aquarium_Grotto_Garden%2C_Zamalek%2C_Cairo%2C_Egypt._02.jpg/1280px-Aquarium_Grotto_Garden%2C_Zamalek%2C_Cairo%2C_Egypt._02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/24986650 'Aquarium Grotto Garden' 1.491 km"
   },
   {
    "cat": "entertainment",
@@ -5348,7 +5408,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Giza_Zoo_00_%281%29.JPG/1280px-Giza_Zoo_00_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Giza_Zoo_00_%281%29.JPG/1280px-Giza_Zoo_00_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:relation/9617081 'Giza Zoo' 0.191 km"
   },
   {
    "cat": "entertainment",
@@ -5420,7 +5482,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Orman_Garden_Gates%2C_Giza%2C_GG%2C_EGY_%2840936029163%29.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Orman_Garden_Gates%2C_Giza%2C_GG%2C_EGY_%2840936029163%29.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/24763819 'Orman Botanic Garden' 0.128 km"
   },
   {
    "cat": "entertainment",
@@ -5493,7 +5557,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/70/Pharaonic_Village.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/70/Pharaonic_Village.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:relation/20053769 'The Pharaonic Village' 0.273 km"
   },
   {
    "cat": "entertainment",
@@ -5588,7 +5654,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/ZamalekSawyCultureWheel.jpg/1280px-ZamalekSawyCultureWheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/ZamalekSawyCultureWheel.jpg/1280px-ZamalekSawyCultureWheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/14189015564 'El Sawy Culture Wheel' 1.824 km"
   },
   {
    "cat": "entertainment",
@@ -5642,7 +5710,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3_%28%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%29",
    "transport": {
     "ar": "مترو الأوبرا ثم مشي قصير.",
     "en": "Metro to Opera station, then a short walk."
@@ -5672,7 +5740,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Al_Andalus_Garden_in_Tanta_01.jpg/1280px-Al_Andalus_Garden_in_Tanta_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Al_Andalus_Garden_in_Tanta_01.jpg/1280px-Al_Andalus_Garden_in_Tanta_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/41415058 'El Andalos Park' 0.251 km"
   },
   {
    "cat": "entertainment",
@@ -5726,7 +5796,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Japanese_Garden_(Helwan)",
    "transport": {
     "ar": "مترو حلوان ثم تاكسي.",
     "en": "Metro to Helwan, then a taxi."
@@ -5767,7 +5837,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/A_Japanese_garden_scene_from_a_chickee_in_Keitaku-en.jpg/1280px-A_Japanese_garden_scene_from_a_chickee_in_Keitaku-en.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/A_Japanese_garden_scene_from_a_chickee_in_Keitaku-en.jpg/1280px-A_Japanese_garden_scene_from_a_chickee_in_Keitaku-en.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/29222649 'Japanese Garden' 1.823 km"
   },
   {
    "cat": "entertainment",
@@ -5821,7 +5893,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D9%85%D9%8A%D8%B1%D9%8A%D9%84%D8%A7%D9%86%D8%AF",
    "transport": {
     "ar": "مترو هليوبوليس (الخط الثالث) ثم مشي.",
     "en": "Metro to Heliopolis (Line 3), then walk."
@@ -5851,7 +5923,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Eric_Tweedale_Stadium%2C_Merrylands_-_Construction_%282021%29.jpg/1280px-Eric_Tweedale_Stadium%2C_Merrylands_-_Construction_%282021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Eric_Tweedale_Stadium%2C_Merrylands_-_Construction_%282021%29.jpg/1280px-Eric_Tweedale_Stadium%2C_Merrylands_-_Construction_%282021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/24598631 'Heliopolis Merryland Park' 0.679 km"
   },
   {
    "cat": "sports",
@@ -5943,7 +6017,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/ISS067-E-153833_-_View_of_Egypt_-_Cairo_-_Jabal_al_Muqattam_%28Mukattam_Hills%29_-_Mokattam_-_Nile_-_Gazirat_ad-Dahab_-_Manial_Shiha_-_Tomouh_-_El_Maadi_El_Gadida_-_Tura_-_Marble_Quarries_-_Wadi_Degla_%28cropped%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/ISS067-E-153833_-_View_of_Egypt_-_Cairo_-_Jabal_al_Muqattam_%28Mukattam_Hills%29_-_Mokattam_-_Nile_-_Gazirat_ad-Dahab_-_Manial_Shiha_-_Tomouh_-_El_Maadi_El_Gadida_-_Tura_-_Marble_Quarries_-_Wadi_Degla_%28cropped%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:way/773773382 'Wadi Degla Protectorate Area' 9.039 km"
   },
   {
    "cat": "sports",
@@ -5997,7 +6073,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Giza_Plateau",
    "transport": {
     "ar": "أوبر أو تاكسي إلى نزلة السمان قرب أهرامات الجيزة.",
     "en": "Uber or taxi to Nazlet El-Samman, near the Giza pyramids."
@@ -6015,7 +6091,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Pyramide_en_ruiters_Gezigt_van_de_grote_pyramide_%28titel_op_object%29_Egyptische-Gezigten_derde_zestal_%28serietitel%29_Egyptische-Gezigten_%28serietitel%29%2C_RP-P-1904-3138.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Pyramide_en_ruiters_Gezigt_van_de_grote_pyramide_%28titel_op_object%29_Egyptische-Gezigten_derde_zestal_%28serietitel%29_Egyptische-Gezigten_%28serietitel%29%2C_RP-P-1904-3138.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode Nazlet El-Samman district rel 52, 1.051 km"
   },
   {
    "cat": "therapeutic",
@@ -6069,7 +6147,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D9%88%D9%86_%D8%AD%D9%84%D9%88%D8%A7%D9%86_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%8A%D8%AA%D9%8A%D8%A9",
    "transport": {
     "ar": "مترو حلوان ثم تاكسي.",
     "en": "Metro to Helwan, then a taxi."
@@ -6099,7 +6177,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Ain_Helwan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Ain_Helwan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "none",
+   "coordsSource": "geocode حضانة عين حلوان (Ain Helwan nursery, not the springs) rel 58, 1.861 km; osm no match — no POI within 10 km (only an Ain Helwan nursery nearby, not the springs)"
   },
   {
    "id": "luxor-temple",
@@ -6171,7 +6251,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://live.staticflickr.com/5527/9794770926_dd9a35ca9e_b.jpg"
+   "img": "https://live.staticflickr.com/5527/9794770926_dd9a35ca9e_b.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1079039494 'Luxor Temple' 0.02 km"
   },
   {
    "id": "hatshepsut-temple",
@@ -6266,7 +6348,9 @@ window.MG_SEED = {
      "score": 4
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Scenes_in_the_temple_of_Hatshepsut_at_Deir_el-Bahari%2C_Luxor%2C_BY_Howard_Carter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Scenes_in_the_temple_of_Hatshepsut_at_Deir_el-Bahari%2C_Luxor%2C_BY_Howard_Carter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/13467775876 'Temple of Hatshepsut' 0.221 km"
   },
   {
    "id": "medinet-habu",
@@ -6358,7 +6442,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/29/Colossal_statue_of_King_Tutankhamun%2C_Luxor%2C_Medinet_Habu%2C_temple_of_Aye_and_Horemheb%2C_New_Kingdom%2C_Dynasty_18%2C_reign_of_Tutankhamun%2C_c._1334_BC%2C_quartzite-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07754.JPG"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/29/Colossal_statue_of_King_Tutankhamun%2C_Luxor%2C_Medinet_Habu%2C_temple_of_Aye_and_Horemheb%2C_New_Kingdom%2C_Dynasty_18%2C_reign_of_Tutankhamun%2C_c._1334_BC%2C_quartzite-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07754.JPG",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/89828345 'Medinet Habu' 0.164 km"
   },
   {
    "id": "ramesseum",
@@ -6453,7 +6539,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Luxor_Ramesseum_R01.jpg/1280px-Luxor_Ramesseum_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Luxor_Ramesseum_R01.jpg/1280px-Luxor_Ramesseum_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/89828305 'Ramesseum' 0.124 km"
   },
   {
    "id": "colossi-memnon",
@@ -6509,9 +6597,9 @@ window.MG_SEED = {
     ]
    },
    "lat": 25.7206,
-   "lng": 32.6556,
+   "lng": 32.61056,
    "photoQuery": "Colossi of Memnon",
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Colossi_of_Memnon",
    "featured": false,
    "photos": [
     {
@@ -6548,7 +6636,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Colossi_of_Memnon_May_2015_2.JPG/1280px-Colossi_of_Memnon_May_2015_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Colossi_of_Memnon_May_2015_2.JPG/1280px-Colossi_of_Memnon_May_2015_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsSource": "Wikipedia Colossi of Memnon 25°43′14″N 32°36′38″E (25.72056,32.61056)",
+   "coordsVerified": "verified"
   },
   {
    "id": "deir-el-medina",
@@ -6606,7 +6696,7 @@ window.MG_SEED = {
    "lat": 25.7307,
    "lng": 32.6025,
    "photoQuery": "Deir el-Medina Luxor",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Deir_el-Medina",
    "featured": false,
    "photos": [
     {
@@ -6640,7 +6730,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Deir_el-Medina%2CLuxor%2C_West_Bank%2C_Egypt.JPG/1280px-Deir_el-Medina%2CLuxor%2C_West_Bank%2C_Egypt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Deir_el-Medina%2CLuxor%2C_West_Bank%2C_Egypt.JPG/1280px-Deir_el-Medina%2CLuxor%2C_West_Bank%2C_Egypt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode دير المدينة (Deir el-Medina) rel 100, 0.315 km (OSM hit was the Hathor temple within the same site, 0.2 km)"
   },
   {
    "id": "tombs-of-the-nobles",
@@ -6698,7 +6790,7 @@ window.MG_SEED = {
    "lat": 25.7297,
    "lng": 32.6097,
    "photoQuery": "Tombs of the Nobles Luxor",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Valley_of_the_Nobles",
    "featured": false,
    "photos": [
     {
@@ -6712,7 +6804,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Egyptian_18th_Dynasty_-_Two_Musicians_from_the_Tomb_of_Rekhmire_New_Kingdom%2C_circa_1550_BC%E2%80%931292_BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Egyptian_18th_Dynasty_-_Two_Musicians_from_the_Tomb_of_Rekhmire_New_Kingdom%2C_circa_1550_BC%E2%80%931292_BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode مقابر النبلاء - الأقصر (Tombs of the Nobles, Luxor) rel 100, 0.11 km (OSM returned the Aswan namesake 183.2 km away)"
   },
   {
    "id": "luxor-museum",
@@ -6770,7 +6864,7 @@ window.MG_SEED = {
    "lat": 25.7078,
    "lng": 32.6447,
    "photoQuery": "Luxor Museum",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Luxor_Museum",
    "featured": false,
    "photos": [
     {
@@ -6794,7 +6888,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Luxor_Museum_%282025%29_-_001.jpg/1280px-Luxor_Museum_%282025%29_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Luxor_Museum_%282025%29_-_001.jpg/1280px-Luxor_Museum_%282025%29_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/10810902994 'Luxor Museum' 0.026 km"
   },
   {
    "id": "mummification-museum",
@@ -6852,7 +6948,7 @@ window.MG_SEED = {
    "lat": 25.7114,
    "lng": 32.6407,
    "photoQuery": "Mummification Museum Luxor",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Mummification_Museum",
    "featured": false,
    "photos": [
     {
@@ -6889,7 +6985,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mummification_Tool%2C_Luxor_Governate%2C_Egypt.jpg/1280px-Mummification_Tool%2C_Luxor_Governate%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mummification_Tool%2C_Luxor_Governate%2C_Egypt.jpg/1280px-Mummification_Tool%2C_Luxor_Governate%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/13467828633 'Mummification Museum' 0.978 km"
   },
   {
    "id": "valley-of-the-queens",
@@ -6947,7 +7045,7 @@ window.MG_SEED = {
    "lat": 25.7286,
    "lng": 32.5928,
    "photoQuery": "Valley of the Queens Luxor",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Valley_of_the_Queens",
    "featured": false,
    "photos": [
     {
@@ -6981,7 +7079,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Schiaparelli%27s_excavations_-_Theban_region%2C_Valley_of_the_Queens%2C_Large_valley_adjacent_to_the_Valley_of_the_Queens%2C_1903-1905%2C_photo_2_of_20_-_Archivio_fotografico_Museo_Egizio%2C_Turin_E00590.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Schiaparelli%27s_excavations_-_Theban_region%2C_Valley_of_the_Queens%2C_Large_valley_adjacent_to_the_Valley_of_the_Queens%2C_1903-1905%2C_photo_2_of_20_-_Archivio_fotografico_Museo_Egizio%2C_Turin_E00590.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/115780893 'Valley of the Queens' 0.098 km"
   },
   {
    "id": "seti-i-temple-qurna",
@@ -7036,10 +7136,10 @@ window.MG_SEED = {
      "Ramesseum"
     ]
    },
-   "lat": 25.7333,
-   "lng": 32.625,
+   "lat": 25.73278,
+   "lng": 32.62806,
    "photoQuery": "Temple of Seti I Qurna Luxor",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Mortuary_Temple_of_Seti_I",
    "featured": false,
    "photos": [
     {
@@ -7053,7 +7153,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Theban_region%2C_Temple_of_Seti_I%2C_19th_century_pictures%2C_photo_2_of_3_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album2_038.jpg/1280px-Theban_region%2C_Temple_of_Seti_I%2C_19th_century_pictures%2C_photo_2_of_3_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album2_038.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Theban_region%2C_Temple_of_Seti_I%2C_19th_century_pictures%2C_photo_2_of_3_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album2_038.jpg/1280px-Theban_region%2C_Temple_of_Seti_I%2C_19th_century_pictures%2C_photo_2_of_3_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album2_038.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsSource": "Wikipedia Mortuary Temple of Seti I 25°43′58″N 32°37′41″E; map.geocode named match 25.73246,32.62879",
+   "coordsVerified": "verified"
   },
   {
    "id": "howard-carter-house",
@@ -7111,7 +7213,7 @@ window.MG_SEED = {
    "lat": 25.7397,
    "lng": 32.615,
    "photoQuery": "Howard Carter house Luxor",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://egymonuments.gov.eg/monuments/haward-carter-and-his-house-at-thebes/",
    "featured": false,
    "photos": [
     {
@@ -7148,7 +7250,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Howard_Carter%27s_House%2C_Luxor%2C_3_Jan_2011_-_panoramio.jpg/1280px-Howard_Carter%27s_House%2C_Luxor%2C_3_Jan_2011_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Howard_Carter%27s_House%2C_Luxor%2C_3_Jan_2011_-_panoramio.jpg/1280px-Howard_Carter%27s_House%2C_Luxor%2C_3_Jan_2011_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode كارتر بار (Carter Bar — not the house) rel 64, 4.788 km; osm:way/1236635430 'Jewel of the valley - Howard Carter Hotel' 5.715 km — no POI within 10 km (only Carter-named businesses (hotel/bar) 4.8-5.7 km away, no house POI)"
   },
   {
    "id": "avenue-of-sphinxes",
@@ -7206,7 +7310,7 @@ window.MG_SEED = {
    "lat": 25.705,
    "lng": 32.642,
    "photoQuery": "Avenue of Sphinxes Luxor",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Avenue_of_Sphinxes",
    "featured": false,
    "photos": [
     {
@@ -7220,7 +7324,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Star_Lore_Of_All_Ages_%281911%29%2C_0103%2C_Avenue_of_Ram-headed_Sphinxes%2C_Karnak.png/1280px-Star_Lore_Of_All_Ages_%281911%29%2C_0103%2C_Avenue_of_Ram-headed_Sphinxes%2C_Karnak.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Star_Lore_Of_All_Ages_%281911%29%2C_0103%2C_Avenue_of_Ram-headed_Sphinxes%2C_Karnak.png/1280px-Star_Lore_Of_All_Ages_%281911%29%2C_0103%2C_Avenue_of_Ram-headed_Sphinxes%2C_Karnak.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/90384477 'Avenue of Sphinxes' 0.576 km"
   },
   {
    "id": "esna-temple-khnum",
@@ -7278,7 +7384,7 @@ window.MG_SEED = {
    "lat": 25.2936,
    "lng": 32.5542,
    "photoQuery": "Temple of Khnum Esna",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Temple_of_Esna",
    "featured": false,
    "photos": [
     {
@@ -7312,7 +7418,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAyL2xyL2dldHR5MTA2aHd3LWltYWdlLmpwZw.jpg"
+   "img": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAyL2xyL2dldHR5MTA2aHd3LWltYWdlLmpwZw.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/133868409 'Temple of Khnum' 0.202 km"
   },
   {
    "id": "temple-of-montu-medamud",
@@ -7367,10 +7475,10 @@ window.MG_SEED = {
      "Avenue of Sphinxes"
     ]
    },
-   "lat": 25.735,
-   "lng": 32.58,
+   "lat": 25.73424,
+   "lng": 32.71017,
    "photoQuery": "Temple of Montu Medamud",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Temple_of_Montu_%28Medamud%29",
    "featured": false,
    "photos": [
     {
@@ -7404,7 +7512,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Medamud._Temple_of_Montu._Eastern_portal_of_the_northern_kiosk_01.jpg/1280px-Medamud._Temple_of_Montu._Eastern_portal_of_the_northern_kiosk_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Medamud._Temple_of_Montu._Eastern_portal_of_the_northern_kiosk_01.jpg/1280px-Medamud._Temple_of_Montu._Eastern_portal_of_the_northern_kiosk_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsSource": "Wikipedia Temple of Montu (Medamud) 25°44′3.26″N 32°42′36.62″E; Wikivoyage Luxor/East Bank 25.7342,32.7102; Mapcarta 25.73424,32.71017",
+   "coordsVerified": "verified"
   },
   {
    "id": "hot-air-balloon-luxor",
@@ -7462,7 +7572,7 @@ window.MG_SEED = {
    "lat": 25.72,
    "lng": 32.62,
    "photoQuery": "Hot air balloon Luxor",
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Hot_air_ballooning",
    "featured": false,
    "photos": [
     {
@@ -7476,7 +7586,9 @@ window.MG_SEED = {
      "score": 4
     }
    ],
-   "img": "https://live.staticflickr.com/5593/14517355199_e30157fd3e_b.jpg"
+   "img": "https://live.staticflickr.com/5593/14517355199_e30157fd3e_b.jpg",
+   "coordsVerified": "approximate",
+   "coordsSource": "geocode بالون الأقصر للهوت (Luxor hot-air balloon operator) rel 99, 4.139 km"
   },
   {
    "id": "philae-temple",
@@ -7571,7 +7683,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/PHILAE_TEMPLE_COLUMNS.jpg/1280px-PHILAE_TEMPLE_COLUMNS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/PHILAE_TEMPLE_COLUMNS.jpg/1280px-PHILAE_TEMPLE_COLUMNS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/93872388 'Philae Temple' 0.036 km"
   },
   {
    "id": "edfu-temple",
@@ -7643,7 +7757,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Temple_of_Horus%2C_Edfu_-_MET_DP-13897-021.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Temple_of_Horus%2C_Edfu_-_MET_DP-13897-021.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:relation/14110436 'Temple of Horus' 0.027 km"
   },
   {
    "id": "kom-ombo-temple",
@@ -7715,7 +7831,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Kom_Ombo%2C_Temple_of_Sobek_and_Haroeris%2C_19th_century_pictures%2C_1870-1888%2C_photo_47_of_49_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV30_009.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Kom_Ombo%2C_Temple_of_Sobek_and_Haroeris%2C_19th_century_pictures%2C_1870-1888%2C_photo_47_of_49_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV30_009.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/90446374 'Temple of Kom Ombo' 0.051 km"
   },
   {
    "id": "high-dam",
@@ -7773,7 +7891,7 @@ window.MG_SEED = {
    "lat": 23.9717,
    "lng": 32.8847,
    "photoQuery": "Aswan High Dam",
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Aswan_High_Dam",
    "featured": false,
    "photos": [
     {
@@ -7810,7 +7928,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/02010_05878_Aswan_High_Dam.jpg/1280px-02010_05878_Aswan_High_Dam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/02010_05878_Aswan_High_Dam.jpg/1280px-02010_05878_Aswan_High_Dam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/5047035 'Aswan High Dam' 1.006 km"
   },
   {
    "id": "unfinished-obelisk",
@@ -7868,7 +7988,7 @@ window.MG_SEED = {
    "lat": 24.0792,
    "lng": 32.8986,
    "photoQuery": "Unfinished Obelisk Aswan",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://egymonuments.gov.eg/monuments/the-unfinished-obelisk/",
    "featured": false,
    "photos": [
     {
@@ -7882,7 +8002,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/4/4e/The_Unfinished_Obelisk%2C_Aswan%2C_AG%2C_EGY_%2848027107416%29.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/4e/The_Unfinished_Obelisk%2C_Aswan%2C_AG%2C_EGY_%2848027107416%29.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/243566979 'Unfinished obelisk' 0.412 km"
   },
   {
    "id": "nubian-museum",
@@ -7940,7 +8062,7 @@ window.MG_SEED = {
    "lat": 24.0794,
    "lng": 32.8939,
    "photoQuery": "Nubian Museum Aswan",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://egymonuments.gov.eg/en/museums/nubia-museum",
    "featured": false,
    "photos": [
     {
@@ -7954,7 +8076,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://live.staticflickr.com/65535/48025433257_592aa5dcfd_b.jpg"
+   "img": "https://live.staticflickr.com/65535/48025433257_592aa5dcfd_b.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1128059224 'Nubian Museum' 0.482 km"
   },
   {
    "id": "elephantine-island",
@@ -8012,7 +8136,7 @@ window.MG_SEED = {
    "lat": 24.0858,
    "lng": 32.8897,
    "photoQuery": "Elephantine Island Aswan",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Elephantine_Island",
    "featured": false,
    "photos": [
     {
@@ -8046,7 +8170,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Elephantine_Island%2C_Aswan%2C_AG%2C_EGY_%2848025587842%29.jpg/1280px-Elephantine_Island%2C_Aswan%2C_AG%2C_EGY_%2848025587842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Elephantine_Island%2C_Aswan%2C_AG%2C_EGY_%2848025587842%29.jpg/1280px-Elephantine_Island%2C_Aswan%2C_AG%2C_EGY_%2848025587842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/5772018 'Elephantine Island' 0.586 km"
   },
   {
    "id": "kitchener-island",
@@ -8104,7 +8230,7 @@ window.MG_SEED = {
    "lat": 24.0925,
    "lng": 32.8836,
    "photoQuery": "Kitchener Island Aswan botanical garden",
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Kitchener_Island",
    "featured": false,
    "photos": [
     {
@@ -8118,7 +8244,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Aswan_Kitchener_island_1.jpg/1280px-Aswan_Kitchener_island_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Aswan_Kitchener_island_1.jpg/1280px-Aswan_Kitchener_island_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/5772319 'Aswan Botanical Garden' 0.358 km (Aswan Botanical Garden is on Kitchener Island)"
   },
   {
    "id": "nubian-village-gharb-soheil",
@@ -8176,7 +8304,7 @@ window.MG_SEED = {
    "lat": 24.0533,
    "lng": 32.8833,
    "photoQuery": "Gharb Soheil Nubian village Aswan",
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%BA%D8%B1%D8%A8_%D8%B3%D9%87%D9%8A%D9%84",
    "featured": false,
    "photos": [
     {
@@ -8191,7 +8319,9 @@ window.MG_SEED = {
      "score": 5
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg/1280px-Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg/1280px-Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/7010687685 'Nubian Village' 2.138 km"
   },
   {
    "id": "monastery-st-simeon",
@@ -8249,7 +8379,7 @@ window.MG_SEED = {
    "lat": 24.0956,
    "lng": 32.8725,
    "photoQuery": "Monastery of St Simeon Aswan",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D8%B3%D9%85%D8%B9%D8%A7%D9%86_%D8%A8%D8%A3%D8%B3%D9%88%D8%A7%D9%86",
    "featured": false,
    "photos": [
     {
@@ -8263,7 +8393,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Aswan%2C_Landscape%2C_Pictures%2C_photo_9_of_9_-_Archivio_fotografico_Museo_Egizio%2C_Turin_-_Museo_di_antropologia_UniTo_MAFM_0265.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Aswan%2C_Landscape%2C_Pictures%2C_photo_9_of_9_-_Archivio_fotografico_Museo_Egizio%2C_Turin_-_Museo_di_antropologia_UniTo_MAFM_0265.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1080076880 'Monastery of St. Simeon' 0.397 km"
   },
   {
    "id": "temple-of-kalabsha",
@@ -8355,7 +8487,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Nubia%2C_Temple_of_Kalabsha%2C_19th_century_pictures%2C_1870-1880%2C_photo_6_of_6_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV21_001.jpg/1280px-Nubia%2C_Temple_of_Kalabsha%2C_19th_century_pictures%2C_1870-1880%2C_photo_6_of_6_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV21_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Nubia%2C_Temple_of_Kalabsha%2C_19th_century_pictures%2C_1870-1880%2C_photo_6_of_6_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV21_001.jpg/1280px-Nubia%2C_Temple_of_Kalabsha%2C_19th_century_pictures%2C_1870-1880%2C_photo_6_of_6_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV21_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/251212300 'Temple of Kalabsha' 0.061 km"
   },
   {
    "id": "tombs-nobles-aswan",
@@ -8413,7 +8547,7 @@ window.MG_SEED = {
    "lat": 24.0981,
    "lng": 32.8844,
    "photoQuery": "Qubbet el-Hawa Aswan",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
    "featured": false,
    "photos": [
     {
@@ -8447,7 +8581,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Schiaparelli%27s_excavations_-_Aswan%2C_Qubbet_el-Hawa%2C_Burials%2C_1914%2C_photo_8_of_10_-_Archivio_fotografico_Museo_Egizio%2C_Turin_C01582.jpg/1280px-Schiaparelli%27s_excavations_-_Aswan%2C_Qubbet_el-Hawa%2C_Burials%2C_1914%2C_photo_8_of_10_-_Archivio_fotografico_Museo_Egizio%2C_Turin_C01582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Schiaparelli%27s_excavations_-_Aswan%2C_Qubbet_el-Hawa%2C_Burials%2C_1914%2C_photo_8_of_10_-_Archivio_fotografico_Museo_Egizio%2C_Turin_C01582.jpg/1280px-Schiaparelli%27s_excavations_-_Aswan%2C_Qubbet_el-Hawa%2C_Burials%2C_1914%2C_photo_8_of_10_-_Archivio_fotografico_Museo_Egizio%2C_Turin_C01582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/325867305 'Tombs of the Nobles' 0.781 km"
   },
   {
    "id": "aswan-corniche",
@@ -8505,7 +8641,7 @@ window.MG_SEED = {
    "lat": 24.0889,
    "lng": 32.8997,
    "photoQuery": "Aswan Corniche Nile",
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Aswan",
    "featured": false,
    "photos": [
     {
@@ -8519,7 +8655,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Corniche%2C_Nagaa_Al_Fuqara%2C_AG%2C_EGY_%2848022341903%29.jpg/1280px-Corniche%2C_Nagaa_Al_Fuqara%2C_AG%2C_EGY_%2848022341903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Corniche%2C_Nagaa_Al_Fuqara%2C_AG%2C_EGY_%2848022341903%29.jpg/1280px-Corniche%2C_Nagaa_Al_Fuqara%2C_AG%2C_EGY_%2848022341903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/11559550290 'National bank of Egypt' 0.525 km"
   },
   {
    "id": "felucca-nile-aswan",
@@ -8577,7 +8715,7 @@ window.MG_SEED = {
    "lat": 24.088,
    "lng": 32.893,
    "photoQuery": "Felucca Aswan Nile",
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Felucca",
    "featured": false,
    "photos": [
     {
@@ -8591,7 +8729,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/5/55/Aswan_Necropolis_of_the_Princes%2C_from_Felucca_on_Nile_%289797350065%29.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/55/Aswan_Necropolis_of_the_Princes%2C_from_Felucca_on_Nile_%289797350065%29.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/9683168017 'Aladeen’s Nile Felucca Ride' 0.477 km"
   },
   {
    "id": "temple-of-beit-el-wali",
@@ -8686,7 +8826,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Beit_el-Wali_66.jpg/1280px-Beit_el-Wali_66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Beit_el-Wali_66.jpg/1280px-Beit_el-Wali_66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/251212310 'Temple of Beit el-Wali' 0.193 km"
   },
   {
    "id": "sehel-island",
@@ -8744,7 +8886,7 @@ window.MG_SEED = {
    "lat": 24.0667,
    "lng": 32.8667,
    "photoQuery": "Sehel Island Aswan",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Sehel_Island",
    "featured": false,
    "photos": [
     {
@@ -8781,7 +8923,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sehel_Island_Aswan_1.jpg/1280px-Sehel_Island_Aswan_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sehel_Island_Aswan_1.jpg/1280px-Sehel_Island_Aswan_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/5772329 'Seheil Island' 0.81 km"
   },
   {
    "id": "elephantine-museum",
@@ -8839,7 +8983,7 @@ window.MG_SEED = {
    "lat": 24.0861,
    "lng": 32.89,
    "photoQuery": "Aswan Museum Elephantine",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Aswan_Museum",
    "featured": false,
    "photos": [
     {
@@ -8865,7 +9009,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Aswan%2C_Aswan_Governorate%2C_Egypt_-_panoramio_%2811%29.jpg/1280px-Aswan%2C_Aswan_Governorate%2C_Egypt_-_panoramio_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Aswan%2C_Aswan_Governorate%2C_Egypt_-_panoramio_%2811%29.jpg/1280px-Aswan%2C_Aswan_Governorate%2C_Egypt_-_panoramio_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/554848968 'Aswan Museum' 0.33 km"
   },
   {
    "id": "wadi-es-sebua-temple",
@@ -8937,7 +9083,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Edward_Lear_-_Sabooa_-_Google_Art_Project_%282421371%29.jpg/1280px-Edward_Lear_-_Sabooa_-_Google_Art_Project_%282421371%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Edward_Lear_-_Sabooa_-_Google_Art_Project_%282421371%29.jpg/1280px-Edward_Lear_-_Sabooa_-_Google_Art_Project_%282421371%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/6568968873 'El Seboua Temple' 1.125 km"
   },
   {
    "id": "dendera-temple",
@@ -9032,7 +9180,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Hypostyle_hall_of_the_temple_of_Hathor_at_Dendera.jpg/1280px-Hypostyle_hall_of_the_temple_of_Hathor_at_Dendera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Hypostyle_hall_of_the_temple_of_Hathor_at_Dendera.jpg/1280px-Hypostyle_hall_of_the_temple_of_Hathor_at_Dendera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/166649361 'Temple of Hathor' 0.035 km"
   },
   {
    "id": "qift-temple-min",
@@ -9090,7 +9240,7 @@ window.MG_SEED = {
    "lat": 25.995,
    "lng": 32.8167,
    "photoQuery": "Temple of Min Qift Coptos",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Coptos",
    "featured": false,
    "photos": [
     {
@@ -9105,7 +9255,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Bronze_knife_blade_inscribed_with_cartouche_of_Thutmose_III%2C_%22Beloved_of_Min_of_Koptos%22._18th_Dynasty._Probably_foundation_deposit_no.1%2C_Temple_of_Min%2C_Koptos%2C_Egypt._Petrie_Museum.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Bronze_knife_blade_inscribed_with_cartouche_of_Thutmose_III%2C_%22Beloved_of_Min_of_Koptos%22._18th_Dynasty._Probably_foundation_deposit_no.1%2C_Temple_of_Min%2C_Koptos%2C_Egypt._Petrie_Museum.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1072344636 'Temple of Min and Isis' 0.158 km"
   },
   {
    "id": "monastery-st-pachomius",
@@ -9163,7 +9315,7 @@ window.MG_SEED = {
    "lat": 26.0333,
    "lng": 32.2833,
    "photoQuery": "Monastery of Saint Pachomius Nag Hammadi",
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Monastery_of_St._Pachomius",
    "featured": false,
    "photos": [
     {
@@ -9178,7 +9330,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/VysokopetrovskyMonastery_ChurchOfStPachomius.JPG/1280px-VysokopetrovskyMonastery_ChurchOfStPachomius.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/VysokopetrovskyMonastery_ChurchOfStPachomius.JPG/1280px-VysokopetrovskyMonastery_ChurchOfStPachomius.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode no match; osm:node/768736250 'Dayr al Anba Bakhum' 55.784 km — no POI within 10 km (OSM matched a different monastery 55.8 km away)"
   },
   {
    "id": "monastery-archangel-michael-naqada",
@@ -9236,7 +9390,7 @@ window.MG_SEED = {
    "lat": 25.9167,
    "lng": 32.7167,
    "photoQuery": "Monastery Archangel Michael Naqada",
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D9%85%D9%84%D8%A7%D9%83_%D9%85%D9%8A%D8%AE%D8%A7%D8%A6%D9%8A%D9%84_(%D9%86%D9%82%D8%A7%D8%AF%D8%A9)",
    "featured": false,
    "photos": [
     {
@@ -9273,7 +9427,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/15/DeirMikhailNaqadaChurch1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/15/DeirMikhailNaqadaChurch1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "approximate",
+   "coordsSource": "geocode نقادة district/town only, no monastery POI rel 36, 1.859 km (district only, no monastery POI)"
   },
   {
    "id": "qena-corniche",
@@ -9331,7 +9487,7 @@ window.MG_SEED = {
    "lat": 26.17,
    "lng": 32.733,
    "photoQuery": "Qena Corniche Nile",
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Qena",
    "featured": false,
    "photos": [
     {
@@ -9345,7 +9501,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Qena_Corniche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Qena_Corniche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "approximate",
+   "coordsSource": "geocode قنا city only rel 52, 0.979 km (city only, no corniche POI)"
   },
   {
    "id": "wadi-hammamat",
@@ -9403,7 +9561,7 @@ window.MG_SEED = {
    "lat": 25.9667,
    "lng": 33.4,
    "photoQuery": "Wadi Hammamat",
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Wadi_Hammamat",
    "featured": false,
    "photos": [
     {
@@ -9437,7 +9595,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mentuhotep_IV_relief_Wadi_Hammamat_Lepsius.jpg/1280px-Mentuhotep_IV_relief_Wadi_Hammamat_Lepsius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mentuhotep_IV_relief_Wadi_Hammamat_Lepsius.jpg/1280px-Mentuhotep_IV_relief_Wadi_Hammamat_Lepsius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode وادى سعال district, St Catherine (wrong wadi) rel 42, 321.198 km; osm:way/437155532 'وادي الحمامات' 2637.587 km — no POI within 10 km (geocoder matched Wadi Saal; OSM matched a Saudi wadi)"
   },
   {
    "cat": "cultural",
@@ -9529,7 +9689,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Bibliotheca_Alexandrina_GLAM_EGY_01.jpg/1280px-Bibliotheca_Alexandrina_GLAM_EGY_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Bibliotheca_Alexandrina_GLAM_EGY_01.jpg/1280px-Bibliotheca_Alexandrina_GLAM_EGY_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/28825451 'Bibliotheca Alexandrina' 0.037 km"
   },
   {
    "cat": "cultural",
@@ -9583,7 +9745,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Graeco-Roman_Museum",
    "transport": {
     "ar": "ترام إلى محطة الرمل ثم مشي قصير، أو تاكسي/أوبر.",
     "en": "Tram to Raml Station then a short walk, or taxi/Uber."
@@ -9601,7 +9763,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/75/Graeco-Roman_Museum_Alexandria_-_Ptolemaic_Architectural_Fragments.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/75/Graeco-Roman_Museum_Alexandria_-_Ptolemaic_Architectural_Fragments.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/110658139 'Graeco-Roman Museum' 0.073 km"
   },
   {
    "cat": "cultural",
@@ -9655,7 +9819,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Alexandria_National_Museum",
    "transport": {
     "ar": "ترام أو ميكروباص إلى شارع فؤاد، أو تاكسي/أوبر.",
     "en": "Tram or microbus to Fouad Street, or taxi/Uber."
@@ -9693,7 +9857,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/EWUG_visit_to_Alexandria_National_Museum%2C_April_2025_-_004.jpg/1280px-EWUG_visit_to_Alexandria_National_Museum%2C_April_2025_-_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/EWUG_visit_to_Alexandria_National_Museum%2C_April_2025_-_004.jpg/1280px-EWUG_visit_to_Alexandria_National_Museum%2C_April_2025_-_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/110658128 'Alexandria National Museum' 0.179 km"
   },
   {
    "cat": "cultural",
@@ -9747,7 +9913,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – مايو",
     "en": "October–May"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
    "transport": {
     "ar": "أوبر أو تاكسي من وسط البلد (15 دقيقة)، وتبعد 10 دقائق مشياً عن عمود السواري.",
     "en": "Uber or taxi from downtown (15 min); a 10-minute walk from Pompey's Pillar."
@@ -9788,7 +9954,9 @@ window.MG_SEED = {
      "score": 4
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Agathosdaimon_Catacombs_of_Kom_El_Shoqafa%2C_Alexandria%2C_Egypt.jpg/1280px-Agathosdaimon_Catacombs_of_Kom_El_Shoqafa%2C_Alexandria%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Agathosdaimon_Catacombs_of_Kom_El_Shoqafa%2C_Alexandria%2C_Egypt.jpg/1280px-Agathosdaimon_Catacombs_of_Kom_El_Shoqafa%2C_Alexandria%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/32749330 'Catacombs of Kom el Shoqafa' 0.057 km"
   },
   {
    "cat": "cultural",
@@ -9842,7 +10010,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Pompey%27s_Pillar",
    "transport": {
     "ar": "أوبر أو تاكسي من وسط البلد، أو ترام إلى كرموز.",
     "en": "Uber or taxi from downtown, or tram to Karmouz."
@@ -9870,7 +10038,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Alexandria%2C_Pompey%27s_pillar%2C_19th_century_pictures%2C_1870%2C_photo_1_of_2_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_050.jpg/1280px-Alexandria%2C_Pompey%27s_pillar%2C_19th_century_pictures%2C_1870%2C_photo_1_of_2_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Alexandria%2C_Pompey%27s_pillar%2C_19th_century_pictures%2C_1870%2C_photo_1_of_2_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_050.jpg/1280px-Alexandria%2C_Pompey%27s_pillar%2C_19th_century_pictures%2C_1870%2C_photo_1_of_2_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/28817044 'Archaeological Park & Pompey's Pillar' 0.061 km"
   },
   {
    "cat": "cultural",
@@ -9924,7 +10094,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Kom_El_Deka",
    "transport": {
     "ar": "ترام إلى محطة الرمل ثم مشي 5 دقائق، أو تاكسي/أوبر.",
     "en": "Tram to Raml Station then a 5-minute walk, or taxi/Uber."
@@ -9965,7 +10135,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Arles_-_2017-05-24_-_Roman_Amphitheatre_-_3804.jpg/1280px-Arles_-_2017-05-24_-_Roman_Amphitheatre_-_3804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Arles_-_2017-05-24_-_Roman_Amphitheatre_-_3804.jpg/1280px-Arles_-_2017-05-24_-_Roman_Amphitheatre_-_3804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/604768233 'Roman Amphitheatre' 0.369 km"
   },
   {
    "cat": "cultural",
@@ -10019,7 +10191,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Royal_Jewelry_Museum",
    "transport": {
     "ar": "ترام أو ميكروباص إلى زيزينيا على الكورنيش، أو تاكسي/أوبر.",
     "en": "Tram or microbus to Zizenia on the Corniche, or taxi/Uber."
@@ -10037,7 +10209,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Collection_of_Ptolemaic_jewelry_-_Getty_Museum_%2892.AM.8%29.jpg/1280px-Collection_of_Ptolemaic_jewelry_-_Getty_Museum_%2892.AM.8%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Collection_of_Ptolemaic_jewelry_-_Getty_Museum_%2892.AM.8%29.jpg/1280px-Collection_of_Ptolemaic_jewelry_-_Getty_Museum_%2892.AM.8%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1008645834 'Royal Jewellery Museum' 0.895 km"
   },
   {
    "cat": "cultural",
@@ -10091,7 +10265,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Cavafy_Museum",
    "transport": {
     "ar": "ترام إلى محطة الرمل ثم مشي قصير في شارع شريف.",
     "en": "Tram to Raml Station then a short walk on Sherif Street."
@@ -10132,7 +10306,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Alexandria_-_The_Kavafy_Museum%2C_1995.jpg/1280px-Alexandria_-_The_Kavafy_Museum%2C_1995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Alexandria_-_The_Kavafy_Museum%2C_1995.jpg/1280px-Alexandria_-_The_Kavafy_Museum%2C_1995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/9629067137 'Cavafy Museum' 0.33 km"
   },
   {
    "cat": "entertainment",
@@ -10186,7 +10362,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March–November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Montaza_Palace",
    "transport": {
     "ar": "ترام أو ميكروباص إلى المنتزه على الكورنيش، أو تاكسي/أوبر.",
     "en": "Tram or microbus to Montaza on the Corniche, or taxi/Uber."
@@ -10227,7 +10403,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/MONTAZA_GARDENS_AND_PARK%2C_ALEXANDRIA%2C_EGYPT.jpg/1280px-MONTAZA_GARDENS_AND_PARK%2C_ALEXANDRIA%2C_EGYPT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/MONTAZA_GARDENS_AND_PARK%2C_ALEXANDRIA%2C_EGYPT.jpg/1280px-MONTAZA_GARDENS_AND_PARK%2C_ALEXANDRIA%2C_EGYPT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode قصر الملك فاروق الملكي (King Farouk Royal Palace = Montaza Palace) rel 99, 0.197 km (King Farouk Royal Palace = Montaza Palace)"
   },
   {
    "cat": "entertainment",
@@ -10281,7 +10459,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Alexandria_Corniche",
    "transport": {
     "ar": "ترام الكورنيش (الترام الأزرق) أو ميكروباص أو مشي.",
     "en": "Corniche tram (blue tram), microbus, or on foot."
@@ -10309,7 +10487,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Alexandria_-_Corniche_Road_at_Sporting_-_btv1b101127280_%282_of_2%29.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Alexandria_-_Corniche_Road_at_Sporting_-_btv1b101127280_%282_of_2%29.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode كورنيش الإسكندرية (Alexandria Corniche) rel 100, 1.398 km"
   },
   {
    "cat": "entertainment",
@@ -10363,7 +10543,7 @@ window.MG_SEED = {
     "ar": "يونيو – سبتمبر",
     "en": "June–September"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Stanley_%28neighborhood%29",
    "transport": {
     "ar": "ترام أو ميكروباص على الكورنيش إلى ستانلي، أو تاكسي/أوبر.",
     "en": "Tram or microbus along the Corniche to Stanley, or taxi/Uber."
@@ -10391,7 +10571,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Alexandria_-_Stanley_Bay_Beach_-_btv1b10112795j_%281_of_2%29.jpg/1280px-Alexandria_-_Stanley_Bay_Beach_-_btv1b10112795j_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Alexandria_-_Stanley_Bay_Beach_-_btv1b10112795j_%281_of_2%29.jpg/1280px-Alexandria_-_Stanley_Bay_Beach_-_btv1b10112795j_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/178299610 'Stanley Beach' 0.07 km"
   },
   {
    "cat": "entertainment",
@@ -10445,7 +10627,7 @@ window.MG_SEED = {
     "ar": "يونيو – سبتمبر",
     "en": "June–September"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Maamoura_Beach,_Alexandria",
    "transport": {
     "ar": "ميكروباص أو تاكسي من المنتزه (10 دقائق).",
     "en": "Microbus or taxi from Montaza (10 min)."
@@ -10464,7 +10646,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Maamoura_beach_-_tunisia.jpg/1280px-Maamoura_beach_-_tunisia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Maamoura_beach_-_tunisia.jpg/1280px-Maamoura_beach_-_tunisia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/653343370 'Al Maamoura Beach' 0.761 km"
   },
   {
    "cat": "entertainment",
@@ -10518,7 +10702,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Alexandria_Zoo",
    "transport": {
     "ar": "ترام أو ميكروباص إلى سموحة، أو تاكسي/أوبر.",
     "en": "Tram or microbus to Smouha, or taxi/Uber."
@@ -10559,7 +10743,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Alexandria_Zoo_%2C_photo_by_Hatem_Moushir_50.jpg/1280px-Alexandria_Zoo_%2C_photo_by_Hatem_Moushir_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Alexandria_Zoo_%2C_photo_by_Hatem_Moushir_50.jpg/1280px-Alexandria_Zoo_%2C_photo_by_Hatem_Moushir_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1486862940 'Alexandria Zoo' 1.025 km"
   },
   {
    "cat": "entertainment",
@@ -10613,7 +10799,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A3%D8%AD%D9%8A%D8%A7%D8%A1_%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%8A%D8%A9",
    "transport": {
     "ar": "ترام أو ميكروباص إلى الأنفوشي، أو تاكسي/أوبر إلى قلعة قايتباي.",
     "en": "Tram or microbus to Anfushi, or taxi/Uber to Qaitbay Citadel."
@@ -10654,7 +10840,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Alexandria_Aquarium_by_Hatem_Moushir_1.JPG/1280px-Alexandria_Aquarium_by_Hatem_Moushir_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Alexandria_Aquarium_by_Hatem_Moushir_1.JPG/1280px-Alexandria_Aquarium_by_Hatem_Moushir_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/11264030353 'Alexandria Aquarium' 0.212 km"
   },
   {
    "cat": "religious",
@@ -10708,7 +10896,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Abu_al-Abbas_al-Mursi_Mosque",
    "transport": {
     "ar": "ترام أو ميكروباص إلى الأنفوشي، والمسجد في ميدان المساجد.",
     "en": "Tram or microbus to Anfushi; the mosque is on Mosques Square."
@@ -10749,7 +10937,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/ABU_ABBAS_AL-MURSI_MOSQUE_IN_ALEXANDRIA%2C_EGYPT.jpg/1280px-ABU_ABBAS_AL-MURSI_MOSQUE_IN_ALEXANDRIA%2C_EGYPT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/ABU_ABBAS_AL-MURSI_MOSQUE_IN_ALEXANDRIA%2C_EGYPT.jpg/1280px-ABU_ABBAS_AL-MURSI_MOSQUE_IN_ALEXANDRIA%2C_EGYPT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/32747541 'El Morsi Abou El Abbas Mosque' 1.163 km"
   },
   {
    "cat": "religious",
@@ -10803,7 +10993,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A7%D9%84%D9%85%D8%B1%D9%82%D8%B3%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9",
    "transport": {
     "ar": "ترام إلى محطة الرمل، والكنيسة في شارع النبي دانيال.",
     "en": "Tram to Raml Station; the church is on Nabi Daniel Street."
@@ -10841,7 +11031,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Alexandria_-_Saint_Mark%27s_Church_-_btv1b101148030_%281_of_2%29.jpg/1280px-Alexandria_-_Saint_Mark%27s_Church_-_btv1b101148030_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Alexandria_-_Saint_Mark%27s_Church_-_btv1b101148030_%281_of_2%29.jpg/1280px-Alexandria_-_Saint_Mark%27s_Church_-_btv1b101148030_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/29975362 'Saint Mark's Cathedral' 0.111 km"
   },
   {
    "cat": "religious",
@@ -10895,7 +11087,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Eliyahu_Hanavi_Synagogue",
    "transport": {
     "ar": "ترام إلى محطة الرمل ثم مشي قصير في شارع النبي دانيال.",
     "en": "Tram to Raml Station then a short walk on Nabi Daniel Street."
@@ -10913,7 +11105,9 @@ window.MG_SEED = {
      "score": 4
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Eliyahu_Hanavi_Synagogue_in_Alexandria.jpg/1280px-Eliyahu_Hanavi_Synagogue_in_Alexandria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Eliyahu_Hanavi_Synagogue_in_Alexandria.jpg/1280px-Eliyahu_Hanavi_Synagogue_in_Alexandria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/29975351 'Eliyahu Hanavi Synagogue' 0.117 km"
   },
   {
    "cat": "sports",
@@ -10967,7 +11161,7 @@ window.MG_SEED = {
     "ar": "مايو – أكتوبر",
     "en": "May–October"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Alexandria",
    "transport": {
     "ar": "رحلة غوص منظمة من مراكز الغوص في الأنفوشي بعد استخراج التصريح.",
     "en": "Organised dive trip from Anfushi dive centres after obtaining the permit."
@@ -11008,7 +11202,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ahlan_Egypt_-_Alexandria_04_entrance.jpg/1280px-Ahlan_Egypt_-_Alexandria_04_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ahlan_Egypt_-_Alexandria_04_entrance.jpg/1280px-Ahlan_Egypt_-_Alexandria_04_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode Alexandria, Romania (no Egypt match) rel 36, 1475.248 km; osm no match — no POI within 10 km (geocoder returned Alexandria, Romania)"
   },
   {
    "cat": "therapeutic",
@@ -11062,7 +11258,7 @@ window.MG_SEED = {
     "ar": "مايو – أكتوبر",
     "en": "May–October"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Marsa_Matruh",
    "transport": {
     "ar": "تاكسي أو سيارة من وسط مرسى مطروح (15 دقيقة غرباً).",
     "en": "Taxi or car from downtown Marsa Matrouh (15 min west)."
@@ -11103,7 +11299,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Cleopatra_Bath%2C_Marsa_Matrouh_%2811%29.jpg/1280px-Cleopatra_Bath%2C_Marsa_Matrouh_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Cleopatra_Bath%2C_Marsa_Matrouh_%2811%29.jpg/1280px-Cleopatra_Bath%2C_Marsa_Matrouh_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode فندق كليوباترا (Cleopatra Hotel, not the Bath) rel 87, 2.077 km; osm:node/1894542597 'Cleopatra's bath' 289.897 km — no POI within 10 km (geocoder found only Cleopatra Hotel, not the Bath)"
   },
   {
    "cat": "entertainment",
@@ -11157,7 +11355,7 @@ window.MG_SEED = {
     "ar": "يونيو – سبتمبر",
     "en": "June–September"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B7%D8%A6_%D8%B9%D8%AC%D9%8A%D8%A8%D8%A9",
    "transport": {
     "ar": "تاكسي أو سيارة من مرسى مطروح (25 دقيقة غرباً).",
     "en": "Taxi or car from Marsa Matrouh (25 min west)."
@@ -11198,7 +11396,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/64/Agiba_Beach_-_Marsa_Matrouh_-_Egypt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/64/Agiba_Beach_-_Marsa_Matrouh_-_Egypt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "none",
+   "coordsSource": "geocode شاطئ مرسى مطروح (town beach, not Agiba) rel 95, 6.667 km; osm:node/595353760 'Agiba' 19.18 km — no POI within 10 km (geocoder found only the town beach, no Agiba POI)"
   },
   {
    "cat": "entertainment",
@@ -11252,7 +11452,7 @@ window.MG_SEED = {
     "ar": "يونيو – سبتمبر",
     "en": "June–September"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Marsa_Matruh",
    "transport": {
     "ar": "تاكسي أو سيارة من مرسى مطروح (20 دقيقة غرباً).",
     "en": "Taxi or car from Marsa Matrouh (20 min west)."
@@ -11293,7 +11493,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Marsa_Matrouh_-_El_Salloum_Rd%2C_Egypt_-_panoramio.jpg/1280px-Marsa_Matrouh_-_El_Salloum_Rd%2C_Egypt_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Marsa_Matrouh_-_El_Salloum_Rd%2C_Egypt_-_panoramio.jpg/1280px-Marsa_Matrouh_-_El_Salloum_Rd%2C_Egypt_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode مرسى مطروح town only rel 71, 13.228 km; osm:node/768810736 'Al Dur al Abyad' 403.425 km — no POI within 10 km (geocoder returned only Marsa Matrouh town)"
   },
   {
    "cat": "cultural",
@@ -11347,7 +11549,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Rommel_Museum%2C_Mersa_Matruh",
    "transport": {
     "ar": "تاكسي من وسط مرسى مطروح (10 دقائق).",
     "en": "Taxi from downtown Marsa Matrouh (10 min)."
@@ -11366,7 +11568,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Matrouh_overview.jpg/1280px-Matrouh_overview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Matrouh_overview.jpg/1280px-Matrouh_overview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/595353662 'Rommel Cave Museum' 1.644 km"
   },
   {
    "cat": "cultural",
@@ -11420,7 +11624,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A",
    "transport": {
     "ar": "سيارة أو باص على طريق الساحل الشمالي من الإسكندرية (ساعة ونصف).",
     "en": "Car or bus on the North Coast road from Alexandria (1.5 hours)."
@@ -11438,7 +11642,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/El_Alamein_1942_-_British_infantry.jpg/1280px-El_Alamein_1942_-_British_infantry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/El_Alamein_1942_-_British_infantry.jpg/1280px-El_Alamein_1942_-_British_infantry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/199298095 'El-Alamein War Cemetery' 1.181 km"
   },
   {
    "cat": "cultural",
@@ -11510,7 +11716,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/15/El_Alamein_cemetery%2C_ca1942_%2828322558792%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/15/El_Alamein_cemetery%2C_ca1942_%2828322558792%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/199298095 'El-Alamein War Cemetery' 1.542 km"
   },
   {
    "cat": "entertainment",
@@ -11564,7 +11772,7 @@ window.MG_SEED = {
     "ar": "يونيو – سبتمبر",
     "en": "June–September"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Marina%2C_Egypt",
    "transport": {
     "ar": "سيارة خاصة أو باص على طريق الساحل الشمالي من الإسكندرية (ساعة ونصف).",
     "en": "Private car or bus on the North Coast road from Alexandria (1.5 hours)."
@@ -11592,7 +11800,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%28Text_Page_to%29_Nvova_tavola%2C_Settentrionale._Carta_Marina_O%27Da_navigare._%28To_accompany%29_La_geografia_di_Claudio_Tolomeo_%28IA_dr_text-page-to-nvova-tavola-settentrionale-carta-marina-oda-navigare-t-11311134%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%28Text_Page_to%29_Nvova_tavola%2C_Settentrionale._Carta_Marina_O%27Da_navigare._%28To_accompany%29_La_geografia_di_Claudio_Tolomeo_%28IA_dr_text-page-to-nvova-tavola-settentrionale-carta-marina-oda-navigare-t-11311134%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode بورتو مارينا الساحل الشمالي (Porto Marina) rel 79, 0.525 km (Porto Marina = Marina resort)"
   },
   {
    "cat": "entertainment",
@@ -11646,7 +11856,7 @@ window.MG_SEED = {
     "ar": "يونيو – سبتمبر",
     "en": "June–September"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Sidi_Abdel_Rahman",
    "transport": {
     "ar": "سيارة خاصة أو باص على طريق الساحل الشمالي من الإسكندرية (ساعتان).",
     "en": "Private car or bus on the North Coast road from Alexandria (2 hours)."
@@ -11687,7 +11897,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Beach_in_Sidi_Abdel_Rahman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Beach_in_Sidi_Abdel_Rahman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:way/267187312 'Stella Sidi Abdelrahman' 3.828 km"
   },
   {
    "cat": "entertainment",
@@ -11741,7 +11953,7 @@ window.MG_SEED = {
     "ar": "يونيو – سبتمبر",
     "en": "June–September"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/New_Alamein",
    "transport": {
     "ar": "سيارة خاصة أو باص على طريق الساحل الشمالي من الإسكندرية (ساعة ونصف).",
     "en": "Private car or bus on the North Coast road from Alexandria (1.5 hours)."
@@ -11759,7 +11971,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/United_States_Secretary_of_State_Antony_Blinken_meets_with_Egyptian_President_Abdel_Fattah_El-Sisi_in_Al_Alamein%2C_Egypt_on_Monday%2C_August_20%2C_2024.jpg/1280px-United_States_Secretary_of_State_Antony_Blinken_meets_with_Egyptian_President_Abdel_Fattah_El-Sisi_in_Al_Alamein%2C_Egypt_on_Monday%2C_August_20%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/United_States_Secretary_of_State_Antony_Blinken_meets_with_Egyptian_President_Abdel_Fattah_El-Sisi_in_Al_Alamein%2C_Egypt_on_Monday%2C_August_20%2C_2024.jpg/1280px-United_States_Secretary_of_State_Antony_Blinken_meets_with_Egyptian_President_Abdel_Fattah_El-Sisi_in_Al_Alamein%2C_Egypt_on_Monday%2C_August_20%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:way/1254608879 'مدينة العلمين الجديدة' 6.864 km"
   },
   {
    "cat": "entertainment",
@@ -11813,7 +12027,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March–November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D9%82%D9%8A%D8%B1",
    "transport": {
     "ar": "قطار أبو قير من محطة مصر، أو ميكروباص/تاكسي من المنتزه.",
     "en": "Abu Qir train from Misr Station, or microbus/taxi from Montaza."
@@ -11854,7 +12068,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/16/AbuQirBeach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/16/AbuQirBeach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/316713741 'Abu Qir' 0.842 km"
   },
   {
    "cat": "entertainment",
@@ -11908,7 +12124,7 @@ window.MG_SEED = {
     "ar": "يونيو – سبتمبر",
     "en": "June–September"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Sidi_Bishr",
    "transport": {
     "ar": "ترام أو ميكروباص على الكورنيش إلى سيدي بشر.",
     "en": "Tram or microbus along the Corniche to Sidi Bishr."
@@ -11946,7 +12162,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/144_-_Alexandria_-_Sidi-Bish_Beach_-_btv1b10112763d_%281_of_2%29.jpg/1280px-144_-_Alexandria_-_Sidi-Bish_Beach_-_btv1b10112763d_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/144_-_Alexandria_-_Sidi-Bish_Beach_-_btv1b10112763d_%281_of_2%29.jpg/1280px-144_-_Alexandria_-_Sidi-Bish_Beach_-_btv1b10112763d_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/178294841 'Sidi Bishr Beach' 1.213 km"
   },
   {
    "cat": "religious",
@@ -12000,7 +12218,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Macarius_the_Great",
    "transport": {
     "ar": "سيارة خاصة أو باص من القاهرة عبر طريق القاهرة–الإسكندرية الصحراوي (ساعتان).",
     "en": "Private car or bus from Cairo via the Cairo–Alexandria desert road (2 hours)."
@@ -12041,7 +12259,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Garden_in_a_Monastery_of_Wadi_Natrun.jpg/1280px-Garden_in_a_Monastery_of_Wadi_Natrun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Garden_in_a_Monastery_of_Wadi_Natrun.jpg/1280px-Garden_in_a_Monastery_of_Wadi_Natrun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:relation/4753553 'Monastery of Saint Macarius' 0.709 km"
   },
   {
    "cat": "religious",
@@ -12095,7 +12315,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Pishoy",
    "transport": {
     "ar": "سيارة خاصة أو باص من القاهرة عبر طريق القاهرة–الإسكندرية الصحراوي (ساعتان).",
     "en": "Private car or bus from Cairo via the Cairo–Alexandria desert road (2 hours)."
@@ -12136,7 +12356,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Coptic_monastery_in_Wadi_El_Natrun%2C_Egypt.jpg/1280px-Coptic_monastery_in_Wadi_El_Natrun%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Coptic_monastery_in_Wadi_El_Natrun%2C_Egypt.jpg/1280px-Coptic_monastery_in_Wadi_El_Natrun%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/768095210 'Saint Bishoy Monastery' 9.119 km (OSM node looks misplaced vs the well-known Wadi Natrun site)"
   },
   {
    "cat": "religious",
@@ -12190,7 +12412,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Monastery_of_the_Syrians",
    "transport": {
     "ar": "سيارة خاصة أو باص من القاهرة عبر طريق القاهرة–الإسكندرية الصحراوي (ساعتان).",
     "en": "Private car or bus from Cairo via the Cairo–Alexandria desert road (2 hours)."
@@ -12231,7 +12453,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Coptic_Frescos_from_the_Wadi_Natrun_monastery.jpg/1280px-Coptic_Frescos_from_the_Wadi_Natrun_monastery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Coptic_Frescos_from_the_Wadi_Natrun_monastery.jpg/1280px-Coptic_Frescos_from_the_Wadi_Natrun_monastery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:way/771817571 'Monastery of Saint Mary Deipara' 9.882 km"
   },
   {
    "cat": "religious",
@@ -12285,7 +12509,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D9%88%D8%B3",
    "transport": {
     "ar": "سيارة خاصة أو باص من القاهرة عبر طريق القاهرة–الإسكندرية الصحراوي (ساعتان).",
     "en": "Private car or bus from Cairo via the Cairo–Alexandria desert road (2 hours)."
@@ -12323,7 +12547,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Wadi_El_Natrun._Deir_el-Baramus._Drie_figuren_bij_portierswoning%2C_GDE000645.jpg/1280px-Wadi_El_Natrun._Deir_el-Baramus._Drie_figuren_bij_portierswoning%2C_GDE000645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Wadi_El_Natrun._Deir_el-Baramus._Drie_figuren_bij_portierswoning%2C_GDE000645.jpg/1280px-Wadi_El_Natrun._Deir_el-Baramus._Drie_figuren_bij_portierswoning%2C_GDE000645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode no match; osm:way/169330729 'Deir Baramus' 16.34 km — no POI within 10 km (OSM Deir Baramus 16.3 km away)"
   },
   {
    "cat": "cultural",
@@ -12377,7 +12603,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Fort_Julien",
    "transport": {
     "ar": "باص أو سيارة من الإسكندرية إلى رشيد (ساعة ونصف)، ثم تاكسي إلى القلعة.",
     "en": "Bus or car from Alexandria to Rosetta (1.5 hours), then a taxi to the fort."
@@ -12405,7 +12631,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Rosetta%2C_and_an_Egyptian_Mosque_-_Travels_in_Turkey%2C_Asia_Minor%2C_Syria%2C_and_across_the_desert_into_Egypt_during_the_years_1799%2C_1800%2C_and_1801.jpg/1280px-Rosetta%2C_and_an_Egyptian_Mosque_-_Travels_in_Turkey%2C_Asia_Minor%2C_Syria%2C_and_across_the_desert_into_Egypt_during_the_years_1799%2C_1800%2C_and_1801.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Rosetta%2C_and_an_Egyptian_Mosque_-_Travels_in_Turkey%2C_Asia_Minor%2C_Syria%2C_and_across_the_desert_into_Egypt_during_the_years_1799%2C_1800%2C_and_1801.jpg/1280px-Rosetta%2C_and_an_Egyptian_Mosque_-_Travels_in_Turkey%2C_Asia_Minor%2C_Syria%2C_and_across_the_desert_into_Egypt_during_the_years_1799%2C_1800%2C_and_1801.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:way/301170249 'Fort Julien' 3.55 km"
   },
   {
    "cat": "cultural",
@@ -12459,7 +12687,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%B1%D8%B4%D9%8A%D8%AF_%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A",
    "transport": {
     "ar": "باص أو سيارة من الإسكندرية إلى رشيد (ساعة ونصف).",
     "en": "Bus or car from Alexandria to Rosetta (1.5 hours)."
@@ -12478,7 +12706,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rashid_National_Museum.jpg/1280px-Rashid_National_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rashid_National_Museum.jpg/1280px-Rashid_National_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/12278326845 'Rashid National Museum' 0.884 km"
   },
   {
    "cat": "entertainment",
@@ -12532,7 +12762,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March – November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Giftun_Islands",
    "transport": {
     "ar": "رحلة قارب منظمة من مارينا الغردقة (45 دقيقة).",
     "en": "Organised boat trip from Hurghada Marina (45 minutes)."
@@ -12560,7 +12790,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/ISS074-E-834658_-_View_of_Egypt_-_Hurghada_-_Red_Sea_-_Giftun_Island_-_Giftun_al_Sakhir_-_El_Gouma_%28cropped%29.jpg/1280px-ISS074-E-834658_-_View_of_Egypt_-_Hurghada_-_Red_Sea_-_Giftun_Island_-_Giftun_al_Sakhir_-_El_Gouma_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/ISS074-E-834658_-_View_of_Egypt_-_Hurghada_-_Red_Sea_-_Giftun_Island_-_Giftun_al_Sakhir_-_El_Gouma_%28cropped%29.jpg/1280px-ISS074-E-834658_-_View_of_Egypt_-_Hurghada_-_Red_Sea_-_Giftun_Island_-_Giftun_al_Sakhir_-_El_Gouma_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/4651471 'Giftun Island' 1.567 km"
   },
   {
    "cat": "entertainment",
@@ -12614,7 +12846,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March – November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Giftun_Islands",
    "transport": {
     "ar": "رحلة قارب منظمة من الغردقة (ساعة تقريباً).",
     "en": "Organised boat trip from Hurghada (about one hour)."
@@ -12644,7 +12876,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/02010_05712_Mahmya_Island.jpg/1280px-02010_05712_Mahmya_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/02010_05712_Mahmya_Island.jpg/1280px-02010_05712_Mahmya_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:way/128822634 'Mahmya' 7.03 km"
   },
   {
    "cat": "entertainment",
@@ -12698,7 +12932,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March – November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Hurghada",
    "transport": {
     "ar": "رحلة قارب منظمة من الغردقة مع توقف للسنوركلينج.",
     "en": "Organised boat trip from Hurghada with a snorkelling stop."
@@ -12717,7 +12951,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hurghada_gifton_island_Orange_bay.jpg/1280px-Hurghada_gifton_island_Orange_bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hurghada_gifton_island_Orange_bay.jpg/1280px-Hurghada_gifton_island_Orange_bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:way/596985543 'Orange Bay' 6.466 km"
   },
   {
    "cat": "entertainment",
@@ -12771,7 +13007,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March–November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Sahl_Hasheesh",
    "transport": {
     "ar": "تاكسي من الغردقة (20 دقيقة) أو أوبر.",
     "en": "Taxi from Hurghada (20 minutes) or Uber."
@@ -12812,7 +13048,9 @@ window.MG_SEED = {
      "score": 5
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/9/95/Sahl_Hasheesh%2C_Qesm_Hurghada%2C_Red_Sea_Governorate%2C_Egypt_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/95/Sahl_Hasheesh%2C_Qesm_Hurghada%2C_Red_Sea_Governorate%2C_Egypt_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "approximate",
+   "coordsSource": "geocode المرجان الأحمر سهل حشيش (Sahl Hasheesh place) rel 100, 5.454 km"
   },
   {
    "cat": "entertainment",
@@ -12866,7 +13104,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March–November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Makadi_Bay",
    "transport": {
     "ar": "تاكسي من الغردقة (30 دقيقة) أو باص سياحي.",
     "en": "Taxi from Hurghada (30 minutes) or tourist bus."
@@ -12884,7 +13122,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Makadi_Bay_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Makadi_Bay_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/5144361721 'Makadi Bay' 1.334 km"
   },
   {
    "cat": "entertainment",
@@ -12938,7 +13178,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March–November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Soma_Bay",
    "transport": {
     "ar": "تاكسي من الغردقة (45 دقيقة) أو من سفاجا (15 دقيقة).",
     "en": "Taxi from Hurghada (45 minutes) or from Safaga (15 minutes)."
@@ -12979,7 +13219,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Parupeneus_forsskali_-_Red_Sea_goatfish_-_Soma_Bay_Garden_-_Hurgarda_1.jpg/1280px-Parupeneus_forsskali_-_Red_Sea_goatfish_-_Soma_Bay_Garden_-_Hurgarda_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Parupeneus_forsskali_-_Red_Sea_goatfish_-_Soma_Bay_Garden_-_Hurgarda_1.jpg/1280px-Parupeneus_forsskali_-_Red_Sea_goatfish_-_Soma_Bay_Garden_-_Hurgarda_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:way/633514934 'Mövenpick Waterpark Resort & Spa Soma Bay' 3.194 km"
   },
   {
    "cat": "entertainment",
@@ -13033,7 +13275,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%B1%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
    "transport": {
     "ar": "تاكسي أو أوبر داخل الغردقة، أو مشي من وسط السقالة.",
     "en": "Taxi or Uber inside Hurghada, or a walk from downtown Sakala."
@@ -13071,7 +13313,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hurghada_Marina.jpg/1280px-Hurghada_Marina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hurghada_Marina.jpg/1280px-Hurghada_Marina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/1822968223 'Port Hurghada' 0.377 km"
   },
   {
    "cat": "entertainment",
@@ -13096,8 +13340,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM – 8 PM (last entry 6 PM)"
    },
    "id": "hurghada-grand-aquarium",
-   "lat": 27.18,
-   "lng": 33.79,
+   "lat": 27.13456,
+   "lng": 33.82185,
    "name": {
     "ar": "أكواريوم الغردقة الكبير",
     "en": "Hurghada Grand Aquarium"
@@ -13166,7 +13410,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Hurghada_Grand_Aquarium_by_Hatem_Moushir_1.JPG/1280px-Hurghada_Grand_Aquarium_by_Hatem_Moushir_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Hurghada_Grand_Aquarium_by_Hatem_Moushir_1.JPG/1280px-Hurghada_Grand_Aquarium_by_Hatem_Moushir_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode FULL_ADDRESS rel 100; Nominatim cross-check by Worker C"
   },
   {
    "cat": "cultural",
@@ -13191,8 +13437,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "sand-city-hurghada",
-   "lat": 27.18,
-   "lng": 33.81,
+   "lat": 27.09846,
+   "lng": 33.82288,
    "name": {
     "ar": "مدينة الرمال — متحف النحت الرملي",
     "en": "Sand City — Sand Sculpture Museum"
@@ -13220,7 +13466,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Hurghada",
    "transport": {
     "ar": "تاكسي أو أوبر من وسط الغردقة.",
     "en": "Taxi or Uber from downtown Hurghada."
@@ -13261,7 +13507,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Circuit_City%2C_Sand_City_CA_%283320518365%29.jpg/1280px-Circuit_City%2C_Sand_City_CA_%283320518365%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Circuit_City%2C_Sand_City_CA_%283320518365%29.jpg/1280px-Circuit_City%2C_Sand_City_CA_%283320518365%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode FULL_ADDRESS rel 100; Nominatim cross-check by Worker C"
   },
   {
    "cat": "cultural",
@@ -13286,8 +13534,8 @@ window.MG_SEED = {
     "en": "Daily 10 AM – 1 PM and 5 PM – 11 PM"
    },
    "id": "hurghada-museum",
-   "lat": 27.22,
-   "lng": 33.81,
+   "lat": 27.15944,
+   "lng": 33.82147,
    "name": {
     "ar": "متحف الغردقة",
     "en": "Hurghada Museum"
@@ -13315,7 +13563,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%BA%D8%B1%D8%AF%D9%82%D8%A9",
    "transport": {
     "ar": "تاكسي أو أوبر إلى شارع النصر بالغردقة.",
     "en": "Taxi or Uber to El Nasr Street, Hurghada."
@@ -13353,7 +13601,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Hurghada_Museum.jpg/1280px-Hurghada_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Hurghada_Museum.jpg/1280px-Hurghada_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "Nominatim OSM way 99756106 (27.15954, 33.82127), 0.02 km from corrected pin; coordinator's map.geocode returned city-level only (inconclusive, not contradictory)"
   },
   {
    "cat": "sports",
@@ -13407,7 +13657,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March – November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Hurghada",
    "transport": {
     "ar": "رحلة قارب منظمة من مارينا الغردقة.",
     "en": "Organised boat trip from Hurghada Marina."
@@ -13448,7 +13698,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Dolphin_House%2C_6_and_6a_Gold_Street%2C_Saffron_Walden%2C_October_2023.jpg/1280px-Dolphin_House%2C_6_and_6a_Gold_Street%2C_Saffron_Walden%2C_October_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Dolphin_House%2C_6_and_6a_Gold_Street%2C_Saffron_Walden%2C_October_2023.jpg/1280px-Dolphin_House%2C_6_and_6a_Gold_Street%2C_Saffron_Walden%2C_October_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "geocode بيت الدلافين الغردقة (Dolphin House, El Gouna area) rel 64, 3.897 km"
   },
   {
    "cat": "sports",
@@ -13502,7 +13754,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March – November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Marsa_Alam",
    "transport": {
     "ar": "تاكسي من مرسى علم (30 دقيقة) أو رحلة منظمة.",
     "en": "Taxi from Marsa Alam (30 minutes) or an organised trip."
@@ -13543,7 +13795,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Marsa_Murena_Beach1.JPG/1280px-Marsa_Murena_Beach1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Marsa_Murena_Beach1.JPG/1280px-Marsa_Murena_Beach1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode مرسى علم town only rel 63, 123.774 km; osm:way/307508337 'Recif Abu Dabbab 6' 97.283 km — no POI within 10 km"
   },
   {
    "cat": "sports",
@@ -13597,7 +13851,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March – November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Marsa_Alam",
    "transport": {
     "ar": "رحلة قارب منظمة من مرسى علم.",
     "en": "Organised boat trip from Marsa Alam."
@@ -13616,7 +13870,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Dugong._Seekuh._%D0%94%D1%8E%D0%B3%D0%BE%D0%BD%D1%8C._Rotes_Meer.._DSCF9586WI.jpg/1280px-Dugong._Seekuh._%D0%94%D1%8E%D0%B3%D0%BE%D0%BD%D1%8C._Rotes_Meer.._DSCF9586WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Dugong._Seekuh._%D0%94%D1%8E%D0%B3%D0%BE%D0%BD%D1%8C._Rotes_Meer.._DSCF9586WI.jpg/1280px-Dugong._Seekuh._%D0%94%D1%8E%D0%B3%D0%BE%D0%BD%D1%8C._Rotes_Meer.._DSCF9586WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode مرسى مبارك near Marsa Alam town (different bay, same name) rel 71, 59.068 km; osm:way/764462277 'Mubarak Buildings' 4.139 km — no POI within 10 km (geocoder matched a different Marsa Mubarak 59.1 km away)"
   },
   {
    "cat": "entertainment",
@@ -13670,7 +13926,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March – November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D8%B1%D9%85_%D8%A7%D9%84%D9%84%D9%88%D9%84%D9%8A",
    "transport": {
     "ar": "رحلة منظمة بسيارة من مرسى علم (ساعة تقريباً).",
     "en": "Organised car trip from Marsa Alam (about one hour)."
@@ -13689,7 +13945,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Ras_Hankorab_Beach_%22Sharm_El_Luli%22.jpg/1280px-Ras_Hankorab_Beach_%22Sharm_El_Luli%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Ras_Hankorab_Beach_%22Sharm_El_Luli%22.jpg/1280px-Ras_Hankorab_Beach_%22Sharm_El_Luli%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode مرسى علم town only rel 65, 132.734 km; osm:node/5229576523 'Sharm El Luli' 26.752 km — no POI within 10 km"
   },
   {
    "cat": "entertainment",
@@ -13743,7 +14001,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March – November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park",
    "transport": {
     "ar": "رحلة قارب منظمة من ميناء حماطة.",
     "en": "Organised boat trip from Hamata port."
@@ -13784,7 +14042,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Hamata_reefs_and_islands_Egypt_by_MindsEyePhotographyEgypt.jpg/1280px-Hamata_reefs_and_islands_Egypt_by_MindsEyePhotographyEgypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Hamata_reefs_and_islands_Egypt_by_MindsEyePhotographyEgypt.jpg/1280px-Hamata_reefs_and_islands_Egypt_by_MindsEyePhotographyEgypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "geocode إيسول حماتا (Hamata-named place on the coast) rel 70, 4.205 km"
   },
   {
    "cat": "safari",
@@ -13879,7 +14139,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Wadi_el_Gemal_National_Red_Sea.jpg/1280px-Wadi_el_Gemal_National_Red_Sea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Wadi_el_Gemal_National_Red_Sea.jpg/1280px-Wadi_el_Gemal_National_Red_Sea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "Nominatim lookup OSM way 675880154 'Wadi El-Gemal - Hamata National Park' polygon: stored point (24.42,35.08) lies INSIDE the park polygon. representative point inside the area feature; no precise POI."
   },
   {
    "cat": "sports",
@@ -13933,7 +14195,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March – November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Elphinstone_Reef",
    "transport": {
     "ar": "رحلة غوص منظمة بالقارب من مرسى علم (ساعة ونصف).",
     "en": "Organised dive boat from Marsa Alam (1.5 hours)."
@@ -13974,7 +14236,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Bluecheek_butterflyfish_at_Elphinstone_Reef%2C_Egypt.jpg/1280px-Bluecheek_butterflyfish_at_Elphinstone_Reef%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Bluecheek_butterflyfish_at_Elphinstone_Reef%2C_Egypt.jpg/1280px-Bluecheek_butterflyfish_at_Elphinstone_Reef%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/644356549 'Elphinstone Reef' 0.098 km"
   },
   {
    "cat": "sports",
@@ -14028,7 +14292,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March – November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Brothers_Islands_Lighthouse",
    "transport": {
     "ar": "رحلة سفاري بحرية (ليفابورد) من الغردقة أو مرسى علم.",
     "en": "Liveaboard safari from Hurghada or Marsa Alam."
@@ -14058,7 +14322,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Panorama_of_the_Big_Brother_Island_in_the_Red_Sea.JPG/1280px-Panorama_of_the_Big_Brother_Island_in_the_Red_Sea.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Panorama_of_the_Big_Brother_Island_in_the_Red_Sea.JPG/1280px-Panorama_of_the_Big_Brother_Island_in_the_Red_Sea.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode no match; osm:way/1558193978 'Brothers Islands Lighthouse' 26.329 km — no POI within 10 km (OSM lighthouse 26.3 km away)"
   },
   {
    "cat": "sports",
@@ -14112,7 +14378,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March – November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park",
    "transport": {
     "ar": "رحلة قارب منظمة من حماطة أو مرسى علم.",
     "en": "Organised boat trip from Hamata or Marsa Alam."
@@ -14153,7 +14419,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/School_at_Sataya_Reef%2C_Red_Sea%2C_Egypt_-SCUBA_%286395394343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/School_at_Sataya_Reef%2C_Red_Sea%2C_Egypt_-SCUBA_%286395394343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "none",
+   "coordsSource": "geocode أجنحة دولفين ريف (Dolphin Reef Suites, Marsa Alam town) rel 69, 134.962 km; osm:way/981549823 'Sataya' 12.462 km — no POI within 10 km (OSM Sataya 12.5 km away)"
   },
   {
    "cat": "entertainment",
@@ -14207,7 +14475,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March – November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Marsa_Alam",
    "transport": {
     "ar": "تاكسي من مطار مرسى علم (10 دقائق) أو من مرسى علم.",
     "en": "Taxi from Marsa Alam airport (10 minutes) or from Marsa Alam town."
@@ -14248,7 +14516,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/29/PortGhalibMarina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/29/PortGhalibMarina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/29906954 'Port Ghalib' 1.64 km"
   },
   {
    "cat": "cultural",
@@ -14302,7 +14572,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October – April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/El_Quseir",
    "transport": {
     "ar": "تاكسي أو ميكروباص داخل القصير، أو باص من الغردقة (ساعتان).",
     "en": "Taxi or microbus inside Quseir, or a bus from Hurghada (2 hours)."
@@ -14343,7 +14613,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Al-Quseir_Fort_001.jpg/1280px-Al-Quseir_Fort_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Al-Quseir_Fort_001.jpg/1280px-Al-Quseir_Fort_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/27136155 'El Quseir' 0.538 km"
   },
   {
    "cat": "cultural",
@@ -14397,7 +14669,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October – April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Berenice_Troglodytica",
    "transport": {
     "ar": "رحلة منظمة بسيارة من مرسى علم (3 ساعات) عبر حماطة.",
     "en": "Organised car trip from Marsa Alam (3 hours) via Hamata."
@@ -14415,7 +14687,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/WELLSTED%281838%29_p2.827_RUINS_AT_BERENICE.jpg/1280px-WELLSTED%281838%29_p2.827_RUINS_AT_BERENICE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/WELLSTED%281838%29_p2.827_RUINS_AT_BERENICE.jpg/1280px-WELLSTED%281838%29_p2.827_RUINS_AT_BERENICE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode مرسى علم town only (not Berenice) rel 61, 197.051 km; osm no match — no POI within 10 km (geocoder returned only Marsa Alam town)"
   },
   {
    "cat": "safari",
@@ -14499,7 +14773,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Ras_Mohamed_National_Park_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Ras_Mohamed_National_Park_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode محمية رأس محمد الطبيعية (Ras Mohamed Nature Reserve) rel 93, 0.469 km"
   },
   {
    "cat": "safari",
@@ -14594,7 +14870,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Nabq_Protected_Area_%2C_photo_by_Hatem_Moushir_17.jpg/1280px-Nabq_Protected_Area_%2C_photo_by_Hatem_Moushir_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Nabq_Protected_Area_%2C_photo_by_Hatem_Moushir_17.jpg/1280px-Nabq_Protected_Area_%2C_photo_by_Hatem_Moushir_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode محمية نبق (Nabq Reserve) rel 83, 1.626 km"
   },
   {
    "cat": "sports",
@@ -14648,7 +14926,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March – November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Tiran_Island",
    "transport": {
     "ar": "رحلة قارب منظمة من شرم الشيخ (ساعة).",
     "en": "Organised boat trip from Sharm El Sheikh (1 hour)."
@@ -14686,7 +14964,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/ISS-36_Strait_of_Tiran%2C_Red_Sea_and_Gulf_of_Aqaba.jpg/1280px-ISS-36_Strait_of_Tiran%2C_Red_Sea_and_Gulf_of_Aqaba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/ISS-36_Strait_of_Tiran%2C_Red_Sea_and_Gulf_of_Aqaba.jpg/1280px-ISS-36_Strait_of_Tiran%2C_Red_Sea_and_Gulf_of_Aqaba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:relation/4150007 'Tiran Island' 2.844 km"
   },
   {
    "cat": "sports",
@@ -14740,7 +15020,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March – November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Sharm_El_Sheikh",
    "transport": {
     "ar": "تاكسي من خليج نعمة (15 دقيقة) أو رحلة غوص منظمة.",
     "en": "Taxi from Naama Bay (15 minutes) or an organised dive trip."
@@ -14759,7 +15039,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/00_1812_Shark_Bay_-_Western_Australia.jpg/1280px-00_1812_Shark_Bay_-_Western_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/00_1812_Shark_Bay_-_Western_Australia.jpg/1280px-00_1812_Shark_Bay_-_Western_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:relation/14688250 'Sharks Bay Umbi Diving Village' 1.422 km"
   },
   {
    "cat": "sports",
@@ -14813,7 +15095,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March – November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Sharm_El_Sheikh",
    "transport": {
     "ar": "تاكسي من خليج نعمة (10 دقائق).",
     "en": "Taxi from Naama Bay (10 minutes)."
@@ -14854,7 +15136,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Beach_Gazebo_at_Ras_Um_Sid_Bay.jpg/1280px-Beach_Gazebo_at_Ras_Um_Sid_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Beach_Gazebo_at_Ras_Um_Sid_Bay.jpg/1280px-Beach_Gazebo_at_Ras_Um_Sid_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/6603380592 'Ras Um Sid' 2.016 km"
   },
   {
    "cat": "entertainment",
@@ -14908,7 +15192,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Sharm_El_Sheikh",
    "transport": {
     "ar": "تاكسي أو ميكروباص من خليج نعمة (15 دقيقة).",
     "en": "Taxi or microbus from Naama Bay (15 minutes)."
@@ -14926,7 +15210,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Big_Switch_On.jpg/1280px-Big_Switch_On.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Big_Switch_On.jpg/1280px-Big_Switch_On.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/9252983017 'Soho Square' 4.181 km"
   },
   {
    "cat": "entertainment",
@@ -14980,7 +15266,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Sharm_El_Sheikh",
    "transport": {
     "ar": "تاكسي أو ميكروباص من خليج نعمة (10 دقائق).",
     "en": "Taxi or microbus from Naama Bay (10 minutes)."
@@ -14998,7 +15284,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Old_Market.jpg/1280px-Old_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Old_Market.jpg/1280px-Old_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/31762116 'Old Al Souq' 0.657 km"
   },
   {
    "cat": "religious",
@@ -15052,7 +15340,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B5%D8%AD%D8%A7%D8%A8%D8%A9",
    "transport": {
     "ar": "تاكسي أو ميكروباص إلى السوق القديم.",
     "en": "Taxi or microbus to the Old Market."
@@ -15093,7 +15381,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Al-Sahaba_Mosque_in_Sharm_El-Sheikh.jpg/1280px-Al-Sahaba_Mosque_in_Sharm_El-Sheikh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Al-Sahaba_Mosque_in_Sharm_El-Sheikh.jpg/1280px-Al-Sahaba_Mosque_in_Sharm_El-Sheikh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1373159909 'Sahaba Mosque' 0.606 km"
   },
   {
    "cat": "sports",
@@ -15147,7 +15437,7 @@ window.MG_SEED = {
     "ar": "مارس – مايو، سبتمبر – نوفمبر",
     "en": "March–May, September–November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Dahab",
    "transport": {
     "ar": "تاكسي أو دراجة من وسط دهب (20 دقيقة).",
     "en": "Taxi or bike from downtown Dahab (20 minutes)."
@@ -15166,7 +15456,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Three_Pools_in_Dahab.jpg/1280px-Three_Pools_in_Dahab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Three_Pools_in_Dahab.jpg/1280px-Three_Pools_in_Dahab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode دهب district only rel 60, 7.275 km; osm no match — no POI within 10 km (geocoder returned only Dahab district)"
   },
   {
    "cat": "sports",
@@ -15220,7 +15512,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Dahab",
    "transport": {
     "ar": "تاكسي أو دراجة من وسط دهب (15 دقيقة).",
     "en": "Taxi or bike from downtown Dahab (15 minutes)."
@@ -15238,7 +15530,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Spanish_dancer_Dahab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Spanish_dancer_Dahab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/3265860172 'Canyon' 4.059 km; geocode كانيون دهب لاجونا (Canyon Dahab Laguna) rel 99, 4.377 km"
   },
   {
    "cat": "sports",
@@ -15292,7 +15586,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Dahab",
    "transport": {
     "ar": "تاكسي أو دراجة من وسط دهب (15 دقيقة).",
     "en": "Taxi or bike from downtown Dahab (15 minutes)."
@@ -15333,7 +15627,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/Ely-jubilee-gardens-eel-sculpture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/Ely-jubilee-gardens-eel-sculpture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/251193614 'Eel Garden' 1.711 km"
   },
   {
    "cat": "entertainment",
@@ -15387,7 +15683,7 @@ window.MG_SEED = {
     "ar": "مارس – مايو، سبتمبر – نوفمبر",
     "en": "March–May, September–November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Dahab",
    "transport": {
     "ar": "قارب من دهب (20 دقيقة) أو رحلة منظمة.",
     "en": "Boat from Dahab (20 minutes) or an organised trip."
@@ -15428,7 +15724,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Blue_Lagoon_Geothermal_pool_03.jpg/1280px-Blue_Lagoon_Geothermal_pool_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Blue_Lagoon_Geothermal_pool_03.jpg/1280px-Blue_Lagoon_Geothermal_pool_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode الخور (Al-Khor lagoon, Dahab town — not Blue Lagoon) rel 84, 7.341 km; osm:node/5922234686 'Blue lagoon' 11.977 km — no POI within 10 km (geocoder matched Al-Khor lagoon, not Blue Lagoon)"
   },
   {
    "cat": "safari",
@@ -15523,7 +15821,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Blue_Lagoon_South_Sinai.jpg/1280px-Blue_Lagoon_South_Sinai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Blue_Lagoon_South_Sinai.jpg/1280px-Blue_Lagoon_South_Sinai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode دهب district/town only rel 50, 3.702 km; osm:relation/12250900 'Abu Galum Protectorate' 57.691 km — no POI within 10 km (geocoder returned only Dahab district)"
   },
   {
    "cat": "safari",
@@ -15577,7 +15877,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October – April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Coloured_Canyon",
    "transport": {
     "ar": "رحلة سفاري منظمة بسيارة دفع رباعي من نويبع (ساعة).",
     "en": "Organised 4x4 safari from Nuweiba (1 hour)."
@@ -15618,7 +15918,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Sinai_Coloured_Canyon_-_panoramio.jpg/1280px-Sinai_Coloured_Canyon_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Sinai_Coloured_Canyon_-_panoramio.jpg/1280px-Sinai_Coloured_Canyon_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/266140151 'Coloured Canyon' 2.446 km"
   },
   {
    "cat": "cultural",
@@ -15672,7 +15974,7 @@ window.MG_SEED = {
     "ar": "مارس – مايو، سبتمبر – نوفمبر",
     "en": "March–May, September–November"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Pharaoh%27s_Island",
    "transport": {
     "ar": "قارب من طابا (10 دقائق) أو من طابا هايتس.",
     "en": "Boat from Taba (10 minutes) or from Taba Heights."
@@ -15702,7 +16004,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Castle_Taba.jpg/1280px-Castle_Taba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Castle_Taba.jpg/1280px-Castle_Taba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/14405890 'Jazirat Firawn' 0.322 km"
   },
   {
    "cat": "entertainment",
@@ -15756,7 +16060,7 @@ window.MG_SEED = {
     "ar": "مارس – مايو، سبتمبر – نوفمبر",
     "en": "March–May, September–November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Taba_Heights",
    "transport": {
     "ar": "تاكسي من مطار طابا (20 دقيقة) أو باص من شرم الشيخ.",
     "en": "Taxi from Taba airport (20 minutes) or bus from Sharm El Sheikh."
@@ -15797,7 +16101,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Taba_Heights_Hyatt_R01.jpg/1280px-Taba_Heights_Hyatt_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Taba_Heights_Hyatt_R01.jpg/1280px-Taba_Heights_Hyatt_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:way/92969192 'Taba Heights Golf Resort' 2.879 km"
   },
   {
    "cat": "cultural",
@@ -15851,7 +16157,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October – April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Serabit_el-Khadim",
    "transport": {
     "ar": "رحلة سفاري منظمة بسيارة دفع رباعي من سانت كاترين.",
     "en": "Organised 4x4 safari from Saint Catherine."
@@ -15889,7 +16195,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Lepsius-Projekt_tw_1-1-10_Serabit_el-Khadim.jpg/1280px-Lepsius-Projekt_tw_1-1-10_Serabit_el-Khadim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Lepsius-Projekt_tw_1-1-10_Serabit_el-Khadim.jpg/1280px-Lepsius-Projekt_tw_1-1-10_Serabit_el-Khadim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/5557995940 'Serabit el-Khadim' 0.779 km"
   },
   {
    "cat": "safari",
@@ -15943,7 +16251,7 @@ window.MG_SEED = {
     "ar": "مارس – مايو، سبتمبر – نوفمبر",
     "en": "March–May, September–November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Mount_Catherine",
    "transport": {
     "ar": "باص إلى سانت كاترين ثم مرشد بدوي من الدير.",
     "en": "Bus to Saint Catherine, then a Bedouin guide from the monastery."
@@ -15984,7 +16292,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Lever_de_soleil_Mont_Sina%C3%AF_Egypte_-_Sunrise_Mount_Sinai_Egypt_-_Photo_image_picture_%2812859772904%29.jpg/1280px-Lever_de_soleil_Mont_Sina%C3%AF_Egypte_-_Sunrise_Mount_Sinai_Egypt_-_Photo_image_picture_%2812859772904%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Lever_de_soleil_Mont_Sina%C3%AF_Egypte_-_Sunrise_Mount_Sinai_Egypt_-_Photo_image_picture_%2812859772904%29.jpg/1280px-Lever_de_soleil_Mont_Sina%C3%AF_Egypte_-_Sunrise_Mount_Sinai_Egypt_-_Photo_image_picture_%2812859772904%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/768762814 'Mount Catherine' 0.527 km"
   },
   {
    "cat": "cultural",
@@ -16038,7 +16348,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Faiyum",
    "transport": {
     "ar": "باص من القاهرة إلى الفيوم (ساعتان) ثم تاكسي إلى القرية (30 دقيقة).",
     "en": "Bus from Cairo to Fayoum (2 hours), then a taxi to the village (30 minutes)."
@@ -16079,7 +16389,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Tunis_village_-Fayoum_by_Hatem_Moushir_10.JPG/1280px-Tunis_village_-Fayoum_by_Hatem_Moushir_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Tunis_village_-Fayoum_by_Hatem_Moushir_10.JPG/1280px-Tunis_village_-Fayoum_by_Hatem_Moushir_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/10719089606 'Tunis Village' 6.28 km"
   },
   {
    "cat": "entertainment",
@@ -16133,7 +16445,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Lake_Qarun",
    "transport": {
     "ar": "باص من القاهرة إلى الفيوم (ساعتان) ثم تاكسي إلى شاطئ البحيرة.",
     "en": "Bus from Cairo to Fayoum (2 hours), then a taxi to the lakeshore."
@@ -16151,7 +16463,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Fayoum_%28Fayy%C3%BBm%29._Vues_d%27un_temple_%C3%A9gyptien%2C_situ%C3%A9_vers_l%27extr%C3%A9mit%C3%A9_occidentale_du_lac_appel%C3%A9_Birket_el-Qeroun_%28Birket_Qarun%2C_or_Lake_Moeris%29_%28NYPL_b14212718-1268164%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Fayoum_%28Fayy%C3%BBm%29._Vues_d%27un_temple_%C3%A9gyptien%2C_situ%C3%A9_vers_l%27extr%C3%A9mit%C3%A9_occidentale_du_lac_appel%C3%A9_Birket_el-Qeroun_%28Birket_Qarun%2C_or_Lake_Moeris%29_%28NYPL_b14212718-1268164%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "Nominatim lookup OSM relation 2062433 'Lake Qarun' polygon: stored point (29.46,30.65) lies INSIDE the lake polygon. representative point inside the area feature; no precise POI."
   },
   {
    "cat": "entertainment",
@@ -16205,7 +16519,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D9%84%D8%A7%D9%84%D8%A7%D8%AA_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86",
    "transport": {
     "ar": "سيارة خاصة أو رحلة منظمة من القاهرة أو الفيوم، وسيارة دفع رباعي داخل المحمية.",
     "en": "Private car or organised trip from Cairo or Fayoum, and a 4x4 inside the reserve."
@@ -16223,7 +16537,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Wadi_Al_Rayan_Protected_Area.jpg/1280px-Wadi_Al_Rayan_Protected_Area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Wadi_Al_Rayan_Protected_Area.jpg/1280px-Wadi_Al_Rayan_Protected_Area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode شارع وادى الريان street in Fayoum city (not the waterfalls) rel 66, 43.915 km; osm no match — no POI within 10 km (geocoder returned only Fayoum-city streets)"
   },
   {
    "cat": "cultural",
@@ -16277,7 +16593,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Karanis",
    "transport": {
     "ar": "باص من القاهرة إلى الفيوم ثم تاكسي إلى كوم أوشيم (30 دقيقة).",
     "en": "Bus from Cairo to Fayoum, then a taxi to Kom Aushim (30 minutes)."
@@ -16318,7 +16634,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ceramic_bowl_Fayoum_ware_Fatimid_12th_AD_Egypt.jpg/1280px-Ceramic_bowl_Fayoum_ware_Fatimid_12th_AD_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ceramic_bowl_Fayoum_ware_Fatimid_12th_AD_Egypt.jpg/1280px-Ceramic_bowl_Fayoum_ware_Fatimid_12th_AD_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1280943959 'Karanis' 0.188 km"
   },
   {
    "cat": "cultural",
@@ -16372,7 +16690,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Hawara_Pyramid",
    "transport": {
     "ar": "باص من القاهرة إلى الفيوم ثم تاكسي إلى هوارة.",
     "en": "Bus from Cairo to Fayoum, then a taxi to Hawara."
@@ -16413,7 +16731,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Hawara_Pyramid_03.JPG/1280px-Hawara_Pyramid_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Hawara_Pyramid_03.JPG/1280px-Hawara_Pyramid_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/89036022 'Pyramid of Hawara' 0.476 km"
   },
   {
    "cat": "cultural",
@@ -16467,7 +16787,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%A7%D9%84%D9%84%D8%A7%D9%87%D9%88%D9%86",
    "transport": {
     "ar": "باص من القاهرة إلى الفيوم ثم تاكسي إلى اللاهون.",
     "en": "Bus from Cairo to Fayoum, then a taxi to Lahun."
@@ -16508,7 +16828,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/El_Lahun_Pyramid_01.JPG/1280px-El_Lahun_Pyramid_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/El_Lahun_Pyramid_01.JPG/1280px-El_Lahun_Pyramid_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/768556874 'Pyramid of al Lahun' 0.429 km"
   },
   {
    "cat": "cultural",
@@ -16562,7 +16884,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Medinet_Madi",
    "transport": {
     "ar": "سيارة خاصة من الفيوم (ساعة تقريباً) عبر الطرق الصحراوية.",
     "en": "Private car from Fayoum (about 1 hour) via desert roads."
@@ -16603,7 +16925,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Medinet_Madi_01.JPG/1280px-Medinet_Madi_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Medinet_Madi_01.JPG/1280px-Medinet_Madi_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode الفيوم city only rel 50, 23.787 km; osm no match — no POI within 10 km (geocoder returned only Fayoum city)"
   },
   {
    "cat": "cultural",
@@ -16657,7 +16981,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Qasr_Qarun",
    "transport": {
     "ar": "باص من القاهرة إلى الفيوم ثم تاكسي إلى قصر قارون.",
     "en": "Bus from Cairo to Fayoum, then a taxi to Qasr Qarun."
@@ -16685,7 +17009,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Fai%C3%BBm_%28Fayy%C3%BBm%29-_Baureste_bei_Biahm%C3%BB%3B_Tempel_von_Kasr_Ker%C3%BBn_%28Qasr_Qarun%29_%28NYPL_b14291191-37556%29.jpg/1280px-Fai%C3%BBm_%28Fayy%C3%BBm%29-_Baureste_bei_Biahm%C3%BB%3B_Tempel_von_Kasr_Ker%C3%BBn_%28Qasr_Qarun%29_%28NYPL_b14291191-37556%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Fai%C3%BBm_%28Fayy%C3%BBm%29-_Baureste_bei_Biahm%C3%BB%3B_Tempel_von_Kasr_Ker%C3%BBn_%28Qasr_Qarun%29_%28NYPL_b14291191-37556%29.jpg/1280px-Fai%C3%BBm_%28Fayy%C3%BBm%29-_Baureste_bei_Biahm%C3%BB%3B_Tempel_von_Kasr_Ker%C3%BBn_%28Qasr_Qarun%29_%28NYPL_b14291191-37556%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/6278716901 'Qasr Qarun Temple' 1.585 km"
   },
   {
    "cat": "entertainment",
@@ -16739,7 +17065,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
    "transport": {
     "ar": "سيارة دفع رباعي من وادي الريان أو رحلة سفاري منظمة.",
     "en": "4x4 from Wadi El Rayan or an organised safari trip."
@@ -16780,7 +17106,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/5/54/A_photo_is_of_the_magic_lake_in_fayoum_desert.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/54/A_photo_is_of_the_magic_lake_in_fayoum_desert.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/3472455057 'Magic Beach' 8.487 km (Magic Beach node at the lake)"
   },
   {
    "cat": "religious",
@@ -16834,7 +17162,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Monastery_of_the_Archangel_Gabriel_at_Naqlun",
    "transport": {
     "ar": "سيارة خاصة من الفيوم عبر الطريق الصحراوي.",
     "en": "Private car from Fayoum via the desert road."
@@ -16853,7 +17181,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Wooden_Church_Ceiling_of_Deir_el_Naqlun.jpg/1280px-Wooden_Church_Ceiling_of_Deir_el_Naqlun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Wooden_Church_Ceiling_of_Deir_el_Naqlun.jpg/1280px-Wooden_Church_Ceiling_of_Deir_el_Naqlun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode الفيوم city only rel 39, 9.031 km; osm no match — no POI within 10 km (geocoder returned only Fayoum city)"
   },
   {
    "cat": "cultural",
@@ -16907,7 +17237,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85_%D8%B3%D9%8A%D9%84%D8%A7",
    "transport": {
     "ar": "سيارة خاصة من الفيوم.",
     "en": "Private car from Fayoum."
@@ -16925,7 +17255,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/73/Pyramid_of_Seila_Borchardt_ASAE_1_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/73/Pyramid_of_Seila_Borchardt_ASAE_1_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "none",
+   "coordsSource": "geocode الفيوم city only rel 56, 10.2 km; osm:way/538770760 'Pyramid of Seila' 13.913 km — no POI within 10 km (OSM Pyramid of Seila 13.9 km away)"
   },
   {
    "cat": "safari",
@@ -16942,8 +17274,8 @@ window.MG_SEED = {
     "en": "Half a day"
    },
    "gov": {
-    "ar": "الوادي الجديد",
-    "en": "New Valley"
+    "ar": "الجيزة",
+    "en": "Giza"
    },
    "hours": {
     "ar": "طوال اليوم",
@@ -16979,7 +17311,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Black_Desert_%28Egypt%29",
    "transport": {
     "ar": "رحلة سفاري منظمة بسيارات دفع رباعي من الباويطي.",
     "en": "Organised 4x4 safari from Bawiti."
@@ -17020,13 +17352,15 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Alone_in_the_Black_Desert.jpg/1280px-Alone_in_the_Black_Desert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Alone_in_the_Black_Desert.jpg/1280px-Alone_in_the_Black_Desert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:way/1328161865 'Black Desert track' 7.546 km"
   },
   {
    "cat": "safari",
    "city": {
-    "ar": "الباويطي",
-    "en": "Bawiti"
+    "ar": "الفرافرة",
+    "en": "Farafra"
    },
    "desc": {
     "ar": "تل صغير من بلورات الكوارتز اللامعة في قلب الصحراء بين الواحات البحرية والفرافرة، محطة أساسية في رحلات السفاري الصحراوية.",
@@ -17045,8 +17379,8 @@ window.MG_SEED = {
     "en": "All day"
    },
    "id": "crystal-mountain",
-   "lat": 27.65,
-   "lng": 28.33,
+   "lat": 27.662,
+   "lng": 28.429,
    "name": {
     "ar": "جبل الكريستال",
     "en": "Crystal Mountain"
@@ -17074,7 +17408,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Crystal_Mountain_%28Egypt%29",
    "transport": {
     "ar": "رحلة سفاري منظمة بسيارات دفع رباعي من الباويطي.",
     "en": "Organised 4x4 safari from Bawiti."
@@ -17092,7 +17426,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Crystal_Mountains_CA02.jpg/1280px-Crystal_Mountains_CA02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Crystal_Mountains_CA02.jpg/1280px-Crystal_Mountains_CA02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsSource": "Wikivoyage Farafra: Crystal Mountain 27.662,28.429; New Valley MSEI CISS inventory N 27 39 718 E 28 25 761 (= 27.662,28.429); in the White Desert / Farafra area, New Valley Governorate",
+   "coordsVerified": "verified"
   },
   {
    "cat": "safari",
@@ -17109,8 +17445,8 @@ window.MG_SEED = {
     "en": "1–2 hours"
    },
    "gov": {
-    "ar": "الوادي الجديد",
-    "en": "New Valley"
+    "ar": "الجيزة",
+    "en": "Giza"
    },
    "hours": {
     "ar": "طوال اليوم",
@@ -17146,7 +17482,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/English_Mountain",
    "transport": {
     "ar": "سيارة أو دراجة من الباويطي، ثم صعود سيراً على الأقدام.",
     "en": "Car or bike from Bawiti, then a walk up."
@@ -17164,7 +17500,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Egypt_Bahariya_Crystal_Mountain.JPG/1280px-Egypt_Bahariya_Crystal_Mountain.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Egypt_Bahariya_Crystal_Mountain.JPG/1280px-Egypt_Bahariya_Crystal_Mountain.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/5354489221 'English Mountain Main Entrance' 5.619 km"
   },
   {
    "cat": "cultural",
@@ -17181,8 +17519,8 @@ window.MG_SEED = {
     "en": "1–2 hours"
    },
    "gov": {
-    "ar": "الوادي الجديد",
-    "en": "New Valley"
+    "ar": "الجيزة",
+    "en": "Giza"
    },
    "hours": {
     "ar": "",
@@ -17218,7 +17556,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Valley_of_the_Golden_Mummies",
    "transport": {
     "ar": "باص من القاهرة إلى الباويطي (4 ساعات)، والمتحف داخل المدينة.",
     "en": "Bus from Cairo to Bawiti (4 hours); the museum is inside the town."
@@ -17259,7 +17597,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/The_Pharaohs%27_golden_parade_stamps_04.jpg/1280px-The_Pharaohs%27_golden_parade_stamps_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/The_Pharaohs%27_golden_parade_stamps_04.jpg/1280px-The_Pharaohs%27_golden_parade_stamps_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode قاعة المومياوات الذهبية (Golden Mummies Hall), Bawiti rel 74, 0.243 km"
   },
   {
    "cat": "cultural",
@@ -17276,8 +17616,8 @@ window.MG_SEED = {
     "en": "1 hour"
    },
    "gov": {
-    "ar": "الوادي الجديد",
-    "en": "New Valley"
+    "ar": "الجيزة",
+    "en": "Giza"
    },
    "hours": {
     "ar": "",
@@ -17313,7 +17653,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Bahariya_Oasis",
    "transport": {
     "ar": "تاكسي أو سيارة من الباويطي إلى قرية القصر.",
     "en": "Taxi or car from Bawiti to Qasr village."
@@ -17354,7 +17694,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Temple_of_Alexander_the_Great%2C_Bahariya_Oasis%2C_Egypt%2C_01.jpg/1280px-Temple_of_Alexander_the_Great%2C_Bahariya_Oasis%2C_Egypt%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Temple_of_Alexander_the_Great%2C_Bahariya_Oasis%2C_Egypt%2C_01.jpg/1280px-Temple_of_Alexander_the_Great%2C_Bahariya_Oasis%2C_Egypt%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:way/1532488107 'Temple of Alexander' 2.423 km"
   },
   {
    "cat": "cultural",
@@ -17408,7 +17750,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Farafra%2C_Egypt",
    "transport": {
     "ar": "سيارة دفع رباعي من الواحات البحرية عبر الصحراء البيضاء (3 ساعات).",
     "en": "4x4 from Bahariya via the White Desert (3 hours)."
@@ -17449,7 +17791,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/4/4b/FarafraBadrDecorationOutside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/4b/FarafraBadrDecorationOutside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode الفرافرة district/town (Old Town = town centre) rel 66, 0.967 km (Old Town = town centre)"
   },
   {
    "cat": "therapeutic",
@@ -17503,7 +17847,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Farafra%2C_Egypt",
    "transport": {
     "ar": "سيارة من الفرافرة (دقائق معدودة).",
     "en": "Car from Farafra (a few minutes)."
@@ -17544,7 +17888,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Badr%27s_Heritage_Museum_in_Farafra_Oasis.jpg/1280px-Badr%27s_Heritage_Museum_in_Farafra_Oasis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Badr%27s_Heritage_Museum_in_Farafra_Oasis.jpg/1280px-Badr%27s_Heritage_Museum_in_Farafra_Oasis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "geocode الفرافرة district/town only, no Bir Sitta spring POI rel 51, 2.329 km (town only, no spring POI)"
   },
   {
    "cat": "cultural",
@@ -17598,7 +17944,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Dakhla_Oasis",
    "transport": {
     "ar": "باص من القاهرة أو أسيوط إلى موط ثم تاكسي إلى القصر.",
     "en": "Bus from Cairo or Assiut to Mut, then a taxi to Al-Qasr."
@@ -17636,7 +17982,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/3/34/Al-Qasr%2COttomanVillage_2007jan15_nearDakhlaOasisEgypt38_byDanielCsorfoly.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/34/Al-Qasr%2COttomanVillage_2007jan15_nearDakhlaOasisEgypt38_byDanielCsorfoly.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/11690527492 'القصر الإسلامية' 0.452 km"
   },
   {
    "cat": "cultural",
@@ -17690,7 +18038,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%AD%D8%AC%D8%B1_%28%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%29",
    "transport": {
     "ar": "سيارة دفع رباعي من موط (ساعة تقريباً).",
     "en": "4x4 from Mut (about 1 hour)."
@@ -17731,7 +18079,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2d/DeirHagarGateway1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2d/DeirHagarGateway1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "none",
+   "coordsSource": "geocode جزيرة الحجر district, Monufia (wrong place) rel 45, 594.021 km; osm:way/265726300 'Deir el-Hagar' 25.873 km — no POI within 10 km (OSM Deir el-Hagar 25.9 km away)"
   },
   {
    "cat": "cultural",
@@ -17785,7 +18135,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Temple_of_Hibis",
    "transport": {
     "ar": "باص من القاهرة أو أسيوط إلى الخارجة، والمعبد على بعد 2 كم شمال المدينة.",
     "en": "Bus from Cairo or Assiut to Kharga; the temple is 2 km north of town."
@@ -17826,7 +18176,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flickr_-_isawnyu_-_Hibis%2C_Temple_%28I%29.jpg/1280px-Flickr_-_isawnyu_-_Hibis%2C_Temple_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flickr_-_isawnyu_-_Hibis%2C_Temple_%28I%29.jpg/1280px-Flickr_-_isawnyu_-_Hibis%2C_Temple_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/98894290 'Temple of Hibis' 0.855 km"
   },
   {
    "cat": "cultural",
@@ -17880,7 +18232,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/El_Bagawat",
    "transport": {
     "ar": "باص من القاهرة أو أسيوط إلى الخارجة، والجبانة قرب معبد هيبس.",
     "en": "Bus from Cairo or Assiut to Kharga; the necropolis is near Hibis Temple."
@@ -17918,7 +18270,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Facsimile_of_Painting_in_the_Chapel_of_Peace%2C_Bagawat_Necropolis%2C_Kharga_Oasis_MET_sf30-4-229s1.jpg/1280px-Facsimile_of_Painting_in_the_Chapel_of_Peace%2C_Bagawat_Necropolis%2C_Kharga_Oasis_MET_sf30-4-229s1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Facsimile_of_Painting_in_the_Chapel_of_Peace%2C_Bagawat_Necropolis%2C_Kharga_Oasis_MET_sf30-4-229s1.jpg/1280px-Facsimile_of_Painting_in_the_Chapel_of_Peace%2C_Bagawat_Necropolis%2C_Kharga_Oasis_MET_sf30-4-229s1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/98903429 'Bagawat Necropolis' 0.809 km"
   },
   {
    "cat": "cultural",
@@ -17972,7 +18326,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%BA%D9%88%D9%8A%D8%B7%D8%A9",
    "transport": {
     "ar": "سيارة خاصة من الخارجة (30 دقيقة).",
     "en": "Private car from Kharga (30 minutes)."
@@ -18013,7 +18367,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f4/GhweitaPM4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f4/GhweitaPM4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "none",
+   "coordsSource": "geocode الواحات الخارجة district centre (Kharga town, not the temple) rel 46, 9.621 km; osm no match — no POI within 10 km (geocoder returned only Kharga district centre)"
   },
   {
    "cat": "cultural",
@@ -18067,7 +18423,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Tell_el-Amarna",
    "transport": {
     "ar": "قطار من القاهرة إلى المنيا (4 ساعات) ثم سيارة خاصة إلى العمارنة (ساعة).",
     "en": "Train from Cairo to Minya (4 hours), then a private car to Amarna (1 hour)."
@@ -18085,7 +18441,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fragment_of_a_painted_floor_%28cornflowers%29%2C_Tell_el-Amarna%2C_Maru_Aten%2C_New_Kingdom%2C_Dynasty_18%2C_reign_of_Akhenaten%2C_c._1352-1336_BC%2C_plaster%2C_pigment_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07916.JPG"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fragment_of_a_painted_floor_%28cornflowers%29%2C_Tell_el-Amarna%2C_Maru_Aten%2C_New_Kingdom%2C_Dynasty_18%2C_reign_of_Akhenaten%2C_c._1352-1336_BC%2C_plaster%2C_pigment_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07916.JPG",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/8288965718 'Tell El-Amarna Tombs' 2.525 km"
   },
   {
    "cat": "cultural",
@@ -18139,7 +18497,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A8%D9%86%D9%8A_%D8%AD%D8%B3%D9%86",
    "transport": {
     "ar": "قطار من القاهرة إلى المنيا ثم سيارة خاصة إلى بني حسن (30 دقيقة).",
     "en": "Train from Cairo to Minya, then a private car to Beni Hassan (30 minutes)."
@@ -18157,7 +18515,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/0/09/Beni_Hassan_tomb_15_wrestling_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/09/Beni_Hassan_tomb_15_wrestling_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "none",
+   "coordsSource": "geocode village بني حسن in Samalut (not the tombs) rel 58, 35.423 km; osm no match — no POI within 10 km (only villages named Beni Hassan, nearest 35.4 km)"
   },
   {
    "cat": "cultural",
@@ -18211,7 +18571,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Tuna_el-Gebel",
    "transport": {
     "ar": "قطار من القاهرة إلى المنيا ثم سيارة خاصة إلى تونة الجبل.",
     "en": "Train from Cairo to Minya, then a private car to Tuna el-Gebel."
@@ -18249,7 +18609,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Tuna_el-Gebel._Kanaal_Bahr_Yusef%2C_GDE000630.jpg/1280px-Tuna_el-Gebel._Kanaal_Bahr_Yusef%2C_GDE000630.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Tuna_el-Gebel._Kanaal_Bahr_Yusef%2C_GDE000630.jpg/1280px-Tuna_el-Gebel._Kanaal_Bahr_Yusef%2C_GDE000630.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/4903927821 'Tuna el-Gebel necropolis' 8.077 km"
   },
   {
    "cat": "cultural",
@@ -18303,7 +18665,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Hermopolis",
    "transport": {
     "ar": "قطار من القاهرة إلى المنيا ثم سيارة خاصة إلى الأشمونين.",
     "en": "Train from Cairo to Minya, then a private car to Ashmunein."
@@ -18341,7 +18703,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Ashmunein%2C_Excavation_area%2C_1909%2C_photo_57_of_73_-_Archivio_fotografico_Museo_Egizio%2C_Turin_-_CEFB%2C_Como_F_058.jpg/1280px-Ashmunein%2C_Excavation_area%2C_1909%2C_photo_57_of_73_-_Archivio_fotografico_Museo_Egizio%2C_Turin_-_CEFB%2C_Como_F_058.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Ashmunein%2C_Excavation_area%2C_1909%2C_photo_57_of_73_-_Archivio_fotografico_Museo_Egizio%2C_Turin_-_CEFB%2C_Como_F_058.jpg/1280px-Ashmunein%2C_Excavation_area%2C_1909%2C_photo_57_of_73_-_Archivio_fotografico_Museo_Egizio%2C_Turin_-_CEFB%2C_Como_F_058.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1462593766 'Hermopolis Magna, South Temple and church' 0.295 km"
   },
   {
    "cat": "religious",
@@ -18395,7 +18759,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%AC%D8%A8%D9%84_%D8%A7%D9%84%D8%B7%D9%8A%D8%B1",
    "transport": {
     "ar": "قطار من القاهرة إلى المنيا ثم سيارة إلى سمالوط وجبل الطير.",
     "en": "Train from Cairo to Minya, then a car to Samalut and Jabal el-Tair."
@@ -18436,7 +18800,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ashmunein%2C_Excavation_area%2C_Minya%2C_1909%2C_photo_1_of_4_-_Archivio_fotografico_Museo_Egizio%2C_Turin_-_CEFB%2C_Como_F_073.jpg/1280px-Ashmunein%2C_Excavation_area%2C_Minya%2C_1909%2C_photo_1_of_4_-_Archivio_fotografico_Museo_Egizio%2C_Turin_-_CEFB%2C_Como_F_073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ashmunein%2C_Excavation_area%2C_Minya%2C_1909%2C_photo_1_of_4_-_Archivio_fotografico_Museo_Egizio%2C_Turin_-_CEFB%2C_Como_F_073.jpg/1280px-Ashmunein%2C_Excavation_area%2C_Minya%2C_1909%2C_photo_1_of_4_-_Archivio_fotografico_Museo_Egizio%2C_Turin_-_CEFB%2C_Como_F_073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode no match; osm no match — no POI within 10 km"
   },
   {
    "cat": "cultural",
@@ -18490,7 +18856,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Mallawi_Museum",
    "transport": {
     "ar": "قطار من القاهرة إلى ملوي، والمتحف داخل المدينة.",
     "en": "Train from Cairo to Mallawi; the museum is inside the town."
@@ -18508,7 +18874,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Two-handed_pottery_vase_of_Amenhotep_MET_MMA60.38.jpg/1280px-Two-handed_pottery_vase_of_Amenhotep_MET_MMA60.38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Two-handed_pottery_vase_of_Amenhotep_MET_MMA60.38.jpg/1280px-Two-handed_pottery_vase_of_Amenhotep_MET_MMA60.38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/768554401 'Mallawi' 0.901 km"
   },
   {
    "cat": "cultural",
@@ -18562,7 +18930,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Deir_El_Bersha",
    "transport": {
     "ar": "قطار من القاهرة إلى المنيا ثم سيارة خاصة إلى دير البرشا.",
     "en": "Train from Cairo to Minya, then a private car to Deir el-Bersha."
@@ -18603,7 +18971,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/DeirBershaAnbaBishoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/DeirBershaAnbaBishoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/768554377 'Dayr al Barsha' 3.133 km"
   },
   {
    "cat": "cultural",
@@ -18628,8 +18998,8 @@ window.MG_SEED = {
     "en": "Daily 8 AM – 5 PM"
    },
    "id": "fraser-tombs",
-   "lat": 27.9,
-   "lng": 30.85,
+   "lat": 28.16176,
+   "lng": 30.76924,
    "name": {
     "ar": "مقابر فريزر",
     "en": "Fraser Tombs"
@@ -18657,7 +19027,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Fraser_Tombs",
    "transport": {
     "ar": "قطار من القاهرة إلى المنيا ثم سيارة خاصة إلى طهنا الجبل.",
     "en": "Train from Cairo to Minya, then a private car to Tihna el-Gebel."
@@ -18687,7 +19057,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/10/FraserTombs1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/10/FraserTombs1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode FULL_ADDRESS rel 70 (Fraser Tombs, Minya); Nominatim cross-check by Worker C"
   },
   {
    "cat": "religious",
@@ -18741,7 +19113,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%AF%D8%B1%D9%86%D9%83%D8%A9",
    "transport": {
     "ar": "قطار من القاهرة إلى أسيوط ثم تاكسي إلى درنكة (15 دقيقة).",
     "en": "Train from Cairo to Assiut, then a taxi to Durunka (15 minutes)."
@@ -18782,7 +19154,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Asyut_Egypt_1914.jpg/1280px-Asyut_Egypt_1914.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Asyut_Egypt_1914.jpg/1280px-Asyut_Egypt_1914.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/768753349 'Deir Durunka' 8.118 km"
   },
   {
    "cat": "religious",
@@ -18836,7 +19210,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%82",
    "transport": {
     "ar": "قطار من القاهرة إلى أسيوط ثم سيارة إلى القوصية والدير.",
     "en": "Train from Cairo to Assiut, then a car to Al-Qusiya and the monastery."
@@ -18877,7 +19251,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/DeirMuharraqGeneralGate.jpg/1280px-DeirMuharraqGeneralGate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/DeirMuharraqGeneralGate.jpg/1280px-DeirMuharraqGeneralGate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode أسيوط city only rel 37, 29.759 km; osm:node/1906802064 'Al Dair' 1950.951 km — no POI within 10 km (geocoder returned only Asyut city)"
   },
   {
    "cat": "cultural",
@@ -18931,7 +19307,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Meir%2C_Egypt",
    "transport": {
     "ar": "قطار من القاهرة إلى أسيوط ثم سيارة خاصة إلى مير.",
     "en": "Train from Cairo to Assiut, then a private car to Meir."
@@ -18961,7 +19337,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/69/MeirTombB2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/69/MeirTombB2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "none",
+   "coordsSource": "geocode مير village (Meir, Qusiya — the tombs are at Meir village) rel 52, 17.507 km; osm:node/9202828646 'امام زاده میر اسماعیل' 2020.968 km — no POI within 10 km (STORED COORDS LIKELY WRONG: geocoder places Meir village 17.5 km away at 27.4465,30.74499)"
   },
   {
    "cat": "cultural",
@@ -19015,7 +19393,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Deir_el-Gabrawi",
    "transport": {
     "ar": "قطار من القاهرة إلى أسيوط ثم سيارة خاصة إلى الجبراوي.",
     "en": "Train from Cairo to Assiut, then a private car to El-Gabrawi."
@@ -19034,7 +19412,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ibi_6th_dynasty_relief.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ibi_6th_dynasty_relief.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "none",
+   "coordsSource": "geocode مقابر دير الجبراوى in El-Ghanayem (different/wrong instance) rel 82, 61.88 km; osm no match — no POI within 10 km (geocoder tombs instance is in El-Ghanayem (different instance))"
   },
   {
    "cat": "cultural",
@@ -19088,7 +19468,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Assiut_Barrage",
    "transport": {
     "ar": "قطار من القاهرة إلى أسيوط، والقناطر شمال المدينة.",
     "en": "Train from Cairo to Assiut; the barrage is north of the city."
@@ -19126,7 +19506,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Assuit_Barrage_across_River_Nile-Egyptian_Effendi_at_entrance_of_Barage_Flickr.jpg/1280px-Assuit_Barrage_across_River_Nile-Egyptian_Effendi_at_entrance_of_Barage_Flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Assuit_Barrage_across_River_Nile-Egyptian_Effendi_at_entrance_of_Barage_Flickr.jpg/1280px-Assuit_Barrage_across_River_Nile-Egyptian_Effendi_at_entrance_of_Barage_Flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/29703147 'Asyut Barrage' 1.628 km"
   },
   {
    "cat": "cultural",
@@ -19180,7 +19562,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Meidum_Pyramid",
    "transport": {
     "ar": "قطار أو باص من القاهرة إلى بني سويف (ساعتان) ثم تاكسي إلى ميدوم.",
     "en": "Train or bus from Cairo to Beni Suef (2 hours), then a taxi to Meidum."
@@ -19198,7 +19580,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Meidum_Pyramid_S10.08_Gizeh%2C_image_9942.jpg/1280px-Meidum_Pyramid_S10.08_Gizeh%2C_image_9942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Meidum_Pyramid_S10.08_Gizeh%2C_image_9942.jpg/1280px-Meidum_Pyramid_S10.08_Gizeh%2C_image_9942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/89034641 'Maidun Pyramid' 0.971 km"
   },
   {
    "cat": "entertainment",
@@ -19252,7 +19636,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%87%D9%81_%D9%88%D8%A7%D8%AF%D9%8A_%D8%B3%D9%86%D9%88%D8%B1",
    "transport": {
     "ar": "سيارة خاصة من بني سويف عبر الطريق الصحراوي الشرقي (ساعة ونصف).",
     "en": "Private car from Beni Suef via the Eastern Desert road (1.5 hours)."
@@ -19271,7 +19655,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Wadi_sannur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Wadi_sannur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/773795759 'Wadi Sannur Cave Protectorate' 1.374 km"
   },
   {
    "cat": "cultural",
@@ -19325,7 +19711,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Heracleopolis_Magna",
    "transport": {
     "ar": "قطار أو باص من القاهرة إلى بني سويف ثم تاكسي إلى إهناسيا.",
     "en": "Train or bus from Cairo to Beni Suef, then a taxi to Ehnasia."
@@ -19366,7 +19752,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/5/51/Beni-Suef_University_main_bldg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/51/Beni-Suef_University_main_bldg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/818062260 'Ehnasia City Housing' 0.594 km"
   },
   {
    "cat": "entertainment",
@@ -19420,7 +19808,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%8A_%D8%B3%D9%88%D9%8A%D9%81",
    "transport": {
     "ar": "قطار أو باص من القاهرة إلى بني سويف، والكورنيش في وسط المدينة.",
     "en": "Train or bus from Cairo to Beni Suef; the corniche is in the city centre."
@@ -19439,7 +19827,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Flickr_-_shaimaa85_-_sunset_Nile_river_egypt_beni_suef.jpg/1280px-Flickr_-_shaimaa85_-_sunset_Nile_river_egypt_beni_suef.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Flickr_-_shaimaa85_-_sunset_Nile_river_egypt_beni_suef.jpg/1280px-Flickr_-_shaimaa85_-_sunset_Nile_river_egypt_beni_suef.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode شارع كورنيش النيل (Nile Corniche street), Beni Suef rel 83, 1.054 km"
   },
   {
    "cat": "cultural",
@@ -19493,7 +19883,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1_%D8%A7%D8%A8%D9%86_%D9%84%D9%82%D9%85%D8%A7%D9%86",
    "transport": {
     "ar": "قطار أو باص من القاهرة إلى المنصورة (ساعتان تقريباً)، ثم تاكسي إلى شارع بورسعيد.",
     "en": "Train or bus from Cairo to Mansoura (about 2 hours), then a taxi to Port Said Street."
@@ -19512,7 +19902,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/0/0d/MansuraLuqmanHall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/0d/MansuraLuqmanHall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "none",
+   "coordsSource": "geocode no match; osm no match — no POI within 10 km"
   },
   {
    "cat": "cultural",
@@ -19566,7 +19958,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%B4%D9%86%D8%A7%D9%88%D9%8A_(%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9)",
    "transport": {
     "ar": "قطار أو باص من القاهرة إلى المنصورة، ثم تاكسي إلى شارع الجمهورية.",
     "en": "Train or bus from Cairo to Mansoura, then a taxi to El-Gomhouria Street."
@@ -19607,7 +19999,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mansoura-Egypt-2013-%282%29.JPG/1280px-Mansoura-Egypt-2013-%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mansoura-Egypt-2013-%282%29.JPG/1280px-Mansoura-Egypt-2013-%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode المنصورة, Tlemcen, Algeria (wrong country) rel 46, 3071.325 km; osm:node/768580978 'Kafr Muhammad al Shinnawi' 17.871 km — no POI within 10 km (geocoder returned Mansoura, Algeria)"
   },
   {
    "cat": "cultural",
@@ -19661,7 +20055,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Mendes",
    "transport": {
     "ar": "سيارة خاصة أو تاكسي من المنصورة إلى تل الربع (نحو 30 دقيقة).",
     "en": "Private car or taxi from Mansoura to Tell el-Ruba (about 30 minutes)."
@@ -19702,7 +20096,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/1/15/Egipto%2C_1882_%22Moneda_del_Nomo_de_Mendes%22_%2821409781596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/15/Egipto%2C_1882_%22Moneda_del_Nomo_de_Mendes%22_%2821409781596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "none",
+   "coordsSource": "geocode no match; osm no match — no POI within 10 km"
   },
   {
    "cat": "cultural",
@@ -19756,7 +20152,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Tell_el-Balamun",
    "transport": {
     "ar": "سيارة خاصة أو تاكسي من المنصورة إلى شربين ثم إلى التل.",
     "en": "Private car or taxi from Mansoura to Shirbin, then to the tell."
@@ -19774,7 +20170,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Menkaura.jpg/1280px-Menkaura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Menkaura.jpg/1280px-Menkaura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode البلامون district in Sinbillawin (different place, same name) rel 52, 44.4 km; osm no match — no POI within 10 km (geocoder matched a different El-Balamun (Sinbillawin))"
   },
   {
    "cat": "religious",
@@ -19828,7 +20226,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Madrasa_of_al-Salih_Ayyub",
    "transport": {
     "ar": "قطار أو باص من القاهرة إلى المنصورة، ثم تاكسي داخل المدينة.",
     "en": "Train or bus from Cairo to Mansoura, then a taxi inside the city."
@@ -19847,7 +20245,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Al-Mabrur_Mosque%2C_Cot_Trieng%3B_November_2020_%2806%29.jpg/1280px-Al-Mabrur_Mosque%2C_Cot_Trieng%3B_November_2020_%2806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Al-Mabrur_Mosque%2C_Cot_Trieng%3B_November_2020_%2806%29.jpg/1280px-Al-Mabrur_Mosque%2C_Cot_Trieng%3B_November_2020_%2806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode mosque in Doha, Qatar (wrong country) rel 55, 2073.477 km; osm:way/379936036 'Madrasa and Mausoleum of Sultan Al-Salih Nagm Al-Din Ayyub' 111.107 km — no POI within 10 km (geocoder returned a mosque in Doha, Qatar)"
   },
   {
    "cat": "religious",
@@ -19901,7 +20301,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B3%D8%A9_%D8%AF%D9%85%D9%8A%D8%A7%D9%86%D8%A9",
    "transport": {
     "ar": "باص من القاهرة إلى بلقاس، ثم تاكسي إلى قرية دميانة.",
     "en": "Bus from Cairo to Belqas, then a taxi to the village of Damiana."
@@ -19920,7 +20320,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Sheet_15_Belqas_%28IA_dr_sheet-15-belqas-10285024%29.jpg/1280px-Sheet_15_Belqas_%28IA_dr_sheet-15-belqas-10285024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Sheet_15_Belqas_%28IA_dr_sheet-15-belqas-10285024%29.jpg/1280px-Sheet_15_Belqas_%28IA_dr_sheet-15-belqas-10285024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:way/170403302 'Saint Damyana Monestary' 6.106 km"
   },
   {
    "cat": "cultural",
@@ -19993,7 +20395,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Azulejo_del_palacio_de_Rams%C3%A9s_III_%28British_Museum%29.jpg/1280px-Azulejo_del_palacio_de_Rams%C3%A9s_III_%28British_Museum%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Azulejo_del_palacio_de_Rams%C3%A9s_III_%28British_Museum%29.jpg/1280px-Azulejo_del_palacio_de_Rams%C3%A9s_III_%28British_Museum%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/1962507224 'Leontopolis' 0.406 km"
   },
   {
    "cat": "religious",
@@ -20047,7 +20451,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Ahmad_al-Badawi_Mosque",
    "transport": {
     "ar": "قطار أو باص من القاهرة إلى طنطا (ساعة ونصف تقريباً)، ثم تاكسي إلى ميدان السيد البدوي.",
     "en": "Train or bus from Cairo to Tanta (about 1.5 hours), then a taxi to Al-Badawi Square."
@@ -20088,7 +20492,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Royal_pavilion_during_the_Moulid_of_al-Badawi_in_Tanta%2C_1925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Royal_pavilion_during_the_Moulid_of_al-Badawi_in_Tanta%2C_1925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode شارع السيد أحمد البدوي (street named for the mosque, Tanta) rel 58, 1.08 km (mosque's own street)"
   },
   {
    "cat": "cultural",
@@ -20142,7 +20548,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%B7%D9%86%D8%B7%D8%A7",
    "transport": {
     "ar": "قطار أو باص من القاهرة إلى طنطا، ثم تاكسي داخل المدينة.",
     "en": "Train or bus from Cairo to Tanta, then a taxi inside the city."
@@ -20183,7 +20589,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Tanta_Museum_122.jpg/1280px-Tanta_Museum_122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Tanta_Museum_122.jpg/1280px-Tanta_Museum_122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/94129784 'Tanta University' 1.03 km"
   },
   {
    "cat": "cultural",
@@ -20237,7 +20645,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Behbeit_El_Hagar",
    "transport": {
     "ar": "قطار إلى سمنود، ثم سيارة خاصة أو تاكسي إلى بهبيت الحجار.",
     "en": "Train to Samanoud, then a private car or taxi to Behbeit el-Hagar."
@@ -20278,7 +20686,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/A_King_and_a_Ram-headed_God%2C_from_the_Temple_of_Isis_at_Behbeit_el-Hagar%2C_Ny_Carlsberg_Glyptotek%2C_285-221_BC%2C_20220618_1028_6988.jpg/1280px-A_King_and_a_Ram-headed_God%2C_from_the_Temple_of_Isis_at_Behbeit_el-Hagar%2C_Ny_Carlsberg_Glyptotek%2C_285-221_BC%2C_20220618_1028_6988.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/A_King_and_a_Ram-headed_God%2C_from_the_Temple_of_Isis_at_Behbeit_el-Hagar%2C_Ny_Carlsberg_Glyptotek%2C_285-221_BC%2C_20220618_1028_6988.jpg/1280px-A_King_and_a_Ram-headed_God%2C_from_the_Temple_of_Isis_at_Behbeit_el-Hagar%2C_Ny_Carlsberg_Glyptotek%2C_285-221_BC%2C_20220618_1028_6988.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode no match; osm:way/615019861 'ISIS' 469.254 km — no POI within 10 km (OSM only other Temples of Isis 469-773 km away)"
   },
   {
    "cat": "cultural",
@@ -20332,7 +20742,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Sais%2C_Egypt",
    "transport": {
     "ar": "قطار إلى سمنود، ثم سيارة خاصة أو تاكسي إلى صا الحجر.",
     "en": "Train to Samanoud, then a private car or taxi to Sa el-Hagar."
@@ -20373,7 +20783,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/City_Layout_of_the_Ancient_Wiang_Phang_Kham.jpg/1280px-City_Layout_of_the_Ancient_Wiang_Phang_Kham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/City_Layout_of_the_Ancient_Wiang_Phang_Kham.jpg/1280px-City_Layout_of_the_Ancient_Wiang_Phang_Kham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode النجار shop in Samanoud (unrelated) rel 52, 45.386 km; osm no match — no POI within 10 km (geocoder matched an unrelated shop)"
   },
   {
    "cat": "cultural",
@@ -20427,7 +20839,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Sebennytos",
    "transport": {
     "ar": "قطار من القاهرة أو طنطا إلى سمنود مباشرة.",
     "en": "Direct train from Cairo or Tanta to Samanoud."
@@ -20457,7 +20869,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/76/SamannudMidanNuhas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/76/SamannudMidanNuhas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode سمنود town addresses (Ancient Samanoud = modern Samanoud town) rel 50, 1.094 km (Ancient Samanoud = modern Samanoud town)"
   },
   {
    "cat": "entertainment",
@@ -20571,7 +20985,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Tell_Basta",
    "transport": {
     "ar": "قطار أو باص من القاهرة إلى الزقازيق، ثم تاكسي إلى تل بسطة.",
     "en": "Train or bus from Cairo to Zagazig, then a taxi to Tell Basta."
@@ -20612,7 +21026,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a2/TellBastaSphinx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a2/TellBastaSphinx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:relation/15616353 'Bubastis' 0.398 km"
   },
   {
    "cat": "cultural",
@@ -20666,7 +21082,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Tanis",
    "transport": {
     "ar": "سيارة خاصة أو باص من الزقازيق إلى صان الحجر (نحو ساعة).",
     "en": "Private car or bus from Zagazig to San el-Hagar (about 1 hour)."
@@ -20694,7 +21110,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Great_Sphinx_of_Tanis%2C_Paris_alt.jpg/1280px-Great_Sphinx_of_Tanis%2C_Paris_alt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Great_Sphinx_of_Tanis%2C_Paris_alt.jpg/1280px-Great_Sphinx_of_Tanis%2C_Paris_alt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/188053938 'Tanis' 0.51 km"
   },
   {
    "cat": "cultural",
@@ -20767,7 +21185,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Statue_Amenemhat_III_Hyksos_Naville_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Statue_Amenemhat_III_Hyksos_Naville_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "approximate",
+   "coordsSource": "geocode الزقازيق city only, no museum POI rel 30, 1.259 km (city only, no museum POI)"
   },
   {
    "cat": "cultural",
@@ -20821,7 +21241,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A3%D8%AD%D9%85%D8%AF_%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A",
    "transport": {
     "ar": "قطار أو باص من القاهرة إلى الزقازيق، ثم ميكروباص إلى ههيا.",
     "en": "Train or bus from Cairo to Zagazig, then a microbus to Hihya."
@@ -20840,7 +21260,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Urabi_revolt_1881.jpg/1280px-Urabi_revolt_1881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Urabi_revolt_1881.jpg/1280px-Urabi_revolt_1881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode no match; osm:way/603769083 'Ahmed Orabi village' 172.761 km — no POI within 10 km (OSM only Ahmed Orabi village 172.8 km away)"
   },
   {
    "cat": "cultural",
@@ -20894,7 +21316,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Tell_el-Dab%27a",
    "transport": {
     "ar": "سيارة خاصة أو باص من الزقازيق إلى فاقوس ثم إلى التل.",
     "en": "Private car or bus from Zagazig to Faqus, then to the tell."
@@ -20935,7 +21357,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Avaris_Palais_G_sch%C3%A9ma.jpg/1280px-Avaris_Palais_G_sch%C3%A9ma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Avaris_Palais_G_sch%C3%A9ma.jpg/1280px-Avaris_Palais_G_sch%C3%A9ma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode الضبعة city (El Dabaa, Matrouh — wrong place, same name root) rel 35, 323.811 km; osm no match — no POI within 10 km (geocoder matched El Dabaa city, Matrouh (wrong place))"
   },
   {
    "cat": "entertainment",
@@ -20989,7 +21413,7 @@ window.MG_SEED = {
     "ar": "مايو – سبتمبر",
     "en": "May–September"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Ras_el-Barr",
    "transport": {
     "ar": "باص من القاهرة إلى دمياط ثم ميكروباص إلى رأس البر (نحو 3 ساعات ونصف).",
     "en": "Bus from Cairo to Damietta, then a microbus to Ras El-Bar (about 3.5 hours)."
@@ -21008,7 +21432,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Street_24%2C_Ras_El-Bar_City%2C_Damietta%2C_Damietta_Governorate%2C_Egypt_-_panoramio.jpg/1280px-Street_24%2C_Ras_El-Bar_City%2C_Damietta%2C_Damietta_Governorate%2C_Egypt_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Street_24%2C_Ras_El-Bar_City%2C_Damietta%2C_Damietta_Governorate%2C_Egypt_-_panoramio.jpg/1280px-Street_24%2C_Ras_El-Bar_City%2C_Damietta%2C_Damietta_Governorate%2C_Egypt_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "geocode مدينة رأس البر (Ras El-Bar town) rel 78, 2.28 km (town 2.3 km away)"
   },
   {
    "cat": "entertainment",
@@ -21062,7 +21488,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%B3%D8%A7%D9%86",
    "transport": {
     "ar": "باص من القاهرة إلى دمياط ثم ميكروباص إلى رأس البر، واللسان على مسافة مشي من الشاطئ.",
     "en": "Bus from Cairo to Damietta, then a microbus to Ras El-Bar; El-Lisan is walking distance from the beach."
@@ -21103,7 +21529,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ras_Elbar_El-Lisan.jpg/1280px-Ras_Elbar_El-Lisan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ras_Elbar_El-Lisan.jpg/1280px-Ras_Elbar_El-Lisan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode no match; osm no match — no POI within 10 km"
   },
   {
    "cat": "cultural",
@@ -21157,7 +21585,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A8%D9%8A%D8%A9_%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A_(%D8%AF%D9%85%D9%8A%D8%A7%D8%B7)",
    "transport": {
     "ar": "باص من القاهرة إلى دمياط، ثم تاكسي إلى كورنيش النيل.",
     "en": "Bus from Cairo to Damietta, then a taxi to the Nile corniche."
@@ -21176,7 +21604,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Oraby_FORTRESS.jpg/1280px-Oraby_FORTRESS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Oraby_FORTRESS.jpg/1280px-Oraby_FORTRESS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode no match; osm no match — no POI within 10 km"
   },
   {
    "cat": "religious",
@@ -21230,7 +21660,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D9%86%D9%8A",
    "transport": {
     "ar": "باص من القاهرة إلى دمياط، ثم تاكسي داخل المدينة.",
     "en": "Bus from Cairo to Damietta, then a taxi inside the city."
@@ -21271,7 +21701,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Damietta_-_Egypt_-_panoramio.jpg/1280px-Damietta_-_Egypt_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Damietta_-_Egypt_-_panoramio.jpg/1280px-Damietta_-_Egypt_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode no match; osm:way/24045732 'Embassy of the Arab Republic of Egypt' 2779.954 km — no POI within 10 km"
   },
   {
    "cat": "religious",
@@ -21325,7 +21757,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Damietta",
    "transport": {
     "ar": "باص من القاهرة إلى دمياط، ثم تاكسي داخل المدينة.",
     "en": "Bus from Cairo to Damietta, then a taxi inside the city."
@@ -21366,7 +21798,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Church_of_St_Eustace%2C_Chapel_of_the_Virgin_Mary%2C_Paris%2C_France_-_Diliff.jpg/1280px-Church_of_St_Eustace%2C_Chapel_of_the_Virgin_Mary%2C_Paris%2C_France_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Church_of_St_Eustace%2C_Chapel_of_the_Virgin_Mary%2C_Paris%2C_France_-_Diliff.jpg/1280px-Church_of_St_Eustace%2C_Chapel_of_the_Virgin_Mary%2C_Paris%2C_France_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode Falls Church VA, USA (no Egypt match) rel 31, 9298.075 km; osm:node/5551676104 'Blessed Virgin Mary' 11.158 km — no POI within 10 km (geocoder returned Falls Church VA, USA)"
   },
   {
    "cat": "safari",
@@ -21420,7 +21854,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل (موسم هجرة الطيور)",
     "en": "October–April (bird migration season)"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Lake_Burullus",
    "transport": {
     "ar": "باص من القاهرة إلى كفر الشيخ ثم إلى بلطيم، ورحلة مركب في البحيرة مع صياد محلي.",
     "en": "Bus from Cairo to Kafr El Sheikh then to Baltim, and a boat trip on the lake with a local fisherman."
@@ -21439,7 +21873,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Tranquil_Sunset_over_Lake_Burullus%2C_Kafr_El-Sheikh%2C_Egypt.jpg/1280px-Tranquil_Sunset_over_Lake_Burullus%2C_Kafr_El-Sheikh%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Tranquil_Sunset_over_Lake_Burullus%2C_Kafr_El-Sheikh%2C_Egypt.jpg/1280px-Tranquil_Sunset_over_Lake_Burullus%2C_Kafr_El-Sheikh%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "Nominatim lookup OSM relation 1369162 'Lake Burullus' polygon: stored point (31.483,30.983) lies within ~0.7 km of the mapped shoreline (vertex-based upper bound; true edge distance smaller) — representative point on/adjacent to the lake. representative point inside the area feature; no precise POI."
   },
   {
    "cat": "entertainment",
@@ -21493,7 +21929,7 @@ window.MG_SEED = {
     "ar": "مايو – سبتمبر",
     "en": "May–September"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D9%8A%D9%81_%D8%A8%D9%84%D8%B7%D9%8A%D9%85_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9)",
    "transport": {
     "ar": "باص من القاهرة إلى كفر الشيخ ثم ميكروباص إلى بلطيم.",
     "en": "Bus from Cairo to Kafr El Sheikh, then a microbus to Baltim."
@@ -21534,7 +21970,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Baltim_Resort%2C_photo_by_Hatem_Moushir_1.jpg/1280px-Baltim_Resort%2C_photo_by_Hatem_Moushir_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Baltim_Resort%2C_photo_by_Hatem_Moushir_1.jpg/1280px-Baltim_Resort%2C_photo_by_Hatem_Moushir_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/3235545411 'Baltim Resort' 5.702 km"
   },
   {
    "cat": "religious",
@@ -21588,7 +22026,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Ibrahim_El_Desouki_Mosque",
    "transport": {
     "ar": "باص أو قطار من القاهرة إلى دسوق عبر كفر الشيخ، ثم تاكسي داخل المدينة.",
     "en": "Bus or train from Cairo to Desouk via Kafr El Sheikh, then a taxi inside the city."
@@ -21607,7 +22045,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ibrahim_El-Desouki_%26_Musa-1.jpg/1280px-Ibrahim_El-Desouki_%26_Musa-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ibrahim_El-Desouki_%26_Musa-1.jpg/1280px-Ibrahim_El-Desouki_%26_Musa-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/587504062 'Khalf Ibrahim Al Desouki Mosque Street' 0.39 km"
   },
   {
    "cat": "cultural",
@@ -21661,7 +22101,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D9%83%D9%81%D8%B1_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE",
    "transport": {
     "ar": "باص من القاهرة إلى كفر الشيخ، ثم تاكسي إلى المتحف.",
     "en": "Bus from Cairo to Kafr El Sheikh, then a taxi to the museum."
@@ -21680,7 +22120,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Estela_con_Am%C3%B3n-Re%2C_Mut_y_Khons%2C_British_Museum.jpg/1280px-Estela_con_Am%C3%B3n-Re%2C_Mut_y_Khons%2C_British_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Estela_con_Am%C3%B3n-Re%2C_Mut_y_Khons%2C_British_Museum.jpg/1280px-Estela_con_Am%C3%B3n-Re%2C_Mut_y_Khons%2C_British_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/6580603648 'Kafr Al Sheikh' 0.777 km"
   },
   {
    "cat": "religious",
@@ -21734,7 +22176,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%B4%D8%A8%D9%84_%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
    "transport": {
     "ar": "قطار أو باص من القاهرة إلى شبين الكوم، ثم تاكسي داخل المدينة.",
     "en": "Train or bus from Cairo to Shibin El Kom, then a taxi inside the city."
@@ -21753,7 +22195,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/ISS009-E-26015_-_View_of_Egypt.jpg/1280px-ISS009-E-26015_-_View_of_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/ISS009-E-26015_-_View_of_Egypt.jpg/1280px-ISS009-E-26015_-_View_of_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode مدينة شبين الكوم (city only) rel 36, 0.672 km; osm no match — no POI within 10 km (geocoder returned only the city)"
   },
   {
    "cat": "religious",
@@ -21807,7 +22251,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Shibin_El_Kom",
    "transport": {
     "ar": "قطار أو باص من القاهرة إلى شبين الكوم، ثم تاكسي داخل المدينة.",
     "en": "Train or bus from Cairo to Shibin El Kom, then a taxi inside the city."
@@ -21826,7 +22270,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Church_of_the_Virgin_Mary_in_Senica_01.jpg"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Church_of_the_Virgin_Mary_in_Senica_01.jpg",
+   "coordsVerified": "approximate",
+   "coordsSource": "geocode مركز شبين الكوم city only rel 36, 0.945 km (city only, no church POI)"
   },
   {
    "cat": "cultural",
@@ -21921,7 +22367,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Sadat_Museum_01.JPG/1280px-Sadat_Museum_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Sadat_Museum_01.JPG/1280px-Sadat_Museum_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode مركز تلا city only rel 30, 15.192 km; osm:way/211849659 'Sadat City' 48.971 km — no POI within 10 km (geocoder returned only Tala city)"
   },
   {
    "cat": "entertainment",
@@ -21975,7 +22423,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%B7%D8%B1_%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%D9%8A%D8%A9",
    "transport": {
     "ar": "باص أو ميكروباص من القاهرة إلى القناطر الخيرية (نحو ساعة)، أو مركب نيلي من القاهرة.",
     "en": "Bus or microbus from Cairo to El-Qanater El-Khayreya (about 1 hour), or a Nile boat from Cairo."
@@ -22016,7 +22464,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Cisticola_juncidis%2C_El_Qanater_el_Khayreyya%2C_Qalyubia_Governorate%2C_Egypt.jpg/1280px-Cisticola_juncidis%2C_El_Qanater_el_Khayreyya%2C_Qalyubia_Governorate%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Cisticola_juncidis%2C_El_Qanater_el_Khayreyya%2C_Qalyubia_Governorate%2C_Egypt.jpg/1280px-Cisticola_juncidis%2C_El_Qanater_el_Khayreyya%2C_Qalyubia_Governorate%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode مركز القناطر الخيريه (town only) rel 65, 5.391 km; osm no match — no POI within 10 km (geocoder returned only the town)"
   },
   {
    "cat": "religious",
@@ -22070,7 +22520,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B8%D8%A7%D9%87%D8%B1_%D8%A8%D9%8A%D8%A8%D8%B1%D8%B3_(%D9%82%D9%84%D9%8A%D9%88%D8%A8)",
    "transport": {
     "ar": "قطار أو باص من القاهرة إلى قليوب (نحو 30 دقيقة)، ثم تاكسي داخل المدينة.",
     "en": "Train or bus from Cairo to Qalyub (about 30 minutes), then a taxi inside the city."
@@ -22089,7 +22539,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Carte_de_la_Province_du_Qelioubeh_%C3%A0_l%27%C3%A9chelle_d%27un_millim%C3%A8tre_pour_cent_m%C3%A8tres_-_btv1b84945846.jpg/1280px-Carte_de_la_Province_du_Qelioubeh_%C3%A0_l%27%C3%A9chelle_d%27un_millim%C3%A8tre_pour_cent_m%C3%A8tres_-_btv1b84945846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Carte_de_la_Province_du_Qelioubeh_%C3%A0_l%27%C3%A9chelle_d%27un_millim%C3%A8tre_pour_cent_m%C3%A8tres_-_btv1b84945846.jpg/1280px-Carte_de_la_Province_du_Qelioubeh_%C3%A0_l%27%C3%A9chelle_d%27un_millim%C3%A8tre_pour_cent_m%C3%A8tres_-_btv1b84945846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "geocode قليوب town only rel 44, 0.291 km (town only, no mosque POI)"
   },
   {
    "cat": "cultural",
@@ -22143,7 +22595,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Tell_Atrib",
    "transport": {
     "ar": "قطار أو باص من القاهرة إلى بنها (نحو 45 دقيقة)، ثم تاكسي إلى التل.",
     "en": "Train or bus from Cairo to Benha (about 45 minutes), then a taxi to the tell."
@@ -22184,7 +22636,9 @@ window.MG_SEED = {
      "score": 4
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Female_mask%2C_architectural_decoration%2C_1_of_4%2C_Athribis%2C_Tell_Atrib_at_Benha%2C_Egypt%2C_100-150_AD%2C_marble_-_Hessisches_Landesmuseum_Darmstadt_-_Darmstadt%2C_Germany_-_DSC09999.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Female_mask%2C_architectural_decoration%2C_1_of_4%2C_Athribis%2C_Tell_Atrib_at_Benha%2C_Egypt%2C_100-150_AD%2C_marble_-_Hessisches_Landesmuseum_Darmstadt_-_Darmstadt%2C_Germany_-_DSC09999.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode بنها (city only) rel 37, 3.278 km; osm no match — no POI within 10 km (geocoder returned only Benha city)"
   },
   {
    "cat": "cultural",
@@ -22238,7 +22692,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A_%D8%A8%D8%B4%D8%A8%D8%B1%D8%A7_%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9",
    "transport": {
     "ar": "مترو شبرا الخيمة ثم تاكسي إلى القصر، أو باص من القاهرة.",
     "en": "Metro to Shubra El-Kheima, then a taxi to the palace, or a bus from Cairo."
@@ -22256,7 +22710,9 @@ window.MG_SEED = {
      "score": 0
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Choubrah_Palace.jpg/1280px-Choubrah_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Choubrah_Palace.jpg/1280px-Choubrah_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/28830268 'Muhammed Ali Palace' 1.057 km"
   },
   {
    "cat": "entertainment",
@@ -22310,7 +22766,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%86%D9%87%D8%A7",
    "transport": {
     "ar": "قطار أو باص من القاهرة إلى بنها، والكورنيش على مسافة مشي من محطة القطار.",
     "en": "Train or bus from Cairo to Benha; the corniche is walking distance from the train station."
@@ -22329,7 +22785,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/7/7e/NileInBenha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/7e/NileInBenha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode شارع كورنيش النيل (Nile Corniche street), Benha rel 93, 1.806 km"
   },
   {
    "cat": "cultural",
@@ -22383,7 +22841,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Port_Said",
    "transport": {
     "ar": "تاكسي أو ميكروباص داخل بورسعيد، والمتحف على شارع فلسطين قرب قناة السويس.",
     "en": "Taxi or microbus inside Port Said; the museum is on Palestine Street near the Suez Canal."
@@ -22424,7 +22882,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Port_Said_submachine-gun_N_171752%2C_Egyptian_National_Military_Museum_%281%29.jpg/1280px-Port_Said_submachine-gun_N_171752%2C_Egyptian_National_Military_Museum_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Port_Said_submachine-gun_N_171752%2C_Egyptian_National_Military_Museum_%281%29.jpg/1280px-Port_Said_submachine-gun_N_171752%2C_Egyptian_National_Military_Museum_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/27564975 'Port Said' 0.576 km"
   },
   {
    "cat": "cultural",
@@ -22478,7 +22938,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Port_Said_Lighthouse",
    "transport": {
     "ar": "مشي من كورنيش بورسعيد أو تاكسي إلى مدخل القناة.",
     "en": "Walk from the Port Said corniche or taxi to the canal entrance."
@@ -22516,7 +22976,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gezicht_op_de_haven_van_Port_Said_met_schepen_en_vuurtoren_Phare_de_Port-Said_%28titel_op_object%29%2C_RP-F-F01161-S.jpg/1280px-Gezicht_op_de_haven_van_Port_Said_met_schepen_en_vuurtoren_Phare_de_Port-Said_%28titel_op_object%29%2C_RP-F-F01161-S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gezicht_op_de_haven_van_Port_Said_met_schepen_en_vuurtoren_Phare_de_Port-Said_%28titel_op_object%29%2C_RP-F-F01161-S.jpg/1280px-Gezicht_op_de_haven_van_Port_Said_met_schepen_en_vuurtoren_Phare_de_Port-Said_%28titel_op_object%29%2C_RP-F-F01161-S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1444124801 'Port Said Lighthouse' 0.25 km"
   },
   {
    "cat": "cultural",
@@ -22611,7 +23073,9 @@ window.MG_SEED = {
      "score": 5
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Suez_Canal_Authority_Building_Across_the_Water_in_Port_Said.jpg/1280px-Suez_Canal_Authority_Building_Across_the_Water_in_Port_Said.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Suez_Canal_Authority_Building_Across_the_Water_in_Port_Said.jpg/1280px-Suez_Canal_Authority_Building_Across_the_Water_in_Port_Said.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode هيئة قناة السويس - بورسعيد (Suez Canal Authority, Port Said) rel 95, 0.619 km"
   },
   {
    "cat": "entertainment",
@@ -22665,7 +23129,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF",
    "transport": {
     "ar": "تاكسي أو ميكروباص إلى الكورنيش من أي مكان في بورسعيد.",
     "en": "Taxi or microbus to the corniche from anywhere in Port Said."
@@ -22684,7 +23148,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Old_Port_Of_Tyre_City_South_Lebanon.JPG/1280px-Old_Port_Of_Tyre_City_South_Lebanon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Old_Port_Of_Tyre_City_South_Lebanon.JPG/1280px-Old_Port_Of_Tyre_City_South_Lebanon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode الكورنيش (The Corniche), Port Said rel 97, 0.763 km"
   },
   {
    "cat": "entertainment",
@@ -22738,7 +23204,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Port_Fuad",
    "transport": {
     "ar": "المعدية المجانية من ميدان المعدية ببورسعيد إلى بورفؤاد (دقائق معدودة).",
     "en": "The free ferry from the ferry square in Port Said to Port Fouad (a few minutes)."
@@ -22779,7 +23245,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Suez_Canal_%40_Port-Fouad.jpg/1280px-Suez_Canal_%40_Port-Fouad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Suez_Canal_%40_Port-Fouad.jpg/1280px-Suez_Canal_%40_Port-Fouad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "geocode بور فؤاد city only, no ferry POI rel 76, 0.683 km (city only, no ferry POI)"
   },
   {
    "cat": "cultural",
@@ -22833,7 +23301,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%AD%D8%B1%D8%A8%D9%8A",
    "transport": {
     "ar": "تاكسي أو ميكروباص إلى شارع 23 يوليو ببورسعيد.",
     "en": "Taxi or microbus to 23 July Street in Port Said."
@@ -22851,7 +23319,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Military_Police_-_the_Arab_Quarter_of_Port_Said_is_%27out_of_bounds%27._Two_soldiers_encounter_a_military_policeman._Art.IWMART1425.jpg/1280px-Military_Police_-_the_Arab_Quarter_of_Port_Said_is_%27out_of_bounds%27._Two_soldiers_encounter_a_military_policeman._Art.IWMART1425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Military_Police_-_the_Arab_Quarter_of_Port_Said_is_%27out_of_bounds%27._Two_soldiers_encounter_a_military_policeman._Art.IWMART1425.jpg/1280px-Military_Police_-_the_Arab_Quarter_of_Port_Said_is_%27out_of_bounds%27._Two_soldiers_encounter_a_military_policeman._Art.IWMART1425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/7181559385 'Port Saïd Military Museum' 1.021 km"
   },
   {
    "cat": "entertainment",
@@ -22905,7 +23375,7 @@ window.MG_SEED = {
     "ar": "مايو – سبتمبر",
     "en": "May–September"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Port_Said",
    "transport": {
     "ar": "مشي من الكورنيش أو تاكسي داخل المدينة.",
     "en": "Walk from the corniche or taxi inside the city."
@@ -22946,7 +23416,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Beach_at_Port_Said.jpg/1280px-Beach_at_Port_Said.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Beach_at_Port_Said.jpg/1280px-Beach_at_Port_Said.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/5824405853 'شاطئ البحر' 0.345 km"
   },
   {
    "cat": "religious",
@@ -23000,7 +23472,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Church_of_Saint_Eug%C3%A9nie_in_Port_Said",
    "transport": {
     "ar": "تاكسي أو مشي من ميدان المنشية ببورسعيد.",
     "en": "Taxi or walk from El-Mansheya Square in Port Said."
@@ -23019,7 +23491,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Port_Said%2C_Egypt%2C_Mediterranean_Sea_2.jpg/1280px-Port_Said%2C_Egypt%2C_Mediterranean_Sea_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Port_Said%2C_Egypt%2C_Mediterranean_Sea_2.jpg/1280px-Port_Said%2C_Egypt%2C_Mediterranean_Sea_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode بورسعيد city only rel 50, 2.207 km; osm no match — no POI within 10 km (geocoder returned only Port Said city)"
   },
   {
    "cat": "cultural",
@@ -23073,7 +23547,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A",
    "transport": {
     "ar": "تاكسي أو ميكروباص داخل الإسماعيلية إلى شارع محمد علي.",
     "en": "Taxi or microbus inside Ismailia to Mohamed Ali Street."
@@ -23091,7 +23565,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Ismailia_Train_Station%2C_Egypt_1915._Indian_troops_are_lined_up_in_front_of_it.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Ismailia_Train_Station%2C_Egypt_1915._Indian_troops_are_lined_up_in_front_of_it.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/429911115 'متحف الاسماعيلية' 1.245 km"
   },
   {
    "cat": "cultural",
@@ -23145,7 +23621,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3",
    "transport": {
     "ar": "تاكسي إلى مقر هيئة قناة السويس بالإسماعيلية على ضفاف القناة.",
     "en": "Taxi to the Suez Canal Authority headquarters in Ismailia on the canal banks."
@@ -23173,7 +23649,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/El-Kantara_Crossing_of_the_Suex_Canal%2C_asset_BigphRcxhXRVTOiMeY0UMVp4.jpg/1280px-El-Kantara_Crossing_of_the_Suex_Canal%2C_asset_BigphRcxhXRVTOiMeY0UMVp4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/El-Kantara_Crossing_of_the_Suex_Canal%2C_asset_BigphRcxhXRVTOiMeY0UMVp4.jpg/1280px-El-Kantara_Crossing_of_the_Suex_Canal%2C_asset_BigphRcxhXRVTOiMeY0UMVp4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/690921437 'Suez Canal Museum' 0.549 km"
   },
   {
    "cat": "entertainment",
@@ -23227,7 +23705,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Lake_Timsah",
    "transport": {
     "ar": "تاكسي أو مشي من وسط الإسماعيلية إلى كورنيش البحيرة.",
     "en": "Taxi or walk from downtown Ismailia to the lake corniche."
@@ -23257,7 +23735,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Egypt_-_Suez_Canal_-_Lake_Timsah%2C_from_opp._the_chalet_LCCN2004669802.jpg/1280px-Egypt_-_Suez_Canal_-_Lake_Timsah%2C_from_opp._the_chalet_LCCN2004669802.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Egypt_-_Suez_Canal_-_Lake_Timsah%2C_from_opp._the_chalet_LCCN2004669802.jpg/1280px-Egypt_-_Suez_Canal_-_Lake_Timsah%2C_from_opp._the_chalet_LCCN2004669802.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:relation/5809452 'Lake Timsah' 0.444 km"
   },
   {
    "cat": "entertainment",
@@ -23311,7 +23791,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D9%81%D8%B1%D9%8A%D8%A7%D9%84",
    "transport": {
     "ar": "تاكسي أو مشي من كورنيش بحيرة التمساح.",
     "en": "Taxi or walk from the Lake Timsah corniche."
@@ -23352,7 +23832,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/A_group_of_children_playing_baloons%2C_Ismailia%2C_Egypt.jpg/1280px-A_group_of_children_playing_baloons%2C_Ismailia%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/A_group_of_children_playing_baloons%2C_Ismailia%2C_Egypt.jpg/1280px-A_group_of_children_playing_baloons%2C_Ismailia%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode قهوتي كافيه جاردن ستي cafe (unrelated, has \"garden\" in name) rel 80, 1.109 km; osm:way/1004045953 'Al Batala Feryal Abd Al Aziz Bridge' 104.712 km — no POI within 10 km (geocoder matched an unrelated cafe)"
   },
   {
    "cat": "sports",
@@ -23406,7 +23888,7 @@ window.MG_SEED = {
     "ar": "مارس – نوفمبر",
     "en": "March–November"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Great_Bitter_Lake",
    "transport": {
     "ar": "ميكروباص أو تاكسي من الإسماعيلية إلى فايد (نصف ساعة).",
     "en": "Microbus or taxi from Ismailia to Fayed (30 minutes)."
@@ -23424,7 +23906,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Great_Bitter_Lake%2C_Egypt.jpg/1280px-Great_Bitter_Lake%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Great_Bitter_Lake%2C_Egypt.jpg/1280px-Great_Bitter_Lake%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode Bitter Lake, Seattle USA (no Egypt match) rel 33, 10976.955 km; osm no match — no POI within 10 km (geocoder returned Bitter Lake, Seattle USA)"
   },
   {
    "cat": "cultural",
@@ -23496,7 +23980,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Fernidan_de_Lesseps_house_Ismailia.JPG/1280px-Fernidan_de_Lesseps_house_Ismailia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Fernidan_de_Lesseps_house_Ismailia.JPG/1280px-Fernidan_de_Lesseps_house_Ismailia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode ميزون مكسيم دي ليسبس (Maison Maxime de Lesseps) rel 82, 0.247 km (Maison Maxime de Lesseps = De Lesseps villa)"
   },
   {
    "cat": "cultural",
@@ -23550,7 +24036,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A",
    "transport": {
     "ar": "تاكسي أو ميكروباص إلى شارع 23 يوليو على خليج السويس.",
     "en": "Taxi or microbus to 23 July Street on the Gulf of Suez."
@@ -23568,7 +24054,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Dredging-machines_in_action%2C_Channel_of_Suez%2C_WWI_%2822238892621%29.jpg/1280px-Dredging-machines_in_action%2C_Channel_of_Suez%2C_WWI_%2822238892621%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Dredging-machines_in_action%2C_Channel_of_Suez%2C_WWI_%2822238892621%29.jpg/1280px-Dredging-machines_in_action%2C_Channel_of_Suez%2C_WWI_%2822238892621%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1058766113 'Suez National Museum' 0.008 km"
   },
   {
    "cat": "entertainment",
@@ -23622,7 +24110,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3",
    "transport": {
     "ar": "تاكسي أو ميكروباص من وسط السويس إلى بورتوفيق.",
     "en": "Taxi or microbus from downtown Suez to Port Tawfiq."
@@ -23663,13 +24151,15 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/5/53/Port_Suez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/53/Port_Suez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "geocode ميناء السويس البحري (Suez seaport, Port Tawfiq area) rel 69, 0.38 km (Suez seaport sits in the Port Tawfiq area)"
   },
   {
-   "cat": "religious",
+   "cat": "therapeutic",
    "city": {
-    "ar": "السويس",
-    "en": "Suez"
+    "ar": "رأس سدر",
+    "en": "Ras Sidr"
    },
    "desc": {
     "ar": "واحة عيون ماء يرجع تاريخها إلى قصة خروج بني إسرائيل، حيث فجّر موسى اثنتي عشرة عيناً، وتقع على بعد نحو 20 كم شرق السويس في طريقها إلى سيناء.",
@@ -23680,8 +24170,8 @@ window.MG_SEED = {
     "en": "1–2 hours"
    },
    "gov": {
-    "ar": "السويس",
-    "en": "Suez"
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
    },
    "hours": {
     "ar": "طوال اليوم",
@@ -23717,7 +24207,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%8A%D9%88%D9%86_%D9%85%D9%88%D8%B3%D9%89",
    "transport": {
     "ar": "تاكسي أو سيارة خاصة من السويس عبر نفق الشهيد أحمد حمدي (نصف ساعة).",
     "en": "Taxi or private car from Suez via the Ahmed Hamdi Tunnel (30 minutes)."
@@ -23758,7 +24248,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Petra_%28Wadi_Musa%29._Ain_Mus._Spring_of_Moses%2C_near_Eldji_on_road_from_Ma%27an_LOC_matpc.03066.jpg/1280px-Petra_%28Wadi_Musa%29._Ain_Mus._Spring_of_Moses%2C_near_Eldji_on_road_from_Ma%27an_LOC_matpc.03066.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Petra_%28Wadi_Musa%29._Ain_Mus._Spring_of_Moses%2C_near_Eldji_on_road_from_Ma%27an_LOC_matpc.03066.jpg/1280px-Petra_%28Wadi_Musa%29._Ain_Mus._Spring_of_Moses%2C_near_Eldji_on_road_from_Ma%27an_LOC_matpc.03066.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsSource": "Wikipedia Oyun Musa: springs 20 km south of the Ahmed Hamdi Tunnel in South Sinai; stored coords 29.8794,32.6461 match the springs (29.876,32.649)",
+   "coordsVerified": "verified"
   },
   {
    "cat": "safari",
@@ -23812,7 +24304,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Suez",
    "transport": {
     "ar": "سيارة دفع رباعي أو سيارة خاصة من السويس إلى سفح الجبل.",
     "en": "4x4 or private car from Suez to the mountain foot."
@@ -23831,7 +24323,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Suez_Bay%2C_Egypt_%28Justus_Perthes%27_Geographische_Anstalt%2C_1856%29.jpg/1280px-Suez_Bay%2C_Egypt_%28Justus_Perthes%27_Geographische_Anstalt%2C_1856%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Suez_Bay%2C_Egypt_%28Justus_Perthes%27_Geographische_Anstalt%2C_1856%29.jpg/1280px-Suez_Bay%2C_Egypt_%28Justus_Perthes%27_Geographische_Anstalt%2C_1856%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:way/92878378 'Ataqa Power Station' 4.242 km (Ataqa Power Station sits on Mount Ataqa)"
   },
   {
    "cat": "cultural",
@@ -23945,7 +24439,7 @@ window.MG_SEED = {
     "ar": "مايو – سبتمبر",
     "en": "May–September"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Al-Arish",
    "transport": {
     "ar": "تاكسي أو ميكروباص داخل العريش إلى الكورنيش.",
     "en": "Taxi or microbus inside Al-Arish to the corniche."
@@ -23964,7 +24458,9 @@ window.MG_SEED = {
      "score": 3
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Man_sitting_on_rocks%2C_Al-Arish%2C_North_Sinai.jpg/1280px-Man_sitting_on_rocks%2C_Al-Arish%2C_North_Sinai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Man_sitting_on_rocks%2C_Al-Arish%2C_North_Sinai.jpg/1280px-Man_sitting_on_rocks%2C_Al-Arish%2C_North_Sinai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1219433628 'El Arish' 1.032 km"
   },
   {
    "cat": "cultural",
@@ -24018,7 +24514,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D8%B4",
    "transport": {
     "ar": "تاكسي أو ميكروباص داخل العريش.",
     "en": "Taxi or microbus inside Al-Arish."
@@ -24048,7 +24544,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/3/31/ElArish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/31/ElArish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1219433628 'El Arish' 0.218 km"
   },
   {
    "cat": "cultural",
@@ -24102,7 +24600,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D8%B4",
    "transport": {
     "ar": "تاكسي أو مشي من وسط العريش إلى موقع القلعة.",
     "en": "Taxi or walk from downtown Al-Arish to the castle site."
@@ -24143,7 +24641,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/%D8%A8%D9%82%D8%A7%D9%8A%D8%A7_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D8%B4.jpg/1280px-%D8%A8%D9%82%D8%A7%D9%8A%D8%A7_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D8%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/%D8%A8%D9%82%D8%A7%D9%8A%D8%A7_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D8%B4.jpg/1280px-%D8%A8%D9%82%D8%A7%D9%8A%D8%A7_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D8%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1219433628 'El Arish' 1.796 km"
   },
   {
    "cat": "safari",
@@ -24216,7 +24716,9 @@ window.MG_SEED = {
      "score": 4
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_Zaranik_Protectorate_nature_preserve_in_Egypt%27s_North_Sinai_region_%28iss073e0857395%29.jpg/1280px-The_Zaranik_Protectorate_nature_preserve_in_Egypt%27s_North_Sinai_region_%28iss073e0857395%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_Zaranik_Protectorate_nature_preserve_in_Egypt%27s_North_Sinai_region_%28iss073e0857395%29.jpg/1280px-The_Zaranik_Protectorate_nature_preserve_in_Egypt%27s_North_Sinai_region_%28iss073e0857395%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:way/773780342 'Zaranik Protectorate' 8.584 km"
   },
   {
    "cat": "sports",
@@ -24270,7 +24772,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Egyptian Tourism Authority",
+   "source": "https://en.wikipedia.org/wiki/Lake_Bardawil",
    "transport": {
     "ar": "سيارة خاصة أو تاكسي من العريش إلى ضفاف البحيرة.",
     "en": "Private car or taxi from Al-Arish to the lake shores."
@@ -24308,7 +24810,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Sinai_Peninsula_-_Sabkhet_El_Bardawil_-_War_Office_-_btv1b101042951.jpg/1280px-Sinai_Peninsula_-_Sabkhet_El_Bardawil_-_War_Office_-_btv1b101042951.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Sinai_Peninsula_-_Sabkhet_El_Bardawil_-_War_Office_-_btv1b101042951.jpg/1280px-Sinai_Peninsula_-_Sabkhet_El_Bardawil_-_War_Office_-_btv1b101042951.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "Nominatim lookup OSM relation 5925918 'Lake Bardawil' polygon: stored point (31.1,33.1) lies within ~0.8 km of the mapped shoreline (vertex-based upper bound; true edge distance smaller) — representative point on/adjacent to the lake. representative point inside the area feature; no precise POI."
   },
   {
    "cat": "cultural",
@@ -24362,7 +24866,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D9%86%D8%AE%D9%84",
    "transport": {
     "ar": "سيارة خاصة من العريش أو السويس عبر طريق وسط سيناء.",
     "en": "Private car from Al-Arish or Suez via the central Sinai road."
@@ -24381,7 +24885,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://live.staticflickr.com/164/350577158_fe58fc58e3_b.jpg"
+   "img": "https://live.staticflickr.com/164/350577158_fe58fc58e3_b.jpg",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/768030685 'An-Nekhel Fortress' 1.807 km"
   },
   {
    "cat": "cultural",
@@ -24435,7 +24941,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Abydos%2C_Egypt",
    "transport": {
     "ar": "من سوهاج: ميكروباص إلى البلينا ثم تاكسي إلى المعبد (ساعتان)، أو تاكسي خاص لليوم.",
     "en": "From Sohag: microbus to Al-Balyana then taxi to the temple (2 hours), or a private taxi for the day."
@@ -24476,7 +24982,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Temple_of_Seti_I%2C_Abydos%2C_Egypt.jpg/1280px-Temple_of_Seti_I%2C_Abydos%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Temple_of_Seti_I%2C_Abydos%2C_Egypt.jpg/1280px-Temple_of_Seti_I%2C_Abydos%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "none",
+   "coordsSource": "geocode no match; osm:node/13892054585 'Abydos' 100.778 km — no POI within 10 km (OSM Abydos node 100.8 km away)"
   },
   {
    "cat": "religious",
@@ -24530,7 +25038,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/White_Monastery",
    "transport": {
     "ar": "تاكسي أو ميكروباص من سوهاج غرباً إلى الدير (20 دقيقة).",
     "en": "Taxi or microbus from Sohag westwards to the monastery (20 minutes)."
@@ -24571,7 +25079,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6e/WhiteMonasteryCourtEast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6e/WhiteMonasteryCourtEast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/520698791 'White Monastery' 0.394 km"
   },
   {
    "cat": "religious",
@@ -24625,7 +25135,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Red_Monastery",
    "transport": {
     "ar": "تاكسي أو ميكروباص من سوهاج غرباً، قرب الدير الأبيض.",
     "en": "Taxi or microbus from Sohag westwards, near the White Monastery."
@@ -24666,7 +25176,9 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Red_Monastery_Sohag_Egypt_Sanctuary_North_apse.jpg/1280px-Red_Monastery_Sohag_Egypt_Sanctuary_North_apse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Red_Monastery_Sohag_Egypt_Sanctuary_North_apse.jpg/1280px-Red_Monastery_Sohag_Egypt_Sanctuary_North_apse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:way/515100191 'Red Monastery' 3.021 km"
   },
   {
    "cat": "cultural",
@@ -24720,7 +25232,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Akhmim",
    "transport": {
     "ar": "من سوهاج: عبّارة أو كوبري إلى أخميم شرق النيل (20 دقيقة).",
     "en": "From Sohag: ferry or bridge to Akhmim on the Nile's east bank (20 minutes)."
@@ -24761,7 +25273,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/2/21/AkhmimOpenAirMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/21/AkhmimOpenAirMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/102529956 'Akhmim, Asyout Road' 0.68 km; geocode شارع أخميم (Akhmim street, Akhmim town) rel 58, 1.723 km (town features; temple is in Akhmim town)"
   },
   {
    "cat": "cultural",
@@ -24815,7 +25329,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Athribis",
    "transport": {
     "ar": "تاكسي أو سيارة خاصة من سوهاج إلى قرية وانينا غرباً.",
     "en": "Taxi or private car from Sohag to Wannina village to the west."
@@ -24856,7 +25370,9 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e2/AthribisViewToNW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e2/AthribisViewToNW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/5017212409 'Athribis (Upper Egypt)' 1.662 km"
   },
   {
    "id": "mamsha-ahl-misr",
@@ -24941,7 +25457,9 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%86%D9%8A%D9%84_%D9%85%D9%85%D8%B4%D9%89_%D8%A3%D9%87%D9%84_%D9%85%D8%B5%D8%B1.jpg",
      "score": 1
     }
-   ]
+   ],
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1148815015 'Aspero Restobar' 1.524 km (OSM hit is a business addressed on Mamsha Ahl Misr)"
   },
   {
    "id": "zamalek-walkway",
@@ -25012,7 +25530,9 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zamalek_corniche.jpg",
      "score": 2
     }
-   ]
+   ],
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/7228334559 'Abdel Wahab Egypt Restaurant' 1.72 km; geocode الزمالك (Zamalek point, Behget Ali St) rel 76, 0.456 km (geocoder Zamalek point 0.5 km; OSM hit is a restaurant on the walkway)"
   },
   {
    "id": "arts-culture-city-nac",
@@ -25153,7 +25673,9 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_River_Park_1,_New_Administrative_Capital.jpg",
      "score": 1
     }
-   ]
+   ],
+   "coordsVerified": "verified",
+   "coordsSource": "osm:relation/13298373 'Green River' 0.716 km"
   },
   {
    "id": "nativity-cathedral-nac",
@@ -25224,7 +25746,9 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cathedral_of_the_Nativity_of_Christ,_Cairo.jpg",
      "score": 2
     }
-   ]
+   ],
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/661386026 'Cathedral of the Nativity' 0.041 km"
   },
   {
    "id": "al-fattah-al-aleem-mosque",
@@ -25306,7 +25830,9 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretary_Pompeo_Visits_Al_Fattah_Al_Alim_Mosque_in_Cairo,_Egypt_(32819208128).jpg",
      "score": 1
     }
-   ]
+   ],
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/853062557 'Al-Fattah Al-Aleem Mosque' 0.196 km"
   },
   {
    "id": "masjid-misr-nac",
@@ -25377,7 +25903,9 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egypt%27s_Islamic_Cultural_Center.jpg",
      "score": 2
     }
-   ]
+   ],
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/14070398984 'The Grand Misr Mosque' 0.011 km"
   },
   {
    "id": "al-moez-street",
@@ -25462,7 +25990,9 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bab_al-Nasr_seen_from_Sharia_al-Muizz.jpg",
      "score": 1
     }
-   ]
+   ],
+   "coordsVerified": "none",
+   "coordsSource": "geocode شارع المعز street in Al-Wayli (different street, same name) rel 76, 4.357 km; osm no match — no POI within 10 km (geocoder returned only other same-name streets 4.4-6.0 km away)"
   },
   {
    "id": "tahrir-square",
@@ -25547,7 +26077,9 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TahrirSQ-2020(1).jpg",
      "score": 1
     }
-   ]
+   ],
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/30925727 'El Tahrir Square' 0.042 km"
   },
   {
    "id": "downtown-cairo",
@@ -25621,7 +26153,9 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:26_July_Street_in_Cairo_in_2010.jpg",
      "score": 2
     }
-   ]
+   ],
+   "coordsVerified": "approximate",
+   "coordsSource": "osm:node/4405020689 'downtown' 6.894 km"
   },
   {
    "id": "religions-complex",
@@ -25703,7 +26237,9 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coptic_Cairo_2022_03.jpg",
      "score": 1
     }
-   ]
+   ],
+   "coordsVerified": "verified",
+   "coordsSource": "geocode المتحف القبطي (Coptic Museum, inside the Religions Complex) rel 55, 0.084 km (Coptic Museum sits inside the Religions Complex)"
   },
   {
    "id": "islamic-ceramics-museum",
@@ -25777,7 +26313,9 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_of_Islamic_Ceramics_and_Gezira_Art_Center_Garden,_Zamalek,_Cairo._02.jpg",
      "score": 2
     }
-   ]
+   ],
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/14310894630 'Museum of Islamic Ceramics' 0.009 km"
   },
   {
    "id": "aisha-fahmy-palace",
@@ -25848,7 +26386,9 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A6%D8%B4%D8%A9_%D9%81%D9%87%D9%85%D9%8A_(%D9%85%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86)-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC.jpg",
      "score": 2
     }
-   ]
+   ],
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1243656706 'Aisha Fahmy Palace' 0.014 km"
   },
   {
    "id": "modern-egyptian-art-museum",
@@ -25933,7 +26473,9 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ModernArtMuseum_Cairo.jpg",
      "score": 1
     }
-   ]
+   ],
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/97229402 'Museum of Egyptian Modern Art' 0.114 km"
   },
   {
    "id": "family-park-new-cairo",
@@ -26029,7 +26571,9 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Family_park.jpg",
      "score": 1
     }
-   ]
+   ],
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/5359156224 'family park' 0.384 km"
   },
   {
    "id": "abu-sir-pyramids",
@@ -26320,7 +26864,7 @@ window.MG_SEED = {
    },
    "lat": 30.007,
    "lng": 31.2247,
-   "coordsVerified": "approximate",
+   "coordsVerified": "verified",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -26370,7 +26914,8 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al-Manasterly_Palace,_World_Heritage_Day,_Cairo_03.jpg",
      "score": 2
     }
-   ]
+   ],
+   "coordsSource": "Wikipedia - Manasterly Palace"
   },
   {
    "id": "st-george-greek-church",
@@ -26662,7 +27207,7 @@ window.MG_SEED = {
    },
    "lat": 29.9963,
    "lng": 31.2286,
-   "coordsVerified": "approximate",
+   "coordsVerified": "verified",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -26708,7 +27253,8 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%AC%D9%8A%D9%88%D9%84%D9%88%D8%AC%D9%8A_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_04.jpg",
      "score": 2
     }
-   ]
+   ],
+   "coordsSource": "Wikipedia - Egyptian Geological Museum"
   },
   {
    "id": "railway-museum-cairo",
@@ -28698,9 +29244,9 @@ window.MG_SEED = {
     "ar": "دمياط",
     "en": "Damietta"
    },
-   "lat": 31.415,
-   "lng": 31.814,
-   "coordsVerified": "approximate",
+   "lat": 31.41666667,
+   "lng": 31.82138889,
+   "coordsVerified": "verified",
    "rating": null,
    "reviews": null,
    "priceEg": 0,
@@ -28751,7 +29297,8 @@ window.MG_SEED = {
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D9%86%D9%8A%D9%84.jpg",
      "score": 2
     }
-   ]
+   ],
+   "coordsSource": "Wikipedia - Damietta"
   },
   {
    "id": "ezbet-el-borg",
@@ -29647,8 +30194,8 @@ window.MG_SEED = {
     "ar": "سوهاج",
     "en": "Sohag"
    },
-   "lat": 26.5575,
-   "lng": 31.701,
+   "lat": 26.55755278,
+   "lng": 31.69688861,
    "rating": null,
    "reviews": null,
    "priceEg": 0,
@@ -29712,7 +30259,8 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "coordsVerified": "approximate"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia - Sohag"
   },
   {
    "id": "naqada-site",
@@ -29784,8 +30332,8 @@ window.MG_SEED = {
     "ar": "الأقصر",
     "en": "Luxor"
    },
-   "lat": 25.7138918,
-   "lng": 32.6484487,
+   "lat": 25.7075,
+   "lng": 32.64472222,
    "rating": null,
    "reviews": null,
    "priceEg": 0,
@@ -29853,7 +30401,8 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "coordsVerified": "approximate"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia - Luxor Museum"
   },
   {
    "id": "deir-el-shelwit",
@@ -30338,8 +30887,8 @@ window.MG_SEED = {
     "ar": "أسوان",
     "en": "Aswan"
    },
-   "lat": 22.73115,
-   "lng": 32.26261,
+   "lat": 22.73238889,
+   "lng": 32.26211111,
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -30399,7 +30948,8 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "coordsVerified": "approximate"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikipedia - Temple of Derr"
   },
   {
    "id": "temple-of-dakka",
@@ -39144,6 +39694,78 @@ window.MG_SEED = {
      "score": 2
     }
    ]
+  },
+  {
+   "id": "monufia-tower",
+   "cat": "entertainment",
+   "name": {
+    "ar": "برج المنوفية السياحي",
+    "en": "Monufia Tourist Tower"
+   },
+   "city": {
+    "ar": "قويسنا",
+    "en": "Quesna"
+   },
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "lat": 30.54441,
+   "lng": 31.14267,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode FULL_ADDRESS rel 76 (Quesna–Qalyub road, Quesna)",
+   "rating": null,
+   "reviews": null,
+   "priceEg": null,
+   "priceForeign": null,
+   "priceStudent": null,
+   "priceChild": null,
+   "hours": null,
+   "duration": {
+    "ar": "ساعة إلى ساعتين",
+    "en": "1–2 hours"
+   },
+   "season": {
+    "ar": "طوال العام",
+    "en": "All year"
+   },
+   "desc": {
+    "ar": "برج سياحي أُقيم عام 1961 على أطراف مدينة قويسنا على الطريق الزراعي القاهرة–الإسكندرية (حوالي 62 كم من القاهرة). يتكون من طابقين ويضم مطاعم وحديقة وقاعة للمناسبات، ويعرض منتجات المحافظة كالسجاد والمشغولات اليدوية.",
+    "en": "A tourist tower built in 1961 on the outskirts of Quesna on the Cairo–Alexandria agricultural road (about 62 km from Cairo). Two floors with restaurants, a garden and an events hall, selling local products such as carpets and handicrafts."
+   },
+   "transport": {
+    "ar": "على الطريق الزراعي القاهرة–الإسكندرية عند قويسنا، يصل إليه بالسيارة أو الميكروباص.",
+    "en": "On the Cairo–Alexandria agricultural road at Quesna, by car or microbus."
+   },
+   "nearby": {
+    "ar": [
+     "متحف دنشواي",
+     "مسجد سيدي شبل الأسود"
+    ],
+    "en": [
+     "Denshway Museum",
+     "Sidi Shibl Mosque"
+    ]
+   },
+   "source": "mawdoo3.com / kenanaonline.com / menoufia24.com",
+   "photoQuery": "Monufia Tower Quesna",
+   "featured": false,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/40/Menoufia_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/40/Menoufia_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "photos": [
+    {
+     "file": "Menoufia Tower.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Menoufia_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/40/Menoufia_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Faris_knight",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Menoufia_Tower.jpg",
+     "score": 2
+    }
+   ],
+   "address": null
   }
  ],
  "services": [
@@ -39186,11 +39808,13 @@ window.MG_SEED = {
     "en": "Sobhy Kaber — Grills"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: CITY rel 42 — No POI found for Sobhy Kaber; city-centre coords would be misleading. Search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for Sobhy Kaber on either query; city-centre coords would mislead. No coords.",
    "phone": "+20 2 21288990",
    "phoneSource": "https://www.facebook.com/profile.php?id=61568403456082&mibextid=ZbWKwL",
-   "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneVerified": false,
+   "phoneNote": "branch",
+   "lat": null,
+   "lng": null
   },
   {
    "id": "s3",
@@ -39237,7 +39861,7 @@ window.MG_SEED = {
    "address": "El Ezaby Pharmacy, Cairo, Egypt",
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/elezabypharmacy/posts/pfbid02zhWADbqgCqHyhSXPd59vBz4atrkmaRun55H3kRBrALddj824Wx7TRKvQq6RMt1wul",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "hotline"
   },
   {
@@ -39254,12 +39878,15 @@ window.MG_SEED = {
     "ar": "مطعم 9 Pyramids Lounge",
     "en": "9 Pyramids Lounge"
    },
-   "coordsVerified": "none",
-   "coordsSource": "map.geocode: NONE rel 0 — Empty result for 9 Pyramids Lounge. Search link.",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode 2026-11-28 re-check: FULL_ADDRESS — exact-name amenity POI '9 Pyramids Lounge' in Giza (Panorama II Center).",
    "phone": "+20 12 1229 9999",
    "phoneSource": "https://www.facebook.com/9PyramidsLounge/",
-   "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneVerified": false,
+   "phoneNote": "branch",
+   "lat": 29.9677508,
+   "lng": 31.1319085,
+   "address": "9 Pyramids Lounge, Panorama II. Center, Giza, Aj Jiza, 12559, Egypt"
   },
   {
    "id": "s6",
@@ -39396,11 +40023,13 @@ window.MG_SEED = {
     "en": "Makkah — Nile Fish"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 64 — Returned a guesthouse, not the Makkah fish restaurant. No usable match; search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for Makkah fish restaurant in Aswan on either query. No coords.",
    "phone": "+20 97 2440232",
    "phoneSource": "https://www.tripadvisor.in/Restaurant_Review-g294204-d1963061-Reviews-Makka_Restaurant-Aswan_Aswan_Governorate_Nile_River_Valley.html",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "lat": null,
+   "lng": null
   },
   {
    "id": "s12",
@@ -39417,11 +40046,13 @@ window.MG_SEED = {
     "en": "Dr. Ahmed Pharmacy — Aswan"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 68 — Different pharmacist (Rasha Ahmed) near Edfu, ~85km from Aswan city. No usable match; search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for Dr. Ahmed Pharmacy in Aswan on either query. No coords.",
    "phone": null,
    "phoneSource": null,
    "phoneVerified": false,
-   "phoneNote": "no documented number"
+   "phoneNote": "no documented number",
+   "lat": null,
+   "lng": null
   },
   {
    "id": "s13",
@@ -39437,12 +40068,15 @@ window.MG_SEED = {
     "ar": "مطعم قدورة — أسماك",
     "en": "Kadoura — Seafood"
    },
-   "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 58 — Generic seafood POI in El Montaza, far from Kadoura in Anfushi. No usable match; search link.",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode 2026-11-28 re-check: FULL_ADDRESS — exact-name amenity POI 'Kadoura' on Qaitbay Citadel St, Anfushi/Gomrok, Alexandria (2nd Kadoura POI nearby at 31.2022147, 29.8870800).",
    "phone": "+20 3 4800967",
    "phoneSource": "https://www.tripadvisor.ie/Restaurant_Review-g295398-d2248516-Reviews-or30-Kadoura_Restaurant-Alexandria_Alexandria_Governorate.html",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "lat": 31.2126687,
+   "lng": 29.8851336,
+   "address": "Kadoura, Qaitbay Citadel Street, Al Sayala East, Alexandria, 21556, Egypt"
   },
   {
    "id": "s14",
@@ -39465,7 +40099,7 @@ window.MG_SEED = {
    "address": "Fathalla Market, Alexandria, Egypt",
    "phone": "+20 10 50215260",
    "phoneSource": "https://www.facebook.com/aswaqfathallamarket/",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "branch"
   },
   {
@@ -39489,7 +40123,7 @@ window.MG_SEED = {
    "address": "El Ezaby Pharmacy, Alexandria, Egypt",
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/elezabypharmacy/posts/pfbid02zhWADbqgCqHyhSXPd59vBz4atrkmaRun55H3kRBrALddj824Wx7TRKvQq6RMt1wul",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "hotline"
   },
   {
@@ -39531,11 +40165,13 @@ window.MG_SEED = {
     "en": "Ragab Supermarket — Naama"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: DISTRICT rel 52 — Only town-level match, and the point is Old Sharm area ~5km from Naama Bay. Would mislead; search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — alternate query found 'Ragab Sons 24' shop in Old Sharm, not Naama Bay and a different name — not usable. No coords.",
    "phone": null,
    "phoneSource": null,
    "phoneVerified": false,
-   "phoneNote": "no documented number"
+   "phoneNote": "no documented number",
+   "lat": null,
+   "lng": null
   },
   {
    "id": "s18",
@@ -39552,11 +40188,13 @@ window.MG_SEED = {
     "en": "Seif Pharmacy — Sharm"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 81 — Returned a different pharmacy chain (Mady), not Seif. No usable match; search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for Seif Pharmacy in Sharm El Sheikh on either query. No coords.",
    "phone": "19199",
    "phoneSource": "https://seif-online.com/en/pages/about-us",
    "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "lat": null,
+   "lng": null
   },
   {
    "id": "s19",
@@ -39573,11 +40211,13 @@ window.MG_SEED = {
     "en": "El Halaka — Seafood"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Returned a different restaurant. No usable match for El Halaka; search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for El Halaka in Hurghada on either query. No coords.",
    "phone": "+20 100 456 2800",
    "phoneSource": "https://elhalkafish.github.io/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "lat": null,
+   "lng": null
   },
   {
    "id": "s20",
@@ -39624,7 +40264,7 @@ window.MG_SEED = {
    "address": "Blue House Restaurant & Cafe, Dahab, South Sinai, Egypt",
    "phone": "+20 106 175 9632",
    "phoneSource": "https://www.facebook.com/permalink.php?story_fbid=pfbid0212dtZaXEQDCowPPxfdqgv9pLYR1RDxviPjsqRRLhgxKzMioiP6RpuBKpjp89qNuil&id=100064169556404",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "branch"
   },
   {
@@ -39642,11 +40282,13 @@ window.MG_SEED = {
     "en": "Dahab Central Pharmacy"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: STREET rel 50 — Only a street match, no pharmacy POI. Search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for Dahab Central Pharmacy on either query. No coords.",
    "phone": null,
    "phoneSource": null,
    "phoneVerified": false,
-   "phoneNote": "no documented number"
+   "phoneNote": "no documented number",
+   "lat": null,
+   "lng": null
   },
   {
    "id": "s23",
@@ -39687,11 +40329,13 @@ window.MG_SEED = {
     "en": "Siwa Market — Dates & Olives"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: DISTRICT rel 46 — Town-level only at low relevance. Search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for Siwa Market on either query. No coords.",
    "phone": null,
    "phoneSource": null,
    "phoneVerified": false,
-   "phoneNote": "no documented number"
+   "phoneNote": "no documented number",
+   "lat": null,
+   "lng": null
   },
   {
    "id": "s25",
@@ -39714,7 +40358,7 @@ window.MG_SEED = {
    "address": "Tunis Village Fayoum, Markaz Youssef El Sedeeq, El Fayoum, Egypt",
    "phone": "+20 109 230 5346",
    "phoneSource": "https://m.facebook.com/%D9%82%D8%B1%D9%8A%D8%A9-%D8%AA%D9%88%D9%86%D8%B3-%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85-364474267066970/",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "branch"
   },
   {
@@ -39732,11 +40376,13 @@ window.MG_SEED = {
     "en": "Modern Fayoum Pharmacy"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: STREET rel 52 — Only a road match, no pharmacy POI. Search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for Modern Fayoum Pharmacy on either query. No coords.",
    "phone": null,
    "phoneSource": null,
    "phoneVerified": false,
-   "phoneNote": "no documented number"
+   "phoneNote": "no documented number",
+   "lat": null,
+   "lng": null
   },
   {
    "id": "s27",
@@ -39752,12 +40398,15 @@ window.MG_SEED = {
     "ar": "هايبر وان — 6 أكتوبر",
     "en": "Hyper One — 6th of October"
    },
-   "coordsVerified": "none",
-   "coordsSource": "map.geocode: STREET rel 60 — Only a street match, no Hyper One POI. Search link.",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode 2026-11-28 re-check: FULL_ADDRESS — exact-name shop POI 'Hyper One' in 6th of October area (Giza gov.).",
    "phone": "16404",
    "phoneSource": "https://www.facebook.com/hyperone.eg/posts/pfbid0TSfo5hTWokS97TqaUCsvgeVSkyaVqqRfhMAeYGeoh842s9BgfwozTEUTTLU89cuMl",
-   "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneVerified": false,
+   "phoneNote": "hotline",
+   "lat": 30.0302544,
+   "lng": 31.0211783,
+   "address": "Hyper One, Al Nozha Street, Neighborhood 3, Belleville, Aj Jiza, 12511, Egypt"
   },
   {
    "id": "s28",
@@ -39780,7 +40429,7 @@ window.MG_SEED = {
    "address": "El Ezaby Pharmacy, Saad Ibn Aubada Street, Sixth of October, Giza, Egypt",
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/elezabypharmacy/posts/pfbid02zhWADbqgCqHyhSXPd59vBz4atrkmaRun55H3kRBrALddj824Wx7TRKvQq6RMt1wul",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "hotline"
   },
   {
@@ -39797,12 +40446,15 @@ window.MG_SEED = {
    },
    "rating": 4.3,
    "type": "restaurant",
-   "coordsVerified": "none",
-   "coordsSource": "map.geocode: CITY rel 41 — No POI for Felfela. Search link.",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode 2026-11-28 re-check: FULL_ADDRESS — exact-name amenity POI 'Felfela' in Bab El Louk, downtown Cairo.",
    "phone": "16561",
    "phoneSource": "http://felfela.com/",
    "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "lat": 30.0465833,
+   "lng": 31.2381966,
+   "address": "Felfela, Atafet Moustafa Abou Hif, Bab El Louk, Bab al Luq, Cairo, 11513, Egypt"
   },
   {
    "city": "القاهرة",
@@ -39843,11 +40495,13 @@ window.MG_SEED = {
    "rating": 4.4,
    "type": "restaurant",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: STREET rel 73 — Only a street named after Naguib Mahfouz, not the cafe (Khan El-Khalili). Search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for Naguib Mahfouz Café in Cairo on either query (street of same name only, per earlier pass). No coords.",
    "phone": "+20 2 25903788",
    "phoneSource": "https://www.top-rated.online/cities/Cairo/place/p/1432279/Khan+El+Khalili+Restaurant+%26+Naguib+Mahfouz+Cafe",
-   "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneVerified": false,
+   "phoneNote": "branch",
+   "lat": null,
+   "lng": null
   },
   {
    "city": "الجيزة",
@@ -39893,9 +40547,9 @@ window.MG_SEED = {
    "coordsSource": "map.geocode: FULL_ADDRESS rel 84 — Real Saudi Market branch; data specifies no branch. Chain branch in right city.",
    "address": "Saudi Market, Abu Bakr El Seddiq Street, Cairo, Egypt",
    "phone": "16176",
-   "phoneSource": "https://www.facebook.com/SeoudiSupermarket/posts/pfbid0tHtAtS5chAU9vzsveyKozQtMxbzHB7EH8GdYyxiB6h1sYJpxZJLHGmu5qWdEeTJ3l",
+   "phoneSource": "https://seoudisupermarket.com/",
    "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline; official site 2026-11-28: homepage header shows 16176"
   },
   {
    "city": "الجيزة",
@@ -39942,7 +40596,7 @@ window.MG_SEED = {
    "address": "Pharmacies, Ali Amin Street, Cairo, Egypt",
    "phone": "19011",
    "phoneSource": "https://www.facebook.com/19011pharmacies/",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "hotline"
   },
   {
@@ -40110,7 +40764,7 @@ window.MG_SEED = {
    "address": "El Ezaby Pharmacy, TV Street, Luxor, Egypt",
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/elezabypharmacy/posts/pfbid0FCBcERc3gSW3N7AMQ1SL51kGgwNVt7z8fTnGsnJgEpzsj4j3DcnibQfRLUvw9F7pl",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "hotline"
   },
   {
@@ -40151,12 +40805,15 @@ window.MG_SEED = {
     "ar": "منتجع موفنبيك أسوان",
     "en": "Mövenpick Resort Aswan"
    },
-   "coordsVerified": "none",
-   "coordsSource": "map.geocode: CITY rel 43 — No POI for Mövenpick Resort Aswan (Elephantine Island). Search link.",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode 2026-11-28 re-check: FULL_ADDRESS — exact-name tourism POI 'Mövenpick Resort Aswan' in Aswan (Elephantine Island area).",
    "phone": "+20 97 2454455",
    "phoneSource": "https://movenpick.accor.com/en/africa/egypt/aswan/resort-aswan.html?merchantid=seo-maps-EG-B4L1&sourceid=aw-cen",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "lat": 24.0932938,
+   "lng": 32.8915243,
+   "address": "Mövenpick Resort Aswan, loop from Nubialin, Siou, Aswan, 81511, Egypt"
   },
   {
    "id": "svc-aswan-almasry",
@@ -40179,7 +40836,7 @@ window.MG_SEED = {
    "address": "Al Masry, Airport Road, Aswan, Egypt",
    "phone": "+20 97 2454576",
    "phoneSource": "https://www.top-rated.online/cities/Othman+Ahmed+Ibrahim/place/p/1307139/Al+Masry",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "branch"
   },
   {
@@ -40197,11 +40854,13 @@ window.MG_SEED = {
     "en": "Aswan Tourist Bazaar"
    },
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: SUB_DISTRICT rel 32 — Geocoder matched a generic tourist market in India. No Aswan bazaar POI. Search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for Aswan Tourist Bazaar / Aswan Souk on either query. No coords.",
    "phone": null,
    "phoneSource": null,
    "phoneVerified": false,
-   "phoneNote": "no documented number"
+   "phoneNote": "no documented number",
+   "lat": null,
+   "lng": null
   },
   {
    "id": "svc-aswan-ezaby",
@@ -40224,7 +40883,7 @@ window.MG_SEED = {
    "address": "El Ezaby Pharmacy, Cornish El Nile Street, Markaz Aswan, Egypt",
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/elezabypharmacy/posts/pfbid0FCBcERc3gSW3N7AMQ1SL51kGgwNVt7z8fTnGsnJgEpzsj4j3DcnibQfRLUvw9F7pl",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "hotline"
   },
   {
@@ -40265,12 +40924,15 @@ window.MG_SEED = {
    },
    "rating": 4.6,
    "type": "restaurant",
-   "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Returned a generic fish market in far-west Alexandria, not the Fish Market restaurant (Anfushi). No usable match; search link.",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode 2026-11-28 re-check: FULL_ADDRESS — exact-name amenity POI 'Fish Market' in Al Sayala West, Gomrok/Anfushi, Alexandria.",
    "phone": null,
    "phoneSource": null,
    "phoneVerified": false,
-   "phoneNote": "no documented number"
+   "phoneNote": "no documented number",
+   "lat": 31.2050681,
+   "lng": 29.8854848,
+   "address": "Fish Market, Al Geish Road, Al Sayala West, Qism al Gumruk, Alexandria, 21519, Egypt"
   },
   {
    "city": "الإسكندرية",
@@ -40317,7 +40979,7 @@ window.MG_SEED = {
    "address": "El Fallah Restaurant, El Geish Road, Alexandria, Egypt",
    "phone": "17528",
    "phoneSource": "https://www.facebook.com/wahid.elfalah/posts/pfbid02Cvoa7s3D6eZrCPoKwEPumM219RMe6vmE1MA4EopNyf6VEwkUaH9A4btnDdWFz8iDl",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "hotline"
   },
   {
@@ -40413,7 +41075,7 @@ window.MG_SEED = {
    "address": "Fathalla Market, Alexandria, Egypt",
    "phone": "15260",
    "phoneSource": "https://www.facebook.com/Fathallamarket1948/posts/pfbid031neZEW4SnPJCKmtaDWtEKvZWCzbUAMxLHiqW4ktPZ2PvVLNGXBwvRrd48qLENsSil",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "hotline"
   },
   {
@@ -40436,9 +41098,9 @@ window.MG_SEED = {
    "coordsSource": "map.geocode: FULL_ADDRESS rel 89 — Exact name but a chain; data specifies no branch. Chain branch in right city.",
    "address": "Khalil Pharmacy, Masged El Raqip Street, Alexandria, Egypt",
    "phone": "19040",
-   "phoneSource": "https://www.facebook.com/khalil.pharma.eg/posts/pfbid0XsdKTpEtZDeLwNp3BHGf9wKdUqyEAorPXyrUacfd35CDsugv1eUkQ2QWEZZACLEHl",
+   "phoneSource": "http://www.khalilpharmacy.com/",
    "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline; official site 2026-11-28: homepage header + footer show Hotline 19040"
   },
   {
    "city": "مرسى مطروح",
@@ -40479,11 +41141,13 @@ window.MG_SEED = {
    "rating": 4.5,
    "type": "pharmacy",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 68 — Returned branch is in Marina El Alamein, ~100km east of Marsa Matrouh city. Would mislead; search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for El Ezaby Pharmacy in Marsa Matrouh on either query. No coords.",
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/reel/2121289751766146/",
-   "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneVerified": false,
+   "phoneNote": "hotline",
+   "lat": null,
+   "lng": null
   },
   {
    "dist": "300 م",
@@ -40500,11 +41164,13 @@ window.MG_SEED = {
    "type": "restaurant",
    "city": "الغردقة",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 70 — Returned As Sammak (The Fisherman), not Samakmak. No usable match; search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for Samakmak in Hurghada on either query. No coords.",
    "phone": "+20 65 3542000",
    "phoneSource": "https://www.findinegypt.com/c/samakmak-200495",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "lat": null,
+   "lng": null
   },
   {
    "dist": "500 م",
@@ -40544,12 +41210,15 @@ window.MG_SEED = {
    "rating": 4.7,
    "type": "restaurant",
    "city": "الجونة",
-   "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 58 — No Pier 88 POI; returned the town point. Search link.",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode 2026-11-28 re-check: FULL_ADDRESS — exact-name amenity POI 'Pier 88' at Abu Tig Marina, El Gouna.",
    "phone": "+20 10 21888853",
    "phoneSource": "http://www.pier88group.com/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "lat": 27.4087094,
+   "lng": 33.6747412,
+   "address": "Pier 88, Ahmed Ragab Street, Abu Tig Marina, El Gouna, Red Sea, 84513, Egypt"
   },
   {
    "dist": "1 كم",
@@ -40589,12 +41258,15 @@ window.MG_SEED = {
    "rating": 4.7,
    "type": "hotel",
    "city": "خليج مكادي",
-   "coordsVerified": "none",
-   "coordsSource": "map.geocode: NONE rel 0 — Empty result for Sunrise Royal Makadi Resort. Search link.",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode 2026-11-28 re-check: FULL_ADDRESS — exact-name tourism POI 'Sunrise Royal Makadi Resort' in Makadi Bay.",
    "phone": "+20 65 359 0390",
    "phoneSource": "https://d1wo7kaelp5eck.cloudfront.net/sunrise-resorts.com-1611976553/cms/pressroom/17_rm_factsheet_december_2025.pdf",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "lat": 26.9967503,
+   "lng": 33.8978407,
+   "address": "Sunrise Royal Makadi Resort, BEACH, Makadi Bay, Red Sea, 84651, Egypt"
   },
   {
    "dist": "400 م",
@@ -40689,7 +41361,7 @@ window.MG_SEED = {
    "address": "El Ezaby Pharmacy, Rardaka Airport Passage, Hurghada, Egypt",
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/reel/2121289751766146/",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "hotline"
   },
   {
@@ -40706,12 +41378,15 @@ window.MG_SEED = {
    "rating": 4.5,
    "type": "hotel",
    "city": "دهب",
-   "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 80 — Returned a different resort (Tirana), not Dahab Lagoon Club. No usable match; search link.",
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode 2026-11-28 re-check: FULL_ADDRESS — tourism POI 'Lagoon resort Dahab' in Dahab City, likely the same resort but name differs from 'Dahab Lagoon Club & Resort' — approximate, not verified.",
    "phone": "+20 69 3640302",
    "phoneSource": "https://www.facebook.com/Dahablagoonclubresort/",
-   "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneVerified": false,
+   "phoneNote": "branch",
+   "lat": 28.4830584,
+   "lng": 34.4983046,
+   "address": "Lagoon resort Dahab, Al Tahrir Street, Dahab City, Medina, Dahab, South Sinai, 46617, Egypt"
   },
   {
    "city": "الفيوم",
@@ -40727,12 +41402,15 @@ window.MG_SEED = {
    },
    "rating": null,
    "type": "hotel",
-   "coordsVerified": "none",
-   "coordsSource": "map.geocode: CITY rel 47 — No POI for Helnan Auberge Fayoum (Lake Qarun). Search link.",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode 2026-11-28 re-check: FULL_ADDRESS — exact-name tourism POI 'Helnan Auberge El Fayoum Hotel' on Qaroun Lake Road, Fayoum.",
    "phone": "+20 84 2981200",
    "phoneSource": "https://www.helnan.com/en/ContactUs/?id=bfe9b20e-80b1-4e27-8006-8b7ad70f774a&hid",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "lat": 29.4688625,
+   "lng": 30.770305,
+   "address": "Helnan Auberge El Fayoum Hotel, Qaroun Lake Road, Ibsheway, Faiyum, Egypt"
   },
   {
    "city": "الفيوم",
@@ -40779,7 +41457,7 @@ window.MG_SEED = {
    "address": "El Ezaby Pharmacy, Bilal Street, El Fayoum, Egypt",
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/reel/2121289751766146/",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "hotline"
   },
   {
@@ -40797,11 +41475,13 @@ window.MG_SEED = {
    "rating": null,
    "type": "hotel",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: NONE rel 0 — Empty result for Desert Rose Eco-Lodge. Search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for Desert Rose Eco-Lodge in Bawiti/Bahariya on either query. No coords.",
    "phone": "+20 1556997785",
    "phoneSource": "https://desertroseecolodge.com/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "lat": null,
+   "lng": null
   },
   {
    "city": "الباويطي",
@@ -40872,7 +41552,7 @@ window.MG_SEED = {
    "address": "Cook Door, Adnan El Malaky Street, El Menia, Egypt",
    "phone": "16999",
    "phoneSource": "https://www.facebook.com/cookdooreg/posts/pfbid0p9jNQoCGvzQ62C3MycUYWdrEEKcDFWsmHDyiAoyUTWZ1SzNo4hqMxkBCh3oEeWrvl",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "hotline"
   },
   {
@@ -40914,11 +41594,13 @@ window.MG_SEED = {
    "rating": null,
    "type": "hotel",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: CITY rel 45 — No POI for National Hotel Asyut. Search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for National Hotel in Asyut on either query. No coords.",
    "phone": "+20 88 2066393",
    "phoneSource": "https://alwataniapalacehotel.com/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "lat": null,
+   "lng": null
   },
   {
    "city": "بني سويف",
@@ -40959,11 +41641,13 @@ window.MG_SEED = {
    "rating": null,
    "type": "restaurant",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 60 — Returned Abo Shama, not Abu Shakra. No usable match; search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for Abu Shakra in Mansoura on either query. No coords.",
    "phone": "19090",
    "phoneSource": "https://biteful.net/en/restaurants/abou-shakra/",
    "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "lat": null,
+   "lng": null
   },
   {
    "city": "المنصورة",
@@ -41010,7 +41694,7 @@ window.MG_SEED = {
    "address": "El Ezaby Pharmacy, 17 Bank Misr Street, Mansoura, Egypt",
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "hotline"
   },
   {
@@ -41028,11 +41712,13 @@ window.MG_SEED = {
    "rating": null,
    "type": "restaurant",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 56 — Returned Abou Omar, not Abu Shakra. No usable match; search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for Abu Shakra in Tanta on either query. No coords.",
    "phone": "19090",
    "phoneSource": "https://biteful.net/en/restaurants/abou-shakra/",
    "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "lat": null,
+   "lng": null
   },
   {
    "city": "رأس البر",
@@ -41072,12 +41758,15 @@ window.MG_SEED = {
    },
    "rating": null,
    "type": "restaurant",
-   "coordsVerified": "none",
-   "coordsSource": "map.geocode: NONE rel 0 — Empty result for KFC Damietta. Search link.",
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode 2026-11-28 re-check: FULL_ADDRESS — real KFC POI, but in Ras El Bar (Al Bar Cape), not Damietta city; data names no branch, so chain branch in governorate only — approximate.",
    "phone": "19019",
    "phoneSource": "https://www.instagram.com/reel/DQfHrIQjIfa/",
    "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "lat": 31.492657,
+   "lng": 31.8238328,
+   "address": "KFC, Al Garby Street, Al Bar Cape, Damietta, 34711, Egypt"
   },
   {
    "city": "دمياط",
@@ -41094,11 +41783,13 @@ window.MG_SEED = {
    "rating": null,
    "type": "pharmacy",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: NONE rel 0 — Empty result for El Ezaby Pharmacy Damietta. Search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for El Ezaby Pharmacy in Damietta on either query. No coords.",
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
-   "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneVerified": false,
+   "phoneNote": "hotline",
+   "lat": null,
+   "lng": null
   },
   {
    "city": "المنصورة",
@@ -41115,11 +41806,13 @@ window.MG_SEED = {
    "rating": null,
    "type": "hotel",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 62 — Returned Marshal El Mahata, not the Marshal El Gezirah Hotel. No usable match; search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for Marshal (El Gezirah) Hotel in Mansoura on either query. No coords.",
    "phone": "+20 50 2202530",
    "phoneSource": "https://www.facebook.com/marshalelgezira/",
-   "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneVerified": false,
+   "phoneNote": "branch",
+   "lat": null,
+   "lng": null
   },
   {
    "city": "طنطا",
@@ -41166,7 +41859,7 @@ window.MG_SEED = {
    "address": "El Ezaby Pharmacy, El Modir Street, Zaqazeq, Egypt",
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "hotline"
   },
   {
@@ -41214,7 +41907,7 @@ window.MG_SEED = {
    "address": "Resta Port Said Hotel, Palestine Street, Port Said, Egypt",
    "phone": "+20 66 3200511",
    "phoneSource": "https://www.facebook.com/share/CvodpxXKtsrBFav9/?mibextid=qi2Omg",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "branch"
   },
   {
@@ -41238,7 +41931,7 @@ window.MG_SEED = {
    "address": "Al Borg Seafood Restaurants, Port Said, Egypt",
    "phone": "+20 66 3245442",
    "phoneSource": "https://www.top-rated.online/cities/Port+Said/place/p/1201363/El+Borg+Restaurants+For+Sea+Food",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "branch"
   },
   {
@@ -41256,11 +41949,13 @@ window.MG_SEED = {
    "rating": 4.4,
    "type": "market",
    "coordsVerified": "none",
-   "coordsSource": "map.geocode: CITY rel 52 — No Fathalla POI in Port Said. Search link.",
+   "coordsSource": "map.geocode re-check 2026-11-28: no usable POI (primary + alternate query) — no POI for Fathalla Market in Port Said on either query. No coords.",
    "phone": "15260",
    "phoneSource": "https://www.facebook.com/Fathallamarket1948/posts/pfbid0fh3oABPp3bqT7ST9smaHagYC3JGQdAGtmK6L2ZQVCFz9oYvdeyBFRSFNvTY7jcvhl",
-   "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneVerified": false,
+   "phoneNote": "hotline",
+   "lat": null,
+   "lng": null
   },
   {
    "city": "بورسعيد",
@@ -41283,7 +41978,7 @@ window.MG_SEED = {
    "address": "Elezaby Pharmacy, Aswan Street, Port Said, Egypt",
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "hotline"
   },
   {
@@ -41355,7 +42050,7 @@ window.MG_SEED = {
    "address": "El Ezaby Pharmacy, Shebein Street, Ismailia, Egypt",
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "hotline"
   },
   {
@@ -41372,12 +42067,15 @@ window.MG_SEED = {
    },
    "rating": 4.3,
    "type": "hotel",
-   "coordsVerified": "none",
-   "coordsSource": "map.geocode: FULL_ADDRESS rel 83 — Returned a different hotel (Port Said Hotel in Suez), not Green House. No usable match; search link.",
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode 2026-11-28 re-check: FULL_ADDRESS — exact-name tourism POI 'Green House Hotel' in Suez.",
    "phone": "+20 62 3191554",
    "phoneSource": "http://www.greenhousehotel.net/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "lat": 29.9612206,
+   "lng": 32.5608578,
+   "address": "Green House Hotel, Street 62, Suez, 43511, Egypt"
   },
   {
    "city": "السويس",
@@ -41400,8 +42098,1952 @@ window.MG_SEED = {
    "address": "El Ezaby Pharmacy, El Galaa Street, El Suez, Egypt",
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
-   "phoneVerified": true,
+   "phoneVerified": false,
    "phoneNote": "hotline"
+  },
+  {
+   "id": "svc-hosp-qasr-al-aini",
+   "type": "hospital",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "مستشفى القصر العيني",
+    "en": "Qasr al-Ayni Hospital"
+   },
+   "lat": 30.031667,
+   "lng": 31.227222,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q17077746 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Cairo); OSM way 1225911996 nearby is a different facility (مستشفى الأمراض الباطنة, شارع القصر العيني, العيني) — not used",
+   "address": "",
+   "phone": "+20 2 23647545",
+   "phoneSource": "https://www.kasralainy.edu.eg/",
+   "phoneVerified": true,
+   "phoneNote": "general faculty number published on the official site (kasralainy.edu.eg); also listed in the official Faculty of Medicine student guide — not a booking line",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q17077746"
+  },
+  {
+   "id": "svc-hosp-ain-shams",
+   "type": "hospital",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "مستشفيات جامعة عين شمس",
+    "en": "Ain Shams University Hospital"
+   },
+   "lat": 30.078338,
+   "lng": 31.284114,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q43896404 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Cairo); OSM way 28828990 nearby is a different facility (مستشفى العباسية للصحة النفسية, شارع صلاح سالم, عمارات حدائق العبور) — not used",
+   "address": "",
+   "phone": "+20 2 24346114",
+   "phoneSource": "https://hospitals.asu.edu.eg/page/30",
+   "phoneVerified": true,
+   "phoneNote": "official site — 'Call Us 00224346114' (Ain Shams University Hospitals)",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q43896404"
+  },
+  {
+   "id": "svc-hosp-nile-badrawi",
+   "type": "hospital",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "مستشفى النيل بدراوي",
+    "en": "Nile Badrawi Hospital"
+   },
+   "lat": 29.982703,
+   "lng": 31.231162,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 769964777 — مستشفى النيل بدراوى, شارع المشتل, أثر النبي",
+   "address": "مستشفى النيل بدراوى, شارع المشتل, أثر النبي",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/769964777"
+  },
+  {
+   "id": "svc-hosp-sheikh-zayed",
+   "type": "hospital",
+   "city": "الشيخ زايد",
+   "gov": {
+    "ar": "الجيزة",
+    "en": "Giza"
+   },
+   "name": {
+    "ar": "مستشفى الشيخ زايد التخصصي",
+    "en": "Sheikh Zayed Specialized Hospital"
+   },
+   "lat": 30.032106,
+   "lng": 31.00332,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 771243782 — Sheikh Zayed Specialized Hospital, Doctor Ali Lotfy Street, Neighborhood 3",
+   "address": "Sheikh Zayed Specialized Hospital, Doctor Ali Lotfy Street, Neighborhood 3",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/771243782"
+  },
+  {
+   "id": "svc-hosp-mouwasat-alex",
+   "type": "hospital",
+   "city": "الإسكندرية",
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "name": {
+    "ar": "مستشفى المواساة الجامعي",
+    "en": "Al Mouwasat University Hospital"
+   },
+   "lat": 31.203361,
+   "lng": 29.927639,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q6856606 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Alexandria); OSM node 4563330892 nearby is a different facility (مستشفى الانبا تكلا التخصصى, شارع محمد فؤاد جلال, إبراهيمية) — not used",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q6856606"
+  },
+  {
+   "id": "svc-hosp-alex-main",
+   "type": "hospital",
+   "city": "الإسكندرية",
+   "gov": {
+    "ar": "الإسكندرية",
+    "en": "Alexandria"
+   },
+   "name": {
+    "ar": "المستشفى الرئيسي الجامعي",
+    "en": "Alexandria Main University Hospital"
+   },
+   "lat": 31.200857,
+   "lng": 29.90547,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 12289900501 — Main University Hospital, شارع دكتور عبد الواحد الوكيل, المسله شرق",
+   "address": "Main University Hospital, شارع دكتور عبد الواحد الوكيل, المسله شرق",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/12289900501"
+  },
+  {
+   "id": "svc-hosp-benha-univ",
+   "type": "hospital",
+   "city": "بنها",
+   "gov": {
+    "ar": "القليوبية",
+    "en": "Qalyubia"
+   },
+   "name": {
+    "ar": "مستشفى بنها الجامعي",
+    "en": "Benha University Hospital"
+   },
+   "lat": 30.469468,
+   "lng": 31.178482,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 94125740 — مستشفي جامعة بنها, شارع الاشراف, مساكن غرب الاستاد",
+   "address": "مستشفي جامعة بنها, شارع الاشراف, مساكن غرب الاستاد",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/94125740"
+  },
+  {
+   "id": "svc-hosp-zagazig-univ",
+   "type": "hospital",
+   "city": "الزقازيق",
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "name": {
+    "ar": "مستشفيات جامعة الزقازيق",
+    "en": "Zagazig University Hospitals"
+   },
+   "lat": 30.585237,
+   "lng": 31.487425,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12242611 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Al Sharqia Governorate); OSM node 3966621672 nearby is a different facility (مستشفي المبرة, شارع سعد باشا زغلول, كفر الزند) — not used",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q12242611"
+  },
+  {
+   "id": "svc-hosp-al-ahrar",
+   "type": "hospital",
+   "city": "الزقازيق",
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "name": {
+    "ar": "مستشفى الأحرار",
+    "en": "Al Ahrar Teaching Hospital"
+   },
+   "lat": 30.566884,
+   "lng": 31.501497,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q107864552 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Al Sharqia Governorate); OSM way 433674349 nearby is a different facility (شارع مستشفى الحميات, الزقازيق, الشرقية) — not used",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q107864552"
+  },
+  {
+   "id": "svc-hosp-mansoura-univ",
+   "type": "hospital",
+   "city": "المنصورة",
+   "gov": {
+    "ar": "الدقهلية",
+    "en": "Dakahlia"
+   },
+   "name": {
+    "ar": "مستشفيات جامعة المنصورة",
+    "en": "Mansoura University Hospital"
+   },
+   "lat": 31.043102,
+   "lng": 31.362621,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap relation 17091294 — مستشفى المنصورة الجامعى, شارع الجمهورية, اول ميت طلخا",
+   "address": "مستشفى المنصورة الجامعى, شارع الجمهورية, اول ميت طلخا",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/relation/17091294"
+  },
+  {
+   "id": "svc-hosp-mansoura-children",
+   "type": "hospital",
+   "city": "المنصورة",
+   "gov": {
+    "ar": "الدقهلية",
+    "en": "Dakahlia"
+   },
+   "name": {
+    "ar": "مستشفى الأطفال الجامعي بالمنصورة",
+    "en": "Children's Hospital Mansoura University"
+   },
+   "lat": 31.044569,
+   "lng": 31.365435,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q30253990 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Dakahlia Governorate); OSM node 8764103655 nearby is a different facility (برنامج متابعة وليدك (2) - العيادات التخصصية, شارع جيهان السادات, اول ميت طلخا) — not used",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q30253990"
+  },
+  {
+   "id": "svc-hosp-tanta-univ",
+   "type": "hospital",
+   "city": "طنطا",
+   "gov": {
+    "ar": "الغربية",
+    "en": "Gharbia"
+   },
+   "name": {
+    "ar": "مستشفى جامعة طنطا",
+    "en": "Tanta University Hospital"
+   },
+   "lat": 30.801502,
+   "lng": 30.995117,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q30271993 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Gharbiyya Governorate); OSM node 13914231401 nearby is a different facility (مستشفى طنطا للصحة النفسية وعلاج الإدمان, شارع الجيش, طه الحكيم) — not used",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q30271993"
+  },
+  {
+   "id": "svc-hosp-sadat-central",
+   "type": "hospital",
+   "city": "مدينة السادات",
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "name": {
+    "ar": "مستشفى السادات المركزي",
+    "en": "Sadat Central Hospital"
+   },
+   "lat": 30.367109,
+   "lng": 30.505954,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4542663991 — مستشفي السادات العام, شارع سعد بن ابى وقاص, مدينة السادات",
+   "address": "مستشفي السادات العام, شارع سعد بن ابى وقاص, مدينة السادات",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4542663991"
+  },
+  {
+   "id": "svc-hosp-damanhour-univ",
+   "type": "hospital",
+   "city": "دمنهور",
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "name": {
+    "ar": "مستشفي جامعة دمنهور",
+    "en": "Damanhour University Hospital"
+   },
+   "lat": 31.037663,
+   "lng": 30.434546,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q131156170 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Lake); no OSM object found",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q131156170"
+  },
+  {
+   "id": "svc-hosp-kafr-univ",
+   "type": "hospital",
+   "city": "كفر الشيخ",
+   "gov": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr El Sheikh"
+   },
+   "name": {
+    "ar": "مستشفى كفرالشيخ الجامعي",
+    "en": "Kafr El-Sheikh University Hospital"
+   },
+   "lat": 31.101359,
+   "lng": 30.950461,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q111443850 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Kafr El Sheikh); OSM way 626274508 nearby is a different facility (مستشفى العبور, شارع عبد السلام عارف, كفر الشيخ) — not used",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q111443850"
+  },
+  {
+   "id": "svc-hosp-baltim",
+   "type": "hospital",
+   "city": "بلطيم",
+   "gov": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr El Sheikh"
+   },
+   "name": {
+    "ar": "مستشفى بلطيم المركزي",
+    "en": "Baltim Central Hospital"
+   },
+   "lat": 31.558328,
+   "lng": 31.081721,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q111148685 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Kafr El Sheikh); OSM way 803688571 nearby is a different facility (شارع خلف مستشفى الوفاء, مدينه بلطيم, كفر شلبي) — not used",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q111148685"
+  },
+  {
+   "id": "svc-hosp-azhar-damietta",
+   "type": "hospital",
+   "city": "دمياط الجديدة",
+   "gov": {
+    "ar": "دمياط",
+    "en": "Damietta"
+   },
+   "name": {
+    "ar": "مستشفى جامعة الأزهر بدمياط الجديدة",
+    "en": "Al-Azhar University Hospital New Damietta"
+   },
+   "lat": 31.428306,
+   "lng": 31.686056,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q128898847 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Damietta); OSM node 5984828885 nearby is a different facility (المستشفى العسكرى دمياط الجديده, شارع جمال عبد الناصر الجانبى, مدينة دمياط الجديدة) — not used",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q128898847"
+  },
+  {
+   "id": "svc-hosp-military-damietta",
+   "type": "hospital",
+   "city": "دمياط الجديدة",
+   "gov": {
+    "ar": "دمياط",
+    "en": "Damietta"
+   },
+   "name": {
+    "ar": "المستشفى العسكري بدمياط الجديدة",
+    "en": "Military Hospital New Damietta"
+   },
+   "lat": 31.440234,
+   "lng": 31.692065,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5984828885 — المستشفى العسكرى دمياط الجديده, شارع جمال عبد الناصر الجانبى, مدينة دمياط الجديدة",
+   "address": "المستشفى العسكرى دمياط الجديده, شارع جمال عبد الناصر الجانبى, مدينة دمياط الجديدة",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/5984828885"
+  },
+  {
+   "id": "svc-hosp-portsaid-univ",
+   "type": "hospital",
+   "city": "بورسعيد",
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "name": {
+    "ar": "مستشفي جامعة بورسعيد",
+    "en": "Port Said University Hospital"
+   },
+   "lat": 31.249693,
+   "lng": 32.258222,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q131106099 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Port Said); OSM node 13907396658 nearby is a different facility (مستشفى بورسعيد للصحة النفسية وعلاج الإدمان, شارع 23 ديسمبر, الزهور) — not used",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q131106099"
+  },
+  {
+   "id": "svc-hosp-as-salam-portsaid",
+   "type": "hospital",
+   "city": "بورسعيد",
+   "gov": {
+    "ar": "بورسعيد",
+    "en": "Port Said"
+   },
+   "name": {
+    "ar": "مستشفى السلام بورسعيد",
+    "en": "As-salam Portsaid Hospital"
+   },
+   "lat": 31.264432,
+   "lng": 32.305059,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q111017799 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Port Said); OSM node 13593159801 nearby is a different facility (ال سليمان, شارع سعد زغلول, المناخ) — not used",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q111017799"
+  },
+  {
+   "id": "svc-hosp-suez-canal-univ",
+   "type": "hospital",
+   "city": "الإسماعيلية",
+   "gov": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia"
+   },
+   "name": {
+    "ar": "مستشفيات جامعة قناة السويس",
+    "en": "Suez Canal University Hospitals"
+   },
+   "lat": 30.622715,
+   "lng": 32.281891,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q131149391 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Al Ismailiya); OSM way 371283738 nearby is a different facility (مستشفى طب الاسنان, الإسماعيلية, مصر) — not used",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q131149391"
+  },
+  {
+   "id": "svc-hosp-ismailia-medical",
+   "type": "hospital",
+   "city": "الإسماعيلية",
+   "gov": {
+    "ar": "الإسماعيلية",
+    "en": "Ismailia"
+   },
+   "name": {
+    "ar": "مجمع الإسماعيلية الطبي",
+    "en": "Ismailia Medical Complex"
+   },
+   "lat": 30.619909,
+   "lng": 32.287626,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 97234524 — مستشفى الاسماعيلية العام, شارع ناصر, الإسماعيلية",
+   "address": "مستشفى الاسماعيلية العام, شارع ناصر, الإسماعيلية",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/97234524"
+  },
+  {
+   "id": "svc-hosp-suez-general",
+   "type": "hospital",
+   "city": "السويس",
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "name": {
+    "ar": "مستشفى السويس العام",
+    "en": "Suez General Hospital"
+   },
+   "lat": 29.968003,
+   "lng": 32.547415,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q116042737 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Suez); OSM way 96922027 nearby is a different facility (شارع صلاح الدين الايوبى, القلزم, السويس) — not used",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q116042737"
+  },
+  {
+   "id": "svc-hosp-suez-medical",
+   "type": "hospital",
+   "city": "السويس",
+   "gov": {
+    "ar": "السويس",
+    "en": "Suez"
+   },
+   "name": {
+    "ar": "مجمع السويس الطبي",
+    "en": "Suez Medical Complex"
+   },
+   "lat": 29.970571,
+   "lng": 32.517685,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q109616219 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Suez); OSM way 1057797224 nearby is a different facility (مستشفى التأمين الصحى الشامل, شارع نور الاسلام, مساكن 24 أكتوبر المميز) — not used",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q109616219"
+  },
+  {
+   "id": "svc-hosp-benisuef-univ",
+   "type": "hospital",
+   "city": "بني سويف",
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "name": {
+    "ar": "مستشفي بني سويف الجامعي",
+    "en": "Beni Suef University Hospital"
+   },
+   "lat": 29.08016,
+   "lng": 31.105387,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 775858333 — مستشفى الجامعة, شارع حسن, مقبل",
+   "address": "مستشفى الجامعة, شارع حسن, مقبل",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/775858333"
+  },
+  {
+   "id": "svc-hosp-minya-univ",
+   "type": "hospital",
+   "city": "المنيا",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "مستشفيات جامعة المنيا",
+    "en": "Minia University Hospital"
+   },
+   "lat": 28.089785,
+   "lng": 30.764995,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 100028353 — Al-Minya University hospital, شارع كورنيش النيل, خاطر على",
+   "address": "Al-Minya University hospital, شارع كورنيش النيل, خاطر على",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/100028353"
+  },
+  {
+   "id": "svc-hosp-samalout",
+   "type": "hospital",
+   "city": "سمالوط",
+   "gov": {
+    "ar": "المنيا",
+    "en": "Minya"
+   },
+   "name": {
+    "ar": "مستشفى سمالوط النموذجي",
+    "en": "Samalout Model Hospital"
+   },
+   "lat": 28.324443,
+   "lng": 30.708251,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q110240196 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Al Minya); OSM node 10925249053 nearby is a different facility (الراعي الصالح, شارع الجمهوريه, مدينه سمالوط) — not used",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q110240196"
+  },
+  {
+   "id": "svc-hosp-assiut-univ",
+   "type": "hospital",
+   "city": "أسيوط",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "مستشفيات جامعة أسيوط",
+    "en": "Assiut University Hospitals"
+   },
+   "lat": 27.184833,
+   "lng": 31.166287,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4229667120 — مستشفی جامعة أسيوط, شارع اللواء حسن كامل, أسيوط",
+   "address": "مستشفی جامعة أسيوط, شارع اللواء حسن كامل, أسيوط",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4229667120"
+  },
+  {
+   "id": "svc-hosp-abutig",
+   "type": "hospital",
+   "city": "أبو تيج",
+   "gov": {
+    "ar": "أسيوط",
+    "en": "Asyut"
+   },
+   "name": {
+    "ar": "مستشفى أبو تيج النموذجي",
+    "en": "Abutig Model Hospital"
+   },
+   "lat": 27.053273,
+   "lng": 31.315276,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 952587292 — مستشفي أبو تيج المركزي, شارع الجلاء, ابو تيج",
+   "address": "مستشفي أبو تيج المركزي, شارع الجلاء, ابو تيج",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/952587292"
+  },
+  {
+   "id": "svc-hosp-sohag-univ",
+   "type": "hospital",
+   "city": "سوهاج",
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "name": {
+    "ar": "مستشفيات جامعة سوهاج",
+    "en": "Sohag University Hospitals"
+   },
+   "lat": 26.567727,
+   "lng": 31.707645,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q64576165 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Suhaj); OSM way 94175187 nearby is a different facility (شارع مستشفى الجامعه, ناصر, سوهاج) — not used",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q64576165"
+  },
+  {
+   "id": "svc-hosp-tahta",
+   "type": "hospital",
+   "city": "طهطا",
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "name": {
+    "ar": "مستشفى طهطا العام",
+    "en": "Tahta General Hospital"
+   },
+   "lat": 26.773853,
+   "lng": 31.497368,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4743134421 — طهطا العام, شارع احمد عنبر, مدينه طهطا",
+   "address": "طهطا العام, شارع احمد عنبر, مدينه طهطا",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4743134421"
+  },
+  {
+   "id": "svc-hosp-qena-new",
+   "type": "hospital",
+   "city": "قنا",
+   "gov": {
+    "ar": "قنا",
+    "en": "Qena"
+   },
+   "name": {
+    "ar": "مستشفى قنا الجديدة",
+    "en": "Qena New Hospital"
+   },
+   "lat": 26.251482,
+   "lng": 32.742127,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 1249254621 — مستشفى 175 سرير, New Qena, قنا الجديدة",
+   "address": "مستشفى 175 سرير, New Qena, قنا الجديدة",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1249254621"
+  },
+  {
+   "id": "svc-hosp-nag-hammadi",
+   "type": "hospital",
+   "city": "نجع حمادي",
+   "gov": {
+    "ar": "قنا",
+    "en": "Qena"
+   },
+   "name": {
+    "ar": "مستشفى نجع حمادي العام",
+    "en": "Nag Hammadi General Hospital"
+   },
+   "lat": 26.058182,
+   "lng": 32.229362,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q126914252 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Qena); no OSM object found",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q126914252"
+  },
+  {
+   "id": "svc-hosp-karnak",
+   "type": "hospital",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "مستشفى الكرنك الدولي",
+    "en": "Karnak International Hospital"
+   },
+   "lat": 25.70872,
+   "lng": 32.645516,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 207309094 — El Karnak International Hospital, Museum Luxor Street, Old Karnak",
+   "address": "El Karnak International Hospital, Museum Luxor Street, Old Karnak",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/207309094"
+  },
+  {
+   "id": "svc-hosp-luxor-univ",
+   "type": "hospital",
+   "city": "الأقصر",
+   "gov": {
+    "ar": "الأقصر",
+    "en": "Luxor"
+   },
+   "name": {
+    "ar": "مستشفي جامعة الأقصر",
+    "en": "Luxor University Hospital"
+   },
+   "lat": 25.742362,
+   "lng": 32.774481,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q125287766 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Luxor); no OSM object found",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q125287766"
+  },
+  {
+   "id": "svc-hosp-aswan-univ",
+   "type": "hospital",
+   "city": "أسوان",
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "name": {
+    "ar": "مستشفيات جامعة أسوان",
+    "en": "Aswan University Hospitals"
+   },
+   "lat": 24.086471,
+   "lng": 32.907474,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 1240568232 — مستشفيات جامعة أسوان, شارع كسر الحجر, عبد الحفيظ ابو قديس",
+   "address": "مستشفيات جامعة أسوان, شارع كسر الحجر, عبد الحفيظ ابو قديس",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1240568232"
+  },
+  {
+   "id": "svc-hosp-kom-ombo",
+   "type": "hospital",
+   "city": "كوم أمبو",
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "name": {
+    "ar": "مستشفى كوم أمبو العام",
+    "en": "Kom Ombo General Hospital"
+   },
+   "lat": 24.484937,
+   "lng": 32.949051,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q111187108 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Aswan); no OSM object found",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q111187108"
+  },
+  {
+   "id": "svc-hosp-sharm-international",
+   "type": "hospital",
+   "city": "شرم الشيخ",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "مستشفى شرم الشيخ الدولي",
+    "en": "Sharm El Sheikh International Hospital"
+   },
+   "lat": 27.8816,
+   "lng": 34.2998,
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q15276986 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: South Sinai); OSM way 92967919 nearby is a different facility (شارع المستشفى الدولي, شرم الشيخ, رأس أم سد) — not used",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "Wikidata https://www.wikidata.org/wiki/Q15276986"
+  },
+  {
+   "id": "svc-hosp-dahab",
+   "type": "hospital",
+   "city": "دهب",
+   "gov": {
+    "ar": "جنوب سيناء",
+    "en": "South Sinai"
+   },
+   "name": {
+    "ar": "مستشفى دهب المركزي",
+    "en": "Dahab Central Hospital"
+   },
+   "lat": 28.484512,
+   "lng": 34.494515,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 12880601276 — مستشفى دهب المركزي, شارع على بن ابى طالب, مدينه دهب",
+   "address": "مستشفى دهب المركزي, شارع على بن ابى طالب, مدينه دهب",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/12880601276"
+  },
+  {
+   "id": "svc-hosp-alamein",
+   "type": "hospital",
+   "city": "العلمين",
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "name": {
+    "ar": "مستشفى العلمين النموذجي",
+    "en": "Alamein Model Hospital"
+   },
+   "lat": 30.843019,
+   "lng": 28.939367,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 1525678372 — مستشفى العلمين النموذجي, الطريق الساحلى الدولى, Latin District",
+   "address": "مستشفى العلمين النموذجي, الطريق الساحلى الدولى, Latin District",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1525678372"
+  },
+  {
+   "id": "svc-hosp-fayoum-general",
+   "type": "hospital",
+   "city": "الفيوم",
+   "gov": {
+    "ar": "الفيوم",
+    "en": "Fayoum"
+   },
+   "name": {
+    "ar": "مستشفى الفيوم العام",
+    "en": "Fayoum General Hospital"
+   },
+   "lat": 29.316322,
+   "lng": 30.849972,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 14134254767 — Al Fayoum General Hospital, Al Nabawy Al Mouhandes Street, First Al Nagarin",
+   "address": "Al Fayoum General Hospital, Al Nabawy Al Mouhandes Street, First Al Nagarin",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/14134254767"
+  },
+  {
+   "id": "svc-hosp-fayoum-univ",
+   "type": "hospital",
+   "city": "الفيوم",
+   "gov": {
+    "ar": "الفيوم",
+    "en": "Fayoum"
+   },
+   "name": {
+    "ar": "مستشفى جامعة الفيوم",
+    "en": "Fayoum University Hospital"
+   },
+   "lat": 29.32122,
+   "lng": 30.83388,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 99 — Fayoum University Hospital; no OSM object found for this hospital (cross-check only, not OSM)",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "map.geocode (FULL_ADDRESS cross-check; no OSM object)"
+  },
+  {
+   "id": "svc-hosp-hurghada-general",
+   "type": "hospital",
+   "city": "الغردقة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "مستشفى الغردقة العام",
+    "en": "Hurghada General Hospital"
+   },
+   "lat": 27.260348,
+   "lng": 33.818648,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 171487925 — Hurghada General Hospital, Om Aboush Street, Al Dahar",
+   "address": "Hurghada General Hospital, Om Aboush Street, Al Dahar",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/171487925"
+  },
+  {
+   "id": "svc-hosp-el-gouna",
+   "type": "hospital",
+   "city": "الجونة",
+   "gov": {
+    "ar": "البحر الأحمر",
+    "en": "Red Sea"
+   },
+   "name": {
+    "ar": "مستشفى الجونة",
+    "en": "El Gouna Hospital"
+   },
+   "lat": 27.395566,
+   "lng": 33.669801,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 1386106976 — El Gouna Hospital, El Gouna, Red Sea",
+   "address": "El Gouna Hospital, El Gouna, Red Sea",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1386106976"
+  },
+  {
+   "id": "svc-hosp-arish-general",
+   "type": "hospital",
+   "city": "العريش",
+   "gov": {
+    "ar": "شمال سيناء",
+    "en": "North Sinai"
+   },
+   "name": {
+    "ar": "مستشفى العريش العام",
+    "en": "El Arish General Hospital"
+   },
+   "lat": 31.136567,
+   "lng": 33.808979,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 952595678 — مستشفي العريش العام, 40, Arish",
+   "address": "مستشفي العريش العام, 40, Arish",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/952595678"
+  },
+  {
+   "id": "svc-hosp-matrouh-general",
+   "type": "hospital",
+   "city": "مرسى مطروح",
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "name": {
+    "ar": "مستشفى مرسى مطروح العام",
+    "en": "Marsa Matrouh General Hospital"
+   },
+   "lat": 31.34884,
+   "lng": 27.24077,
+   "coordsVerified": "approximate",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 100 — Marsa Matrouh General Hospital; no OSM object found for this hospital (cross-check only, not OSM)",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "map.geocode (FULL_ADDRESS cross-check; no OSM object)"
+  },
+  {
+   "id": "svc-hosp-kharga-general",
+   "type": "hospital",
+   "city": "الخارجة",
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "name": {
+    "ar": "مستشفى الخارجة العام",
+    "en": "Kharga General Hospital"
+   },
+   "lat": 25.442659,
+   "lng": 30.550046,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 98888467 — Kharga Hospital, شارع النبوى المهندس, مدينه الخارجه",
+   "address": "Kharga Hospital, شارع النبوى المهندس, مدينه الخارجه",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/98888467"
+  },
+  {
+   "id": "svc-hosp-benisuef-general",
+   "type": "hospital",
+   "city": "بني سويف",
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "name": {
+    "ar": "مستشفى بني سويف العام",
+    "en": "Beni Suef General Hospital"
+   },
+   "lat": 29.064044,
+   "lng": 31.103258,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap way 97352998 — مستشفي بني سويف العام, شارع صفوت, بنى عطية",
+   "address": "مستشفي بني سويف العام, شارع صفوت, بنى عطية",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/97352998"
+  },
+  {
+   "id": "svc-oth-mawlana-shebin",
+   "type": "restaurant",
+   "city": "شبين الكوم",
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "name": {
+    "ar": "مطعم مولانا",
+    "en": "Mawlana Restaurant"
+   },
+   "lat": 30.570448,
+   "lng": 31.002969,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 10037544117 — مطعم مولانا, شارع عاطف السادات, شبين الكوم, محافظة المنوفية, 32728, مصر",
+   "address": "شارع عاطف السادات, شبين الكوم",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/10037544117"
+  },
+  {
+   "id": "svc-oth-mcdonalds-benha",
+   "type": "restaurant",
+   "city": "بنها",
+   "gov": {
+    "ar": "القليوبية",
+    "en": "Qalyubia"
+   },
+   "name": {
+    "ar": "ماكدونالدز",
+    "en": "McDonald's"
+   },
+   "lat": 30.466756,
+   "lng": 31.18012,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6358877604 — ماكدونالدز, شارع دكتور عاطف صدقى, بنها, القليوبية, 13512, مصر",
+   "address": "شارع دكتور عاطف صدقى, بنها",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/6358877604"
+  },
+  {
+   "id": "svc-oth-belal-pharmacy-ramla",
+   "type": "pharmacy",
+   "city": "رملة",
+   "gov": {
+    "ar": "القليوبية",
+    "en": "Qalyubia"
+   },
+   "name": {
+    "ar": "صيدلية دكتور سامح عبدالعظيم بلال",
+    "en": "Sameh Abdelazim Belal Pharmacy"
+   },
+   "lat": 30.440173,
+   "lng": 31.146009,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 13617781201 — Sameh Abdelazim Belal Pharmacy, 2, شارع اسلام عبد الصمد, رملة, القليوبية, 13854, مصر",
+   "address": "شارع اسلام عبد الصمد, رملة",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/13617781201"
+  },
+  {
+   "id": "svc-oth-marina-kafr",
+   "type": "hotel",
+   "city": "كفر الشيخ",
+   "gov": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr El Sheikh"
+   },
+   "name": {
+    "ar": "فندق مارينا",
+    "en": "Marina Hotel"
+   },
+   "lat": 31.104263,
+   "lng": 30.947661,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4115136125 — فندق مارينا, ميدان صنعاء, كفر الشيخ, 33511, مصر",
+   "address": "ميدان صنعاء, كفر الشيخ",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4115136125"
+  },
+  {
+   "id": "svc-oth-emadeldin-market-darin",
+   "type": "market",
+   "city": "درين",
+   "gov": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr El Sheikh"
+   },
+   "name": {
+    "ar": "سوبر ماركت عماد الدين",
+    "en": "Emad El-Din Supermarket"
+   },
+   "lat": 31.090899,
+   "lng": 31.242195,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 9041940721 — سوبر ماركت عماد الدين, شارع الجيش, درين, كفر الشيخ, 35685, مصر",
+   "address": "شارع الجيش, درين",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/9041940721"
+  },
+  {
+   "id": "svc-oth-nile-treasure-sohag",
+   "type": "hotel",
+   "city": "سوهاج",
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "name": {
+    "ar": "فندق نايل تريجر سوهاج",
+    "en": "Nile Treasure Hotel Sohag"
+   },
+   "lat": 26.556955,
+   "lng": 31.705341,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4330131589 — فندق نايل تريجر سوهاج, شارع كورنيش النيل, ناصر, سوهاج, 82516, مصر",
+   "address": "شارع كورنيش النيل, سوهاج",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4330131589"
+  },
+  {
+   "id": "svc-oth-shahata-sedfa",
+   "type": "restaurant",
+   "city": "صدفا",
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "name": {
+    "ar": "مطعم شحاتة",
+    "en": "Shahata Restaurant"
+   },
+   "lat": 26.935371,
+   "lng": 31.403944,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6057387188 — مطعم شحاتة, طريق اسوان الزراعى الغربى, مدينه صدفا, سوهاج, 71751, مصر",
+   "address": "طريق اسوان الزراعى الغربى, صدفا",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/6057387188"
+  },
+  {
+   "id": "svc-oth-sina-arish",
+   "type": "hotel",
+   "city": "العريش",
+   "gov": {
+    "ar": "شمال سيناء",
+    "en": "North Sinai"
+   },
+   "name": {
+    "ar": "فندق سينا",
+    "en": "Sina Hotel"
+   },
+   "lat": 31.12524,
+   "lng": 33.805255,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5418695621 — سينا, شارع 23 يوليو, Arish, شمال سيناء, مصر",
+   "address": "شارع 23 يوليو, العريش",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/5418695621"
+  },
+  {
+   "id": "svc-oth-kharga-hotel",
+   "type": "hotel",
+   "city": "الخارجة",
+   "gov": {
+    "ar": "الوادي الجديد",
+    "en": "New Valley"
+   },
+   "name": {
+    "ar": "فندق الخارجة",
+    "en": "Kharga Hotel"
+   },
+   "lat": 25.459047,
+   "lng": 30.549296,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 3395200196 — Kharga Hotel, طريق اسيوط, الخارجه, مدينه الخارجه, الوادي الجديد, 72511, مصر",
+   "address": "طريق اسيوط, الخارجه, الخارجة",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/3395200196"
+  },
+  {
+   "id": "svc-a2-arish-swissinn",
+   "type": "hotel",
+   "city": "العريش",
+   "dist": null,
+   "rating": 4.1,
+   "hours": null,
+   "name": {
+    "ar": "منتجع سويس إن العريش",
+    "en": "Swiss Inn Resort El Arish"
+   },
+   "lat": 31.13401,
+   "lng": 33.7669,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 74 — Swiss Inn Resort El Arish, Fouad Zekry St, El Arish, North Sinai.",
+   "address": "Swiss Inn Resort El Arish, Fouad Zekry Street, El Arish, North Sinai, Egypt",
+   "phone": "+20 68 335 13 21",
+   "phoneSource": "https://swissinn.net/corporate/contact.php?lang=6",
+   "phoneVerified": true,
+   "phoneNote": "hotel direct",
+   "source": "https://swissinn.net/corporate/contact.php?lang=6 (official Swiss Inn site: address El Arish, North Sinai; phone +20 68 335 13 21; rating 4.1 per Timbu listing)"
+  },
+  {
+   "id": "svc-a2-sohag-safa",
+   "type": "hotel",
+   "city": "سوهاج",
+   "dist": null,
+   "rating": null,
+   "hours": null,
+   "name": {
+    "ar": "فندق الصفا — سوهاج",
+    "en": "El Safa Hotel — Sohag"
+   },
+   "lat": 26.56154,
+   "lng": 31.69832,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 100 — El Safa Hotel (فندق الصفا), Sohag.",
+   "address": "El Safa Hotel, 15 El Gomhoureya St., Gharb District, Sohag, Egypt",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number",
+   "source": "https://travel2egypt.org/guide/sohag/sohag-hotel-guide (15 El Gomhoureya St., Sohag; also Egypt Yellow Pages hotels in Sohag)"
+  },
+  {
+   "id": "svc-a2-sohag-ezaby",
+   "type": "pharmacy",
+   "city": "سوهاج",
+   "dist": null,
+   "rating": null,
+   "hours": null,
+   "name": {
+    "ar": "صيدلية العزبي — سوهاج",
+    "en": "El Ezaby Pharmacy — Sohag"
+   },
+   "lat": 26.56103,
+   "lng": 31.69808,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 100 — El Ezaby Pharmacy, El Nahda St, Sohag.",
+   "address": "El Ezaby Pharmacy, El Nahda Street, Sohag, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/reel/2121289751766146/",
+   "phoneVerified": true,
+   "phoneNote": "hotline",
+   "source": "map.geocode FULL_ADDRESS rel 100 — El Ezaby Pharmacy, El Nahda Street, Sohag (place-level match)"
+  },
+  {
+   "id": "svc-a2-damanhour-ezaby",
+   "type": "pharmacy",
+   "city": "دمنهور",
+   "dist": null,
+   "rating": null,
+   "hours": null,
+   "name": {
+    "ar": "صيدلية العزبي — دمنهور",
+    "en": "El Ezaby Pharmacy — Damanhour"
+   },
+   "lat": 31.03777,
+   "lng": 30.45512,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 100 — El Ezaby Pharmacy, Abdel Salam El Shazly St, Damanhour, Beheira.",
+   "address": "El Ezaby Pharmacy, Abdel Salam El Shazly Street, Damanhour, Beheira, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/reel/2121289751766146/",
+   "phoneVerified": true,
+   "phoneNote": "hotline",
+   "source": "map.geocode FULL_ADDRESS rel 100 — El Ezaby Pharmacy, Damanhour; branch also listed at https://buy.com.eg/en/directory/browse/beheira/kafr-el-dawar/nearby/c/pharmacies ('El-Ezaby Pharmacy serves the residents of Damanhour district 24/7')"
+  },
+  {
+   "id": "svc-a2-benha-ezaby",
+   "type": "pharmacy",
+   "city": "بنها",
+   "dist": null,
+   "rating": null,
+   "hours": null,
+   "name": {
+    "ar": "صيدلية العزبي — بنها",
+    "en": "El Ezaby Pharmacy — Benha"
+   },
+   "lat": 30.4704,
+   "lng": 31.18425,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 100 — El Ezaby Pharmacy, El Shaheed Farid Nada St, Benha, Qalyubia.",
+   "address": "El Ezaby Pharmacy, El Shaheed Farid Nada Street, Benha, Qalyubia, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/reel/2121289751766146/",
+   "phoneVerified": true,
+   "phoneNote": "hotline",
+   "source": "map.geocode FULL_ADDRESS rel 100 — El Ezaby Pharmacy, Benha (place-level match)"
+  },
+  {
+   "id": "svc-a2-kafrelsheikh-ezaby",
+   "type": "pharmacy",
+   "city": "كفر الشيخ",
+   "dist": null,
+   "rating": null,
+   "hours": null,
+   "name": {
+    "ar": "صيدلية العزبي — كفر الشيخ",
+    "en": "El Ezaby Pharmacy — Kafr El Sheikh"
+   },
+   "lat": 31.11003,
+   "lng": 30.9465,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 100 — El Ezaby Pharmacy, Dr. Abdel Monem El Nemr St, Kafr El Sheikh.",
+   "address": "El Ezaby Pharmacy, Dr. Abdel Monem El Nemr Street, Kafr El Sheikh, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/reel/2121289751766146/",
+   "phoneVerified": true,
+   "phoneNote": "hotline",
+   "source": "map.geocode FULL_ADDRESS rel 100 — El Ezaby Pharmacy, Kafr El Sheikh (place-level match)"
+  },
+  {
+   "id": "svc-a2-shibin-ezaby",
+   "type": "pharmacy",
+   "city": "شبين الكوم",
+   "dist": null,
+   "rating": null,
+   "hours": null,
+   "name": {
+    "ar": "صيدلية العزبي — شبين الكوم",
+    "en": "El Ezaby Pharmacy — Shibin El Kom"
+   },
+   "lat": null,
+   "lng": null,
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: CITY rel 39 — No POI found for El Ezaby Pharmacy, Shibin El Kom; city-centre coords would be misleading.",
+   "address": "El Ezaby Pharmacy, Shibin El Kom, Monufia, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/reel/2121289751766146/",
+   "phoneVerified": true,
+   "phoneNote": "hotline",
+   "source": "https://buy.com.eg/en/directory/صيدليات-الشامى-hjrhep (Buy Egypt directory lists El Ezaby Pharmacy, Shebin El Kom, 4.8 from 6 reviews)"
+  },
+  {
+   "id": "svc-a2-kharga-pioneers",
+   "type": "hotel",
+   "city": "الخارجة",
+   "dist": null,
+   "rating": 4.0,
+   "hours": null,
+   "name": {
+    "ar": "فندق سوليمار بايونيرز — الخارجة",
+    "en": "Sol Y Mar Pioneers — Kharga"
+   },
+   "lat": 25.464824,
+   "lng": 30.553837,
+   "coordsVerified": "approximate",
+   "coordsSource": "Wikivoyage Kharga Oasis coords 25.464824, 30.553837 (Gamal Abdel Nasser St) — map.geocode returned no POI for this hotel; coords are search-level, not geocode-verified.",
+   "address": "Sol Y Mar Pioneers, Gamal Abdel Nasser Street, El Kharga, New Valley, Egypt",
+   "phone": "+20 92 292 9751",
+   "phoneSource": "https://en.wikivoyage.org/wiki/Kharga_Oasis",
+   "phoneVerified": false,
+   "phoneNote": "as listed on Wikivoyage",
+   "source": "https://en.wikivoyage.org/wiki/Kharga_Oasis (coords + phone +20 92 292 9751; also bookable on Hotels.com/Hotwire 2026, rating 4 out of 5 on Hotwire)"
+  },
+  {
+   "id": "svc-a2-mut-altarfa",
+   "type": "hotel",
+   "city": "موط",
+   "dist": null,
+   "rating": null,
+   "hours": null,
+   "name": {
+    "ar": "منتجع الطرفة الصحراوي — الداخلة",
+    "en": "Al Tarfa Desert Sanctuary Lodge — Dakhla"
+   },
+   "lat": 25.605833,
+   "lng": 28.926111,
+   "coordsVerified": "approximate",
+   "coordsSource": "Wikivoyage Dakhla Oasis coords 25.605833, 28.926111 (Ain el Dome, Budkhulu) — map.geocode returned no POI for this lodge; coords are search-level, not geocode-verified.",
+   "address": "Al Tarfa Desert Sanctuary Lodge, Ain el Dome, Budkhulu, Dakhla Oasis, New Valley, Egypt",
+   "phone": "+20 92 910 5007",
+   "phoneSource": "https://en.wikivoyage.org/wiki/Dakhla_Oasis",
+   "phoneVerified": false,
+   "phoneNote": "as listed on Wikivoyage",
+   "source": "https://en.wikivoyage.org/wiki/Dakhla_Oasis (coords + phone +20 92 910 5007; also https://travel2egypt.org/guide/dakhla-oasis/hotels-in-dakhla-oasis lists it as the eco-luxury pick in Dakhla)"
+  },
+  {
+   "id": "svc-a2-farafra-badawiya",
+   "type": "hotel",
+   "city": "الفرافرة",
+   "dist": null,
+   "rating": 3.6,
+   "hours": null,
+   "name": {
+    "ar": "فندق بدوية — الفرافرة",
+    "en": "Badawiya Farafra Hotel"
+   },
+   "lat": null,
+   "lng": null,
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: DISTRICT rel 48 — Matched 'Badaway' district, Mansoura (wrong place); no POI found for Badawiya Farafra Hotel. No coords rather than a wrong point.",
+   "address": "Badawiya Farafra Hotel, Gamal Abdel Nasser St., Farafra, New Valley, Egypt",
+   "phone": "+20 128 279 695",
+   "phoneSource": "https://badawiya.com/pages/badawiya-farafra-hotel",
+   "phoneVerified": false,
+   "phoneNote": "hotel reception as listed on official site",
+   "source": "https://badawiya.com/pages/badawiya-farafra-hotel (official site: only licensed 3-star hotel in Farafra, reception phone 002-0128279695; TripAdvisor 3.6/5, 40 reviews, #1 of 1 hotels in Farafra)"
+  },
+  {
+   "id": "svc-a2-catherine-morgenland",
+   "type": "hotel",
+   "city": "سانت كاترين",
+   "dist": null,
+   "rating": 2.5,
+   "hours": null,
+   "name": {
+    "ar": "فندق مورجن لاند — سانت كاترين",
+    "en": "Morgenland Hotel St. Catherine"
+   },
+   "lat": 28.59358,
+   "lng": 33.99614,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 100 — Morgenland Hotel St. Catherine, Saint Catherine, South Sinai.",
+   "address": "Morgenland Hotel St. Catherine, 1-2 Dar El Shefa Str, Saint Catherine, South Sinai, Egypt",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number",
+   "source": "https://www.tripadvisor.ca/Hotel_Review-g297554-d504773-Reviews-Morgenland_Village-Saint_Catherine_Red_Sea_and_Sinai.html (2.5/5, 211 reviews; also KAYAK listing, 200 rooms, pool, near St Catherine's Monastery)"
+  },
+  {
+   "id": "svc-a2-alamein-hotel",
+   "type": "hotel",
+   "city": "العلمين",
+   "dist": null,
+   "rating": 4.7,
+   "hours": null,
+   "name": {
+    "ar": "فندق العلمين",
+    "en": "Al Alamein Hotel"
+   },
+   "lat": null,
+   "lng": null,
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: DISTRICT rel 46 — Returned Marina El Alamein district point, not the hotel (hotel is at Marassi, Kilo 129, Sidi Abd El Rahman); full-address query returned no result. No coords rather than a wrong point.",
+   "address": "Al Alamein Hotel, Marassi Village, Kilo 129 Marsa Matrouh Road, Sidi Abd El Rahman, El Alamein, Matrouh, Egypt",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number",
+   "source": "https://ph.trip.com/hotels/markaz-al-alamein-hotel-detail-9513926/al-alamein-hotel-sidi-abd-el-rahman/ (4.7/5, 74 reviews; Marassi Village, Kilo 129; also Hotels.com 9.6/10, 118 reviews)"
+  },
+  {
+   "id": "svc-a2-taba-swissinn",
+   "type": "hotel",
+   "city": "طابا",
+   "dist": null,
+   "rating": null,
+   "hours": null,
+   "name": {
+    "ar": "منتجع سويس إن دريم — طابا",
+    "en": "Swiss Inn Dream Resort Taba"
+   },
+   "lat": null,
+   "lng": null,
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: CITY rel 32 — Returned Taba city centre only; no POI found for the resort. No coords rather than a wrong point.",
+   "address": "Swiss Inn Dream Resort Taba, Wadi El Mahashy El A'ala, 20 km Taba–Nuweiba Road, Taba, South Sinai, Egypt",
+   "phone": "+20 69 355 00 80",
+   "phoneSource": "https://swissinn.net/corporate/contact.php?lang=6",
+   "phoneVerified": true,
+   "phoneNote": "hotel direct",
+   "source": "https://swissinn.net/corporate/contact.php?lang=6 (official Swiss Inn site: Wadi El Mahashy El A'ala, Taba; phone +20 69 355 00 80)"
+  },
+  {
+   "id": "svc-a2-quseir-movenpick",
+   "type": "hotel",
+   "city": "القصير",
+   "dist": null,
+   "rating": 4.7,
+   "hours": null,
+   "name": {
+    "ar": "منتجع موفنبيك — القصير",
+    "en": "Mövenpick Resort El Quseir"
+   },
+   "lat": null,
+   "lng": null,
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: DISTRICT rel 35/41 — Name 'El Quseir' collides with El Qusiya district, Asyut (returned القصير, القوصية, أسيوط); no Red Sea POI found. No coords rather than a wrong point.",
+   "address": "Mövenpick Resort El Quseir, El Quadim Bay, El Quseir, Red Sea, Egypt",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number",
+   "source": "https://travel2egypt.org/guide/al-quseir/where-to-stay-in-al-quseir (Mövenpick is the best-known resort on this coast, El Quadim Bay, 250 rooms, since 1995; TripAdvisor 4.7/5, 2,899 reviews)"
+  },
+  {
+   "id": "svc-a2-sokhna-movenpick",
+   "type": "hotel",
+   "city": "العين السخنة",
+   "dist": null,
+   "rating": null,
+   "hours": null,
+   "name": {
+    "ar": "منتجع موفنبيك — العين السخنة",
+    "en": "Mövenpick Resort El Sokhna"
+   },
+   "lat": null,
+   "lng": null,
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: DISTRICT rel 38 — Returned Ain Sokhna district point only, not the hotel (KM 64 Suez–Zaafarana Road). No coords rather than a wrong point.",
+   "address": "Mövenpick Resort El Sokhna, KM 64 Suez–Zaafarana Road, Ain Sokhna, Suez, Egypt",
+   "phone": "+20 62 339 0800",
+   "phoneSource": "https://www.bayut.eg/mybayut/en/day-use-in-ain-el-sokhna-prices-hotels-beach-resorts/",
+   "phoneVerified": false,
+   "phoneNote": "as listed by Bayut guide",
+   "source": "https://www.bayut.eg/mybayut/en/day-use-in-ain-el-sokhna-prices-hotels-beach-resorts/ (KM 64 Suez–Zaafarana Road, 5-star; phone +20 62 339 0800; also listed on Expedia/Hotels.com)"
+  },
+  {
+   "id": "svc-a2-somabay-kempinski",
+   "type": "hotel",
+   "city": "سوما باي",
+   "dist": null,
+   "rating": null,
+   "hours": null,
+   "name": {
+    "ar": "فندق كمبينسكي — سوما باي",
+    "en": "Kempinski Hotel Soma Bay"
+   },
+   "lat": null,
+   "lng": null,
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: no result for Soma Bay; one attempt matched Baltschug Kempinski Moscow (wrong country). No coords rather than a wrong point.",
+   "address": "Kempinski Hotel Soma Bay, Soma Bay, Red Sea, Egypt",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number",
+   "source": "https://www.expedia.com/Soma-Bay-Hotels-Luxury-Hotel.0-0-d603068-tLuxuryHotel.Travel-Guide-Filter-Hotels (Kempinski Hotel Soma Bay, 5-star, 9.4/10, 331 reviews — 10-scale, so rating left null)"
+  },
+  {
+   "id": "svc-a2-safaga-menaville",
+   "type": "hotel",
+   "city": "سفاجا",
+   "dist": null,
+   "rating": 4.6,
+   "hours": null,
+   "name": {
+    "ar": "منتجع مينافيل — سفاجا",
+    "en": "Menaville Resort — Safaga"
+   },
+   "lat": 26.7908,
+   "lng": 33.93414,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 100 — Menaville Resort, El Quseir–Safaga Rd, Safaga, Red Sea. Matches official-site coords 26.791035, 33.93431.",
+   "address": "Menaville Resort, 8 km Safaga–Hurghada Touristic Road, Safaga, Red Sea, Egypt",
+   "phone": "+20 2 2362 9099",
+   "phoneSource": "https://menaville-safaga.com/pl/",
+   "phoneVerified": false,
+   "phoneNote": "as listed on official site directory",
+   "source": "https://menaville-safaga.com/pl/ (official site: 4-star resort, Safaga; exact location 26.791035, 33.93431; rating 4.6, 385 reviews; phone +20223629099)"
+  },
+  {
+   "id": "svc-a2-nuweiba-basata",
+   "type": "hotel",
+   "city": "نويبع",
+   "dist": null,
+   "rating": 4.4,
+   "hours": null,
+   "name": {
+    "ar": "نزل بساطة البيئي — نويبع",
+    "en": "Basata Eco-Lodge — Nuweiba"
+   },
+   "lat": 29.2076,
+   "lng": 34.73371,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 99 — Basata Eco Lodge, Taba–Nuweiba Rd, Nuweiba, South Sinai.",
+   "address": "Basata Eco-Lodge, Taba–Nuweiba Road, Nuweiba, South Sinai, Egypt",
+   "phone": "+20 69 350 0480",
+   "phoneSource": "https://theswitchers.eu/wp-content/uploads/2019/06/Egypt_Switchers-Travel-Guide.pdf",
+   "phoneVerified": false,
+   "phoneNote": "as listed in Switchers guide",
+   "source": "https://www.tripadvisor.in/Hotel_Review-g297551-d633513-Reviews-or40-Basata_Eco_Lodge-Nuweiba_South_Sinai_Red_Sea_and_Sinai.html (4.4/5, 69 reviews; Egypt's first eco-lodge, est. 1986; phone +20 693 500 480 per Switchers guide)"
+  },
+  {
+   "id": "svc-a2-marsaalam-wecare",
+   "type": "pharmacy",
+   "city": "مرسى علم",
+   "dist": null,
+   "rating": 4.5,
+   "hours": null,
+   "name": {
+    "ar": "صيدلية وي كير — مرسى علم",
+    "en": "We Care Pharmacy — Marsa Alam"
+   },
+   "lat": null,
+   "lng": null,
+   "coordsVerified": "none",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 64 — Matched a generic pharmacy in Ain Shams, Cairo (wrong city); no Marsa Alam POI found. No coords rather than a wrong point.",
+   "address": "We Care Pharmacy, Marsa Alam, Red Sea, Egypt",
+   "phone": null,
+   "phoneSource": null,
+   "phoneVerified": false,
+   "phoneNote": "no documented number",
+   "source": "https://buy.com.eg/en/directory/browse/red-sea/marsa-alam/c/pharmacies/general-pharmacies (We Care Pharmacy APOTHEKE, Marsa Alam, 4.5 stars, 'serves the residents of Marsa Alam 24/7'; only pharmacy listed for Marsa Alam)"
+  },
+  {
+   "id": "svc-a2-asyut-ezaby",
+   "type": "pharmacy",
+   "city": "أسيوط",
+   "dist": null,
+   "rating": null,
+   "hours": null,
+   "name": {
+    "ar": "صيدلية العزبي — أسيوط",
+    "en": "El Ezaby Pharmacy — Asyut"
+   },
+   "lat": 27.191777,
+   "lng": 31.182311,
+   "coordsVerified": "approximate",
+   "coordsSource": "elezabypharmacy.com place page: exact location 27.191777, 31.182311 (Al Azhar Girls Institute St, Asyut) — map.geocode returned a wrong-city match (Tafahna, Gharbia), so coords are search-level, not geocode-verified.",
+   "address": "El Ezaby Pharmacy, Al Azhar Girls Institute St, beside Mecca Mosque, Asyut, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/reel/2121289751766146/",
+   "phoneVerified": true,
+   "phoneNote": "hotline",
+   "source": "https://elezabypharmacy.com/ (place page: Al Azhar Girls Institute St beside Mecca Mosque, Asyut; exact location 27.191777, 31.182311) + https://buy.com.eg/en/directory/%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%B2%D8%A8%D9%8A-mj8lvf (4.8 stars, Asyut City)"
+  },
+  {
+   "id": "svc-a2-qena-ezaby",
+   "type": "pharmacy",
+   "city": "قنا",
+   "dist": null,
+   "rating": null,
+   "hours": null,
+   "name": {
+    "ar": "صيدلية العزبي — قنا",
+    "en": "El Ezaby Pharmacy — Qena"
+   },
+   "lat": 26.15869,
+   "lng": 32.72244,
+   "coordsVerified": "verified",
+   "coordsSource": "map.geocode: FULL_ADDRESS rel 100 — El Ezaby Pharmacy, Luxor St, Qena.",
+   "address": "El Ezaby Pharmacy, Luxor Street, Qena, Egypt",
+   "phone": "19600",
+   "phoneSource": "https://www.facebook.com/reel/2121289751766146/",
+   "phoneVerified": true,
+   "phoneNote": "hotline",
+   "source": "map.geocode FULL_ADDRESS rel 100 — El Ezaby Pharmacy, Luxor Street, Qena (place-level match)"
   }
  ],
  "categories": [
@@ -42251,6 +44893,58 @@ window.MG_SEED = {
     },
     "nearbyEmpty": {
      "text": "لا توجد خدمات قريبة موثقة الإحداثيات",
+     "status": "approved"
+    },
+    "sgPlaces": {
+     "text": "أماكن",
+     "status": "approved"
+    },
+    "sgServices": {
+     "text": "خدمات",
+     "status": "approved"
+    },
+    "sgGov": {
+     "text": "محافظات",
+     "status": "approved"
+    },
+    "sgTypes": {
+     "text": "الأنواع",
+     "status": "approved"
+    },
+    "sgNoResults": {
+     "text": "لا توجد نتائج مطابقة",
+     "status": "approved"
+    },
+    "sgAllResults": {
+     "text": "عرض كل النتائج",
+     "status": "approved"
+    },
+    "services": {
+     "text": "الخدمات",
+     "status": "approved"
+    },
+    "hospitals": {
+     "text": "مستشفيات",
+     "status": "approved"
+    },
+    "svcType": {
+     "text": "النوع",
+     "status": "approved"
+    },
+    "svcSearchPh": {
+     "text": "ابحث عن خدمة… (اسم أو مدينة)",
+     "status": "approved"
+    },
+    "svcAllTypes": {
+     "text": "كل الأنواع",
+     "status": "approved"
+    },
+    "svcIntro": {
+     "text": "فنادق ومطاعم وصيدليات وسوبر ماركت ومستشفيات في كل محافظات مصر — مع اتصال مباشر واتجاهات.",
+     "status": "approved"
+    },
+    "svcEmpty": {
+     "text": "لا توجد خدمات مطابقة — جرّب تغيير الفلاتر.",
      "status": "approved"
     },
     "featuredBadge": {
@@ -43199,6 +45893,58 @@ window.MG_SEED = {
      "text": "No nearby services with verified coordinates",
      "status": "approved"
     },
+    "sgPlaces": {
+     "text": "Places",
+     "status": "approved"
+    },
+    "sgServices": {
+     "text": "Services",
+     "status": "approved"
+    },
+    "sgGov": {
+     "text": "Governorates",
+     "status": "approved"
+    },
+    "sgTypes": {
+     "text": "Types",
+     "status": "approved"
+    },
+    "sgNoResults": {
+     "text": "No matching results",
+     "status": "approved"
+    },
+    "sgAllResults": {
+     "text": "See all results",
+     "status": "approved"
+    },
+    "services": {
+     "text": "Services",
+     "status": "approved"
+    },
+    "hospitals": {
+     "text": "Hospitals",
+     "status": "approved"
+    },
+    "svcType": {
+     "text": "Type",
+     "status": "approved"
+    },
+    "svcSearchPh": {
+     "text": "Search a service… (name or city)",
+     "status": "approved"
+    },
+    "svcAllTypes": {
+     "text": "All types",
+     "status": "approved"
+    },
+    "svcIntro": {
+     "text": "Hotels, restaurants, pharmacies, supermarkets and hospitals across all of Egypt's governorates — with direct call and directions.",
+     "status": "approved"
+    },
+    "svcEmpty": {
+     "text": "No matching services — try changing the filters.",
+     "status": "approved"
+    },
     "featuredBadge": {
      "text": "Featured ⭐",
      "status": "approved"
@@ -44143,6 +46889,58 @@ window.MG_SEED = {
     },
     "nearbyEmpty": {
      "text": "Aucun service à proximité avec des coordonnées vérifiées",
+     "status": "approved"
+    },
+    "sgPlaces": {
+     "text": "Lieux",
+     "status": "approved"
+    },
+    "sgServices": {
+     "text": "Services",
+     "status": "approved"
+    },
+    "sgGov": {
+     "text": "Gouvernorats",
+     "status": "approved"
+    },
+    "sgTypes": {
+     "text": "Types",
+     "status": "approved"
+    },
+    "sgNoResults": {
+     "text": "Aucun résultat",
+     "status": "approved"
+    },
+    "sgAllResults": {
+     "text": "Voir tous les résultats",
+     "status": "approved"
+    },
+    "services": {
+     "text": "Services",
+     "status": "approved"
+    },
+    "hospitals": {
+     "text": "Hôpitaux",
+     "status": "approved"
+    },
+    "svcType": {
+     "text": "Type",
+     "status": "approved"
+    },
+    "svcSearchPh": {
+     "text": "Rechercher un service… (nom ou ville)",
+     "status": "approved"
+    },
+    "svcAllTypes": {
+     "text": "Tous les types",
+     "status": "approved"
+    },
+    "svcIntro": {
+     "text": "Hôtels, restaurants, pharmacies, supermarchés et hôpitaux dans tous les gouvernorats d'Égypte — avec appel direct et itinéraires.",
+     "status": "approved"
+    },
+    "svcEmpty": {
+     "text": "Aucun service correspondant — essayez de modifier les filtres.",
      "status": "approved"
     },
     "featuredBadge": {
@@ -45091,6 +47889,58 @@ window.MG_SEED = {
      "text": "Keine Dienste in der Nähe mit verifizierten Koordinaten",
      "status": "approved"
     },
+    "sgPlaces": {
+     "text": "Orte",
+     "status": "approved"
+    },
+    "sgServices": {
+     "text": "Dienstleistungen",
+     "status": "approved"
+    },
+    "sgGov": {
+     "text": "Gouvernements",
+     "status": "approved"
+    },
+    "sgTypes": {
+     "text": "Typen",
+     "status": "approved"
+    },
+    "sgNoResults": {
+     "text": "Keine passenden Ergebnisse",
+     "status": "approved"
+    },
+    "sgAllResults": {
+     "text": "Alle Ergebnisse ansehen",
+     "status": "approved"
+    },
+    "services": {
+     "text": "Dienstleistungen",
+     "status": "approved"
+    },
+    "hospitals": {
+     "text": "Krankenhäuser",
+     "status": "approved"
+    },
+    "svcType": {
+     "text": "Typ",
+     "status": "approved"
+    },
+    "svcSearchPh": {
+     "text": "Dienstleistung suchen… (Name oder Stadt)",
+     "status": "approved"
+    },
+    "svcAllTypes": {
+     "text": "Alle Typen",
+     "status": "approved"
+    },
+    "svcIntro": {
+     "text": "Hotels, Restaurants, Apotheken, Supermärkte und Krankenhäuser in allen Gouvernements Ägyptens — mit Direktanruf und Anfahrt.",
+     "status": "approved"
+    },
+    "svcEmpty": {
+     "text": "Keine passenden Dienste — versuchen Sie, die Filter zu ändern.",
+     "status": "approved"
+    },
     "featuredBadge": {
      "text": "Empfohlen ⭐",
      "status": "approved"
@@ -46035,6 +48885,58 @@ window.MG_SEED = {
     },
     "nearbyEmpty": {
      "text": "No hay servicios cercanos con coordenadas verificadas",
+     "status": "approved"
+    },
+    "sgPlaces": {
+     "text": "Lugares",
+     "status": "approved"
+    },
+    "sgServices": {
+     "text": "Servicios",
+     "status": "approved"
+    },
+    "sgGov": {
+     "text": "Gobernaciones",
+     "status": "approved"
+    },
+    "sgTypes": {
+     "text": "Tipos",
+     "status": "approved"
+    },
+    "sgNoResults": {
+     "text": "Sin resultados",
+     "status": "approved"
+    },
+    "sgAllResults": {
+     "text": "Ver todos los resultados",
+     "status": "approved"
+    },
+    "services": {
+     "text": "Servicios",
+     "status": "approved"
+    },
+    "hospitals": {
+     "text": "Hospitales",
+     "status": "approved"
+    },
+    "svcType": {
+     "text": "Tipo",
+     "status": "approved"
+    },
+    "svcSearchPh": {
+     "text": "Buscar un servicio… (nombre o ciudad)",
+     "status": "approved"
+    },
+    "svcAllTypes": {
+     "text": "Todos los tipos",
+     "status": "approved"
+    },
+    "svcIntro": {
+     "text": "Hoteles, restaurantes, farmacias, supermercados y hospitales en todas las gobernaciones de Egipto, con llamada directa e indicaciones.",
+     "status": "approved"
+    },
+    "svcEmpty": {
+     "text": "No hay servicios coincidentes — pruebe a cambiar los filtros.",
      "status": "approved"
     },
     "featuredBadge": {
@@ -46983,6 +49885,58 @@ window.MG_SEED = {
      "text": "Nessun servizio vicino con coordinate verificate",
      "status": "approved"
     },
+    "sgPlaces": {
+     "text": "Luoghi",
+     "status": "approved"
+    },
+    "sgServices": {
+     "text": "Servizi",
+     "status": "approved"
+    },
+    "sgGov": {
+     "text": "Governatorati",
+     "status": "approved"
+    },
+    "sgTypes": {
+     "text": "Tipi",
+     "status": "approved"
+    },
+    "sgNoResults": {
+     "text": "Nessun risultato",
+     "status": "approved"
+    },
+    "sgAllResults": {
+     "text": "Vedi tutti i risultati",
+     "status": "approved"
+    },
+    "services": {
+     "text": "Servizi",
+     "status": "approved"
+    },
+    "hospitals": {
+     "text": "Ospedali",
+     "status": "approved"
+    },
+    "svcType": {
+     "text": "Tipo",
+     "status": "approved"
+    },
+    "svcSearchPh": {
+     "text": "Cerca un servizio… (nome o città)",
+     "status": "approved"
+    },
+    "svcAllTypes": {
+     "text": "Tutti i tipi",
+     "status": "approved"
+    },
+    "svcIntro": {
+     "text": "Hotel, ristoranti, farmacie, supermercati e ospedali in tutti i governatorati d'Egitto — con chiamata diretta e indicazioni stradali.",
+     "status": "approved"
+    },
+    "svcEmpty": {
+     "text": "Nessun servizio corrispondente — prova a cambiare i filtri.",
+     "status": "approved"
+    },
     "featuredBadge": {
      "text": "In evidenza ⭐",
      "status": "approved"
@@ -47927,6 +50881,58 @@ window.MG_SEED = {
     },
     "nearbyEmpty": {
      "text": "Поблизости нет сервисов с проверенными координатами",
+     "status": "approved"
+    },
+    "sgPlaces": {
+     "text": "Места",
+     "status": "approved"
+    },
+    "sgServices": {
+     "text": "Услуги",
+     "status": "approved"
+    },
+    "sgGov": {
+     "text": "Губернаторства",
+     "status": "approved"
+    },
+    "sgTypes": {
+     "text": "Типы",
+     "status": "approved"
+    },
+    "sgNoResults": {
+     "text": "Нет совпадений",
+     "status": "approved"
+    },
+    "sgAllResults": {
+     "text": "Показать все результаты",
+     "status": "approved"
+    },
+    "services": {
+     "text": "Услуги",
+     "status": "approved"
+    },
+    "hospitals": {
+     "text": "Больницы",
+     "status": "approved"
+    },
+    "svcType": {
+     "text": "Тип",
+     "status": "approved"
+    },
+    "svcSearchPh": {
+     "text": "Найти услугу… (название или город)",
+     "status": "approved"
+    },
+    "svcAllTypes": {
+     "text": "Все типы",
+     "status": "approved"
+    },
+    "svcIntro": {
+     "text": "Отели, рестораны, аптеки, супермаркеты и больницы во всех мухафазах Египта — с прямым звонком и маршрутом.",
+     "status": "approved"
+    },
+    "svcEmpty": {
+     "text": "Подходящих услуг нет — попробуйте изменить фильтры.",
      "status": "approved"
     },
     "featuredBadge": {
@@ -48875,6 +51881,58 @@ window.MG_SEED = {
      "text": "附近没有坐标已验证的服务",
      "status": "approved"
     },
+    "sgPlaces": {
+     "text": "地点",
+     "status": "approved"
+    },
+    "sgServices": {
+     "text": "服务",
+     "status": "approved"
+    },
+    "sgGov": {
+     "text": "省份",
+     "status": "approved"
+    },
+    "sgTypes": {
+     "text": "类型",
+     "status": "approved"
+    },
+    "sgNoResults": {
+     "text": "没有匹配的结果",
+     "status": "approved"
+    },
+    "sgAllResults": {
+     "text": "查看全部结果",
+     "status": "approved"
+    },
+    "services": {
+     "text": "服务",
+     "status": "approved"
+    },
+    "hospitals": {
+     "text": "医院",
+     "status": "approved"
+    },
+    "svcType": {
+     "text": "类型",
+     "status": "approved"
+    },
+    "svcSearchPh": {
+     "text": "搜索服务…（名称或城市）",
+     "status": "approved"
+    },
+    "svcAllTypes": {
+     "text": "全部类型",
+     "status": "approved"
+    },
+    "svcIntro": {
+     "text": "酒店、餐厅、药店、超市和医院遍布埃及各省——可直接致电并导航。",
+     "status": "approved"
+    },
+    "svcEmpty": {
+     "text": "没有匹配的服务——请尝试更改筛选条件。",
+     "status": "approved"
+    },
     "featuredBadge": {
      "text": "精选 ⭐",
      "status": "approved"
@@ -49819,6 +52877,58 @@ window.MG_SEED = {
     },
     "nearbyEmpty": {
      "text": "座標が確認済みの近くのサービスはありません",
+     "status": "approved"
+    },
+    "sgPlaces": {
+     "text": "場所",
+     "status": "approved"
+    },
+    "sgServices": {
+     "text": "サービス",
+     "status": "approved"
+    },
+    "sgGov": {
+     "text": "県",
+     "status": "approved"
+    },
+    "sgTypes": {
+     "text": "種類",
+     "status": "approved"
+    },
+    "sgNoResults": {
+     "text": "一致する結果がありません",
+     "status": "approved"
+    },
+    "sgAllResults": {
+     "text": "すべての結果を表示",
+     "status": "approved"
+    },
+    "services": {
+     "text": "サービス",
+     "status": "approved"
+    },
+    "hospitals": {
+     "text": "病院",
+     "status": "approved"
+    },
+    "svcType": {
+     "text": "種類",
+     "status": "approved"
+    },
+    "svcSearchPh": {
+     "text": "サービスを検索…（名前または都市）",
+     "status": "approved"
+    },
+    "svcAllTypes": {
+     "text": "すべての種類",
+     "status": "approved"
+    },
+    "svcIntro": {
+     "text": "エジプト全県のホテル、レストラン、薬局、スーパーマーケット、病院——直接通話と道案内付き。",
+     "status": "approved"
+    },
+    "svcEmpty": {
+     "text": "一致するサービスがありません——フィルターを変更してみてください。",
      "status": "approved"
     },
     "featuredBadge": {
@@ -50767,6 +53877,58 @@ window.MG_SEED = {
      "text": "Koordinatları doğrulanmış yakında hizmet yok",
      "status": "approved"
     },
+    "sgPlaces": {
+     "text": "Yerler",
+     "status": "approved"
+    },
+    "sgServices": {
+     "text": "Hizmetler",
+     "status": "approved"
+    },
+    "sgGov": {
+     "text": "Valilikler",
+     "status": "approved"
+    },
+    "sgTypes": {
+     "text": "Türler",
+     "status": "approved"
+    },
+    "sgNoResults": {
+     "text": "Eşleşen sonuç yok",
+     "status": "approved"
+    },
+    "sgAllResults": {
+     "text": "Tüm sonuçları gör",
+     "status": "approved"
+    },
+    "services": {
+     "text": "Hizmetler",
+     "status": "approved"
+    },
+    "hospitals": {
+     "text": "Hastaneler",
+     "status": "approved"
+    },
+    "svcType": {
+     "text": "Tür",
+     "status": "approved"
+    },
+    "svcSearchPh": {
+     "text": "Hizmet arayın… (ad veya şehir)",
+     "status": "approved"
+    },
+    "svcAllTypes": {
+     "text": "Tüm türler",
+     "status": "approved"
+    },
+    "svcIntro": {
+     "text": "Mısır'ın tüm illerinde oteller, restoranlar, eczaneler, süpermarketler ve hastaneler — doğrudan arama ve yol tarifiyle.",
+     "status": "approved"
+    },
+    "svcEmpty": {
+     "text": "Eşleşen hizmet yok — filtreleri değiştirmeyi deneyin.",
+     "status": "approved"
+    },
     "featuredBadge": {
      "text": "Öne çıkan ⭐",
      "status": "approved"
@@ -51711,6 +54873,58 @@ window.MG_SEED = {
     },
     "nearbyEmpty": {
      "text": "Não há serviços próximos com coordenadas verificadas",
+     "status": "approved"
+    },
+    "sgPlaces": {
+     "text": "Locais",
+     "status": "approved"
+    },
+    "sgServices": {
+     "text": "Serviços",
+     "status": "approved"
+    },
+    "sgGov": {
+     "text": "Províncias",
+     "status": "approved"
+    },
+    "sgTypes": {
+     "text": "Tipos",
+     "status": "approved"
+    },
+    "sgNoResults": {
+     "text": "Sem resultados",
+     "status": "approved"
+    },
+    "sgAllResults": {
+     "text": "Ver todos os resultados",
+     "status": "approved"
+    },
+    "services": {
+     "text": "Serviços",
+     "status": "approved"
+    },
+    "hospitals": {
+     "text": "Hospitais",
+     "status": "approved"
+    },
+    "svcType": {
+     "text": "Tipo",
+     "status": "approved"
+    },
+    "svcSearchPh": {
+     "text": "Pesquisar um serviço… (nome ou cidade)",
+     "status": "approved"
+    },
+    "svcAllTypes": {
+     "text": "Todos os tipos",
+     "status": "approved"
+    },
+    "svcIntro": {
+     "text": "Hotéis, restaurantes, farmácias, supermercados e hospitais em todas as províncias do Egito — com chamada direta e direções.",
+     "status": "approved"
+    },
+    "svcEmpty": {
+     "text": "Nenhum serviço correspondente — tente alterar os filtros.",
      "status": "approved"
     },
     "featuredBadge": {

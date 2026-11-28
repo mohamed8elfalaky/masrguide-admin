@@ -187,7 +187,7 @@ navRequests:{ar:'طلبات الحجز',en:'Booking requests'},
   errBadCat:{ar:'قسم غير معروف',en:'Unknown category'}, errBadPrice:{ar:'سعر غير صحيح',en:'Invalid price'},
   errBadCoords:{ar:'إحداثيات خارج مصر',en:'Coordinates outside Egypt'}, errBadRating:{ar:'تقييم غير صحيح (0–5)',en:'Invalid rating (0–5)'},
   type:{ar:'النوع',en:'Type'}, restaurant:{ar:'مطعم',en:'Restaurant'}, market:{ar:'سوبر ماركت',en:'Supermarket'},
-  pharmacy:{ar:'صيدلية',en:'Pharmacy'}, hotel:{ar:'فندق',en:'Hotel'}, dist:{ar:'المسافة',en:'Distance'},
+  pharmacy:{ar:'صيدلية',en:'Pharmacy'}, hotel:{ar:'فندق',en:'Hotel'}, hospital:{ar:'مستشفى',en:'Hospital'}, governorate:{ar:'المحافظة',en:'Governorate'}, dist:{ar:'المسافة',en:'Distance'},
   partnerType:{ar:'نوع الشريك',en:'Partner type'}, contact:{ar:'التواصل',en:'Contact'}, link:{ar:'الرابط',en:'Link'},
   title:{ar:'العنوان',en:'Title'}, text:{ar:'النص',en:'Text'}, imageUrl:{ar:'رابط الصورة',en:'Image URL'},
   videoUrl:{ar:'رابط الفيديو (mp4 / YouTube)',en:'Video URL (mp4 / YouTube)'},
@@ -1893,7 +1893,7 @@ function exportPlacesCSV(){
 }
 
 function exportServicesCSV(){
-  var headers = ['id','type','city','name_ar','name_en','rating','dist','hours_ar','hours_en','lat','lng','coordsVerified','coordsSource','address','mapsLink','phone','phoneSource','phoneVerified','phoneNote','listingLevel','listingPrice','listingStartDate'];
+  var headers = ['id','type','city','gov_ar','gov_en','name_ar','name_en','rating','dist','hours_ar','hours_en','lat','lng','coordsVerified','coordsSource','address','mapsLink','phone','phoneSource','phoneVerified','phoneNote','listingLevel','listingPrice','listingStartDate','source'];
   function q(v){
     v = v == null ? '' : String(v);
     return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
@@ -1901,6 +1901,7 @@ function exportServicesCSV(){
   var lines = [headers.join(',')];
   D.services.forEach(function(s){
     var row = { id:s.id, type:s.type, city:s.city,
+      gov_ar:s.gov&&s.gov.ar, gov_en:s.gov&&s.gov.en,
       name_ar:s.name&&s.name.ar, name_en:s.name&&s.name.en, rating:s.rating, dist:s.dist,
       hours_ar:s.hours&&s.hours.ar, hours_en:s.hours&&s.hours.en,
       lat:s.lat, lng:s.lng, coordsVerified:s.coordsVerified||'', coordsSource:s.coordsSource||'',
@@ -1908,14 +1909,14 @@ function exportServicesCSV(){
       phone:s.phone||'', phoneSource:s.phoneSource||'',
       phoneVerified:(s.phoneVerified===true?'true':s.phoneVerified===false?'false':''),
       phoneNote:s.phoneNote||'',
-      listingLevel:s.listingLevel||'free', listingPrice:(s.listingPrice == null ? '' : s.listingPrice), listingStartDate:s.listingStartDate||'' };
+      listingLevel:s.listingLevel||'free', listingPrice:(s.listingPrice == null ? '' : s.listingPrice), listingStartDate:s.listingStartDate||'', source:s.source||'' };
     lines.push(headers.map(function(h){ return q(row[h]); }).join(','));
   });
   download('masrguide-services.csv', '\ufeff' + lines.join('\n'), 'text/csv;charset=utf-8');
 }
 
 function downloadServicesTemplate(){
-  var headers = ['id','type','city','name_ar','name_en','rating','dist','hours_ar','hours_en','lat','lng','coordsVerified','coordsSource','address','mapsLink','phone','phoneSource','phoneVerified','phoneNote','listingLevel','listingPrice','listingStartDate'];
+  var headers = ['id','type','city','gov_ar','gov_en','name_ar','name_en','rating','dist','hours_ar','hours_en','lat','lng','coordsVerified','coordsSource','address','mapsLink','phone','phoneSource','phoneVerified','phoneNote','listingLevel','listingPrice','listingStartDate','source'];
   var ex = 'svc-c9,hotel,القاهرة,فندق فورسيزونز نايل بلازا,Four Seasons Hotel Cairo at Nile Plaza,4.8,600 م,,,,,verified,map.geocode,,,+20 2 2791 7000,https://www.fourseasons.com/caironp/,true,branch,free,,';
   download('masrguide-services-template.csv', '\ufeff' + headers.join(',') + '\n' + ex + '\n', 'text/csv;charset=utf-8');
 }
@@ -2109,8 +2110,9 @@ function renderServices(){
     columns: [
       {label: T('placeId'), render: function(s){ return '<span dir="ltr">'+esc(s.id)+'</span>'; }},
       {label: T('name'), render: function(s){ return esc(L(s.name)); }},
-      {label: T('type'), render: function(s){ return esc(s.type||''); }},
+      {label: T('type'), render: function(s){ return esc(T(s.type)||s.type||''); }},
       {label: T('city'), render: function(s){ return esc(s.city||''); }},
+      {label: T('governorate'), render: function(s){ return esc((s.gov && L(s.gov)) || ''); }},
       {label: T('rating'), render: function(s){ return s.rating == null ? '—' : esc(String(s.rating)); }},
       {label: T('coordsVerified'), render: function(s){ return s.coordsVerified === 'verified' ? '✓ '+esc(T('verified')) : (s.coordsVerified === 'approximate' ? '≈ '+esc(T('approximate')) : '—'); }},
       {label: T('phone'), render: function(s){ return s.phone ? '<span dir="ltr">'+esc(s.phone)+'</span>' + (s.phoneVerified ? ' ✓' : ' ⚠') : '—'; }},
@@ -2120,8 +2122,9 @@ function renderServices(){
       {k:'id', label:T('placeId')},
       {k:'type', label:T('type'), type:'select', options:[
         {v:'restaurant', l:T('restaurant')}, {v:'market', l:T('market')},
-        {v:'pharmacy', l:T('pharmacy')}, {v:'hotel', l:T('hotel')}]},
-      {k:'city', label:T('city')}, {k:'name', label:T('name'), type:'bi'},
+        {v:'pharmacy', l:T('pharmacy')}, {v:'hotel', l:T('hotel')},
+        {v:'hospital', l:T('hospital')}]},
+      {k:'city', label:T('city')}, {k:'gov', label:T('governorate'), type:'bi'}, {k:'name', label:T('name'), type:'bi'},
       {k:'rating', label:T('rating'), type:'number'}, {k:'dist', label:T('dist')},
       {k:'hours', label:T('hours'), type:'bi'},
       {k:'lat', label:T('lat'), type:'number'}, {k:'lng', label:T('lng'), type:'number'},
@@ -2956,7 +2959,7 @@ function validateServiceRow(r, existingIds, fileIds){
   var errs = [];
   if(!r.id) errs.push(T('errMissingId'));
   if(r.id && fileIds.has(r.id)) errs.push(T('errDupId'));
-  if(r.type && ['restaurant', 'market', 'pharmacy', 'hotel'].indexOf(String(r.type).trim()) < 0) errs.push(T('errBadType'));
+  if(r.type && ['restaurant', 'market', 'pharmacy', 'hotel', 'hospital'].indexOf(String(r.type).trim()) < 0) errs.push(T('errBadType'));
   if(r.rating !== '' && r.rating != null && (isNaN(Number(r.rating)) || Number(r.rating) < 0 || Number(r.rating) > 5)) errs.push(T('errBadRating'));
   if(r.lat !== '' && r.lat != null && (isNaN(Number(r.lat)) || Number(r.lat) < 22 || Number(r.lat) > 31.7)) errs.push(T('errBadCoords') + ': lat');
   if(r.lng !== '' && r.lng != null && (isNaN(Number(r.lng)) || Number(r.lng) < 25 || Number(r.lng) > 36)) errs.push(T('errBadCoords') + ': lng');
@@ -2975,6 +2978,7 @@ function rowToService(r){
   var start = String(r.listingStartDate || '').trim();
   return {
     id: String(r.id || '').trim(), type: r.type || 'restaurant', city: r.city || '',
+    gov: (r.gov_ar || r.gov_en) ? bi(r.gov_ar, r.gov_en) : (r.gov || null), source: r.source || '',
     name: bi(r.name_ar, r.name_en), rating: num(r.rating), dist: r.dist || '',
     hours: bi(r.hours_ar, r.hours_en),
     lat: num(r.lat), lng: num(r.lng),
@@ -3026,12 +3030,12 @@ function bindServiceImport(){
   var tplCsv = $('#btn-svc-tpl-csv');
   if(!tplCsv) return;
   tplCsv.onclick = function(){
-    var header = 'id,type,city,name_ar,name_en,rating,dist,hours_ar,hours_en,lat,lng,coordsVerified,coordsSource,address,mapsLink,phone,phoneSource,phoneVerified,phoneNote,listingLevel,listingPrice,listingStartDate';
+    var header = 'id,type,city,gov_ar,gov_en,name_ar,name_en,rating,dist,hours_ar,hours_en,lat,lng,coordsVerified,coordsSource,address,mapsLink,phone,phoneSource,phoneVerified,phoneNote,listingLevel,listingPrice,listingStartDate,source';
     var ex = 'svc-cairo-1,restaurant,القاهرة,مطعم النيل,Nile Restaurant,4.5,0.5 كم,يومياً 9 ص – 11 م,Daily 9 AM – 11 PM,30.0444,31.2357,verified,map.geocode,كورنيش النيل,,,,,,free,,';
     download('masrguide-services-template.csv', '\ufeff' + header + '\n' + ex + '\n', 'text/csv;charset=utf-8');
   };
   $('#btn-svc-tpl-json').onclick = function(){
-    download('masrguide-services-template.json', JSON.stringify([{id:'svc-cairo-1', type:'restaurant', city:'القاهرة', name_ar:'مطعم النيل', name_en:'Nile Restaurant', rating:4.5, dist:'0.5 كم', hours_ar:'يومياً 9 ص – 11 م', hours_en:'Daily 9 AM – 11 PM', lat:30.0444, lng:31.2357, coordsVerified:'verified', coordsSource:'map.geocode', address:'كورنيش النيل', mapsLink:'', phone:'', phoneSource:'', phoneVerified:null, phoneNote:'', listingLevel:'free', listingPrice:null, listingStartDate:null}], null, 1), 'application/json');
+    download('masrguide-services-template.json', JSON.stringify([{id:'svc-cairo-1', type:'restaurant', city:'القاهرة', gov_ar:'القاهرة', gov_en:'Cairo', name_ar:'مطعم النيل', name_en:'Nile Restaurant', rating:4.5, dist:'0.5 كم', hours_ar:'يومياً 9 ص – 11 م', hours_en:'Daily 9 AM – 11 PM', lat:30.0444, lng:31.2357, coordsVerified:'verified', coordsSource:'map.geocode', address:'كورنيش النيل', mapsLink:'', phone:'', phoneSource:'', phoneVerified:null, phoneNote:'', listingLevel:'free', listingPrice:null, listingStartDate:null, source:''}], null, 1), 'application/json');
   };
   $('#btn-svc-exp-csv').onclick = function(){ exportServicesCSV(); };
   var fileInput = $('#imp-svc-file');
