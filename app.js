@@ -1036,6 +1036,11 @@ function noteLoginFail(){
 var DEBUG_STEPS = (typeof location !== 'undefined' && /[?&]debug=1/.test(location.search));
 function debugLog(line){
   try{ console.log('[mg-login] ' + line); }catch(e){}
+  try{
+    window.MG_LOGIN_LOG = window.MG_LOGIN_LOG || [];
+    window.MG_LOGIN_LOG.push(line);
+    if(window.MG_LOGIN_LOG.length > 100) window.MG_LOGIN_LOG.shift();
+  }catch(e){}
   if(!DEBUG_STEPS) return;
   var p = document.getElementById('debug-panel');
   if(p){ p.hidden = false; var d = document.createElement('div'); d.textContent = line; p.appendChild(d); }
@@ -1123,19 +1128,48 @@ function afterLoginSuccess(user, res){
     .then(function(){ return runStep(4, 'Audit', T('loginStepAudit'), function(){ writeAudit('auth.login', 'mg_admins/' + user.uid, null, {email:user.email, role:res.role}); }); })
     .then(function(){
       showStep(5, 'Open');
-      enterApp(); armIdleTimer();
-      if(failedStep) showDbBanner(failedStep.label);
-      debugLog('login done in ' + (Date.now() - t0) + 'ms; serverOk=' + dataOk + '; failedStep=' + (failedStep ? failedStep.label : 'none'));
-      if(!dataOk){
-        // Background retry of the server load (does not block anything).
-        setTimeout(function(){
-          loadAll().then(function(){
-            if(S.user){ hideDbBanner(); renderSection(S.sec); }
-          });
-        }, 5000);
+      // Watchdog: if the app view is still not visible 6s after step 5
+      // started, print the stuck step on screen (red) with the last 5
+      // debug lines + the code, instead of hanging silently.
+      var wd = setTimeout(function(){
+        var lv = document.getElementById('login-view');
+        if(lv && !lv.hidden){
+          var lines = (window.MG_LOGIN_LOG || []).slice(-5).join('\n');
+          var m = document.getElementById('login-msg');
+          if(m) showMsg(m, 'تعذّر فتح لوحة الإدارة — الكود enterapp-timeout\n' + lines, 'err');
+          debugLog('WATCHDOG: login-view still visible 6s after step 5 — code enterapp-timeout');
+        }
+      }, 6000);
+      try{
+        enterApp();
+      }catch(e){
+        debugLog('enterApp ERROR: ' + (e && e.message));
+        // Force the entered state so the panel still appears even if a
+        // render step inside enterApp threw.
+        try{
+          var lv2 = document.getElementById('login-view'); if(lv2) lv2.hidden = true;
+          var av2 = document.getElementById('app-view'); if(av2) av2.hidden = false;
+        }catch(e2){}
       }
-      // Auto-seed ONLY after a clearly successful connection — never blocks login.
-      if(dataOk) return maybeAutoSeed();
+      var av = document.getElementById('app-view');
+      if(av && !av.hidden) clearTimeout(wd);
+      armIdleTimer();
+      if(failedStep) showDbBanner(failedStep.label);
+      debugLog('enterApp done; login-view hidden=' + (document.getElementById('login-view') || {}).hidden + '; app-view hidden=' + (av || {}).hidden);
+      debugLog('login done in ' + (Date.now() - t0) + 'ms; serverOk=' + dataOk + '; failedStep=' + (failedStep ? failedStep.label : 'none'));
+      // Defer everything else to the next task so the browser paints
+      // the app view FIRST (step 5 was stuck on a busy main thread).
+      setTimeout(function(){
+        if(!dataOk){
+          setTimeout(function(){
+            loadAll().then(function(){
+              if(S.user){ hideDbBanner(); renderSection(S.sec); }
+            });
+          }, 5000);
+        }
+        // Auto-seed ONLY after a clearly successful connection — never blocks login.
+        if(dataOk) maybeAutoSeed();
+      }, 0);
       return Promise.resolve();
     })
     .catch(function(err){ S.enteredUid = null; throw err; });
@@ -3908,6 +3942,7 @@ function boot(){
     loadAll().then(function(){ enterApp(); });
     return;
   }
+  if(DEBUG_STEPS){ var dp = document.getElementById('debug-panel'); if(dp) dp.hidden = false; debugLog('boot: ?debug=1 — step log visible'); }
   setConnStatus('checking');
   // If the Firebase SDK imports (gstatic) hang, do not leave the status
   // stuck on "connecting" forever: after 10s report offline. If the
