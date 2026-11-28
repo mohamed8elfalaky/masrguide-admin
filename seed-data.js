@@ -3133,8 +3133,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM – 5 PM"
    },
    "id": "manial-palace",
-   "lat": 30.0289,
-   "lng": 31.225,
+   "lat": 30.0274248,
+   "lng": 31.2290519,
    "name": {
     "ar": "قصر الأمير عمرو إبراهيم (قصر المنيل)",
     "en": "Manial Palace (Prince Amr Ibrahim Palace)"
@@ -3182,7 +3182,7 @@ window.MG_SEED = {
    ],
    "img": "https://live.staticflickr.com/65535/47859629452_78dafb1026_b.jpg",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/25011349 'Manial Palace and Museum' 0.423 km"
+   "coordsSource": "osm:way/25011349 'Manial Palace and Museum' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -3207,8 +3207,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM – 5 PM"
    },
    "id": "bayt-suhaymi",
-   "lat": 30.0497,
-   "lng": 31.2614,
+   "lat": 30.0523622,
+   "lng": 31.2624699,
    "name": {
     "ar": "بيت السحيمي",
     "en": "Bayt al-Suhaymi"
@@ -3268,7 +3268,7 @@ window.MG_SEED = {
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/4/4f/El_Cairo%2C_Bayt_al-Suhaymi_1999_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "coordsVerified": "verified",
-   "coordsSource": "osm:relation/16794597 'Bayt Al-Suhaymi' 0.313 km"
+   "coordsSource": "osm:relation/16794597 'Bayt Al-Suhaymi' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -3293,8 +3293,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM – 5 PM"
    },
    "id": "islamic-art-museum",
-   "lat": 30.0443,
-   "lng": 31.2566,
+   "lat": 30.0447885,
+   "lng": 31.2527319,
    "name": {
     "ar": "متحف الفن الإسلامي",
     "en": "Museum of Islamic Art"
@@ -3362,7 +3362,7 @@ window.MG_SEED = {
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/6/64/Museum_of_Islamic_Art%2C_Cairo_%E2%80%93_International_Museum_Day_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/46579853 'Museum of Islamic Art' 0.376 km"
+   "coordsSource": "osm:way/46579853 'Museum of Islamic Art' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -3529,8 +3529,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Saqqara%2C_Pyramid_of_Djoser_and_nearby_tombs%2C_Pictures%2C_photo_6_of_8_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV87_002.jpg/1280px-Saqqara%2C_Pyramid_of_Djoser_and_nearby_tombs%2C_Pictures%2C_photo_6_of_8_-_Archivio_fotografico_Museo_Egizio%2C_Turin_INV87_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:node/331877485 'Saqqara' 2.598 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/33909574 'Pyramid of Djoser' (هرم زوسر المدرج)"
   },
   {
    "cat": "cultural",
@@ -3616,7 +3616,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Memphis%2C_Ramses_II%2C_Ancient_Egypt.jpg/1280px-Memphis%2C_Ramses_II%2C_Ancient_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/653703867 'Memphis' 0.939 km"
+   "coordsSource": "osm:way/653703866 'Mit Rahina Museum' 0.120 km"
   },
   {
    "cat": "cultural",
@@ -3641,8 +3641,8 @@ window.MG_SEED = {
     "en": "Daily 8 AM – 4 PM"
    },
    "id": "dahshur",
-   "lat": 29.8089,
-   "lng": 31.2094,
+   "lat": 29.7995443437,
+   "lng": 31.2152886601,
    "name": {
     "ar": "دهشور — الهرم المنحني والهرم الأحمر",
     "en": "Dahshur — Bent Pyramid and Red Pyramid"
@@ -3690,7 +3690,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Miscellanea%2C_Dahshur%2C_The_Bent_Pyramid%2C_1870%2C_photo_1_of_1_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_009.jpg/1280px-Miscellanea%2C_Dahshur%2C_The_Bent_Pyramid%2C_1870%2C_photo_1_of_1_-_Archivio_fotografico_Museo_Egizio%2C_Turin_Album1_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/868233671 'Dahshur' 1.134 km"
+   "coordsSource": "Wikidata Q3874150 coordinates (Necropolis of Dahshur)"
   },
   {
    "cat": "cultural",
@@ -3863,8 +3863,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM – 5 PM"
    },
    "id": "royal-carriages-museum",
-   "lat": 30.0587,
-   "lng": 31.2397,
+   "lat": 30.0556677,
+   "lng": 31.2311136,
    "name": {
     "ar": "متحف المركبات الملكية",
     "en": "Royal Carriages Museum"
@@ -3912,7 +3912,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9.jpg/1280px-%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/97937687 'Royal Carriages Museum' 0.893 km"
+   "coordsSource": "osm:way/97937687 'Royal Carriages Museum' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -4388,8 +4388,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "al-hakim-mosque",
-   "lat": 30.0499,
-   "lng": 31.2636,
+   "lat": 30.0545103,
+   "lng": 31.2643423,
    "name": {
     "ar": "الجامع الحاكم بأمر الله",
     "en": "Al-Hakim Mosque"
@@ -4437,7 +4437,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Mosque_of_Sultan_al-Hakim%2C_Cairo_-_MET_DP-13897-115.jpg/1280px-Mosque_of_Sultan_al-Hakim%2C_Cairo_-_MET_DP-13897-115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:relation/445498 'Mosque Al HakIm Bi Amr Allah' 0.518 km"
+   "coordsSource": "osm:relation/445498 'Mosque Al HakIm Bi Amr Allah' 0.000 km"
   },
   {
    "cat": "religious",
@@ -4905,8 +4905,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "al-aqmar-mosque",
-   "lat": 30.0489,
-   "lng": 31.2606,
+   "lat": 30.0515586,
+   "lng": 31.2620194,
    "name": {
     "ar": "الجامع الأقمر",
     "en": "Al-Aqmar Mosque"
@@ -4977,7 +4977,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Al-Aqmar_Mosque_-_entrance_and_minaret_Cairo_Egypt.jpg/1280px-Al-Aqmar_Mosque_-_entrance_and_minaret_Cairo_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/34204833 'Al-Aqmar Mosque' 0.326 km"
+   "coordsSource": "osm:way/34204833 'Al-Aqmar Mosque' 0.000 km"
   },
   {
    "cat": "entertainment",
@@ -5244,8 +5244,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "aquarium-grotto-garden",
-   "lat": 30.0431,
-   "lng": 31.2193,
+   "lat": 30.0565065,
+   "lng": 31.2188647,
    "name": {
     "ar": "حديقة الأسماك (الكهف)",
     "en": "Aquarium Grotto Garden"
@@ -5313,7 +5313,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Aquarium_Grotto_Garden%2C_Zamalek%2C_Cairo%2C_Egypt._02.jpg/1280px-Aquarium_Grotto_Garden%2C_Zamalek%2C_Cairo%2C_Egypt._02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/24986650 'Aquarium Grotto Garden' 1.491 km"
+   "coordsSource": "osm:way/24986650 'Aquarium Grotto Garden' 0.000 km"
   },
   {
    "cat": "entertainment",
@@ -5584,8 +5584,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "el-sawy-culturewheel",
-   "lat": 30.0458,
-   "lng": 31.2195,
+   "lat": 30.0620392,
+   "lng": 31.2168248,
    "name": {
     "ar": "ساقية الصاوي",
     "en": "El Sawy Culturewheel"
@@ -5656,7 +5656,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/ZamalekSawyCultureWheel.jpg/1280px-ZamalekSawyCultureWheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/14189015564 'El Sawy Culture Wheel' 1.824 km"
+   "coordsSource": "osm:node/14189015564 'El Sawy Culture Wheel' (ساقية الصاوي)"
   },
   {
    "cat": "entertainment",
@@ -5767,8 +5767,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "japanese-garden-helwan",
-   "lat": 29.8408,
-   "lng": 31.3239,
+   "lat": 29.8488432,
+   "lng": 31.3403756,
    "name": {
     "ar": "الحديقة اليابانية بحلوان",
     "en": "Japanese Garden, Helwan"
@@ -5839,7 +5839,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/A_Japanese_garden_scene_from_a_chickee_in_Keitaku-en.jpg/1280px-A_Japanese_garden_scene_from_a_chickee_in_Keitaku-en.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/29222649 'Japanese Garden' 1.823 km"
+   "coordsSource": "osm:way/29222649 'Japanese Garden' 0.000 km"
   },
   {
    "cat": "entertainment",
@@ -5864,8 +5864,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "merryland-park",
-   "lat": 30.0922,
-   "lng": 31.3169,
+   "lat": 30.0980255,
+   "lng": 31.3190114,
    "name": {
     "ar": "حديقة الميريلاند",
     "en": "Merryland Park"
@@ -5925,7 +5925,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Eric_Tweedale_Stadium%2C_Merrylands_-_Construction_%282021%29.jpg/1280px-Eric_Tweedale_Stadium%2C_Merrylands_-_Construction_%282021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/24598631 'Heliopolis Merryland Park' 0.679 km"
+   "coordsSource": "osm:way/24598631 'Heliopolis Merryland Park' 0.000 km"
   },
   {
    "cat": "sports",
@@ -5950,8 +5950,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "wadi-degla-protectorate",
-   "lat": 29.9942,
-   "lng": 31.3247,
+   "lat": 29.9393966,
+   "lng": 31.3939977,
    "name": {
     "ar": "محمية وادي دجلة",
     "en": "Wadi Degla Protectorate"
@@ -6018,8 +6018,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/ISS067-E-153833_-_View_of_Egypt_-_Cairo_-_Jabal_al_Muqattam_%28Mukattam_Hills%29_-_Mokattam_-_Nile_-_Gazirat_ad-Dahab_-_Manial_Shiha_-_Tomouh_-_El_Maadi_El_Gadida_-_Tura_-_Marble_Quarries_-_Wadi_Degla_%28cropped%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:way/773773382 'Wadi Degla Protectorate Area' 9.039 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/773773382 'Wadi Degla Protectorate Area' 0.000 km"
   },
   {
    "cat": "sports",
@@ -6945,8 +6945,8 @@ window.MG_SEED = {
      "Avenue of Sphinxes"
     ]
    },
-   "lat": 25.7114,
-   "lng": 32.6407,
+   "lat": 25.708055555556,
+   "lng": 32.644444444444,
    "photoQuery": "Mummification Museum Luxor",
    "source": "https://en.wikipedia.org/wiki/Mummification_Museum",
    "featured": false,
@@ -6987,7 +6987,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mummification_Tool%2C_Luxor_Governate%2C_Egypt.jpg/1280px-Mummification_Tool%2C_Luxor_Governate%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/13467828633 'Mummification Museum' 0.978 km"
+   "coordsSource": "Wikidata Q3330049 coordinates (Wikipedia, Mummification Museum, Luxor)"
   },
   {
    "id": "valley-of-the-queens",
@@ -7307,8 +7307,8 @@ window.MG_SEED = {
      "Luxor Museum"
     ]
    },
-   "lat": 25.705,
-   "lng": 32.642,
+   "lat": 25.707133,
+   "lng": 32.6472356,
    "photoQuery": "Avenue of Sphinxes Luxor",
    "source": "https://en.wikipedia.org/wiki/Avenue_of_Sphinxes",
    "featured": false,
@@ -7326,7 +7326,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Star_Lore_Of_All_Ages_%281911%29%2C_0103%2C_Avenue_of_Ram-headed_Sphinxes%2C_Karnak.png/1280px-Star_Lore_Of_All_Ages_%281911%29%2C_0103%2C_Avenue_of_Ram-headed_Sphinxes%2C_Karnak.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/90384477 'Avenue of Sphinxes' 0.576 km"
+   "coordsSource": "osm:way/90384477 'Avenue of Sphinxes' 0.000 km"
   },
   {
    "id": "esna-temple-khnum",
@@ -7985,8 +7985,8 @@ window.MG_SEED = {
      "High Dam"
     ]
    },
-   "lat": 24.0792,
-   "lng": 32.8986,
+   "lat": 24.0769125,
+   "lng": 32.8954118,
    "photoQuery": "Unfinished Obelisk Aswan",
    "source": "https://egymonuments.gov.eg/monuments/the-unfinished-obelisk/",
    "featured": false,
@@ -8004,7 +8004,7 @@ window.MG_SEED = {
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/4/4e/The_Unfinished_Obelisk%2C_Aswan%2C_AG%2C_EGY_%2848027107416%29.jpg",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/243566979 'Unfinished obelisk' 0.412 km"
+   "coordsSource": "osm:way/243566979 'Unfinished obelisk' 0.000 km"
   },
   {
    "id": "nubian-museum",
@@ -8059,8 +8059,8 @@ window.MG_SEED = {
      "Aswan Corniche"
     ]
    },
-   "lat": 24.0794,
-   "lng": 32.8939,
+   "lat": 24.0794855,
+   "lng": 32.8891534,
    "photoQuery": "Nubian Museum Aswan",
    "source": "https://egymonuments.gov.eg/en/museums/nubia-museum",
    "featured": false,
@@ -8078,7 +8078,7 @@ window.MG_SEED = {
    ],
    "img": "https://live.staticflickr.com/65535/48025433257_592aa5dcfd_b.jpg",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/1128059224 'Nubian Museum' 0.482 km"
+   "coordsSource": "osm:way/1128059224 'Nubian Museum' 0.000 km"
   },
   {
    "id": "elephantine-island",
@@ -8133,8 +8133,8 @@ window.MG_SEED = {
      "Nubian Village"
     ]
    },
-   "lat": 24.0858,
-   "lng": 32.8897,
+   "lat": 24.0910553,
+   "lng": 32.890111,
    "photoQuery": "Elephantine Island Aswan",
    "source": "https://en.wikipedia.org/wiki/Elephantine_Island",
    "featured": false,
@@ -8172,7 +8172,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Elephantine_Island%2C_Aswan%2C_AG%2C_EGY_%2848025587842%29.jpg/1280px-Elephantine_Island%2C_Aswan%2C_AG%2C_EGY_%2848025587842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/5772018 'Elephantine Island' 0.586 km"
+   "coordsSource": "osm:way/5772018 'Elephantine Island' 0.000 km"
   },
   {
    "id": "kitchener-island",
@@ -8227,8 +8227,8 @@ window.MG_SEED = {
      "Aswan Corniche"
     ]
    },
-   "lat": 24.0925,
-   "lng": 32.8836,
+   "lat": 24.0937631,
+   "lng": 32.8868457,
    "photoQuery": "Kitchener Island Aswan botanical garden",
    "source": "https://en.wikipedia.org/wiki/Kitchener_Island",
    "featured": false,
@@ -8301,8 +8301,8 @@ window.MG_SEED = {
      "Philae Temple"
     ]
    },
-   "lat": 24.0533,
-   "lng": 32.8833,
+   "lat": 24.0576824,
+   "lng": 32.860194,
    "photoQuery": "Gharb Soheil Nubian village Aswan",
    "source": "https://ar.wikipedia.org/wiki/%D8%BA%D8%B1%D8%A8_%D8%B3%D9%87%D9%8A%D9%84",
    "featured": false,
@@ -8320,8 +8320,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg/1280px-Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:node/7010687685 'Nubian Village' 2.138 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/2614109483 'غرب سهيل' (Gharb Soheil village)"
   },
   {
    "id": "monastery-st-simeon",
@@ -8376,8 +8376,8 @@ window.MG_SEED = {
      "Elephantine Island"
     ]
    },
-   "lat": 24.0956,
-   "lng": 32.8725,
+   "lat": 24.0942558,
+   "lng": 32.8761257,
    "photoQuery": "Monastery of St Simeon Aswan",
    "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7_%D8%B3%D9%85%D8%B9%D8%A7%D9%86_%D8%A8%D8%A3%D8%B3%D9%88%D8%A7%D9%86",
    "featured": false,
@@ -8395,7 +8395,7 @@ window.MG_SEED = {
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Aswan%2C_Landscape%2C_Pictures%2C_photo_9_of_9_-_Archivio_fotografico_Museo_Egizio%2C_Turin_-_Museo_di_antropologia_UniTo_MAFM_0265.jpg",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/1080076880 'Monastery of St. Simeon' 0.397 km"
+   "coordsSource": "osm:way/1080076880 'Monastery of St. Simeon' 0.000 km"
   },
   {
    "id": "temple-of-kalabsha",
@@ -8544,8 +8544,8 @@ window.MG_SEED = {
      "Nubian Village"
     ]
    },
-   "lat": 24.0981,
-   "lng": 32.8844,
+   "lat": 24.1023748,
+   "lng": 32.8905029,
    "photoQuery": "Qubbet el-Hawa Aswan",
    "source": "https://en.wikipedia.org/wiki/Qubbet_el-Hawa",
    "featured": false,
@@ -8583,7 +8583,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Schiaparelli%27s_excavations_-_Aswan%2C_Qubbet_el-Hawa%2C_Burials%2C_1914%2C_photo_8_of_10_-_Archivio_fotografico_Museo_Egizio%2C_Turin_C01582.jpg/1280px-Schiaparelli%27s_excavations_-_Aswan%2C_Qubbet_el-Hawa%2C_Burials%2C_1914%2C_photo_8_of_10_-_Archivio_fotografico_Museo_Egizio%2C_Turin_C01582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/325867305 'Tombs of the Nobles' 0.781 km"
+   "coordsSource": "osm:way/325867305 'Tombs of the Nobles' 0.000 km"
   },
   {
    "id": "aswan-corniche",
@@ -8656,8 +8656,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Corniche%2C_Nagaa_Al_Fuqara%2C_AG%2C_EGY_%2848022341903%29.jpg/1280px-Corniche%2C_Nagaa_Al_Fuqara%2C_AG%2C_EGY_%2848022341903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "verified",
-   "coordsSource": "osm:node/11559550290 'National bank of Egypt' 0.525 km"
+   "coordsVerified": "approximate",
+   "coordsSource": "Approximate: OSM node 11559550290 is the National Bank of Egypt, a bank on the Corniche 0.525 km from this point — not the Corniche itself. The Corniche road (شارع كورنيش النيل / Kornish Al Nile Street, OSM way 1138675251) passes 472 m from the stored point, which sits by Tabia Mosque inland of the waterfront; no promenade feature is mapped at this point, so coordinates are approximate."
   },
   {
    "id": "felucca-nile-aswan",
@@ -8730,8 +8730,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/5/55/Aswan_Necropolis_of_the_Princes%2C_from_Felucca_on_Nile_%289797350065%29.jpg",
-   "coordsVerified": "verified",
-   "coordsSource": "osm:node/9683168017 'Aladeen’s Nile Felucca Ride' 0.477 km"
+   "coordsVerified": "approximate",
+   "coordsSource": "cited OSM node 9683168017 is Aladeen's Nile Felucca Ride, a single named operator 477 m from stored coordinates; no generic felucca departure point verified within 300 m — coordinates unverified"
   },
   {
    "id": "temple-of-beit-el-wali",
@@ -8883,8 +8883,8 @@ window.MG_SEED = {
      "Nubian Village"
     ]
    },
-   "lat": 24.0667,
-   "lng": 32.8667,
+   "lat": 24.0614264,
+   "lng": 32.8722053,
    "photoQuery": "Sehel Island Aswan",
    "source": "https://en.wikipedia.org/wiki/Sehel_Island",
    "featured": false,
@@ -8925,7 +8925,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sehel_Island_Aswan_1.jpg/1280px-Sehel_Island_Aswan_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/5772329 'Seheil Island' 0.81 km"
+   "coordsSource": "osm:way/5772329 'Seheil Island' 0.000 km"
   },
   {
    "id": "elephantine-museum",
@@ -8980,8 +8980,8 @@ window.MG_SEED = {
      "Nubian Museum"
     ]
    },
-   "lat": 24.0861,
-   "lng": 32.89,
+   "lat": 24.0849656,
+   "lng": 32.8869929,
    "photoQuery": "Aswan Museum Elephantine",
    "source": "https://en.wikipedia.org/wiki/Aswan_Museum",
    "featured": false,
@@ -9011,7 +9011,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Aswan%2C_Aswan_Governorate%2C_Egypt_-_panoramio_%2811%29.jpg/1280px-Aswan%2C_Aswan_Governorate%2C_Egypt_-_panoramio_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/554848968 'Aswan Museum' 0.33 km"
+   "coordsSource": "osm:way/554848968 'Aswan Museum' 0.000 km"
   },
   {
    "id": "wadi-es-sebua-temple",
@@ -9066,8 +9066,8 @@ window.MG_SEED = {
      "Lake Nasser"
     ]
    },
-   "lat": 22.7833,
-   "lng": 32.55,
+   "lat": 22.79319,
+   "lng": 32.54528,
    "photoQuery": "Wadi es-Sebua temple",
    "source": "UNESCO World Heritage — Nubian Monuments",
    "featured": false,
@@ -9085,7 +9085,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Edward_Lear_-_Sabooa_-_Google_Art_Project_%282421371%29.jpg/1280px-Edward_Lear_-_Sabooa_-_Google_Art_Project_%282421371%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/6568968873 'El Seboua Temple' 1.125 km"
+   "coordsSource": "Wikidata Q1728322 coordinates (Wadi es-Sebua)"
   },
   {
    "id": "dendera-temple",
@@ -10065,8 +10065,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM–5 PM"
    },
    "id": "roman-amphitheatre-kom-el-dikka",
-   "lat": 31.1944,
-   "lng": 29.9075,
+   "lat": 31.1944658,
+   "lng": 29.9036246,
    "name": {
     "ar": "المسرح الروماني — كوم الدكة",
     "en": "Roman Amphitheatre — Kom el-Dikka"
@@ -10137,7 +10137,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Arles_-_2017-05-24_-_Roman_Amphitheatre_-_3804.jpg/1280px-Arles_-_2017-05-24_-_Roman_Amphitheatre_-_3804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/604768233 'Roman Amphitheatre' 0.369 km"
+   "coordsSource": "osm:way/604768233 'Roman Amphitheatre' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -10162,8 +10162,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM–5 PM"
    },
    "id": "royal-jewelry-museum",
-   "lat": 31.2347,
-   "lng": 29.9569,
+   "lat": 31.240778,
+   "lng": 29.9630687,
    "name": {
     "ar": "متحف المجوهرات الملكية",
     "en": "Royal Jewelry Museum"
@@ -10211,7 +10211,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Collection_of_Ptolemaic_jewelry_-_Getty_Museum_%2892.AM.8%29.jpg/1280px-Collection_of_Ptolemaic_jewelry_-_Getty_Museum_%2892.AM.8%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/1008645834 'Royal Jewellery Museum' 0.895 km"
+   "coordsSource": "osm:way/1008645834 'Royal Jewellery Museum' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -10236,8 +10236,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "cavafy-museum",
-   "lat": 31.2005,
-   "lng": 29.902,
+   "lat": 31.1976064,
+   "lng": 29.9012293,
    "name": {
     "ar": "متحف كفافيس",
     "en": "Cavafy Museum"
@@ -10308,7 +10308,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Alexandria_-_The_Kavafy_Museum%2C_1995.jpg/1280px-Alexandria_-_The_Kavafy_Museum%2C_1995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/9629067137 'Cavafy Museum' 0.33 km"
+   "coordsSource": "osm:node/9629067137 'Cavafy Museum' (متحف كڤافيس)"
   },
   {
    "cat": "entertainment",
@@ -10598,8 +10598,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM–sunset"
    },
    "id": "maamoura-beach",
-   "lat": 31.2963,
-   "lng": 30.0362,
+   "lat": 31.2911405,
+   "lng": 30.0309325,
    "name": {
     "ar": "شاطئ المعمورة",
     "en": "Maamoura Beach"
@@ -10648,7 +10648,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Maamoura_beach_-_tunisia.jpg/1280px-Maamoura_beach_-_tunisia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/653343370 'Al Maamoura Beach' 0.761 km"
+   "coordsSource": "osm:way/653343370 'Al Maamoura Beach' 0.000 km"
   },
   {
    "cat": "entertainment",
@@ -10673,8 +10673,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM–5 PM"
    },
    "id": "alexandria-zoo",
-   "lat": 31.1972,
-   "lng": 29.9497,
+   "lat": 31.204993,
+   "lng": 29.9439405,
    "name": {
     "ar": "حديقة حيوان الإسكندرية",
     "en": "Alexandria Zoo"
@@ -10745,7 +10745,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Alexandria_Zoo_%2C_photo_by_Hatem_Moushir_50.jpg/1280px-Alexandria_Zoo_%2C_photo_by_Hatem_Moushir_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/1486862940 'Alexandria Zoo' 1.025 km"
+   "coordsSource": "osm:way/1486862940 'Alexandria Zoo' 0.000 km"
   },
   {
    "cat": "entertainment",
@@ -10867,8 +10867,8 @@ window.MG_SEED = {
     "en": "Daily — open for prayer and visits outside prayer times"
    },
    "id": "abou-el-abbas-mosque",
-   "lat": 31.1957,
-   "lng": 29.886,
+   "lat": 31.2056574,
+   "lng": 29.8822472,
    "name": {
     "ar": "مسجد أبو العباس المرسي",
     "en": "Abu El-Abbas Al-Mursi Mosque"
@@ -10939,7 +10939,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/ABU_ABBAS_AL-MURSI_MOSQUE_IN_ALEXANDRIA%2C_EGYPT.jpg/1280px-ABU_ABBAS_AL-MURSI_MOSQUE_IN_ALEXANDRIA%2C_EGYPT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/32747541 'El Morsi Abou El Abbas Mosque' 1.163 km"
+   "coordsSource": "osm:way/32747541 'El Morsi Abou El Abbas Mosque' 0.000 km"
   },
   {
    "cat": "religious",
@@ -11520,8 +11520,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM–5 PM"
    },
    "id": "rommel-museum",
-   "lat": 31.3543,
-   "lng": 27.2373,
+   "lat": 31.36562,
+   "lng": 27.2484349,
    "name": {
     "ar": "متحف روميل",
     "en": "Rommel Museum"
@@ -11570,7 +11570,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Matrouh_overview.jpg/1280px-Matrouh_overview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/595353662 'Rommel Cave Museum' 1.644 km"
+   "coordsSource": "osm:node/595353662 'Rommel Cave Museum' (متحف كهف رومل)"
   },
   {
    "cat": "cultural",
@@ -11595,8 +11595,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM–5 PM"
    },
    "id": "el-alamein-war-museum",
-   "lat": 30.8297,
-   "lng": 28.955,
+   "lat": 30.8415906,
+   "lng": 28.9429561,
    "name": {
     "ar": "متحف العلمين العسكري",
     "en": "El Alamein War Museum"
@@ -11644,7 +11644,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/El_Alamein_1942_-_British_infantry.jpg/1280px-El_Alamein_1942_-_British_infantry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/199298095 'El-Alamein War Cemetery' 1.181 km"
+   "coordsSource": "osm:way/199298087 'Al-Alamein Military Museum' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -11669,8 +11669,8 @@ window.MG_SEED = {
     "en": "Daily 8 AM–5 PM"
    },
    "id": "el-alamein-war-cemetery",
-   "lat": 30.825,
-   "lng": 28.94,
+   "lat": 30.8376027,
+   "lng": 28.9467358,
    "name": {
     "ar": "مقابر العلمين العسكرية",
     "en": "El Alamein War Cemetery"
@@ -11718,7 +11718,7 @@ window.MG_SEED = {
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/1/15/El_Alamein_cemetery%2C_ca1942_%2828322558792%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/199298095 'El-Alamein War Cemetery' 1.542 km"
+   "coordsSource": "osm:way/199298095 'El-Alamein War Cemetery' 0.000 km"
   },
   {
    "cat": "entertainment",
@@ -11899,7 +11899,7 @@ window.MG_SEED = {
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Beach_in_Sidi_Abdel_Rahman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "coordsVerified": "approximate",
-   "coordsSource": "osm:way/267187312 'Stella Sidi Abdelrahman' 3.828 km"
+   "coordsSource": "cited OSM way 267187312 is Stella Sidi Abdelrahman resort, 3.8 km away; stored point is on a residential street in the Sidi Abdel Rahman coastal strip, 983 m outside the town polygon (town centre node 768812338 is 1.4 km away) and Wikidata Q4115955 town point is 1.2 km away; no verified feature for the place as a destination; coordinates unverified"
   },
   {
    "cat": "entertainment",
@@ -11973,7 +11973,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/United_States_Secretary_of_State_Antony_Blinken_meets_with_Egyptian_President_Abdel_Fattah_El-Sisi_in_Al_Alamein%2C_Egypt_on_Monday%2C_August_20%2C_2024.jpg/1280px-United_States_Secretary_of_State_Antony_Blinken_meets_with_Egyptian_President_Abdel_Fattah_El-Sisi_in_Al_Alamein%2C_Egypt_on_Monday%2C_August_20%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "approximate",
-   "coordsSource": "osm:way/1254608879 'مدينة العلمين الجديدة' 6.864 km"
+   "coordsSource": "cited OSM way 1254608879 is one residential district of New Alamein, centroid 6.9 km from the stored point (stored point 2.7 km outside its edge); Wikidata Q96395299 city point (30.856,28.9056) is 6.7 km away and en.wikipedia 'New Alamein' (30.8572,28.8553) is 11 km away — the published city points disagree by ~5 km and there is no verified city centre; stored point reverse-geocodes to El Alamein town; coordinates unverified"
   },
   {
    "cat": "entertainment",
@@ -11998,8 +11998,8 @@ window.MG_SEED = {
     "en": "All day"
    },
    "id": "abu-qir-bay",
-   "lat": 31.32,
-   "lng": 30.07,
+   "lat": 31.306111,
+   "lng": 30.164444,
    "name": {
     "ar": "أبو قير — الخليج والميناء",
     "en": "Abu Qir Bay and Port"
@@ -12070,7 +12070,7 @@ window.MG_SEED = {
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/1/16/AbuQirBeach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/316713741 'Abu Qir' 0.842 km"
+   "coordsSource": "osm:node/768567354 'Abu Qir Bay' (خليج أبو قير, natural/bay)"
   },
   {
    "cat": "entertainment",
@@ -12095,8 +12095,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM–sunset"
    },
    "id": "sidi-bishr-beach",
-   "lat": 31.258,
-   "lng": 29.977,
+   "lat": 31.2651629,
+   "lng": 29.9866303,
    "name": {
     "ar": "شاطئ سيدي بشر",
     "en": "Sidi Bishr Beach"
@@ -12164,7 +12164,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/144_-_Alexandria_-_Sidi-Bish_Beach_-_btv1b10112763d_%281_of_2%29.jpg/1280px-144_-_Alexandria_-_Sidi-Bish_Beach_-_btv1b10112763d_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/178294841 'Sidi Bishr Beach' 1.213 km"
+   "coordsSource": "osm:way/178294841 'Sidi Bishr Beach' 0.000 km"
   },
   {
    "cat": "religious",
@@ -12189,8 +12189,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM–5 PM"
    },
    "id": "monastery-saint-macarius",
-   "lat": 30.297,
-   "lng": 30.479,
+   "lat": 30.2916131,
+   "lng": 30.4750407,
    "name": {
     "ar": "دير الأنبا مقار",
     "en": "Monastery of Saint Macarius"
@@ -12261,7 +12261,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Garden_in_a_Monastery_of_Wadi_Natrun.jpg/1280px-Garden_in_a_Monastery_of_Wadi_Natrun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:relation/4753553 'Monastery of Saint Macarius' 0.709 km"
+   "coordsSource": "osm:relation/4753553 'Monastery of Saint Macarius' 0.000 km"
   },
   {
    "cat": "religious",
@@ -12286,8 +12286,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM–5 PM"
    },
    "id": "monastery-saint-bishoy",
-   "lat": 30.316,
-   "lng": 30.455,
+   "lat": 30.310277777778,
+   "lng": 30.355277777778,
    "name": {
     "ar": "دير الأنبا بيشوي",
     "en": "Monastery of Saint Bishoy"
@@ -12357,8 +12357,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Coptic_monastery_in_Wadi_El_Natrun%2C_Egypt.jpg/1280px-Coptic_monastery_in_Wadi_El_Natrun%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:node/768095210 'Saint Bishoy Monastery' 9.119 km (OSM node looks misplaced vs the well-known Wadi Natrun site)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q3320206 coordinates (Wikipedia, Monastery of Saint Pishoy, Wadi Natrun)"
   },
   {
    "cat": "religious",
@@ -12383,8 +12383,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM–5 PM"
    },
    "id": "monastery-syrians",
-   "lat": 30.325,
-   "lng": 30.462,
+   "lat": 30.3188438,
+   "lng": 30.3592893,
    "name": {
     "ar": "دير السريان",
     "en": "Monastery of the Syrians"
@@ -12454,8 +12454,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Coptic_Frescos_from_the_Wadi_Natrun_monastery.jpg/1280px-Coptic_Frescos_from_the_Wadi_Natrun_monastery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:way/771817571 'Monastery of Saint Mary Deipara' 9.882 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/771817571 'Monastery of Saint Mary Deipara' 0.000 km"
   },
   {
    "cat": "religious",
@@ -12574,8 +12574,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM–5 PM"
    },
    "id": "fort-julien-rosetta",
-   "lat": 31.4533,
-   "lng": 30.4233,
+   "lat": 31.439647,
+   "lng": 30.3894721,
    "name": {
     "ar": "قلعة جوليان — رشيد",
     "en": "Fort Julien — Rosetta"
@@ -12632,8 +12632,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Rosetta%2C_and_an_Egyptian_Mosque_-_Travels_in_Turkey%2C_Asia_Minor%2C_Syria%2C_and_across_the_desert_into_Egypt_during_the_years_1799%2C_1800%2C_and_1801.jpg/1280px-Rosetta%2C_and_an_Egyptian_Mosque_-_Travels_in_Turkey%2C_Asia_Minor%2C_Syria%2C_and_across_the_desert_into_Egypt_during_the_years_1799%2C_1800%2C_and_1801.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:way/301170249 'Fort Julien' 3.55 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/301170249 'Fort Julien' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -12658,8 +12658,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM–5 PM"
    },
    "id": "rosetta-national-museum",
-   "lat": 31.397,
-   "lng": 30.421,
+   "lat": 31.4048922,
+   "lng": 30.4221213,
    "name": {
     "ar": "متحف رشيد الوطني",
     "en": "Rosetta National Museum"
@@ -12708,7 +12708,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rashid_National_Museum.jpg/1280px-Rashid_National_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/12278326845 'Rashid National Museum' 0.884 km"
+   "coordsSource": "osm:node/12278326845 'Rashid National Museum' (متحف رشيد)"
   },
   {
    "cat": "entertainment",
@@ -12817,8 +12817,8 @@ window.MG_SEED = {
     "en": "Boat trips 9 AM – 4 PM"
    },
    "id": "mahmya-island",
-   "lat": 27.24,
-   "lng": 33.93,
+   "lat": 27.1826367,
+   "lng": 33.9598904,
    "name": {
     "ar": "جزيرة محمية",
     "en": "Mahmya Island"
@@ -12877,8 +12877,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/02010_05712_Mahmya_Island.jpg/1280px-02010_05712_Mahmya_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:way/128822634 'Mahmya' 7.03 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/128822634 'Mahmya' 0.000 km"
   },
   {
    "cat": "entertainment",
@@ -12903,8 +12903,8 @@ window.MG_SEED = {
     "en": "Boat trips 9 AM – 4 PM"
    },
    "id": "orange-bay",
-   "lat": 27.16,
-   "lng": 33.89,
+   "lat": 27.2090935,
+   "lng": 33.9250373,
    "name": {
     "ar": "أورانج باي",
     "en": "Orange Bay"
@@ -12952,8 +12952,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hurghada_gifton_island_Orange_bay.jpg/1280px-Hurghada_gifton_island_Orange_bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:way/596985543 'Orange Bay' 6.466 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/596985543 'Orange Bay' 0.000 km"
   },
   {
    "cat": "entertainment",
@@ -13075,8 +13075,8 @@ window.MG_SEED = {
     "en": "All day"
    },
    "id": "makadi-bay",
-   "lat": 26.99,
-   "lng": 33.9,
+   "lat": 26.991111111111,
+   "lng": 33.896666666667,
    "name": {
     "ar": "خليج مكادي",
     "en": "Makadi Bay"
@@ -13124,7 +13124,7 @@ window.MG_SEED = {
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Makadi_Bay_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/5144361721 'Makadi Bay' 1.334 km"
+   "coordsSource": "Wikidata Q1521754 coordinates (Makadi Bay)"
   },
   {
    "cat": "entertainment",
@@ -13221,7 +13221,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Parupeneus_forsskali_-_Red_Sea_goatfish_-_Soma_Bay_Garden_-_Hurgarda_1.jpg/1280px-Parupeneus_forsskali_-_Red_Sea_goatfish_-_Soma_Bay_Garden_-_Hurgarda_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "approximate",
-   "coordsSource": "osm:way/633514934 'Mövenpick Waterpark Resort & Spa Soma Bay' 3.194 km"
+   "coordsSource": "cited OSM way 633514934 is the Mövenpick Waterpark Resort, one hotel in Soma Bay, 3.2 km from the stored point; stored point lies within the Soma Bay area per reverse geocode but there is no verified POI — the Soma Bay suburb node 7239555714 is 2.4 km away and Wikidata Q125996 resort point (26.84735,33.9905) is 3.0 km away, and the two disagree by ~5 km; coordinates unverified"
   },
   {
    "cat": "entertainment",
@@ -13246,8 +13246,8 @@ window.MG_SEED = {
     "en": "All day"
    },
    "id": "hurghada-marina",
-   "lat": 27.23,
-   "lng": 33.84,
+   "lat": 27.22616264541523,
+   "lng": 33.84103609937524,
    "name": {
     "ar": "مارينا الغردقة",
     "en": "Hurghada Marina"
@@ -13315,7 +13315,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hurghada_Marina.jpg/1280px-Hurghada_Marina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/1822968223 'Port Hurghada' 0.377 km"
+   "coordsSource": "Wikidata Q141735764 coordinates (Hurghada Marina)"
   },
   {
    "cat": "entertainment",
@@ -14446,8 +14446,8 @@ window.MG_SEED = {
     "en": "All day"
    },
    "id": "port-ghalib",
-   "lat": 25.53,
-   "lng": 34.65,
+   "lat": 25.534166666667,
+   "lng": 34.637222222222,
    "name": {
     "ar": "بورتو غالب",
     "en": "Port Ghalib"
@@ -14518,7 +14518,7 @@ window.MG_SEED = {
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/29/PortGhalibMarina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/29906954 'Port Ghalib' 1.64 km"
+   "coordsSource": "Wikidata Q12199863 coordinates (Port Ghalib)"
   },
   {
    "cat": "cultural",
@@ -14543,8 +14543,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "quseir-fort",
-   "lat": 26.1,
-   "lng": 34.28,
+   "lat": 26.1051907,
+   "lng": 34.2830394,
    "name": {
     "ar": "قلعة القصير",
     "en": "Quseir Fort"
@@ -14615,7 +14615,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Al-Quseir_Fort_001.jpg/1280px-Al-Quseir_Fort_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/27136155 'El Quseir' 0.538 km"
+   "coordsSource": "osm:way/93340007 'Fort Al Qusair' (historic/fort)"
   },
   {
    "cat": "cultural",
@@ -15040,8 +15040,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/00_1812_Shark_Bay_-_Western_Australia.jpg/1280px-00_1812_Shark_Bay_-_Western_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "verified",
-   "coordsSource": "osm:relation/14688250 'Sharks Bay Umbi Diving Village' 1.422 km"
+   "coordsVerified": "approximate",
+   "coordsSource": "cited OSM relation 14688250 is the Sharks Bay Umbi Diving Village hotel, 1.4 km from the stored point; stored point lies within the Sharks Bay area (Grand Rotana Resort, Sharks Bay, per reverse geocode) but there is no verified POI for Sharks Bay itself — the Sharks Bay suburb node 586149170 is 1.2 km away; coordinates unverified"
   },
   {
    "cat": "sports",
@@ -15066,8 +15066,8 @@ window.MG_SEED = {
     "en": "Dive trips 8 AM – 4 PM"
    },
    "id": "ras-um-sid",
-   "lat": 27.85,
-   "lng": 34.29,
+   "lat": 27.8482308,
+   "lng": 34.310403,
    "name": {
     "ar": "رأس أم السيد",
     "en": "Ras Um Sid"
@@ -15137,8 +15137,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Beach_Gazebo_at_Ras_Um_Sid_Bay.jpg/1280px-Beach_Gazebo_at_Ras_Um_Sid_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:node/6603380592 'Ras Um Sid' 2.016 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/6603380592 'Ras Um Sid' (tourism/viewpoint)"
   },
   {
    "cat": "entertainment",
@@ -15163,8 +15163,8 @@ window.MG_SEED = {
     "en": "Daily 12 PM – 2 AM"
    },
    "id": "soho-square",
-   "lat": 27.94,
-   "lng": 34.36,
+   "lat": 27.9627279,
+   "lng": 34.393915,
    "name": {
     "ar": "سوهو سكوير",
     "en": "Soho Square"
@@ -15211,8 +15211,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Big_Switch_On.jpg/1280px-Big_Switch_On.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:node/9252983017 'Soho Square' 4.181 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/9252983017 'Soho Square' (tourism/attraction, Sharm El Sheikh)"
   },
   {
    "cat": "entertainment",
@@ -15237,8 +15237,8 @@ window.MG_SEED = {
     "en": "Daily 10 AM – 12 AM"
    },
    "id": "old-market-sharm",
-   "lat": 27.87,
-   "lng": 34.3,
+   "lat": 27.8671092,
+   "lng": 34.2941656,
    "name": {
     "ar": "السوق القديم — شرم الشيخ",
     "en": "Old Market — Sharm El Sheikh"
@@ -15286,7 +15286,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Old_Market.jpg/1280px-Old_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/31762116 'Old Al Souq' 0.657 km"
+   "coordsSource": "osm:way/31762116 'Old Al Souq' 0.000 km"
   },
   {
    "cat": "religious",
@@ -15311,8 +15311,8 @@ window.MG_SEED = {
     "en": "Daily (outside prayer times for visits)"
    },
    "id": "el-sahaba-mosque",
-   "lat": 27.87,
-   "lng": 34.3,
+   "lat": 27.8665707,
+   "lng": 34.2952129,
    "name": {
     "ar": "مسجد الصحابة",
     "en": "El Sahaba Mosque"
@@ -15383,7 +15383,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Al-Sahaba_Mosque_in_Sharm_El-Sheikh.jpg/1280px-Al-Sahaba_Mosque_in_Sharm_El-Sheikh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/1373159909 'Sahaba Mosque' 0.606 km"
+   "coordsSource": "osm:way/1373159909 'Sahaba Mosque' 0.000 km"
   },
   {
    "cat": "sports",
@@ -15483,8 +15483,8 @@ window.MG_SEED = {
     "en": "Dive trips 8 AM – 4 PM"
    },
    "id": "dahab-canyon",
-   "lat": 28.5,
-   "lng": 34.54,
+   "lat": 28.5186708,
+   "lng": 34.5043039,
    "name": {
     "ar": "الكانيون — دهب",
     "en": "Canyon — Dahab"
@@ -15531,8 +15531,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Spanish_dancer_Dahab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:node/3265860172 'Canyon' 4.059 km; geocode كانيون دهب لاجونا (Canyon Dahab Laguna) rel 99, 4.377 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/3265860172 'Canyon' (tourism/attraction, Dahab dive site)"
   },
   {
    "cat": "sports",
@@ -15557,8 +15557,8 @@ window.MG_SEED = {
     "en": "Dive trips 8 AM – 4 PM"
    },
    "id": "eel-garden",
-   "lat": 28.49,
-   "lng": 34.52,
+   "lat": 28.5053487,
+   "lng": 34.5212322,
    "name": {
     "ar": "حديقة الثعابين — دهب",
     "en": "Eel Garden — Dahab"
@@ -15629,7 +15629,7 @@ window.MG_SEED = {
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/Ely-jubilee-gardens-eel-sculpture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/251193614 'Eel Garden' 1.711 km"
+   "coordsSource": "osm:node/251193614 'Eel Garden' (tourism/attraction, Dahab dive site)"
   },
   {
    "cat": "entertainment",
@@ -15848,8 +15848,8 @@ window.MG_SEED = {
     "en": "Daytime trips"
    },
    "id": "coloured-canyon",
-   "lat": 29.17,
-   "lng": 34.6,
+   "lat": 29.14255,
+   "lng": 34.598269444444,
    "name": {
     "ar": "الوادي الملون",
     "en": "Coloured Canyon"
@@ -15919,8 +15919,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Sinai_Coloured_Canyon_-_panoramio.jpg/1280px-Sinai_Coloured_Canyon_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:node/266140151 'Coloured Canyon' 2.446 km"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q5149228 coordinates (Coloured Canyon)"
   },
   {
    "cat": "cultural",
@@ -15945,8 +15945,8 @@ window.MG_SEED = {
     "en": "Daytime boat trips"
    },
    "id": "pharaohs-island",
-   "lat": 29.46,
-   "lng": 34.86,
+   "lat": 29.4628946,
+   "lng": 34.8600174,
    "name": {
     "ar": "جزيرة فرعون",
     "en": "Pharaoh's Island"
@@ -16006,7 +16006,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Castle_Taba.jpg/1280px-Castle_Taba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/14405890 'Jazirat Firawn' 0.322 km"
+   "coordsSource": "osm:way/14405890 'Jazirat Firawn' 0.000 km"
   },
   {
    "cat": "entertainment",
@@ -16031,8 +16031,8 @@ window.MG_SEED = {
     "en": "All day"
    },
    "id": "taba-heights",
-   "lat": 29.41,
-   "lng": 34.79,
+   "lat": 29.3864965,
+   "lng": 34.7997057,
    "name": {
     "ar": "طابا هايتس",
     "en": "Taba Heights"
@@ -16102,8 +16102,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Taba_Heights_Hyatt_R01.jpg/1280px-Taba_Heights_Hyatt_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:way/92969192 'Taba Heights Golf Resort' 2.879 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/834287004 'Taba Heights' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -16128,8 +16128,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "serabit-el-khadim",
-   "lat": 29.03,
-   "lng": 33.46,
+   "lat": 29.0366773,
+   "lng": 33.4593932,
    "name": {
     "ar": "سرابيط الخادم",
     "en": "Serabit el-Khadim"
@@ -16197,7 +16197,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Lepsius-Projekt_tw_1-1-10_Serabit_el-Khadim.jpg/1280px-Lepsius-Projekt_tw_1-1-10_Serabit_el-Khadim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/5557995940 'Serabit el-Khadim' 0.779 km"
+   "coordsSource": "osm:way/580657250 'Temple of Hator' (سرابيط الخادم, historic/archaeological_site)"
   },
   {
    "cat": "safari",
@@ -16222,8 +16222,8 @@ window.MG_SEED = {
     "en": "Daytime climb with a Bedouin guide"
    },
    "id": "mount-catherine",
-   "lat": 28.51,
-   "lng": 33.95,
+   "lat": 28.510833333333,
+   "lng": 33.955277777778,
    "name": {
     "ar": "جبل كاترين",
     "en": "Mount Catherine"
@@ -16294,7 +16294,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Lever_de_soleil_Mont_Sina%C3%AF_Egypte_-_Sunrise_Mount_Sinai_Egypt_-_Photo_image_picture_%2812859772904%29.jpg/1280px-Lever_de_soleil_Mont_Sina%C3%AF_Egypte_-_Sunrise_Mount_Sinai_Egypt_-_Photo_image_picture_%2812859772904%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/768762814 'Mount Catherine' 0.527 km"
+   "coordsSource": "Wikidata Q1140642 coordinates (Mount Catherine, highest mountain in Egypt)"
   },
   {
    "cat": "cultural",
@@ -16319,8 +16319,8 @@ window.MG_SEED = {
     "en": "All day"
    },
    "id": "tunis-village",
-   "lat": 29.42,
-   "lng": 30.55,
+   "lat": 29.3999654,
+   "lng": 30.4893831,
    "name": {
     "ar": "قرية تونس",
     "en": "Tunis Village"
@@ -16390,8 +16390,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Tunis_village_-Fayoum_by_Hatem_Moushir_10.JPG/1280px-Tunis_village_-Fayoum_by_Hatem_Moushir_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:node/10719089606 'Tunis Village' 6.28 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/10719089606 'Tunis Village' (tourism/attraction, Fayoum)"
   },
   {
    "cat": "entertainment",
@@ -16661,8 +16661,8 @@ window.MG_SEED = {
     "en": "Daily 8 AM – 5 PM"
    },
    "id": "hawara-pyramid",
-   "lat": 29.27,
-   "lng": 30.9,
+   "lat": 29.2741614,
+   "lng": 30.898864,
    "name": {
     "ar": "هرم هوارة",
     "en": "Hawara Pyramid"
@@ -16733,7 +16733,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Hawara_Pyramid_03.JPG/1280px-Hawara_Pyramid_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/89036022 'Pyramid of Hawara' 0.476 km"
+   "coordsSource": "osm:way/89036022 'Pyramid of Hawara' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -16758,8 +16758,8 @@ window.MG_SEED = {
     "en": "Daily 8 AM – 5 PM"
    },
    "id": "lahun-pyramid",
-   "lat": 29.24,
-   "lng": 30.97,
+   "lat": 29.23611111,
+   "lng": 30.97055556,
    "name": {
     "ar": "هرم اللاهون",
     "en": "Lahun Pyramid"
@@ -16830,7 +16830,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/El_Lahun_Pyramid_01.JPG/1280px-El_Lahun_Pyramid_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/768556874 'Pyramid of al Lahun' 0.429 km"
+   "coordsSource": "Wikidata Q1698602 coordinates (Pyramid of Senusret II, Lahun)"
   },
   {
    "cat": "cultural",
@@ -16952,8 +16952,8 @@ window.MG_SEED = {
     "en": "Daily 8 AM – 5 PM"
    },
    "id": "qasr-qarun-temple",
-   "lat": 29.42,
-   "lng": 30.42,
+   "lat": 29.4058239,
+   "lng": 30.4182727,
    "name": {
     "ar": "معبد قصر قارون",
     "en": "Qasr Qarun Temple"
@@ -17011,7 +17011,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Fai%C3%BBm_%28Fayy%C3%BBm%29-_Baureste_bei_Biahm%C3%BB%3B_Tempel_von_Kasr_Ker%C3%BBn_%28Qasr_Qarun%29_%28NYPL_b14291191-37556%29.jpg/1280px-Fai%C3%BBm_%28Fayy%C3%BBm%29-_Baureste_bei_Biahm%C3%BB%3B_Tempel_von_Kasr_Ker%C3%BBn_%28Qasr_Qarun%29_%28NYPL_b14291191-37556%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/6278716901 'Qasr Qarun Temple' 1.585 km"
+   "coordsSource": "osm:node/6278716901 'Qasr Qarun Temple' (historic/archaeological_site)"
   },
   {
    "cat": "entertainment",
@@ -17036,8 +17036,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "magic-lake",
-   "lat": 29.23,
-   "lng": 30.43,
+   "lat": 29.1661687,
+   "lng": 30.3511524,
    "name": {
     "ar": "البحيرة المسحورة",
     "en": "Magic Lake"
@@ -17107,8 +17107,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/5/54/A_photo_is_of_the_magic_lake_in_fayoum_desert.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:node/3472455057 'Magic Beach' 8.487 km (Magic Beach node at the lake)"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/243550991 'Magic Lake' (البحيرة المسحورة, natural/water, water/lake)"
   },
   {
    "cat": "religious",
@@ -17354,7 +17354,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Alone_in_the_Black_Desert.jpg/1280px-Alone_in_the_Black_Desert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "approximate",
-   "coordsSource": "osm:way/1328161865 'Black Desert track' 7.546 km"
+   "coordsSource": "cited OSM way 1328161865 is a desert track 7.5 km from the stored point (stored point 7.3 km from the track line); Black Desert viewpoint node 6115081986 is 9.1 km away; the Black Desert is a vast region with no precise POI and the stored point reverse-geocodes only to Giza governorate; coordinates remain approximate"
   },
   {
    "cat": "safari",
@@ -17453,8 +17453,8 @@ window.MG_SEED = {
     "en": "All day"
    },
    "id": "english-mountain",
-   "lat": 28.35,
-   "lng": 28.85,
+   "lat": 28.3526725,
+   "lng": 28.9073447,
    "name": {
     "ar": "جبل الإنجليز",
     "en": "English Mountain"
@@ -17501,8 +17501,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Egypt_Bahariya_Crystal_Mountain.JPG/1280px-Egypt_Bahariya_Crystal_Mountain.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:node/5354489221 'English Mountain Main Entrance' 5.619 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/5354489221 'English Mountain Main Entrance' (tourism/attraction, Bahariya)"
   },
   {
    "cat": "cultural",
@@ -17624,8 +17624,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "alexander-temple-bahariya",
-   "lat": 28.32,
-   "lng": 28.82,
+   "lat": 28.3417012,
+   "lng": 28.8221995,
    "name": {
     "ar": "معبد الإسكندر الأكبر",
     "en": "Temple of Alexander the Great"
@@ -17695,8 +17695,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Temple_of_Alexander_the_Great%2C_Bahariya_Oasis%2C_Egypt%2C_01.jpg/1280px-Temple_of_Alexander_the_Great%2C_Bahariya_Oasis%2C_Egypt%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:way/1532488107 'Temple of Alexander' 2.423 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/1532488107 'Temple of Alexander' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -17915,8 +17915,8 @@ window.MG_SEED = {
     "en": "All day"
    },
    "id": "al-qasr-village-dakhla",
-   "lat": 25.7,
-   "lng": 28.88,
+   "lat": 25.6977076,
+   "lng": 28.8837305,
    "name": {
     "ar": "قرية القصر الإسلامية",
     "en": "Al-Qasr Islamic Village"
@@ -17984,7 +17984,7 @@ window.MG_SEED = {
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/3/34/Al-Qasr%2COttomanVillage_2007jan15_nearDakhlaOasisEgypt38_byDanielCsorfoly.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/11690527492 'القصر الإسلامية' 0.452 km"
+   "coordsSource": "osm:node/11690527492 'القصر الإسلامية' (place/village, Dakhla)"
   },
   {
    "cat": "cultural",
@@ -18106,8 +18106,8 @@ window.MG_SEED = {
     "en": "Daily 8 AM – 5 PM"
    },
    "id": "hibis-temple",
-   "lat": 25.47,
-   "lng": 30.56,
+   "lat": 25.4766892,
+   "lng": 30.5557903,
    "name": {
     "ar": "معبد هيبس",
     "en": "Temple of Hibis"
@@ -18178,7 +18178,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flickr_-_isawnyu_-_Hibis%2C_Temple_%28I%29.jpg/1280px-Flickr_-_isawnyu_-_Hibis%2C_Temple_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/98894290 'Temple of Hibis' 0.855 km"
+   "coordsSource": "osm:way/98894290 'Temple of Hibis' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -18203,8 +18203,8 @@ window.MG_SEED = {
     "en": "Daily 8 AM – 5 PM"
    },
    "id": "bagawat-necropolis",
-   "lat": 25.48,
-   "lng": 30.55,
+   "lat": 25.4857044,
+   "lng": 30.5549992,
    "name": {
     "ar": "جبانة البجوات",
     "en": "Bagawat Necropolis"
@@ -18272,7 +18272,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Facsimile_of_Painting_in_the_Chapel_of_Peace%2C_Bagawat_Necropolis%2C_Kharga_Oasis_MET_sf30-4-229s1.jpg/1280px-Facsimile_of_Painting_in_the_Chapel_of_Peace%2C_Bagawat_Necropolis%2C_Kharga_Oasis_MET_sf30-4-229s1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/98903429 'Bagawat Necropolis' 0.809 km"
+   "coordsSource": "osm:way/98903429 'Bagawat Necropolis' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -18442,8 +18442,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fragment_of_a_painted_floor_%28cornflowers%29%2C_Tell_el-Amarna%2C_Maru_Aten%2C_New_Kingdom%2C_Dynasty_18%2C_reign_of_Akhenaten%2C_c._1352-1336_BC%2C_plaster%2C_pigment_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07916.JPG",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:node/8288965718 'Tell El-Amarna Tombs' 2.525 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/102555365 'Amarna' (تل العمارنة, historic/ruins, wikidata Q5736)"
   },
   {
    "cat": "cultural",
@@ -18542,8 +18542,8 @@ window.MG_SEED = {
     "en": "Daily 8 AM – 5 PM"
    },
    "id": "tuna-el-gebel",
-   "lat": 27.77,
-   "lng": 30.78,
+   "lat": 27.7417122,
+   "lng": 30.7043957,
    "name": {
     "ar": "تونة الجبل",
     "en": "Tuna el-Gebel"
@@ -18610,8 +18610,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Tuna_el-Gebel._Kanaal_Bahr_Yusef%2C_GDE000630.jpg/1280px-Tuna_el-Gebel._Kanaal_Bahr_Yusef%2C_GDE000630.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:node/4903927821 'Tuna el-Gebel necropolis' 8.077 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/4903927821 'Tuna el-Gebel necropolis' (tourism/attraction)"
   },
   {
    "cat": "cultural",
@@ -18827,8 +18827,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "mallawi-museum",
-   "lat": 27.73,
-   "lng": 30.85,
+   "lat": 27.73558333,
+   "lng": 30.84454722,
    "name": {
     "ar": "متحف ملوي",
     "en": "Mallawi Museum"
@@ -18876,7 +18876,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Two-handed_pottery_vase_of_Amenhotep_MET_MMA60.38.jpg/1280px-Two-handed_pottery_vase_of_Amenhotep_MET_MMA60.38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/768554401 'Mallawi' 0.901 km"
+   "coordsSource": "Wikidata Q16740836 coordinates (Mallawi Museum)"
   },
   {
    "cat": "cultural",
@@ -18901,8 +18901,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "deir-el-bersha",
-   "lat": 27.78,
-   "lng": 30.92,
+   "lat": 27.757219,
+   "lng": 30.91,
    "name": {
     "ar": "دير البرشا",
     "en": "Deir el-Bersha"
@@ -18972,8 +18972,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/DeirBershaAnbaBishoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:node/768554377 'Dayr al Barsha' 3.133 km"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q1157646 coordinates (Deir el-Bersha)"
   },
   {
    "cat": "cultural",
@@ -19084,8 +19084,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "durunka-monastery",
-   "lat": 27.17,
-   "lng": 31.12,
+   "lat": 27.110833,
+   "lng": 31.168056,
    "name": {
     "ar": "دير درنكة",
     "en": "Monastery of the Holy Virgin at Durunka"
@@ -19155,8 +19155,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Asyut_Egypt_1914.jpg/1280px-Asyut_Egypt_1914.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:node/768753349 'Deir Durunka' 8.118 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/768753349 'Deir Durunka' (دير درنكة, amenity/place_of_worship)"
   },
   {
    "cat": "religious",
@@ -19439,8 +19439,8 @@ window.MG_SEED = {
     "en": "All day"
    },
    "id": "asyut-barrage",
-   "lat": 27.19,
-   "lng": 31.18,
+   "lat": 27.202175,
+   "lng": 31.1891507,
    "name": {
     "ar": "قناطر أسيوط",
     "en": "Asyut Barrage"
@@ -19508,7 +19508,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Assuit_Barrage_across_River_Nile-Egyptian_Effendi_at_entrance_of_Barage_Flickr.jpg/1280px-Assuit_Barrage_across_River_Nile-Egyptian_Effendi_at_entrance_of_Barage_Flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/29703147 'Asyut Barrage' 1.628 km"
+   "coordsSource": "osm:way/29703147 'Asyut Barrage' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -19533,8 +19533,8 @@ window.MG_SEED = {
     "en": "Daily 8 AM – 5 PM"
    },
    "id": "meidum-pyramid",
-   "lat": 29.38,
-   "lng": 31.16,
+   "lat": 29.3883705,
+   "lng": 31.1571284,
    "name": {
     "ar": "هرم ميدوم",
     "en": "Meidum Pyramid"
@@ -19582,7 +19582,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Meidum_Pyramid_S10.08_Gizeh%2C_image_9942.jpg/1280px-Meidum_Pyramid_S10.08_Gizeh%2C_image_9942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/89034641 'Maidun Pyramid' 0.971 km"
+   "coordsSource": "osm:way/89034641 'Maidun Pyramid' 0.000 km"
   },
   {
    "cat": "entertainment",
@@ -19682,8 +19682,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "ehnasia",
-   "lat": 29.08,
-   "lng": 30.93,
+   "lat": 29.08555556,
+   "lng": 30.93444444,
    "name": {
     "ar": "إهناسيا (هيراكليوبوليس)",
     "en": "Ehnasia (Herakleopolis)"
@@ -19754,7 +19754,7 @@ window.MG_SEED = {
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/5/51/Beni-Suef_University_main_bldg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/818062260 'Ehnasia City Housing' 0.594 km"
+   "coordsSource": "en.wikipedia 'Heracleopolis Magna' coordinates 29.08555556,30.93444444; cited OSM way 818062260 is 'Ehnasia City Housing', a residential area, not the archaeological site; no OSM site feature found"
   },
   {
    "cat": "entertainment",
@@ -20272,8 +20272,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM – 5 PM"
    },
    "id": "saint-damiana-monastery",
-   "lat": 31.24,
-   "lng": 31.38,
+   "lat": 31.2944768,
+   "lng": 31.3880487,
    "name": {
     "ar": "دير القديسة دميانة",
     "en": "Monastery of Saint Damiana"
@@ -20321,8 +20321,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Sheet_15_Belqas_%28IA_dr_sheet-15-belqas-10285024%29.jpg/1280px-Sheet_15_Belqas_%28IA_dr_sheet-15-belqas-10285024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:way/170403302 'Saint Damyana Monestary' 6.106 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/170403302 'Saint Damyana Monestary' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -20347,8 +20347,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "tell-el-muqdam",
-   "lat": 30.683,
-   "lng": 31.35,
+   "lat": 30.682516,
+   "lng": 31.3542098,
    "name": {
     "ar": "تل المقدام — ليونتوبوليس",
     "en": "Tell el-Muqdam — Leontopolis"
@@ -20397,7 +20397,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Azulejo_del_palacio_de_Rams%C3%A9s_III_%28British_Museum%29.jpg/1280px-Azulejo_del_palacio_de_Rams%C3%A9s_III_%28British_Museum%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/1962507224 'Leontopolis' 0.406 km"
+   "coordsSource": "osm:node/1962507224 'Leontopolis' (Λεόντων πόλις, historic/archaeological_site)"
   },
   {
    "cat": "religious",
@@ -20519,8 +20519,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM – 4 PM"
    },
    "id": "tanta-museum",
-   "lat": 30.793,
-   "lng": 30.999,
+   "lat": 30.79699,
+   "lng": 30.99881,
    "name": {
     "ar": "متحف طنطا الأثري",
     "en": "Tanta Archaeological Museum"
@@ -20591,7 +20591,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Tanta_Museum_122.jpg/1280px-Tanta_Museum_122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/94129784 'Tanta University' 1.03 km"
+   "coordsSource": "aroundus.com GPS 30.79699,30.99881 for Museum of Tanta (Muhibb St – El-Bahr St, next to Andalus Park); cited OSM way 94129784 is Tanta University, not the museum; no OSM museum feature found"
   },
   {
    "cat": "cultural",
@@ -20956,8 +20956,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "tell-basta",
-   "lat": 30.573,
-   "lng": 31.508,
+   "lat": 30.5722422,
+   "lng": 31.5120655,
    "name": {
     "ar": "تل بسطة — بوباستيس",
     "en": "Tell Basta — Bubastis"
@@ -21028,7 +21028,7 @@ window.MG_SEED = {
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/a/a2/TellBastaSphinx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "coordsVerified": "verified",
-   "coordsSource": "osm:relation/15616353 'Bubastis' 0.398 km"
+   "coordsSource": "osm:relation/15616353 'Bubastis' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -21875,7 +21875,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Tranquil_Sunset_over_Lake_Burullus%2C_Kafr_El-Sheikh%2C_Egypt.jpg/1280px-Tranquil_Sunset_over_Lake_Burullus%2C_Kafr_El-Sheikh%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "approximate",
-   "coordsSource": "Nominatim lookup OSM relation 1369162 'Lake Burullus' polygon: stored point (31.483,30.983) lies within ~0.7 km of the mapped shoreline (vertex-based upper bound; true edge distance smaller) — representative point on/adjacent to the lake. representative point inside the area feature; no precise POI."
+   "coordsSource": "Nominatim lookup OSM relation 1369162 'Lake Burullus': stored point (31.483,30.983) lies ~0.7 km OUTSIDE the mapped shoreline (east of the lake), not inside the lake as previously stated — verified by two point-in-polygon methods; representative point on/adjacent to the lake only; no precise POI; coordinates remain approximate"
   },
   {
    "cat": "entertainment",
@@ -21900,8 +21900,8 @@ window.MG_SEED = {
     "en": "All day"
    },
    "id": "baltim-beach",
-   "lat": 31.55,
-   "lng": 31.085,
+   "lat": 31.5964786,
+   "lng": 31.1104399,
    "name": {
     "ar": "مصيف بلطيم",
     "en": "Baltim Resort"
@@ -21971,8 +21971,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Baltim_Resort%2C_photo_by_Hatem_Moushir_1.jpg/1280px-Baltim_Resort%2C_photo_by_Hatem_Moushir_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:node/3235545411 'Baltim Resort' 5.702 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:node/3235545411 'Baltim Resort' (مصيف بلطيم, place/town)"
   },
   {
    "cat": "religious",
@@ -21997,8 +21997,8 @@ window.MG_SEED = {
     "en": "Daily — prayer times"
    },
    "id": "desouki-mosque",
-   "lat": 31.132,
-   "lng": 30.646,
+   "lat": 31.1284448,
+   "lng": 30.6466413,
    "name": {
     "ar": "مسجد العارف بالله إبراهيم الدسوقي",
     "en": "Mosque of Ibrahim El-Desouki"
@@ -22047,7 +22047,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ibrahim_El-Desouki_%26_Musa-1.jpg/1280px-Ibrahim_El-Desouki_%26_Musa-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/587504062 'Khalf Ibrahim Al Desouki Mosque Street' 0.39 km"
+   "coordsSource": "osm:way/157354553 'Ibrahim El-Desouky Mosque' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -22122,7 +22122,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Estela_con_Am%C3%B3n-Re%2C_Mut_y_Khons%2C_British_Museum.jpg/1280px-Estela_con_Am%C3%B3n-Re%2C_Mut_y_Khons%2C_British_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/6580603648 'Kafr Al Sheikh' 0.777 km"
+   "coordsSource": "Wikidata Q64744340 coordinates (Kafr El-Sheikh Museum)"
   },
   {
    "cat": "religious",
@@ -22663,8 +22663,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM – 4 PM"
    },
    "id": "mohammed-ali-palace-shubra",
-   "lat": 30.124,
-   "lng": 31.248,
+   "lat": 30.1146919,
+   "lng": 31.245762,
    "name": {
     "ar": "قصر محمد علي — شبرا الخيمة",
     "en": "Mohamed Ali Palace — Shubra El-Kheima"
@@ -22712,7 +22712,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Choubrah_Palace.jpg/1280px-Choubrah_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/28830268 'Muhammed Ali Palace' 1.057 km"
+   "coordsSource": "osm:way/28830268 'Muhammed Ali Palace' 0.000 km"
   },
   {
    "cat": "entertainment",
@@ -22883,8 +22883,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Port_Said_submachine-gun_N_171752%2C_Egyptian_National_Military_Museum_%281%29.jpg/1280px-Port_Said_submachine-gun_N_171752%2C_Egyptian_National_Military_Museum_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "verified",
-   "coordsSource": "osm:node/27564975 'Port Said' 0.576 km"
+   "coordsVerified": "approximate",
+   "coordsSource": "cited OSM node 27564975 is the city of Port Said (place/city) 576 m from stored coordinates, not the museum; no museum feature found in OSM (English + Arabic Nominatim searches return nothing) and Wikidata Q12238628 'Port Said National Museum' has no coordinates — coordinates unverified"
   },
   {
    "cat": "cultural",
@@ -23272,8 +23272,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "port-said-military-museum",
-   "lat": 31.262,
-   "lng": 32.305,
+   "lat": 31.2701213,
+   "lng": 32.2999977,
    "name": {
     "ar": "متحف بورسعيد الحربي",
     "en": "Port Said Military Museum"
@@ -23321,7 +23321,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Military_Police_-_the_Arab_Quarter_of_Port_Said_is_%27out_of_bounds%27._Two_soldiers_encounter_a_military_policeman._Art.IWMART1425.jpg/1280px-Military_Police_-_the_Arab_Quarter_of_Port_Said_is_%27out_of_bounds%27._Two_soldiers_encounter_a_military_policeman._Art.IWMART1425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/7181559385 'Port Saïd Military Museum' 1.021 km"
+   "coordsSource": "osm:node/7181559385 'Port Saïd Military Museum' (متحف بور سعيد الحربي, tourism/museum)"
   },
   {
    "cat": "entertainment",
@@ -23417,8 +23417,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Beach_at_Port_Said.jpg/1280px-Beach_at_Port_Said.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "verified",
-   "coordsSource": "osm:node/5824405853 'شاطئ البحر' 0.345 km"
+   "coordsVerified": "approximate",
+   "coordsSource": "cited OSM node 5824405853 is a bar named 'شاطئ البحر' (amenity/bar) 345 m from stored coordinates, not the beach; no beach feature found for Port Said in OSM — coordinates unverified"
   },
   {
    "cat": "religious",
@@ -23518,8 +23518,8 @@ window.MG_SEED = {
     "en": "Tuesday–Sunday 9 AM – 4 PM (closed Monday)"
    },
    "id": "ismailia-museum",
-   "lat": 30.5883,
-   "lng": 32.2714,
+   "lat": 30.5932005,
+   "lng": 32.2830964,
    "name": {
     "ar": "متحف الإسماعيلية",
     "en": "Ismailia Museum"
@@ -23567,7 +23567,7 @@ window.MG_SEED = {
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Ismailia_Train_Station%2C_Egypt_1915._Indian_troops_are_lined_up_in_front_of_it.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/429911115 'متحف الاسماعيلية' 1.245 km"
+   "coordsSource": "osm:way/429911115 'متحف الاسماعيلية' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -23592,8 +23592,8 @@ window.MG_SEED = {
     "en": "Daily 8 AM – 5 PM"
    },
    "id": "suez-canal-museum-ismailia",
-   "lat": 30.5925,
-   "lng": 32.2783,
+   "lat": 30.5901336,
+   "lng": 32.2732705,
    "name": {
     "ar": "متحف قناة السويس بالإسماعيلية",
     "en": "Suez Canal Museum, Ismailia"
@@ -23651,7 +23651,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/El-Kantara_Crossing_of_the_Suex_Canal%2C_asset_BigphRcxhXRVTOiMeY0UMVp4.jpg/1280px-El-Kantara_Crossing_of_the_Suex_Canal%2C_asset_BigphRcxhXRVTOiMeY0UMVp4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/690921437 'Suez Canal Museum' 0.549 km"
+   "coordsSource": "osm:way/690921437 'Suez Canal Museum' 0.000 km"
   },
   {
    "cat": "entertainment",
@@ -24325,7 +24325,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Suez_Bay%2C_Egypt_%28Justus_Perthes%27_Geographische_Anstalt%2C_1856%29.jpg/1280px-Suez_Bay%2C_Egypt_%28Justus_Perthes%27_Geographische_Anstalt%2C_1856%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "approximate",
-   "coordsSource": "osm:way/92878378 'Ataqa Power Station' 4.242 km (Ataqa Power Station sits on Mount Ataqa)"
+   "coordsSource": "cited OSM way 92878378 is the Ataqa Power Station, not the mountain, 4.2 km away; stored point lies in Adabiya town at the mountain's eastern foot per reverse geocode; no OSM peak feature found (Nominatim en/ar search empty, no Wikidata item); published general locations for Jebel Ataqa cluster around 29.97,32.36 (Meta AI place data) and 29°55′N 32°20′E (Cambridge) — neither verified; coordinates unverified"
   },
   {
    "cat": "cultural",
@@ -24718,7 +24718,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_Zaranik_Protectorate_nature_preserve_in_Egypt%27s_North_Sinai_region_%28iss073e0857395%29.jpg/1280px-The_Zaranik_Protectorate_nature_preserve_in_Egypt%27s_North_Sinai_region_%28iss073e0857395%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "approximate",
-   "coordsSource": "osm:way/773780342 'Zaranik Protectorate' 8.584 km"
+   "coordsSource": "cited OSM way 773780342 is the Zaranik Protectorate; stored point lies on the Al-Qantara East–Arish road just outside its southern boundary (37 m from the mapped edge), 8.6 km from the polygon centroid; no entrance or visitor POI verified; coordinates remain approximate"
   },
   {
    "cat": "sports",
@@ -24812,7 +24812,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Sinai_Peninsula_-_Sabkhet_El_Bardawil_-_War_Office_-_btv1b101042951.jpg/1280px-Sinai_Peninsula_-_Sabkhet_El_Bardawil_-_War_Office_-_btv1b101042951.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "approximate",
-   "coordsSource": "Nominatim lookup OSM relation 5925918 'Lake Bardawil' polygon: stored point (31.1,33.1) lies within ~0.8 km of the mapped shoreline (vertex-based upper bound; true edge distance smaller) — representative point on/adjacent to the lake. representative point inside the area feature; no precise POI."
+   "coordsSource": "Nominatim lookup OSM relation 5925918 'Lake Bardawil': stored point (31.1,33.1) lies ~0.8 km OUTSIDE the mapped shoreline, not inside the lake as previously stated — verified by two point-in-polygon methods; representative point on/adjacent to the lake only; no precise POI; coordinates remain approximate"
   },
   {
    "cat": "cultural",
@@ -24837,8 +24837,8 @@ window.MG_SEED = {
     "en": "All day (exterior)"
    },
    "id": "nakhl-castle",
-   "lat": 29.9,
-   "lng": 33.7333,
+   "lat": 29.9119211,
+   "lng": 33.7460393,
    "name": {
     "ar": "قلعة نخل",
     "en": "Nakhl Castle"
@@ -24887,7 +24887,7 @@ window.MG_SEED = {
    ],
    "img": "https://live.staticflickr.com/164/350577158_fe58fc58e3_b.jpg",
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/768030685 'An-Nekhel Fortress' 1.807 km"
+   "coordsSource": "osm:node/768030685 'Nakhl Castle' (قلعة النخل, historic/castle)"
   },
   {
    "cat": "cultural",
@@ -24984,7 +24984,7 @@ window.MG_SEED = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Temple_of_Seti_I%2C_Abydos%2C_Egypt.jpg/1280px-Temple_of_Seti_I%2C_Abydos%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "coordsVerified": "verified",
-   "coordsSource": "Wikipedia 'Abydos, Egypt' (26.185, 31.9189) + Wikidata Q1881992 (26.1864, 31.9163)"
+   "coordsSource": "Wikidata Q1536148 (Temple of Seti I) + Wikipedia 'Abydos, Egypt' (26.185, 31.9189)"
   },
   {
    "cat": "religious",
@@ -25009,8 +25009,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM – 5 PM"
    },
    "id": "white-monastery",
-   "lat": 26.5319,
-   "lng": 31.6431,
+   "lat": 26.5345462,
+   "lng": 31.6457322,
    "name": {
     "ar": "الدير الأبيض (دير الأنبا شنودة)",
     "en": "White Monastery (Monastery of Saint Shenoute)"
@@ -25081,7 +25081,7 @@ window.MG_SEED = {
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/6/6e/WhiteMonasteryCourtEast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "coordsVerified": "verified",
-   "coordsSource": "osm:way/520698791 'White Monastery' 0.394 km"
+   "coordsSource": "osm:way/520698791 'White Monastery' 0.000 km"
   },
   {
    "cat": "religious",
@@ -25106,8 +25106,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM – 5 PM"
    },
    "id": "red-monastery",
-   "lat": 26.538,
-   "lng": 31.596,
+   "lat": 26.5547477,
+   "lng": 31.6199146,
    "name": {
     "ar": "الدير الأحمر (دير الأنبا بشوي)",
     "en": "Red Monastery (Monastery of Saint Bishoy)"
@@ -25177,8 +25177,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Red_Monastery_Sohag_Egypt_Sanctuary_North_apse.jpg/1280px-Red_Monastery_Sohag_Egypt_Sanctuary_North_apse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:way/515100191 'Red Monastery' 3.021 km"
+   "coordsVerified": "verified",
+   "coordsSource": "osm:way/515100191 'Red Monastery' 0.000 km"
   },
   {
    "cat": "cultural",
@@ -25203,8 +25203,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "akhmim",
-   "lat": 26.5667,
-   "lng": 31.7417,
+   "lat": 26.5617,
+   "lng": 31.7465,
    "name": {
     "ar": "أخميم (معبد مين وتمثال ميريت آمون)",
     "en": "Akhmim (Temple of Min and Statue of Meritamen)"
@@ -25274,8 +25274,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/21/AkhmimOpenAirMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "verified",
-   "coordsSource": "osm:way/102529956 'Akhmim, Asyout Road' 0.68 km; geocode شارع أخميم (Akhmim street, Akhmim town) rel 58, 1.723 km (town features; temple is in Akhmim town)"
+   "coordsVerified": "approximate",
+   "coordsSource": "opentravelguide.com: Akhmim archaeological park (Meret-Amun / Ramses II statues) 26.5617,31.7465; cited OSM way 102529956 is the Akhmim–Asyut road, not the temple; no OSM temple feature found"
   },
   {
    "cat": "cultural",
@@ -25371,8 +25371,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/e/e2/AthribisViewToNW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "verified",
-   "coordsSource": "osm:node/5017212409 'Athribis (Upper Egypt)' 1.662 km"
+   "coordsVerified": "approximate",
+   "coordsSource": "cited OSM node 5017212409 'Athribis (Upper Egypt)' is 1.662 km west of stored coordinates (at the village of Wannina); stored coordinates match the Wikipedia article coordinates for Athribis (Upper Egypt) but no OSM/Wikidata feature verified within 300 m — coordinates unverified"
   },
   {
    "id": "mamsha-ahl-misr",
@@ -25458,8 +25458,8 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "coordsVerified": "verified",
-   "coordsSource": "osm:way/1148815015 'Aspero Restobar' 1.524 km (OSM hit is a business addressed on Mamsha Ahl Misr)"
+   "coordsVerified": "approximate",
+   "coordsSource": "Approximate: OSM way 1148815015 is Aspero Restobar, a business addressed on Mamsha Ahl Misr 1.524 km away — not the promenade. The promenade itself is OSM relations 20199960 (south section) and 20346780 (north section), both named ممشى أهل مصر; the stored point falls in the unmapped gap between them, 457 m from the nearest mapped section, so coordinates are approximate."
   },
   {
    "id": "zamalek-walkway",
@@ -25531,8 +25531,8 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "coordsVerified": "verified",
-   "coordsSource": "osm:node/7228334559 'Abdel Wahab Egypt Restaurant' 1.72 km; geocode الزمالك (Zamalek point, Behget Ali St) rel 76, 0.456 km (geocoder Zamalek point 0.5 km; OSM hit is a restaurant on the walkway)"
+   "coordsVerified": "approximate",
+   "coordsSource": "Approximate: OSM node 7228334559 is Abdel Wahab Egypt Restaurant, 1.72 km away — not the walkway. The walkway is OSM relation 20164747 ممشى كورنيش الزمالك (Zamalek Corniche Walkway), the east-side corniche promenade; its nearest mapped point is 268 m from the stored point, which sits on Abu El Feda St on the west side of the island, so coordinates are approximate."
   },
   {
    "id": "arts-culture-city-nac",
@@ -26154,8 +26154,8 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "coordsVerified": "approximate",
-   "coordsSource": "osm:node/4405020689 'downtown' 6.894 km"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q2933230 coordinates (Downtown Cairo, commercial district of Cairo)"
   },
   {
    "id": "religions-complex",
@@ -26573,7 +26573,7 @@ window.MG_SEED = {
     }
    ],
    "coordsVerified": "verified",
-   "coordsSource": "osm:node/5359156224 'family park' 0.384 km"
+   "coordsSource": "osm:way/1223390171 'Family Park' (حديقة الأسرة, leisure/park, New Cairo)"
   },
   {
    "id": "abu-sir-pyramids",
@@ -32848,7 +32848,7 @@ window.MG_SEED = {
    "lat": 30.05184,
    "lng": 31.27882,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q16835182 + Wikipedia (https://en.wikipedia.org/wiki/Emir_Qurqumas_Complex)",
+   "coordsSource": "Wikipedia 'Emir Qurqumas Complex' (30.051841, 31.278823) + Wikidata Q16835182 (complex of two joined mausoleums — Inal north, Qurqumas south; P625 is the Qurqumas mausoleum)",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -32965,10 +32965,10 @@ window.MG_SEED = {
     "ar": "القاهرة",
     "en": "Cairo"
    },
-   "lat": 30.05806,
-   "lng": 31.22889,
+   "lat": 30.02968,
+   "lng": 31.24711,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q7818638 + Wikipedia (https://en.wikipedia.org/wiki/Tomb_of_Salar_and_Sangar_al-Gawli)",
+   "coordsSource": "Wikidata Q7818638 (30.02968, 31.24711) + Wikipedia (https://en.wikipedia.org/wiki/Tomb_of_Salar_and_Sangar_al-Gawli) — stored coords corrected to the Wikidata P625 point; the previous coords (30.05806, 31.22889) were Wikipedia's duplicated infobox coords, identical to those in the Sulayman Pasha Mosque article",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -33256,7 +33256,7 @@ window.MG_SEED = {
    "lat": 24.07,
    "lng": 32.8725,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q12241391 + Wikipedia (https://en.wikipedia.org/wiki/Saluga_and_Ghazal_Protectorate)",
+   "coordsSource": "OSM way 774943692 (محمية سالوجا وغزال protected_area polygon contains the stored point) + Wikidata Q12241391 (P625 lies outside the reserve)",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -33484,7 +33484,7 @@ window.MG_SEED = {
    "lat": 23.1,
    "lng": 30.9,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q2601819 + Wikipedia (https://en.wikipedia.org/wiki/Toshka_Lakes)",
+   "coordsSource": "Wikipedia 'Toshka Lakes' (23.1, 30.9) + Wikidata Q2601819 (Toshka Depression; P625 is a corner point of the depression)",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -33544,7 +33544,7 @@ window.MG_SEED = {
    "lat": 26.30694,
    "lng": 34.85556,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q990780 + Wikipedia (https://en.wikipedia.org/wiki/El_Ikhwa_Islands)",
+   "coordsSource": "Wikipedia 'Brothers Islands' (26.30694444, 34.85555556 — Big Brother) + Wikidata Q990780 (island group; P625 is Little Brother)",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -33772,7 +33772,7 @@ window.MG_SEED = {
    "lat": 27.567,
    "lng": 33.917,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q335216 + Wikipedia (https://en.wikipedia.org/wiki/Shaʽb_Abu_Nuħas)",
+   "coordsSource": "Wikipedia 'Shaʽb Abu Nuħas' (27.567, 33.917) + Wikidata Q335216 (P625 is another point of the reef, 1.56 km away)",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -35269,10 +35269,10 @@ window.MG_SEED = {
     "ar": "القاهرة",
     "en": "Cairo"
    },
-   "lat": 30.05806,
-   "lng": 31.22889,
+   "lat": 30.031056,
+   "lng": 31.264375,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q11936598 + Wikipedia (https://en.wikipedia.org/wiki/Sulayman_Pasha_Mosque)",
+   "coordsSource": "Wikidata Q11936598 (30.031056, 31.264375) + Wikipedia (https://en.wikipedia.org/wiki/Sulayman_Pasha_Mosque) — stored coords corrected to the Wikidata P625 point inside the Cairo Citadel; the previous coords (30.05806, 31.22889) were Wikipedia's duplicated infobox coords, identical to those in the Tomb of Salar article",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -35572,7 +35572,7 @@ window.MG_SEED = {
    "lat": 31.1949,
    "lng": 29.8979,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q12204272 + Wikipedia (https://en.wikipedia.org/wiki/Attarine_Mosque)",
+   "coordsSource": "OSM node 6319468752 (مسجد العطارين, 11.1 m from stored point) + Wikidata Q12204272 (P625 is the outlier)",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -35929,10 +35929,10 @@ window.MG_SEED = {
     "ar": "القاهرة",
     "en": "Cairo"
    },
-   "lat": 30.05591,
-   "lng": 31.2313,
+   "lat": 30.029,
+   "lng": 31.2636,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q5046116 + Wikipedia (https://en.wikipedia.org/wiki/Carriage_Museum_(Egypt))",
+   "coordsSource": "Wikidata Q5046116 (30.029, 31.2636) + Wikipedia (https://en.wikipedia.org/wiki/Carriage_Museum_(Egypt)) — stored coords corrected to the Wikidata P625 point inside the Cairo Citadel; the previous coords (30.05591, 31.2313) are the location of the newer, larger Royal Carriages Museum in Bulaq",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -36472,7 +36472,7 @@ window.MG_SEED = {
    "lat": 31.31278,
    "lng": 30.12889,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q1607758 + Wikipedia (https://en.wikipedia.org/wiki/Heracleion)",
+   "coordsSource": "Wikipedia 'Heracleion' (31.31277778, 30.12888889) + Wikidata Q1607758 (submerged site spread across Abu Qir Bay; P625 is another point of the site)",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -36592,7 +36592,7 @@ window.MG_SEED = {
    "lat": 30.94617,
    "lng": 29.51869,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q7684735 + Wikipedia (https://en.wikipedia.org/wiki/Taposiris_Magna)",
+   "coordsSource": "Wikipedia 'Taposiris Magna' (30.94616667, 29.51869444) + Wikidata Q7684735 (P625 is another point of the ancient city site)",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -36649,10 +36649,10 @@ window.MG_SEED = {
     "ar": "البحر الأحمر",
     "en": "Red Sea"
    },
-   "lat": 24.3521,
-   "lng": 35.04868,
+   "lat": 24.77111111,
+   "lng": 34.71805556,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q1945241 + Wikipedia (https://en.wikipedia.org/wiki/Mons_Smaragdus)",
+   "coordsSource": "Wikidata Q1945241 (24.77111111, 34.71805556) + Wikipedia (https://en.wikipedia.org/wiki/Mons_Smaragdus) — stored coords corrected to the Wikidata P625 point at Jabal Zabara, the principal emerald mine; the previous coords (24.3521, 35.04868) lie ~5 km from the Red Sea coast, not in the inland mining district",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -36772,7 +36772,7 @@ window.MG_SEED = {
    "lat": 23.90861,
    "lng": 35.4725,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q819050 + Wikipedia (https://en.wikipedia.org/wiki/Berenice_Troglodytica)",
+   "coordsSource": "Wikipedia 'Berenice Troglodytica' (23.90861111, 35.4725) + Wikidata Q819050 (OSM node 'Medinet-el Haras' 436 m away; P625 is another point of the site)",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -36832,7 +36832,7 @@ window.MG_SEED = {
    "lat": 25.43833,
    "lng": 30.55833,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q428570 + Wikipedia (https://en.wikipedia.org/wiki/Kharga_Oasis)",
+   "coordsSource": "Wikipedia 'Kharga Oasis' (25.43833333, 30.55833333, the oasis town) + Wikidata Q428570 (Kharga depression; P625 is a point of the depression)",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -37873,7 +37873,7 @@ window.MG_SEED = {
    "lat": 31.0397969,
    "lng": 30.4695149,
    "coordsVerified": "verified",
-   "coordsSource": "OpenStreetMap way 603889856 (31.0397969, 30.4695149); Wikidata Q12099397",
+   "coordsSource": "OpenStreetMap way 603889856 — دار أوبرا دمنهور (31.0397969, 30.4695149), amenity=arts_centre; Nominatim confirms name and centre. Wikidata Q12099397 (Damanhur Opera House) has no P625 coordinates and is not used as the coordinate source.",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -38746,7 +38746,7 @@ window.MG_SEED = {
    "lat": 30.724444,
    "lng": 30.941111,
    "coordsVerified": "approximate",
-   "coordsSource": "Approximate: Wikidata Q12184623 (El-Bandariya village) 30.724444, 30.941111 — village point; the tell lies on the southern side of the village per Salem et al. 2023 (Egypt. J. of Appl. Sci. 38(7-8)); neighbouring Zawiyet Bammam (Wikidata Q12214238) 30.713889, 30.938333 is also cited as its location",
+   "coordsSource": "Approximate: Wikidata Q12184623 (El-Bandariya village) 30.724444, 30.941111 — village point; the tell lies on the southern side of the village per Salem et al. 2023 (Egypt. J. of Appl. Sci. 38(7-8)). The previously cited Wikidata Q12214238 is Zawiyet Bammam (زاوية بمم), a different village 1.2 km away, and is not the tell; no Wikidata/OSM feature for the tell itself was found.",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -38796,7 +38796,7 @@ window.MG_SEED = {
    "lat": 30.6453566,
    "lng": 30.9160977,
    "coordsVerified": "approximate",
-   "coordsSource": "Approximate: OSM Nominatim node 4753111325 (طوخ دلكة, tourism=attraction, Tala) 30.6453566, 30.9160977 — village point; the monastery itself is not separately mapped in OSM; Wikidata Q9362621 village coords 30.65, 30.8833",
+   "coordsSource": "Approximate: OSM Nominatim node 4753111325 (طوخ دلكة, tourism=attraction, Tala) 30.6453566, 30.9160977 — village point; the monastery itself is not separately mapped in OSM and has no Wikidata item (Q9362621 is the village of Tukh Dalka, not the monastery; Q4120046 Paromeos Monastery is the Wadi El Natrun monastery at 30.3571, 30.2708); coordinates unverified",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -39030,7 +39030,7 @@ window.MG_SEED = {
    "lat": 30.7904922,
    "lng": 30.9890981,
    "coordsVerified": "approximate",
-   "coordsSource": "OpenStreetMap Nominatim: Ali Mubarak Street, Tanta — OSM way 952008838 (30.7904922, 30.9890981); the church (Cathedral of St George, Abu El-Naga) stands at the corner of Ali Mubarak St and Suleiman Pasha St (st-takla.org). No church building on OSM/Wikidata, so approximate.",
+   "coordsSource": "Approximate: OSM way 952008838 is Ali Mubarak Street (شارع على مبارك), not the church; the church (Cathedral of St George, Abu El-Naga) stands at the corner of Ali Mubarak St and Suleiman Pasha St (st-takla.org). No church building was found on OSM/Wikidata (Nominatim Arabic and English searches, 0 results), so coordinates are approximate.",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -39088,7 +39088,7 @@ window.MG_SEED = {
    "lat": 30.7747825,
    "lng": 30.9997859,
    "coordsVerified": "approximate",
-   "coordsSource": "OpenStreetMap Nominatim: Al-Galaa Street, Tanta — OSM way 725808676 (30.7747825, 30.9997859); the sabil stands in the median of Al-Galaa St at the southern entrance of Tanta (babmsr.com). No sabil building on OSM/Wikidata, so approximate.",
+   "coordsSource": "Approximate: OSM way 725808676 is Al-Galaa Street (شارع الجلاء), not the sabil; the sabil stands in the median of Al-Galaa St at the southern entrance of Tanta (babmsr.com). No sabil feature was found on OSM/Wikidata (Nominatim Arabic and English searches, 0 results), so coordinates are approximate.",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -39821,7 +39821,7 @@ window.MG_SEED = {
    "photos": [],
    "img": null,
    "coordsVerified": "verified",
-   "coordsSource": "OSM node 1450083911 (حديقة مصر, Shibin El Kom) 30.5588412, 31.0110561; Nominatim confirms",
+   "coordsSource": "OSM way 1450083911 (حديقة مصر, Shibin El Kom) 30.5588412, 31.0110561, leisure=park; Nominatim confirms name and coordinates. The OSM node 1450083911 was deleted (HTTP 410 Gone); the garden is mapped as way 1450083911.",
    "address": "شارع عمر أفندي، أمام بنك مصر، شبين الكوم"
   },
   {
@@ -40286,7 +40286,7 @@ window.MG_SEED = {
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/9/91/%D9%82%D9%86%D8%A7%D8%B7%D8%B1_%D8%B2%D9%81%D8%AA%D9%89_-_1902.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "coordsVerified": "verified",
-   "coordsSource": "OSM node 94062642 (قناطر زفتى) 30.7435913, 31.2403718; structure spans the Damietta branch between Zifta (Gharbia) and Mit Ghamr (Dakahlia)",
+   "coordsSource": "OSM way 94062642 (قناطر زفتى) 30.7435913, 31.2403718; structure spans the Damietta branch between Zifta (Gharbia) and Mit Ghamr (Dakahlia)",
    "address": null
   },
   {
@@ -40346,7 +40346,7 @@ window.MG_SEED = {
    "photos": [],
    "img": null,
    "coordsVerified": "verified",
-   "coordsSource": "OSM node 771835972 (حديقة حيوان الزقازيق) 30.5879137, 31.4961927; Wikipedia (ar) coords 30.58806, 31.495118 agree",
+   "coordsSource": "OSM way 771835972 (حديقة حيوان الزقازيق) 30.5879137, 31.4961927, leisure=park; Nominatim confirms name and coordinates, and Wikipedia (ar) coords 30.58806, 31.495118 agree. The OSM node 771835972 is an untagged 2010 node in France (43.3516, -0.4568), not the zoo.",
    "address": "شارع الكيلاني، بالقرب من شارع الأمن الوطني، الزقازيق"
   },
   {
@@ -41051,7 +41051,7 @@ window.MG_SEED = {
    "lat": 30.868,
    "lng": 30.339,
    "coordsVerified": "approximate",
-   "coordsSource": "Approximate: ~5-7 km SE of Hosh Issa (OSM node/769129741, 30.9128, 30.2906) per Ministry/academic reports; exact mound not on OSM",
+   "coordsSource": "Approximate: OSM node 769129741 is Hosh Issa town (حوش عيسى), 6.8 km away — not the tell. The tell lies ~5-7 km SE of Hosh Issa per Ministry/academic reports; no tell feature was found on OSM/Wikidata (Nominatim Arabic and English searches, 0 results), so coordinates are approximate.",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -42476,7 +42476,7 @@ window.MG_SEED = {
     "ar": "بورسعيد",
     "en": "Port Said"
    },
-   "coordsSource": "approximate — point on Babel St (OSM way 88051525, 31.2617872, 32.3084910) at the Al-Bazaar St corner; bazaar building not mapped in OSM; corner location per terhalak.com (Al-Bazaar & Babel St, Al-Sharq district)",
+   "coordsSource": "Approximate: OSM way 88051525 is Babel Street (شارع بابل), not the bazaar; the bazaar stands at the Al-Bazaar St corner (terhalak.com, Al-Sharq district). No bazaar building was found on OSM (Nominatim Arabic and English searches, 0 results), so coordinates are approximate.",
    "coordsVerified": "approximate",
    "desc": {
     "ar": "بازار عباس حلمي الثاني في حي الشرق، وهو أول سوق في بورسعيد، وتحمل بوابته تاريخ 1891. كان فناءً مكشوفًا تحيط به ثلاثة أجنحة، وفي الأسفل محال تبيع الخضروات والأسماك، وفي الأعلى فندق للتجار والبحارة، وما زالت عمارته الأوروبية بشرفاتها الخشبية شاهدًا على بورسعيد القديمة. يخضع حاليًا لمشروع ترميم وتوثيق بتمويل من المجلس الثقافي البريطاني وجامعة براندنبورغ.",
@@ -44269,7 +44269,7 @@ window.MG_SEED = {
    "lat": 26.90096,
    "lng": 33.96174,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q14254772",
+   "coordsSource": "OSM way 1446670455 'Sharm El Naga Resort' (146.5 m from stored point) + Wikidata Q14254772 (Sharm el-Naqa bay; P625 is the bay's water reference point)",
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -48458,7 +48458,7 @@ window.MG_SEED = {
    "lat": 30.031667,
    "lng": 31.227222,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q17077746 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Cairo); OSM way 1225911996 nearby is a different facility (مستشفى الأمراض الباطنة, شارع القصر العيني, العيني) — not used",
+   "coordsSource": "Wikidata Q17077746 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Cairo)",
    "address": "",
    "phone": "+20 2 23647545",
    "phoneSource": "https://www.kasralainy.edu.eg/",
@@ -48484,7 +48484,7 @@ window.MG_SEED = {
    "lat": 30.078338,
    "lng": 31.284114,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q43896404 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Cairo); OSM way 28828990 nearby is a different facility (مستشفى العباسية للصحة النفسية, شارع صلاح سالم, عمارات حدائق العبور) — not used",
+   "coordsSource": "Wikidata Q43896404 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Cairo)",
    "address": "",
    "phone": "+20 2 24346114",
    "phoneSource": "https://hospitals.asu.edu.eg/page/30",
@@ -48562,7 +48562,7 @@ window.MG_SEED = {
    "lat": 31.203361,
    "lng": 29.927639,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q6856606 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Alexandria); OSM node 4563330892 nearby is a different facility (مستشفى الانبا تكلا التخصصى, شارع محمد فؤاد جلال, إبراهيمية) — not used",
+   "coordsSource": "Wikidata Q6856606 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Alexandria)",
    "address": "",
    "phone": "",
    "phoneSource": "",
@@ -48640,7 +48640,7 @@ window.MG_SEED = {
    "lat": 30.585237,
    "lng": 31.487425,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q12242611 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Al Sharqia Governorate); OSM node 3966621672 nearby is a different facility (مستشفي المبرة, شارع سعد باشا زغلول, كفر الزند) — not used",
+   "coordsSource": "Wikidata Q12242611 — مستشفيات جامعة الزقازيق (Zagazig University Hospitals), P625 30.585237, 31.487425 (exactly the stored coordinates). OSM node 3966621672 is مستشفي المبرة, a different hospital, and is not used.",
    "address": "",
    "phone": "",
    "phoneSource": "",
@@ -48666,7 +48666,7 @@ window.MG_SEED = {
    "lat": 30.566884,
    "lng": 31.501497,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q107864552 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Al Sharqia Governorate); OSM way 433674349 nearby is a different facility (شارع مستشفى الحميات, الزقازيق, الشرقية) — not used",
+   "coordsSource": "Wikidata Q107864552 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Al Sharqia Governorate)",
    "address": "",
    "phone": "",
    "phoneSource": "",
@@ -48718,7 +48718,7 @@ window.MG_SEED = {
    "lat": 31.044569,
    "lng": 31.365435,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q30253990 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Dakahlia Governorate); OSM node 8764103655 nearby is a different facility (برنامج متابعة وليدك (2) - العيادات التخصصية, شارع جيهان السادات, اول ميت طلخا) — not used",
+   "coordsSource": "Wikidata Q30253990 — Children's Hospital Mansoura University, P625 31.044569, 31.365435 (exactly the stored coordinates). OSM node 8764103655 is a different facility (برنامج متابعة وليدك - العيادات التخصصية) and is not used.",
    "address": "",
    "phone": "",
    "phoneSource": "",
@@ -48822,7 +48822,7 @@ window.MG_SEED = {
    "lat": 31.101359,
    "lng": 30.950461,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q111443850 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Kafr El Sheikh); OSM way 626274508 nearby is a different facility (مستشفى العبور, شارع عبد السلام عارف, كفر الشيخ) — not used",
+   "coordsSource": "Wikidata Q111443850 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Kafr El Sheikh)",
    "address": "",
    "phone": "",
    "phoneSource": "",
@@ -48874,7 +48874,7 @@ window.MG_SEED = {
    "lat": 31.428306,
    "lng": 31.686056,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q128898847 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Damietta); OSM node 5984828885 nearby is a different facility (المستشفى العسكرى دمياط الجديده, شارع جمال عبد الناصر الجانبى, مدينة دمياط الجديدة) — not used",
+   "coordsSource": "Wikidata Q128898847 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Damietta)",
    "address": "",
    "phone": "",
    "phoneSource": "",
@@ -48926,7 +48926,7 @@ window.MG_SEED = {
    "lat": 31.249693,
    "lng": 32.258222,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q131106099 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Port Said); OSM node 13907396658 nearby is a different facility (مستشفى بورسعيد للصحة النفسية وعلاج الإدمان, شارع 23 ديسمبر, الزهور) — not used",
+   "coordsSource": "Wikidata Q131106099 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Port Said)",
    "address": "",
    "phone": "",
    "phoneSource": "",
@@ -48952,7 +48952,7 @@ window.MG_SEED = {
    "lat": 31.264432,
    "lng": 32.305059,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q111017799 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Port Said); OSM node 13593159801 nearby is a different facility (ال سليمان, شارع سعد زغلول, المناخ) — not used",
+   "coordsSource": "Wikidata Q111017799 — As-salam Portsaid Hospital / مستشفى السلام بورسعيد, P625 31.264432, 32.305059 (exactly the stored coordinates). OSM node 13593159801 is a different facility (ال سليمان) and is not used.",
    "address": "",
    "phone": "",
    "phoneSource": "",
@@ -48978,7 +48978,7 @@ window.MG_SEED = {
    "lat": 30.622715,
    "lng": 32.281891,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q131149391 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Al Ismailiya); OSM way 371283738 nearby is a different facility (مستشفى طب الاسنان, الإسماعيلية, مصر) — not used",
+   "coordsSource": "Wikidata Q131149391 — مستشفيات جامعة قناة السويس (Suez Canal University Hospitals), P625 30.622715, 32.281891 (exactly the stored coordinates). OSM way 371283738 is the dental hospital (مستشفى طب الاسنان), a different facility, and is not used.",
    "address": "",
    "phone": "",
    "phoneSource": "",
@@ -49030,7 +49030,7 @@ window.MG_SEED = {
    "lat": 29.968003,
    "lng": 32.547415,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q116042737 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Suez); OSM way 96922027 nearby is a different facility (شارع صلاح الدين الايوبى, القلزم, السويس) — not used",
+   "coordsSource": "Wikidata Q116042737 — Suez General Hospital / مستشفى السويس العام, P625 29.968003, 32.547415 (exactly the stored coordinates). OSM way 96922027 is an unnamed hospital polygon and is not used.",
    "address": "",
    "phone": "",
    "phoneSource": "",
@@ -49056,7 +49056,7 @@ window.MG_SEED = {
    "lat": 29.970571,
    "lng": 32.517685,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q109616219 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Suez); OSM way 1057797224 nearby is a different facility (مستشفى التأمين الصحى الشامل, شارع نور الاسلام, مساكن 24 أكتوبر المميز) — not used",
+   "coordsSource": "Wikidata Q109616219 — Suez Medical Complex / مجمع السويس الطبي, P625 29.970571, 32.517685 (exactly the stored coordinates). OSM way 1057797224 is مستشفى التأمين الصحى الشامل, a different facility, and is not used.",
    "address": "",
    "phone": "",
    "phoneSource": "",
@@ -49134,7 +49134,7 @@ window.MG_SEED = {
    "lat": 28.324443,
    "lng": 30.708251,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q110240196 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Al Minya); OSM node 10925249053 nearby is a different facility (الراعي الصالح, شارع الجمهوريه, مدينه سمالوط) — not used",
+   "coordsSource": "Wikidata Q110240196 — Samalout Model Hospital / مستشفى سمالوط النموذجي, P625 28.324443, 30.708251 (exactly the stored coordinates). OSM node 10925249053 is الراعي الصالح, a different facility, and is not used.",
    "address": "",
    "phone": "",
    "phoneSource": "",
@@ -49212,7 +49212,7 @@ window.MG_SEED = {
    "lat": 26.567727,
    "lng": 31.707645,
    "coordsVerified": "verified",
-   "coordsSource": "Wikidata Q64576165 coordinates (Wikipedia); governorate confirmed by OSM reverse geocode (state: Suhaj); OSM way 94175187 nearby is a different facility (شارع مستشفى الجامعه, ناصر, سوهاج) — not used",
+   "coordsSource": "Wikidata Q64576165 — Sohag university hospitals / مستشفيات جامعة سوهاج, P625 26.567727, 31.707645 (exactly the stored coordinates). OSM way 94175187 is an unnamed way (شارع مستشفى الجامعه) and is not used.",
    "address": "",
    "phone": "",
    "phoneSource": "",
@@ -54308,7 +54308,7 @@ window.MG_SEED = {
    "lat": 30.0654238,
    "lng": 31.228192,
    "coordsVerified": "verified",
-   "coordsSource": "OpenStreetMap way 97937694 — فندق سوفيتل كايرو داون تاون, 1191, شارع كورنيش النيل, السبتية, القاهرة, 11221, مصر; OSM reverse-geocode of Wikidata Q62068054 (Conrad Cairo) coords 30.065482, 31.22764 returns this Sofitel — the 1191 Corniche property is now Sofitel",
+   "coordsSource": "OpenStreetMap way 97937694 — فندق سوفيتل كايرو داون تاون (Sofitel Cairo), 1191 شارع كورنيش النيل, السبتية, القاهرة, tourism=hotel; Nominatim centre 30.0654238, 31.2281920 is exactly the stored coordinates, and the way's old_name is 'Conrad Cairo Hotel' — the property rebranded from Conrad to Sofitel. Wikidata Q62068054 (Conrad Cairo, P625 30.065482, 31.22764) is the same building under its old brand and is not used as the coordinate source.",
    "address": "شارع كورنيش النيل، سوق العصر، السبتية، القاهرة",
    "phone": null,
    "phoneSource": "",
@@ -54911,7 +54911,7 @@ window.MG_SEED = {
    "lat": 29.9651096,
    "lng": 31.0212474,
    "coordsVerified": "verified",
-   "coordsSource": "OpenStreetMap node 3106812017 — شيراتون دريم لاند, طريق الواحات, السادس من أكتوبر, الجيزة, 33660, مصر; OSM reverse-geocode of Wikidata Q111400710 (Mövenpick Media City) coords 29.96542, 31.02072 also returns شيراتون دريم لاند at this spot",
+   "coordsSource": "OpenStreetMap node 3106812017 — شيراتون دريم لاند / Sheraton Dreamland Hotel & Conference Center, 29.9651096, 31.0212474 (exactly the stored coordinates), tourism=hotel, on طريق الواحات, 6th of October. Wikidata Q111400710 (Mövenpick Hotel Cairo-Media City) is a different/previous brand at the same site and is not used as the coordinate source.",
    "address": "طريق الواحات، بلوك 3، قرية جاردينيا بارك، السادس من أكتوبر، الجيزة",
    "phone": null,
    "phoneSource": "",
