@@ -59481,6 +59481,114 @@ window.MG_SEED = {
     "shIntro": {
      "text": "خروجة مع صحابي 🎉",
      "status": "approved"
+    },
+    "svSaveOuting": {
+     "text": "حفظ الخروجة",
+     "status": "approved"
+    },
+    "svSaved": {
+     "text": "تم الحفظ في رحلاتي",
+     "status": "approved"
+    },
+    "svAlreadySaved": {
+     "text": "هذه الخروجة محفوظة بالفعل",
+     "status": "approved"
+    },
+    "svViewTrips": {
+     "text": "عرض في رحلاتي",
+     "status": "approved"
+    },
+    "svEditTrip": {
+     "text": "تعديل الرحلة",
+     "status": "approved"
+    },
+    "svRename": {
+     "text": "اسم الرحلة",
+     "status": "approved"
+    },
+    "svRenamePh": {
+     "text": "اكتب اسماً للرحلة…",
+     "status": "approved"
+    },
+    "svRemoveStop": {
+     "text": "إزالة",
+     "status": "approved"
+    },
+    "svMoveUp": {
+     "text": "أعلى",
+     "status": "approved"
+    },
+    "svMoveDown": {
+     "text": "أسفل",
+     "status": "approved"
+    },
+    "svAddPlace": {
+     "text": "أضف مكاناً",
+     "status": "approved"
+    },
+    "svAddPlacePh": {
+     "text": "ابحث عن مكان لإضافته…",
+     "status": "approved"
+    },
+    "svNoMatchAdd": {
+     "text": "لا توجد أماكن مطابقة",
+     "status": "approved"
+    },
+    "svStartDate": {
+     "text": "تاريخ البداية",
+     "status": "approved"
+    },
+    "svAddDay": {
+     "text": "أضف يوماً",
+     "status": "approved"
+    },
+    "svRemoveDay": {
+     "text": "احذف هذا اليوم",
+     "status": "approved"
+    },
+    "svDayEmpty": {
+     "text": "يوم فارغ",
+     "status": "approved"
+    },
+    "svUnavailable": {
+     "text": "مكان غير متاح حالياً",
+     "status": "approved"
+    },
+    "svSavedTripNote": {
+     "text": "رحلاتك محفوظة على هذا الجهاز فقط",
+     "status": "approved"
+    },
+    "svEditSaved": {
+     "text": "تم الحفظ",
+     "status": "approved"
+    },
+    "svPlaceAdded": {
+     "text": "تمت إضافة المكان",
+     "status": "approved"
+    },
+    "svPlaceRemoved": {
+     "text": "تمت إزالة المكان",
+     "status": "approved"
+    },
+    "svSourceToday": {
+     "text": "خروجة اليوم",
+     "status": "approved"
+    },
+    "svSourceFriends": {
+     "text": "خروجة مع صحابي",
+     "status": "approved"
+    },
+    "svSourcePlanner": {
+     "text": "مخطط الرحلات",
+     "status": "approved"
+    },
+    "svHomeTrips": {
+     "text": "كل رحلاتك المحفوظة في مكان واحد — عدّلها وافتحها حتى بدون إنترنت",
+     "status": "approved"
+    },
+    "svDone": {
+     "text": "تم",
+     "status": "approved"
     }
    }
   },
@@ -60746,6 +60854,114 @@ window.MG_SEED = {
     },
     "shIntro": {
      "text": "Friends outing 🎉",
+     "status": "approved"
+    },
+    "svSaveOuting": {
+     "text": "Save this outing",
+     "status": "approved"
+    },
+    "svSaved": {
+     "text": "Saved to My trips",
+     "status": "approved"
+    },
+    "svAlreadySaved": {
+     "text": "This outing is already saved",
+     "status": "approved"
+    },
+    "svViewTrips": {
+     "text": "View in My trips",
+     "status": "approved"
+    },
+    "svEditTrip": {
+     "text": "Edit trip",
+     "status": "approved"
+    },
+    "svRename": {
+     "text": "Trip name",
+     "status": "approved"
+    },
+    "svRenamePh": {
+     "text": "Type a name for the trip…",
+     "status": "approved"
+    },
+    "svRemoveStop": {
+     "text": "Remove",
+     "status": "approved"
+    },
+    "svMoveUp": {
+     "text": "Move up",
+     "status": "approved"
+    },
+    "svMoveDown": {
+     "text": "Move down",
+     "status": "approved"
+    },
+    "svAddPlace": {
+     "text": "Add a place",
+     "status": "approved"
+    },
+    "svAddPlacePh": {
+     "text": "Search for a place to add…",
+     "status": "approved"
+    },
+    "svNoMatchAdd": {
+     "text": "No matching places",
+     "status": "approved"
+    },
+    "svStartDate": {
+     "text": "Start date",
+     "status": "approved"
+    },
+    "svAddDay": {
+     "text": "Add a day",
+     "status": "approved"
+    },
+    "svRemoveDay": {
+     "text": "Remove this day",
+     "status": "approved"
+    },
+    "svDayEmpty": {
+     "text": "Free day",
+     "status": "approved"
+    },
+    "svUnavailable": {
+     "text": "Place currently unavailable",
+     "status": "approved"
+    },
+    "svSavedTripNote": {
+     "text": "Your trips are saved on this device only",
+     "status": "approved"
+    },
+    "svEditSaved": {
+     "text": "Saved",
+     "status": "approved"
+    },
+    "svPlaceAdded": {
+     "text": "Place added",
+     "status": "approved"
+    },
+    "svPlaceRemoved": {
+     "text": "Place removed",
+     "status": "approved"
+    },
+    "svSourceToday": {
+     "text": "Today's outing",
+     "status": "approved"
+    },
+    "svSourceFriends": {
+     "text": "Friends outing",
+     "status": "approved"
+    },
+    "svSourcePlanner": {
+     "text": "Trip planner",
+     "status": "approved"
+    },
+    "svHomeTrips": {
+     "text": "All your saved trips in one place — edit them and open them even offline",
+     "status": "approved"
+    },
+    "svDone": {
+     "text": "Done",
      "status": "approved"
     }
    }
@@ -62013,6 +62229,114 @@ window.MG_SEED = {
     "shIntro": {
      "text": "Sortie entre amis 🎉",
      "status": "approved"
+    },
+    "svSaveOuting": {
+     "text": "Enregistrer cette sortie",
+     "status": "approved"
+    },
+    "svSaved": {
+     "text": "Enregistré dans Mes voyages",
+     "status": "approved"
+    },
+    "svAlreadySaved": {
+     "text": "Cette sortie est déjà enregistrée",
+     "status": "approved"
+    },
+    "svViewTrips": {
+     "text": "Voir dans Mes voyages",
+     "status": "approved"
+    },
+    "svEditTrip": {
+     "text": "Modifier le voyage",
+     "status": "approved"
+    },
+    "svRename": {
+     "text": "Nom du voyage",
+     "status": "approved"
+    },
+    "svRenamePh": {
+     "text": "Tapez un nom pour le voyage…",
+     "status": "approved"
+    },
+    "svRemoveStop": {
+     "text": "Retirer",
+     "status": "approved"
+    },
+    "svMoveUp": {
+     "text": "Monter",
+     "status": "approved"
+    },
+    "svMoveDown": {
+     "text": "Descendre",
+     "status": "approved"
+    },
+    "svAddPlace": {
+     "text": "Ajouter un lieu",
+     "status": "approved"
+    },
+    "svAddPlacePh": {
+     "text": "Rechercher un lieu à ajouter…",
+     "status": "approved"
+    },
+    "svNoMatchAdd": {
+     "text": "Aucun lieu correspondant",
+     "status": "approved"
+    },
+    "svStartDate": {
+     "text": "Date de début",
+     "status": "approved"
+    },
+    "svAddDay": {
+     "text": "Ajouter un jour",
+     "status": "approved"
+    },
+    "svRemoveDay": {
+     "text": "Supprimer ce jour",
+     "status": "approved"
+    },
+    "svDayEmpty": {
+     "text": "Journée libre",
+     "status": "approved"
+    },
+    "svUnavailable": {
+     "text": "Lieu actuellement indisponible",
+     "status": "approved"
+    },
+    "svSavedTripNote": {
+     "text": "Vos voyages sont enregistrés sur cet appareil uniquement",
+     "status": "approved"
+    },
+    "svEditSaved": {
+     "text": "Enregistré",
+     "status": "approved"
+    },
+    "svPlaceAdded": {
+     "text": "Lieu ajouté",
+     "status": "approved"
+    },
+    "svPlaceRemoved": {
+     "text": "Lieu retiré",
+     "status": "approved"
+    },
+    "svSourceToday": {
+     "text": "Sortie du jour",
+     "status": "approved"
+    },
+    "svSourceFriends": {
+     "text": "Sortie entre amis",
+     "status": "approved"
+    },
+    "svSourcePlanner": {
+     "text": "Planificateur de voyage",
+     "status": "approved"
+    },
+    "svHomeTrips": {
+     "text": "Tous vos voyages enregistrés en un seul endroit — modifiez-les et ouvrez-les même hors ligne",
+     "status": "approved"
+    },
+    "svDone": {
+     "text": "Terminé",
+     "status": "approved"
     }
    }
   },
@@ -63278,6 +63602,114 @@ window.MG_SEED = {
     },
     "shIntro": {
      "text": "Ausflug mit Freunden 🎉",
+     "status": "approved"
+    },
+    "svSaveOuting": {
+     "text": "Diesen Ausflug speichern",
+     "status": "approved"
+    },
+    "svSaved": {
+     "text": "In Meine Reisen gespeichert",
+     "status": "approved"
+    },
+    "svAlreadySaved": {
+     "text": "Dieser Ausflug ist bereits gespeichert",
+     "status": "approved"
+    },
+    "svViewTrips": {
+     "text": "In Meine Reisen ansehen",
+     "status": "approved"
+    },
+    "svEditTrip": {
+     "text": "Reise bearbeiten",
+     "status": "approved"
+    },
+    "svRename": {
+     "text": "Name der Reise",
+     "status": "approved"
+    },
+    "svRenamePh": {
+     "text": "Namen für die Reise eingeben…",
+     "status": "approved"
+    },
+    "svRemoveStop": {
+     "text": "Entfernen",
+     "status": "approved"
+    },
+    "svMoveUp": {
+     "text": "Nach oben",
+     "status": "approved"
+    },
+    "svMoveDown": {
+     "text": "Nach unten",
+     "status": "approved"
+    },
+    "svAddPlace": {
+     "text": "Ort hinzufügen",
+     "status": "approved"
+    },
+    "svAddPlacePh": {
+     "text": "Ort zum Hinzufügen suchen…",
+     "status": "approved"
+    },
+    "svNoMatchAdd": {
+     "text": "Keine passenden Orte",
+     "status": "approved"
+    },
+    "svStartDate": {
+     "text": "Startdatum",
+     "status": "approved"
+    },
+    "svAddDay": {
+     "text": "Tag hinzufügen",
+     "status": "approved"
+    },
+    "svRemoveDay": {
+     "text": "Diesen Tag entfernen",
+     "status": "approved"
+    },
+    "svDayEmpty": {
+     "text": "Freier Tag",
+     "status": "approved"
+    },
+    "svUnavailable": {
+     "text": "Ort derzeit nicht verfügbar",
+     "status": "approved"
+    },
+    "svSavedTripNote": {
+     "text": "Deine Reisen werden nur auf diesem Gerät gespeichert",
+     "status": "approved"
+    },
+    "svEditSaved": {
+     "text": "Gespeichert",
+     "status": "approved"
+    },
+    "svPlaceAdded": {
+     "text": "Ort hinzugefügt",
+     "status": "approved"
+    },
+    "svPlaceRemoved": {
+     "text": "Ort entfernt",
+     "status": "approved"
+    },
+    "svSourceToday": {
+     "text": "Heutiger Ausflug",
+     "status": "approved"
+    },
+    "svSourceFriends": {
+     "text": "Ausflug mit Freunden",
+     "status": "approved"
+    },
+    "svSourcePlanner": {
+     "text": "Reiseplaner",
+     "status": "approved"
+    },
+    "svHomeTrips": {
+     "text": "Alle deine gespeicherten Reisen an einem Ort — bearbeite sie und öffne sie sogar offline",
+     "status": "approved"
+    },
+    "svDone": {
+     "text": "Fertig",
      "status": "approved"
     }
    }
@@ -64545,6 +64977,114 @@ window.MG_SEED = {
     "shIntro": {
      "text": "Salida con amigos 🎉",
      "status": "approved"
+    },
+    "svSaveOuting": {
+     "text": "Guardar esta salida",
+     "status": "approved"
+    },
+    "svSaved": {
+     "text": "Guardado en Mis viajes",
+     "status": "approved"
+    },
+    "svAlreadySaved": {
+     "text": "Esta salida ya está guardada",
+     "status": "approved"
+    },
+    "svViewTrips": {
+     "text": "Ver en Mis viajes",
+     "status": "approved"
+    },
+    "svEditTrip": {
+     "text": "Editar viaje",
+     "status": "approved"
+    },
+    "svRename": {
+     "text": "Nombre del viaje",
+     "status": "approved"
+    },
+    "svRenamePh": {
+     "text": "Escribe un nombre para el viaje…",
+     "status": "approved"
+    },
+    "svRemoveStop": {
+     "text": "Quitar",
+     "status": "approved"
+    },
+    "svMoveUp": {
+     "text": "Subir",
+     "status": "approved"
+    },
+    "svMoveDown": {
+     "text": "Bajar",
+     "status": "approved"
+    },
+    "svAddPlace": {
+     "text": "Añadir un lugar",
+     "status": "approved"
+    },
+    "svAddPlacePh": {
+     "text": "Busca un lugar para añadir…",
+     "status": "approved"
+    },
+    "svNoMatchAdd": {
+     "text": "No hay lugares que coincidan",
+     "status": "approved"
+    },
+    "svStartDate": {
+     "text": "Fecha de inicio",
+     "status": "approved"
+    },
+    "svAddDay": {
+     "text": "Añadir un día",
+     "status": "approved"
+    },
+    "svRemoveDay": {
+     "text": "Eliminar este día",
+     "status": "approved"
+    },
+    "svDayEmpty": {
+     "text": "Día libre",
+     "status": "approved"
+    },
+    "svUnavailable": {
+     "text": "Lugar no disponible actualmente",
+     "status": "approved"
+    },
+    "svSavedTripNote": {
+     "text": "Tus viajes se guardan solo en este dispositivo",
+     "status": "approved"
+    },
+    "svEditSaved": {
+     "text": "Guardado",
+     "status": "approved"
+    },
+    "svPlaceAdded": {
+     "text": "Lugar añadido",
+     "status": "approved"
+    },
+    "svPlaceRemoved": {
+     "text": "Lugar quitado",
+     "status": "approved"
+    },
+    "svSourceToday": {
+     "text": "Salida de hoy",
+     "status": "approved"
+    },
+    "svSourceFriends": {
+     "text": "Salida con amigos",
+     "status": "approved"
+    },
+    "svSourcePlanner": {
+     "text": "Planificador de viajes",
+     "status": "approved"
+    },
+    "svHomeTrips": {
+     "text": "Todos tus viajes guardados en un solo lugar: edítalos y ábrelos incluso sin conexión",
+     "status": "approved"
+    },
+    "svDone": {
+     "text": "Listo",
+     "status": "approved"
     }
    }
   },
@@ -65810,6 +66350,114 @@ window.MG_SEED = {
     },
     "shIntro": {
      "text": "Uscita con gli amici 🎉",
+     "status": "approved"
+    },
+    "svSaveOuting": {
+     "text": "Salva questa uscita",
+     "status": "approved"
+    },
+    "svSaved": {
+     "text": "Salvato in I miei viaggi",
+     "status": "approved"
+    },
+    "svAlreadySaved": {
+     "text": "Questa uscita è già salvata",
+     "status": "approved"
+    },
+    "svViewTrips": {
+     "text": "Vedi in I miei viaggi",
+     "status": "approved"
+    },
+    "svEditTrip": {
+     "text": "Modifica viaggio",
+     "status": "approved"
+    },
+    "svRename": {
+     "text": "Nome del viaggio",
+     "status": "approved"
+    },
+    "svRenamePh": {
+     "text": "Scrivi un nome per il viaggio…",
+     "status": "approved"
+    },
+    "svRemoveStop": {
+     "text": "Rimuovi",
+     "status": "approved"
+    },
+    "svMoveUp": {
+     "text": "Sposta su",
+     "status": "approved"
+    },
+    "svMoveDown": {
+     "text": "Sposta giù",
+     "status": "approved"
+    },
+    "svAddPlace": {
+     "text": "Aggiungi un luogo",
+     "status": "approved"
+    },
+    "svAddPlacePh": {
+     "text": "Cerca un luogo da aggiungere…",
+     "status": "approved"
+    },
+    "svNoMatchAdd": {
+     "text": "Nessun luogo corrispondente",
+     "status": "approved"
+    },
+    "svStartDate": {
+     "text": "Data di inizio",
+     "status": "approved"
+    },
+    "svAddDay": {
+     "text": "Aggiungi un giorno",
+     "status": "approved"
+    },
+    "svRemoveDay": {
+     "text": "Rimuovi questo giorno",
+     "status": "approved"
+    },
+    "svDayEmpty": {
+     "text": "Giorno libero",
+     "status": "approved"
+    },
+    "svUnavailable": {
+     "text": "Luogo attualmente non disponibile",
+     "status": "approved"
+    },
+    "svSavedTripNote": {
+     "text": "I tuoi viaggi sono salvati solo su questo dispositivo",
+     "status": "approved"
+    },
+    "svEditSaved": {
+     "text": "Salvato",
+     "status": "approved"
+    },
+    "svPlaceAdded": {
+     "text": "Luogo aggiunto",
+     "status": "approved"
+    },
+    "svPlaceRemoved": {
+     "text": "Luogo rimosso",
+     "status": "approved"
+    },
+    "svSourceToday": {
+     "text": "Uscita di oggi",
+     "status": "approved"
+    },
+    "svSourceFriends": {
+     "text": "Uscita con gli amici",
+     "status": "approved"
+    },
+    "svSourcePlanner": {
+     "text": "Pianificatore di viaggio",
+     "status": "approved"
+    },
+    "svHomeTrips": {
+     "text": "Tutti i tuoi viaggi salvati in un unico posto — modificali e aprili anche offline",
+     "status": "approved"
+    },
+    "svDone": {
+     "text": "Fatto",
      "status": "approved"
     }
    }
@@ -67077,6 +67725,114 @@ window.MG_SEED = {
     "shIntro": {
      "text": "Прогулка с друзьями 🎉",
      "status": "approved"
+    },
+    "svSaveOuting": {
+     "text": "Сохранить прогулку",
+     "status": "approved"
+    },
+    "svSaved": {
+     "text": "Сохранено в Мои поездки",
+     "status": "approved"
+    },
+    "svAlreadySaved": {
+     "text": "Эта прогулка уже сохранена",
+     "status": "approved"
+    },
+    "svViewTrips": {
+     "text": "Посмотреть в Мои поездки",
+     "status": "approved"
+    },
+    "svEditTrip": {
+     "text": "Редактировать поездку",
+     "status": "approved"
+    },
+    "svRename": {
+     "text": "Название поездки",
+     "status": "approved"
+    },
+    "svRenamePh": {
+     "text": "Введите название поездки…",
+     "status": "approved"
+    },
+    "svRemoveStop": {
+     "text": "Убрать",
+     "status": "approved"
+    },
+    "svMoveUp": {
+     "text": "Выше",
+     "status": "approved"
+    },
+    "svMoveDown": {
+     "text": "Ниже",
+     "status": "approved"
+    },
+    "svAddPlace": {
+     "text": "Добавить место",
+     "status": "approved"
+    },
+    "svAddPlacePh": {
+     "text": "Найдите место для добавления…",
+     "status": "approved"
+    },
+    "svNoMatchAdd": {
+     "text": "Подходящих мест нет",
+     "status": "approved"
+    },
+    "svStartDate": {
+     "text": "Дата начала",
+     "status": "approved"
+    },
+    "svAddDay": {
+     "text": "Добавить день",
+     "status": "approved"
+    },
+    "svRemoveDay": {
+     "text": "Удалить этот день",
+     "status": "approved"
+    },
+    "svDayEmpty": {
+     "text": "Свободный день",
+     "status": "approved"
+    },
+    "svUnavailable": {
+     "text": "Место сейчас недоступно",
+     "status": "approved"
+    },
+    "svSavedTripNote": {
+     "text": "Ваши поездки сохранены только на этом устройстве",
+     "status": "approved"
+    },
+    "svEditSaved": {
+     "text": "Сохранено",
+     "status": "approved"
+    },
+    "svPlaceAdded": {
+     "text": "Место добавлено",
+     "status": "approved"
+    },
+    "svPlaceRemoved": {
+     "text": "Место убрано",
+     "status": "approved"
+    },
+    "svSourceToday": {
+     "text": "Сегодняшняя прогулка",
+     "status": "approved"
+    },
+    "svSourceFriends": {
+     "text": "Прогулка с друзьями",
+     "status": "approved"
+    },
+    "svSourcePlanner": {
+     "text": "Планировщик поездок",
+     "status": "approved"
+    },
+    "svHomeTrips": {
+     "text": "Все ваши сохранённые поездки в одном месте — редактируйте и открывайте их даже без интернета",
+     "status": "approved"
+    },
+    "svDone": {
+     "text": "Готово",
+     "status": "approved"
     }
    }
   },
@@ -68342,6 +69098,114 @@ window.MG_SEED = {
     },
     "shIntro": {
      "text": "和朋友一起出游 🎉",
+     "status": "approved"
+    },
+    "svSaveOuting": {
+     "text": "保存这次出游",
+     "status": "approved"
+    },
+    "svSaved": {
+     "text": "已保存到我的行程",
+     "status": "approved"
+    },
+    "svAlreadySaved": {
+     "text": "这次出游已保存",
+     "status": "approved"
+    },
+    "svViewTrips": {
+     "text": "在我的行程中查看",
+     "status": "approved"
+    },
+    "svEditTrip": {
+     "text": "编辑行程",
+     "status": "approved"
+    },
+    "svRename": {
+     "text": "行程名称",
+     "status": "approved"
+    },
+    "svRenamePh": {
+     "text": "为行程输入名称…",
+     "status": "approved"
+    },
+    "svRemoveStop": {
+     "text": "移除",
+     "status": "approved"
+    },
+    "svMoveUp": {
+     "text": "上移",
+     "status": "approved"
+    },
+    "svMoveDown": {
+     "text": "下移",
+     "status": "approved"
+    },
+    "svAddPlace": {
+     "text": "添加地点",
+     "status": "approved"
+    },
+    "svAddPlacePh": {
+     "text": "搜索要添加的地点…",
+     "status": "approved"
+    },
+    "svNoMatchAdd": {
+     "text": "没有符合条件的地方",
+     "status": "approved"
+    },
+    "svStartDate": {
+     "text": "开始日期",
+     "status": "approved"
+    },
+    "svAddDay": {
+     "text": "添加一天",
+     "status": "approved"
+    },
+    "svRemoveDay": {
+     "text": "删除这一天",
+     "status": "approved"
+    },
+    "svDayEmpty": {
+     "text": "空闲的一天",
+     "status": "approved"
+    },
+    "svUnavailable": {
+     "text": "该地点目前不可用",
+     "status": "approved"
+    },
+    "svSavedTripNote": {
+     "text": "您的行程仅保存在此设备上",
+     "status": "approved"
+    },
+    "svEditSaved": {
+     "text": "已保存",
+     "status": "approved"
+    },
+    "svPlaceAdded": {
+     "text": "已添加地点",
+     "status": "approved"
+    },
+    "svPlaceRemoved": {
+     "text": "已移除地点",
+     "status": "approved"
+    },
+    "svSourceToday": {
+     "text": "今日出游",
+     "status": "approved"
+    },
+    "svSourceFriends": {
+     "text": "和朋友一起出游",
+     "status": "approved"
+    },
+    "svSourcePlanner": {
+     "text": "行程规划器",
+     "status": "approved"
+    },
+    "svHomeTrips": {
+     "text": "所有已保存的行程都在一处——可编辑，即使离线也能打开",
+     "status": "approved"
+    },
+    "svDone": {
+     "text": "完成",
      "status": "approved"
     }
    }
@@ -69609,6 +70473,114 @@ window.MG_SEED = {
     "shIntro": {
      "text": "友達とのお出かけ 🎉",
      "status": "approved"
+    },
+    "svSaveOuting": {
+     "text": "このお出かけを保存",
+     "status": "approved"
+    },
+    "svSaved": {
+     "text": "マイ旅行に保存しました",
+     "status": "approved"
+    },
+    "svAlreadySaved": {
+     "text": "このお出かけはすでに保存されています",
+     "status": "approved"
+    },
+    "svViewTrips": {
+     "text": "マイ旅行で見る",
+     "status": "approved"
+    },
+    "svEditTrip": {
+     "text": "旅行を編集",
+     "status": "approved"
+    },
+    "svRename": {
+     "text": "旅行の名前",
+     "status": "approved"
+    },
+    "svRenamePh": {
+     "text": "旅行の名前を入力…",
+     "status": "approved"
+    },
+    "svRemoveStop": {
+     "text": "削除",
+     "status": "approved"
+    },
+    "svMoveUp": {
+     "text": "上へ",
+     "status": "approved"
+    },
+    "svMoveDown": {
+     "text": "下へ",
+     "status": "approved"
+    },
+    "svAddPlace": {
+     "text": "場所を追加",
+     "status": "approved"
+    },
+    "svAddPlacePh": {
+     "text": "追加する場所を検索…",
+     "status": "approved"
+    },
+    "svNoMatchAdd": {
+     "text": "一致する場所がありません",
+     "status": "approved"
+    },
+    "svStartDate": {
+     "text": "開始日",
+     "status": "approved"
+    },
+    "svAddDay": {
+     "text": "1日追加",
+     "status": "approved"
+    },
+    "svRemoveDay": {
+     "text": "この日を削除",
+     "status": "approved"
+    },
+    "svDayEmpty": {
+     "text": "フリーの日",
+     "status": "approved"
+    },
+    "svUnavailable": {
+     "text": "この場所は現在ご利用いただけません",
+     "status": "approved"
+    },
+    "svSavedTripNote": {
+     "text": "旅行はこのデバイスにのみ保存されます",
+     "status": "approved"
+    },
+    "svEditSaved": {
+     "text": "保存しました",
+     "status": "approved"
+    },
+    "svPlaceAdded": {
+     "text": "場所を追加しました",
+     "status": "approved"
+    },
+    "svPlaceRemoved": {
+     "text": "場所を削除しました",
+     "status": "approved"
+    },
+    "svSourceToday": {
+     "text": "今日のお出かけ",
+     "status": "approved"
+    },
+    "svSourceFriends": {
+     "text": "友達とのお出かけ",
+     "status": "approved"
+    },
+    "svSourcePlanner": {
+     "text": "旅行プランナー",
+     "status": "approved"
+    },
+    "svHomeTrips": {
+     "text": "保存した旅行はすべて1か所に——編集でき、オフラインでも開けます",
+     "status": "approved"
+    },
+    "svDone": {
+     "text": "完了",
+     "status": "approved"
     }
    }
   },
@@ -70875,6 +71847,114 @@ window.MG_SEED = {
     "shIntro": {
      "text": "Arkadaşlarla gezi 🎉",
      "status": "approved"
+    },
+    "svSaveOuting": {
+     "text": "Bu geziyi kaydet",
+     "status": "approved"
+    },
+    "svSaved": {
+     "text": "Seyahatlerime kaydedildi",
+     "status": "approved"
+    },
+    "svAlreadySaved": {
+     "text": "Bu gezi zaten kaydedildi",
+     "status": "approved"
+    },
+    "svViewTrips": {
+     "text": "Seyahatlerimde görüntüle",
+     "status": "approved"
+    },
+    "svEditTrip": {
+     "text": "Seyahati düzenle",
+     "status": "approved"
+    },
+    "svRename": {
+     "text": "Seyahat adı",
+     "status": "approved"
+    },
+    "svRenamePh": {
+     "text": "Seyahat için bir ad yazın…",
+     "status": "approved"
+    },
+    "svRemoveStop": {
+     "text": "Kaldır",
+     "status": "approved"
+    },
+    "svMoveUp": {
+     "text": "Yukarı taşı",
+     "status": "approved"
+    },
+    "svMoveDown": {
+     "text": "Aşağı taşı",
+     "status": "approved"
+    },
+    "svAddPlace": {
+     "text": "Yer ekle",
+     "status": "approved"
+    },
+    "svAddPlacePh": {
+     "text": "Eklemek için yer arayın…",
+     "status": "approved"
+    },
+    "svNoMatchAdd": {
+     "text": "Uygun yer bulunamadı",
+     "status": "approved"
+    },
+    "svStartDate": {
+     "text": "Başlangıç tarihi",
+     "status": "approved"
+    },
+    "svAddDay": {
+     "text": "Gün ekle",
+     "status": "approved"
+    },
+    "svRemoveDay": {
+     "text": "Bu günü sil",
+     "status": "approved"
+    },
+    "svDayEmpty": {
+     "text": "Boş gün",
+     "status": "approved"
+    },
+    "svUnavailable": {
+     "text": "Yer şu anda kullanılamıyor",
+     "status": "approved"
+    },
+    "svSavedTripNote": {
+     "text": "Seyahatleriniz yalnızca bu cihazda saklanır",
+     "status": "approved"
+    },
+    "svEditSaved": {
+     "text": "Kaydedildi",
+     "status": "approved"
+    },
+    "svPlaceAdded": {
+     "text": "Yer eklendi",
+     "status": "approved"
+    },
+    "svPlaceRemoved": {
+     "text": "Yer kaldırıldı",
+     "status": "approved"
+    },
+    "svSourceToday": {
+     "text": "Bugünün gezisi",
+     "status": "approved"
+    },
+    "svSourceFriends": {
+     "text": "Arkadaşlarla gezi",
+     "status": "approved"
+    },
+    "svSourcePlanner": {
+     "text": "Seyahat planlayıcı",
+     "status": "approved"
+    },
+    "svHomeTrips": {
+     "text": "Kaydedilen tüm seyahatleriniz tek yerde — düzenleyin ve çevrimdışıyken bile açın",
+     "status": "approved"
+    },
+    "svDone": {
+     "text": "Bitti",
+     "status": "approved"
     }
    }
   },
@@ -72140,6 +73220,114 @@ window.MG_SEED = {
     },
     "shIntro": {
      "text": "Saída com amigos 🎉",
+     "status": "approved"
+    },
+    "svSaveOuting": {
+     "text": "Guardar esta saída",
+     "status": "approved"
+    },
+    "svSaved": {
+     "text": "Guardado em As minhas viagens",
+     "status": "approved"
+    },
+    "svAlreadySaved": {
+     "text": "Esta saída já está guardada",
+     "status": "approved"
+    },
+    "svViewTrips": {
+     "text": "Ver em As minhas viagens",
+     "status": "approved"
+    },
+    "svEditTrip": {
+     "text": "Editar viagem",
+     "status": "approved"
+    },
+    "svRename": {
+     "text": "Nome da viagem",
+     "status": "approved"
+    },
+    "svRenamePh": {
+     "text": "Escreve um nome para a viagem…",
+     "status": "approved"
+    },
+    "svRemoveStop": {
+     "text": "Remover",
+     "status": "approved"
+    },
+    "svMoveUp": {
+     "text": "Subir",
+     "status": "approved"
+    },
+    "svMoveDown": {
+     "text": "Descer",
+     "status": "approved"
+    },
+    "svAddPlace": {
+     "text": "Adicionar um local",
+     "status": "approved"
+    },
+    "svAddPlacePh": {
+     "text": "Procura um local para adicionar…",
+     "status": "approved"
+    },
+    "svNoMatchAdd": {
+     "text": "Nenhum local correspondente",
+     "status": "approved"
+    },
+    "svStartDate": {
+     "text": "Data de início",
+     "status": "approved"
+    },
+    "svAddDay": {
+     "text": "Adicionar um dia",
+     "status": "approved"
+    },
+    "svRemoveDay": {
+     "text": "Remover este dia",
+     "status": "approved"
+    },
+    "svDayEmpty": {
+     "text": "Dia livre",
+     "status": "approved"
+    },
+    "svUnavailable": {
+     "text": "Local atualmente indisponível",
+     "status": "approved"
+    },
+    "svSavedTripNote": {
+     "text": "As tuas viagens são guardadas apenas neste dispositivo",
+     "status": "approved"
+    },
+    "svEditSaved": {
+     "text": "Guardado",
+     "status": "approved"
+    },
+    "svPlaceAdded": {
+     "text": "Local adicionado",
+     "status": "approved"
+    },
+    "svPlaceRemoved": {
+     "text": "Local removido",
+     "status": "approved"
+    },
+    "svSourceToday": {
+     "text": "Saída de hoje",
+     "status": "approved"
+    },
+    "svSourceFriends": {
+     "text": "Saída com amigos",
+     "status": "approved"
+    },
+    "svSourcePlanner": {
+     "text": "Planeador de viagens",
+     "status": "approved"
+    },
+    "svHomeTrips": {
+     "text": "Todas as tuas viagens guardadas num só lugar — edita-as e abre-as mesmo sem internet",
+     "status": "approved"
+    },
+    "svDone": {
+     "text": "Concluído",
      "status": "approved"
     }
    }
