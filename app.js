@@ -151,6 +151,18 @@ navRequests:{ar:'طلبات الحجز',en:'Booking requests'},
   testMode:{ar:'وضع الاختبار',en:'Test mode'},
   accessDenied:{ar:'هذا الحساب ليس مديراً. أرسل المعرّف التالي للمالك ليضيفك كمدير:',en:'This account is not a manager. Send the following ID to the owner so they can add you as a manager:'},
   wrongCreds:{ar:'البريد أو كلمة المرور غير صحيحة.',en:'Wrong email or password.'},
+  loginErrTooMany:{ar:'محاولات كتير من هذا الجهاز — استنى دقيقة وحاول تاني.',en:'Too many attempts from this device — wait a minute and try again.'},
+  loginErrNetwork:{ar:'مشكلة اتصال — تحقق من الإنترنت (الشبكة ممكن تكون بتحجب googleapis).',en:'Connection problem — check your internet (the network may be blocking googleapis).'},
+  loginErrDisabled:{ar:'هذا الحساب متعطّل — تواصل مع المالك.',en:'This account is disabled — contact the owner.'},
+  loginErrOpNotAllowed:{ar:'تسجيل الدخول بالإيميل وكلمة المرور غير مفعّل في المشروع.',en:'Email/password sign-in is not enabled in the project.'},
+  loginErrInvalidEmail:{ar:'صيغة البريد الإلكتروني غير صحيحة.',en:'The email address format is invalid.'},
+  loginErrUnknown:{ar:'تعذّر تسجيل الدخول.',en:'Could not sign in.'},
+  loginErrPermDenied:{ar:'دخلت بنجاح، لكن تحميل بيانات الإدارة رُفض: قواعد Firestore لسه ما اتنشرتش. انشر قواعد MasrGuide من Firebase Console ثم حاول تاني.',en:'Signed in, but loading the admin data was denied: the Firestore rules are not published yet. Publish the MasrGuide rules from the Firebase Console, then try again.'},
+  loginErrUnavailable:{ar:'دخلت بنجاح، لكن خدمة Firestore غير متاحة حالياً — حاول تاني بعد شوية.',en:'Signed in, but Firestore is unavailable right now — try again in a bit.'},
+  loginErrPostLogin:{ar:'دخلت بنجاح، لكن إكمال دخول الإدارة فشل.',en:'Signed in, but completing the admin sign-in failed.'},
+  connChecking:{ar:'جارٍ الاتصال بـ Firebase…',en:'Connecting to Firebase…'},
+  connOnline:{ar:'متصل ✓',en:'Connected ✓'},
+  connOffline:{ar:'غير متصل — تعذّر تحميل Firebase (تحقق من الشبكة أو من حجب googleapis).',en:'Offline — could not load Firebase (check the network or whether googleapis is blocked).'},
   resetSent:{ar:'تم إرسال إيميل إعادة تعيين كلمة المرور. تحقق من بريدك.',en:'Password reset email sent. Check your inbox.'},
   resetFail:{ar:'تعذّر إرسال إيميل إعادة التعيين. تأكد من البريد وحاول مجدداً.',en:'Could not send the reset email. Check the address and try again.'},
   fbUnavailable:{ar:'Firebase غير متاح حالياً — تحقق من الاتصال بالإنترنت.',en:'Firebase is unavailable right now — check your connection.'},
@@ -673,7 +685,7 @@ function checkAdmin(user){
     var check = allowlistCheck(user, d);
     if(!check.ok) return {role:null, isOwner:false, reason:check.reason};
     return {role:'staff', isOwner:false, perms: d.permissions || {}, data:d};
-  }).catch(function(){ return null; });
+  }).catch(function(err){ return {role:null, isOwner:false, error:(err && err.code) || 'firestore-error'}; });
 }
 
 function ensureOwnerAdminDoc(user){
@@ -1018,6 +1030,41 @@ function showClaimPanel(user){
     if(btn) btn.onclick = function(){ claimInvite(user); };
   }
 }
+/* ---------- login error handling ----------
+   Sign-in errors are distinguished by code. ONLY a real credential
+   failure (wrong email/password) counts toward the lockout and shows
+   the generic message (no account enumeration). Post-login failures
+   (checkAdmin / afterLoginSuccess: loadAll, audit, device) show a
+   specific Arabic message WITH the error code, and never count toward
+   the lockout. */
+function errCodeOf(err){
+  if(!err) return '';
+  if(typeof err === 'string') return err;
+  return err.code || err.message || '';
+}
+function signInErrText(err){
+  var code = errCodeOf(err);
+  if(code === 'auth/too-many-requests') return T('loginErrTooMany') + ' — ' + code;
+  if(code === 'auth/network-request-failed') return T('loginErrNetwork') + ' — ' + code;
+  if(code === 'auth/user-disabled') return T('loginErrDisabled') + ' — ' + code;
+  if(code === 'auth/operation-not-allowed') return T('loginErrOpNotAllowed') + ' — ' + code;
+  if(code === 'auth/invalid-email') return T('loginErrInvalidEmail') + ' — ' + code;
+  return T('loginErrUnknown') + (code ? ' — ' + code : '');
+}
+function postLoginErrText(err){
+  var code = errCodeOf(err);
+  if(code === 'permission-denied' || code === 'firestore/permission-denied') return T('loginErrPermDenied') + ' — ' + code;
+  if(code === 'unavailable' || code === 'firestore/unavailable') return T('loginErrUnavailable') + ' — ' + code;
+  if(code === 'auth/network-request-failed') return T('loginErrNetwork') + ' — ' + code;
+  return T('loginErrPostLogin') + (code ? ' — ' + code : '');
+}
+function setConnStatus(state){
+  var el = $('#conn-status');
+  if(!el) return;
+  if(state === 'online'){ el.textContent = T('connOnline'); el.style.color = '#15803d'; }
+  else if(state === 'offline'){ el.textContent = T('connOffline'); el.style.color = '#b91c1c'; }
+  else { el.textContent = T('connChecking'); el.style.color = ''; }
+}
 function bindAuth(){
   $('#btn-login').addEventListener('click', function(){
     var email = $('#login-email').value.trim();
@@ -1029,15 +1076,24 @@ function bindAuth(){
     FB.mod.signInWithEmailAndPassword(FB.auth, email, pass).then(function(cred){
       return checkAdmin(cred.user).then(function(res){
         if(!res || !res.role){
+          if(res && res.error){ FB.mod.signOut(FB.auth); showMsg(msg, postLoginErrText(res.error), 'err'); return; }
           if(res && res.unverified){ showVerifyPanel(cred.user); return; }
           if(res && res.noDoc){ showClaimPanel(cred.user); return; }
           FB.mod.signOut(FB.auth);
           showMsg(msg, T('accessDenied'), 'err');
           return;
         }
-        return afterLoginSuccess(cred.user, res);
+        return afterLoginSuccess(cred.user, res).catch(function(err){
+          // Signed in OK, but completing the admin sign-in failed
+          // (e.g. loadAll denied because the rules are not published).
+          // Specific reason + code, NOT counted as a failed login.
+          showMsg(msg, postLoginErrText(err), 'err');
+          var av = $('#app-view');
+          if(av && av.hidden){ FB.mod.signOut(FB.auth); }
+        });
       });
     }).catch(function(err){
+      // Sign-in failure ONLY (post-login errors are handled above).
       // Multi-factor (TOTP) challenge?
       if(err && err.code === 'auth/multi-factor-auth-required' && err.resolver){
         S.mfaResolver = err.resolver;
@@ -1046,8 +1102,17 @@ function bindAuth(){
         showMsg(msg, T('totpChallenge'), 'err');
         return;
       }
-      var secs = noteLoginFail();
-      showMsg(msg, secs ? (T('loginLocked') + ' — ' + secs + 's. ' + T('loginLockedNote')) : T('wrongCreds'), 'err');
+      var code = err && err.code;
+      if(code === 'auth/invalid-credential' || code === 'auth/wrong-password' || code === 'auth/user-not-found'){
+        // Real credential failure only: generic message (no account
+        // enumeration) + lockout count.
+        var secs = noteLoginFail();
+        showMsg(msg, secs ? (T('loginLocked') + ' — ' + secs + 's. ' + T('loginLockedNote')) : T('wrongCreds'), 'err');
+        return;
+      }
+      // Any other sign-in error: specific message + code, NOT counted
+      // toward the lockout.
+      showMsg(msg, signInErrText(err), 'err');
     });
   });
   var totpBtn = $('#btn-totp-verify');
@@ -1061,8 +1126,15 @@ function bindAuth(){
       var assertion = FB.mod.TotpMultiFactorGenerator.assertionForSignIn(hint.uid, code);
       resolver.resolveSignIn(assertion).then(function(cred){
         return checkAdmin(cred.user).then(function(res){
-          if(!res || !res.role){ FB.mod.signOut(FB.auth); showMsg(msg, T('accessDenied'), 'err'); return; }
-          return afterLoginSuccess(cred.user, res);
+          if(!res || !res.role){
+            if(res && res.error){ FB.mod.signOut(FB.auth); showMsg(msg, postLoginErrText(res.error), 'err'); return; }
+            FB.mod.signOut(FB.auth); showMsg(msg, T('accessDenied'), 'err'); return;
+          }
+          return afterLoginSuccess(cred.user, res).catch(function(err){
+            showMsg(msg, postLoginErrText(err), 'err');
+            var av = $('#app-view');
+            if(av && av.hidden){ FB.mod.signOut(FB.auth); }
+          });
         });
       }).catch(function(){ showMsg(msg, T('totpFail'), 'err'); });
     }catch(e){ showMsg(msg, T('totpUnavailable'), 'err'); }
@@ -3679,8 +3751,10 @@ function boot(){
     loadAll().then(function(){ enterApp(); });
     return;
   }
+  setConnStatus('checking');
   initFirebase().then(function(ok){
-    if(!ok){ return; } // login view stays; login attempts report fbUnavailable
+    if(!ok){ setConnStatus('offline'); return; } // login view stays; login attempts report fbUnavailable
+    setConnStatus('online');
     loadLoginSettings();
     FB.mod.onAuthStateChanged(FB.auth, function(user){
       if(!user) return;
