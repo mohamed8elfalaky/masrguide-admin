@@ -58665,12 +58665,12 @@ window.MG_SEED = {
     "ar": "سفاري ومغامرات",
     "en": "Safari & Adventures"
    },
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Great_Sand_Sea_-_Siwa_%2810259%29.jpg/1280px-Great_Sand_Sea_-_Siwa_%2810259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "imageAuthor": "Amr F.Nagy",
-   "imageLicense": "Public domain",
-   "imageLicenseUrl": "",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/27035-_Wadi_el-Gemal.jpg/1280px-27035-_Wadi_el-Gemal.jpg",
+   "imageAuthor": "Panegyrics of Granovetter",
+   "imageLicense": "CC BY-SA 2.0",
+   "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
    "imageSource": "Wikimedia Commons",
-   "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Sand_Sea_-_Siwa_(10259).jpg"
+   "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:27035-_Wadi_el-Gemal.jpg"
   },
   {
    "id": "entertainment",
@@ -58710,12 +58710,12 @@ window.MG_SEED = {
     "ar": "رياضية",
     "en": "Sports"
    },
-   "image": "https://live.staticflickr.com/6032/6377766829_f3e708826b_b.jpg",
+   "image": "https://live.staticflickr.com/6167/6226507120_d1a59729e7_b.jpg",
    "imageAuthor": "Derek Keats",
    "imageLicense": "CC BY 2.0",
    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
    "imageSource": "Openverse / Flickr",
-   "imageSourceUrl": "https://www.flickr.com/photos/93242958@N00/6377766829"
+   "imageSourceUrl": "https://www.flickr.com/photos/93242958@N00/6226507120"
   }
  ],
  "translations": {
