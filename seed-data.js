@@ -58208,6 +58208,422 @@ window.MG_SEED = {
    "listingPrice": null,
    "listingStartDate": null,
    "source": "OpenStreetMap https://www.openstreetmap.org/node/6908731485"
+  },
+  {
+   "address": "",
+   "city": "وادي النطرون",
+   "coordsSource": "OpenStreetMap node 3451920848 — Ain elHamra, Wadi elNatron (tourism=hotel)",
+   "coordsVerified": "verified",
+   "dist": null,
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "hours": null,
+   "id": "svc-zc-beheira-ain-elhamra",
+   "lat": 30.393137,
+   "lng": 30.3353781,
+   "name": {
+    "ar": "عين الحمرا",
+    "en": "Ain elHamra"
+   },
+   "phone": "",
+   "phoneNote": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "rating": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/3451920848",
+   "type": "hotel"
+  },
+  {
+   "address": "طريق القاهرة – الإسكندرية الصحراوي، وادي النطرون",
+   "city": "وادي النطرون",
+   "coordsSource": "OpenStreetMap node 4559362790 — فندق دينا المعداوي / Dina El Madawy Hotel (tourism=hotel)",
+   "coordsVerified": "verified",
+   "dist": null,
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "hours": null,
+   "id": "svc-zc-beheira-dina-el-madawy",
+   "lat": 30.3047617,
+   "lng": 30.5661019,
+   "name": {
+    "ar": "فندق دينا المعداوي",
+    "en": "Dina El Madawy Hotel"
+   },
+   "phone": "",
+   "phoneNote": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "rating": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4559362790",
+   "type": "hotel"
+  },
+  {
+   "address": "",
+   "city": "شبراخيت",
+   "coordsSource": "OpenStreetMap node 7507035935 — NourCards Apartments, Shabrakhit City, Al Beheira (tourism=hotel, rooms=5)",
+   "coordsVerified": "verified",
+   "dist": null,
+   "gov": {
+    "ar": "البحيرة",
+    "en": "Beheira"
+   },
+   "hours": null,
+   "id": "svc-zc-beheira-nourcards",
+   "lat": 31.0305655,
+   "lng": 30.713612,
+   "name": {
+    "ar": "شقق نور كاردز",
+    "en": "NourCards Apartments"
+   },
+   "phone": "",
+   "phoneNote": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "rating": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/7507035935",
+   "type": "hotel"
+  },
+  {
+   "address": "",
+   "city": "المحلة الكبرى",
+   "coordsSource": "OpenStreetMap node 7007424599 — Grand Cleopatra Hotel (tourism=hotel)",
+   "coordsVerified": "verified",
+   "dist": null,
+   "gov": {
+    "ar": "الغربية",
+    "en": "Gharbia"
+   },
+   "hours": null,
+   "id": "svc-zc-gharbia-grand-cleopatra-mahalla",
+   "lat": 30.9814393,
+   "lng": 31.172698,
+   "name": {
+    "ar": "فندق جراند كليوباترا",
+    "en": "Grand Cleopatra Hotel"
+   },
+   "phone": "",
+   "phoneNote": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "rating": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/7007424599",
+   "type": "hotel"
+  },
+  {
+   "address": "",
+   "city": "بني سويف",
+   "coordsSource": "OpenStreetMap node 4515942290 — قاعة المؤتمرات",
+   "coordsVerified": "verified",
+   "dist": null,
+   "gov": {
+    "ar": "بني سويف",
+    "en": "Beni Suef"
+   },
+   "hours": null,
+   "id": "svc-zc-benisuef-conference-hall",
+   "lat": 29.073448,
+   "lng": 31.114888,
+   "name": {
+    "ar": "قاعة المؤتمرات",
+    "en": "Conference Hall"
+   },
+   "phone": "",
+   "phoneNote": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "rating": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4515942290",
+   "type": "hotel"
+  },
+  {
+   "address": "مدينة السادات",
+   "city": "مدينة السادات",
+   "coordsSource": "OpenStreetMap way 236944061 — فندق كلية السياحة والفنادق, مدينة السادات",
+   "coordsVerified": "verified",
+   "dist": null,
+   "gov": {
+    "ar": "المنوفية",
+    "en": "Monufia"
+   },
+   "hours": null,
+   "id": "svc-zc-monufia-faculty-tourism-hotel",
+   "lat": 30.370209,
+   "lng": 30.500935,
+   "name": {
+    "ar": "فندق كلية السياحة والفنادق",
+    "en": "Faculty of Tourism and Hotels Hotel"
+   },
+   "phone": "",
+   "phoneNote": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "rating": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/236944061",
+   "type": "hotel"
+  },
+  {
+   "address": "Al-Ordonia Road, 8th Zone, The First Main Gate, 10th of Ramadan City, 44635",
+   "city": "العاشر من رمضان",
+   "coordsSource": "OpenStreetMap node 570066394 — مريتا",
+   "coordsVerified": "verified",
+   "dist": null,
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "hours": null,
+   "id": "svc-zc-sharqia-mirita",
+   "lat": 30.2957132,
+   "lng": 31.7425204,
+   "name": {
+    "ar": "فندق ميريتا",
+    "en": "Mirita Hotel"
+   },
+   "phone": "+20 106 555 8384",
+   "phoneNote": "Telephone from the hotel's own website (JSON-LD telephone +201065558384)",
+   "phoneSource": "https://miritahotel.com/",
+   "phoneVerified": true,
+   "rating": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/570066394",
+   "type": "hotel"
+  },
+  {
+   "address": "El Central Street, 44791 Madinat Al Ashir min Ramadan, Egypt",
+   "city": "العاشر من رمضان",
+   "coordsSource": "OpenStreetMap node 12166206794 — Diamond",
+   "coordsVerified": "verified",
+   "dist": null,
+   "gov": {
+    "ar": "الشرقية",
+    "en": "Sharqia"
+   },
+   "hours": null,
+   "id": "svc-zc-sharqia-diamond-land",
+   "lat": 30.3146425,
+   "lng": 31.7417687,
+   "name": {
+    "ar": "فندق دايموند لاند",
+    "en": "Diamond Land Hotel"
+   },
+   "phone": "+20 55 462 0030",
+   "phoneNote": "Phone from the hotel's official Facebook page place listing (+20554620030)",
+   "phoneSource": "https://www.facebook.com/Diamondlandhotel/",
+   "phoneVerified": true,
+   "rating": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/12166206794",
+   "type": "hotel"
+  },
+  {
+   "id": "svc-zc-kafr-abu-saleh-mandi",
+   "type": "restaurant",
+   "city": "كفر الشيخ",
+   "gov": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr El Sheikh"
+   },
+   "name": {
+    "ar": "واحة مندي ابو صالح",
+    "en": "Abu Saleh Mandi Oasis"
+   },
+   "lat": 31.1214549,
+   "lng": 30.9493789,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 8543103461 — واحة مندي ابو صالح, الطريق الساحلى الدولى, كفرالشيخ, مصر",
+   "address": "الطريق الساحلى الدولى",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "OSM tags list phone 01094338894 and website https://www.facebook.com/mandy.abosaleh (the business's own Facebook page), but the number was not verified on that page itself, so it is left blank per the phone rule.",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/8543103461"
+  },
+  {
+   "id": "svc-zc-kafr-abu-tahoon-desouk",
+   "type": "restaurant",
+   "city": "دسوق",
+   "gov": {
+    "ar": "كفر الشيخ",
+    "en": "Kafr El Sheikh"
+   },
+   "name": {
+    "ar": "فسيخ ابو طاحون",
+    "en": "Abu Tahoon Fish"
+   },
+   "lat": 31.1271748,
+   "lng": 30.6458602,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 9315721833 — فسيخ ابو طاحون, دسوق, كفر الشيخ, مصر",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/9315721833"
+  },
+  {
+   "id": "svc-zc-matrouh-shahrazad-siwa",
+   "type": "restaurant",
+   "city": "سيوة",
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "name": {
+    "ar": "مطعم شهرزاد",
+    "en": "Shahrazad Restaurant"
+   },
+   "lat": 29.2025602,
+   "lng": 25.5203119,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6121187689 — مطعم شهرزاد, شارع المسجد الكبير, واحة سيوة, مطروح, مصر",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/6121187689"
+  },
+  {
+   "id": "svc-zc-matrouh-abdo-siwa",
+   "type": "restaurant",
+   "city": "سيوة",
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "name": {
+    "ar": "مطعم عبده",
+    "en": "Abdu Restaurant"
+   },
+   "lat": 29.2023261,
+   "lng": 25.520534,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6121187691 — مطعم عبده, شارع مسجد الرمل, واحة سيوة, مطروح, مصر",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/6121187691"
+  },
+  {
+   "id": "svc-zc-matrouh-magdy-seafood",
+   "type": "restaurant",
+   "city": "مرسى مطروح",
+   "gov": {
+    "ar": "مطروح",
+    "en": "Matrouh"
+   },
+   "name": {
+    "ar": "مجدي للمأكولات البحرية",
+    "en": "Magdy Seafood"
+   },
+   "lat": 31.3531433,
+   "lng": 27.2403474,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 6964297785 — مجدي للمأكولات البحرية, مرسى مطروح, مطروح, مصر",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/6964297785"
+  },
+  {
+   "id": "svc-zc-cairo-fasahet-somaya",
+   "type": "restaurant",
+   "city": "القاهرة",
+   "gov": {
+    "ar": "القاهرة",
+    "en": "Cairo"
+   },
+   "name": {
+    "ar": "فسحة سمية",
+    "en": "Fasahat Soumaya"
+   },
+   "lat": 30.0458532,
+   "lng": 31.2402904,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 7159479085 — فسحة سمية, شارع هدي شعراوي, باب اللوق, القاهرة, مصر",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/7159479085"
+  },
+  {
+   "id": "svc-zc-sohag-awlad-allam-sadfa",
+   "type": "restaurant",
+   "city": "صدفا",
+   "gov": {
+    "ar": "سوهاج",
+    "en": "Sohag"
+   },
+   "name": {
+    "ar": "مطعم اولاد علام",
+    "en": "Awlad Allam Restaurant"
+   },
+   "lat": 26.9339857,
+   "lng": 31.4043803,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 5914939592 — مطعم اولاد علام, شارع النقطة القديمة, مدينه صدفا, سوهاج, مصر",
+   "address": "شارع النقطة القديمة",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/5914939592"
+  },
+  {
+   "id": "svc-zc-aswan-el-mabrouka",
+   "type": "restaurant",
+   "city": "أسوان",
+   "gov": {
+    "ar": "أسوان",
+    "en": "Aswan"
+   },
+   "name": {
+    "ar": "المبروكة",
+    "en": "Floating Restaurant - El Mabrouka"
+   },
+   "lat": 24.088374,
+   "lng": 32.8930888,
+   "coordsVerified": "verified",
+   "coordsSource": "OpenStreetMap node 4446031990 — Floating Restaurant - El Mabrouka, كورنيش النيل, أسوان, مصر",
+   "address": "",
+   "phone": "",
+   "phoneSource": "",
+   "phoneVerified": false,
+   "phoneNote": "",
+   "rating": null,
+   "dist": null,
+   "hours": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4446031990"
   }
  ],
  "categories": [
