@@ -68,6 +68,33 @@ var AI = {
   replyTooExpensive:{ar:'رد: فوق الميزانية',en:'Reply: over budget'},
   effectiveConfig:{ar:'الإعداد الفعّال (كما يراه البوت)',en:'Effective config (as the bot sees it)'},
   botNote:{ar:'البوت يعمل بقواعد فقط على بيانات الموقع — بدون أي API مدفوع وبدون تكلفة. يقرأ هذا الإعداد من Firestore (mg_settings/bot) مع قيم افتراضية مضمّنة كاحتياطي.',en:'The bot is rule-based over the site’s own data — no paid API, zero cost. It reads this config from Firestore (mg_settings/bot) with bundled defaults as fallback.'},
+  outingsTitle:{ar:'إعدادات الخروجات (النهارده + مع صحابي)',en:'Outing flows settings (Today + With friends)'},
+  outingsNote:{ar:'الخروجتان تقرآن إعداداتهما من نفس المستند (mg_settings/bot)، حقل outings — النصوص والأوزان هنا، والخيارات للعرض فقط.',en:'Both outing flows read their settings from this same document (mg_settings/bot), field `outings` — texts and weights here, options shown read-only.'},
+  outingToday:{ar:'عايز أخرج النهارده',en:'Going out today'},
+  outingFriends:{ar:'عايز أخرج مع صحابي',en:'Going out with friends'},
+  outingTexts:{ar:'النصوص',en:'Texts'},
+  outingWeights:{ar:'الأوزان (نقاط الترشيح)',en:'Weights (scoring points)'},
+  outingOptions:{ar:'الخيارات',en:'Options'},
+  outingCustom:{ar:'مخصّص',en:'Custom'},
+  outingDefault:{ar:'الافتراضي',en:'Default'},
+  outingOptionsNote:{ar:'تغيير قوائم الخيارات يحتاج تحديث كود: تحويل عدد المجموعة مكتوب داخل كود الموقع العام (todaySet و friendsSet)، وتسميات الخيارات مفاتيح ترجمة مرتبطة بالقيم. لذلك تظهر هنا للعرض فقط.',en:'Changing the option lists needs a code update: the group-count mapping is hardcoded in the public site code (todaySet and friendsSet), and the option labels are i18n keys tied to the values. They are shown here read-only.'},
+  outWgovBonus:{ar:'مكافأة تطابق المحافظة',en:'Governorate-match bonus'},
+  outWinterestBonus:{ar:'مكافأة تطابق نوع الخروجة',en:'Outing-type match bonus'},
+  outWfeatured:{ar:'مكافأة الأماكن المميزة',en:'Featured places bonus'},
+  outWpriceKnown:{ar:'مكافأة وجود سعر معروف',en:'Known price bonus'},
+  outWpriceFits:{ar:'مكافأة ملاءمة السعر للميزانية',en:'Price-fits-budget bonus'},
+  outWdurationFits:{ar:'مكافأة ملاءمة المدة للوقت المتاح',en:'Duration-fits-time bonus'},
+  outMinGov:{ar:'أقل عدد مرشحين قبل توسيع المحافظة',en:'Minimum candidates before widening the governorate'},
+  outTBannerTitle:{ar:'عنوان البانر',en:'Banner title'},
+  outTBannerSub:{ar:'العنوان الفرعي للبانر',en:'Banner subtitle'},
+  outTBannerCta:{ar:'زر البدء',en:'Start button'},
+  outTQPeople:{ar:'سؤال: خارج مع كام واحد؟',en:'Question: how many people?'},
+  outTQGroup:{ar:'سؤال: خارجين كام واحد؟',en:'Question: how many friends?'},
+  outTQBudget:{ar:'سؤال: الميزانية',en:'Question: budget'},
+  outTQInterests:{ar:'سؤال: أنواع الخروجات',en:'Question: outing types'},
+  outTQGov:{ar:'سؤال: فين؟',en:'Question: where?'},
+  outTQTime:{ar:'سؤال: الوقت المتاح',en:'Question: available time'},
+  outTResults:{ar:'عنوان النتائج',en:'Results title'},
   save:{ar:'حفظ',en:'Save'}, cancel:{ar:'إلغاء',en:'Cancel'}, edit:{ar:'تعديل',en:'Edit'},
   copy:{ar:'نسخ',en:'Copy'},
   desc:{ar:'الوصف',en:'Description'}, subtitle:{ar:'العنوان الفرعي',en:'Subtitle'},
@@ -3149,13 +3176,97 @@ var DEFAULT_BOT = {
     safari: {ar:['حذاء صحراوي','قبعة شمس','واقي شمس','زجاجة ماء','بطارية احتياطية','جاكيت خفيف لليل'], en:['Desert boots','Sun hat','Sunscreen','Water bottle','Power bank','Light jacket for the night']}
   }
 };
+/* ---------- shared outings config (today + friends) — admin mirror ----------
+   Mirrors MG_OUTINGS_DEFAULTS in the public site exactly (see
+   ~/workspace/masrguide-v2/outings-config-fragment.js). getBotConfig()
+   merges the stored mg_settings/bot `outings` field onto these defaults
+   with the same semantics as the public outingConfig(). */
+var DEFAULT_OUTINGS = {
+  today: {
+    weights: { govBonus: 20, interestBonus: 0, featured: 1, priceKnown: 2, priceFits: 3, durationFits: 1 },
+    minGovCandidates: 4,
+    texts: {},
+    options: { people: ["1","2","35","6"], budget: [0,100,300,1000,"any"], time: [2,5,12] }
+  },
+  friends: {
+    weights: { govBonus: 20, interestBonus: 5, featured: 1, priceKnown: 2, priceFits: 3, durationFits: 1 },
+    minGovCandidates: 4,
+    texts: {},
+    options: { group: ["2","35","610","10"], budget: [0,500,1500,5000,"any"], time: [2,5,12] }
+  }
+};
+/* Text keys per flow: [config key, i18n fallback key, AI label key, long-text?] */
+var OUTINGS_TEXTS = {
+  today: [
+    ['bannerTitle','tdTitle','outTBannerTitle', false],
+    ['bannerSub','tdSub','outTBannerSub', true],
+    ['bannerCta','tdStart','outTBannerCta', false],
+    ['qPeople','tdQPeople','outTQPeople', false],
+    ['qBudget','tdQBudget','outTQBudget', false],
+    ['qGov','tdQCity','outTQGov', false],
+    ['qTime','tdQTime','outTQTime', false],
+    ['results','tdResults','outTResults', false]
+  ],
+  friends: [
+    ['bannerTitle','foTitle','outTBannerTitle', false],
+    ['bannerSub','foSub','outTBannerSub', true],
+    ['bannerCta','foStart','outTBannerCta', false],
+    ['qGroup','foQGroup','outTQGroup', false],
+    ['qBudget','foQBudget','outTQBudget', false],
+    ['qInterests','foQInterests','outTQInterests', false],
+    ['qGov','tdQCity','outTQGov', false],
+    ['qTime','tdQTime','outTQTime', false],
+    ['results','foResults','outTResults', false]
+  ]
+};
+var OUTING_WEIGHTS = ['govBonus','interestBonus','featured','priceKnown','priceFits','durationFits'];
+var OUTING_WEIGHT_LABELS = {govBonus:'outWgovBonus', interestBonus:'outWinterestBonus', featured:'outWfeatured', priceKnown:'outWpriceKnown', priceFits:'outWpriceFits', durationFits:'outWdurationFits'};
+/* Embedded ar/en fallback strings for the 15 distinct i18n fallback keys,
+   copied verbatim from ~/workspace/masrguide-v2/i18n-v2.js. Used only when
+   the live translation table (D.translations) has no value for the key. */
+var OUTINGS_FALLBACK_TEXT = {
+  tdTitle: {ar:'عايز أخرج النهارده', en:'Going out today?'},
+  tdSub: {ar:'٣ أسئلة بس وهنرشحلك أحسن ٣ أماكن للنهارده', en:'Just 3 questions and we\'ll suggest the best 3 places for today'},
+  tdStart: {ar:'يلا نخرج', en:'Let\'s go out'},
+  tdQPeople: {ar:'خارج مع كام واحد؟', en:'How many people are going?'},
+  tdQBudget: {ar:'ميزانية التذاكر للفرد كام؟', en:'What is the ticket budget per person?'},
+  tdQCity: {ar:'فين؟', en:'Where?'},
+  tdQTime: {ar:'وقت قد إيه معاك؟', en:'How much time do you have?'},
+  tdResults: {ar:'ترشيحات النهارده ليك', en:'Today\'s picks for you'},
+  foTitle: {ar:'عايز أخرج مع صحابي', en:'Going out with friends?'},
+  foSub: {ar:'٣ أسئلة بس وهنرشحلك أحسن ٣ أماكن تخرجوا فيها مع صحابك', en:'Just 3 questions and we\'ll suggest the best 3 places for you and your friends'},
+  foStart: {ar:'يلا نخرج مع صحابنا', en:'Let\'s go out with friends'},
+  foQGroup: {ar:'خارجين كام واحد؟', en:'How many friends are going?'},
+  foQBudget: {ar:'الميزانية المشتركة للتذاكر كام؟', en:'What is the shared ticket budget?'},
+  foQInterests: {ar:'إيه أنواع الخروجات اللي بتحبوها؟ (ممكن تختاروا أكتر من نوع)', en:'What kinds of outings do you like? (you can choose more than one)'},
+  foResults: {ar:'ترشيحات الخروجة مع صحابك', en:'Picks for your friends outing'}
+};
+/* Fallback text for an outing text field: live translation table first,
+   then the embedded ar/en table above, else ''. */
+function outingFallback(lang, fbKey){
+  var vals = ((D.translations[lang]||{}).values||{})[fbKey];
+  if(vals && vals.text) return vals.text;
+  var row = OUTINGS_FALLBACK_TEXT[fbKey];
+  if(row) return row[lang] || row.ar || '';
+  return '';
+}
 var DEFAULT_PACKING = {ar:['حذاء مريح','كاميرا','زجاجة ماء','واقي شمس'], en:['Comfortable shoes','Camera','Water bottle','Sunscreen']};
 function getBotConfig(){
   var stored = (D.settings && D.settings.bot) || {};
   var cfg = JSON.parse(JSON.stringify(DEFAULT_BOT));
   ['welcome','questions','replies'].forEach(function(sec){
     if(stored[sec]) Object.keys(stored[sec]).forEach(function(k){
-      cfg[sec][k] = Object.assign({}, cfg[sec][k] || {}, stored[sec][k]);
+      if(sec === 'welcome'){
+        // welcome values are STRINGS per language, not objects — Object.assign
+        // on a string yields a char-index object ("[object Object]" in the
+        // textarea, corrupting the doc on save). Replace only real strings;
+        // a previously corrupted value (char-index object, or the literal
+        // "[object Object]" string a bad save wrote back) is ignored — the
+        // default is kept, and the next save heals it from the textarea.
+        if(typeof stored[sec][k] === 'string' && stored[sec][k] !== '[object Object]') cfg[sec][k] = stored[sec][k];
+      } else {
+        cfg[sec][k] = Object.assign({}, cfg[sec][k] || {}, stored[sec][k]);
+      }
     });
   });
   if(stored.rules){
@@ -3167,6 +3278,17 @@ function getBotConfig(){
   if(stored.packing){
     Object.keys(stored.packing).forEach(function(cat){
       cfg.packing[cat] = Object.assign({}, cfg.packing[cat] || {}, stored.packing[cat]);
+    });
+  }
+  cfg.outings = JSON.parse(JSON.stringify(DEFAULT_OUTINGS));
+  if(stored.outings){
+    var ovOut = stored.outings;
+    ["today","friends"].forEach(function(f){
+      if(!ovOut[f]) return;
+      if(ovOut[f].weights) Object.assign(cfg.outings[f].weights, ovOut[f].weights);
+      if(ovOut[f].minGovCandidates!=null) cfg.outings[f].minGovCandidates = ovOut[f].minGovCandidates;
+      if(ovOut[f].texts) cfg.outings[f].texts = ovOut[f].texts;
+      if(ovOut[f].options) Object.keys(ovOut[f].options).forEach(function(k){ cfg.outings[f].options[k] = ovOut[f].options[k]; });
     });
   }
   // any category without a packing list gets the editable default
@@ -3202,6 +3324,36 @@ function renderBot(){
     return '<div><label>'+esc(T('pace'+group.charAt(0).toUpperCase()+group.slice(1)))+'</label><select data-bot-pace="'+group+'">' +
       paceOpts.map(function(o){ return '<option value="'+o.v+'"'+(cfg.rules.pace[group]===o.v?' selected':'')+'>'+esc(o.l)+'</option>'; }).join('') + '</select></div>';
   }
+  function outingFlowHTML(flow){
+    var o = cfg.outings[flow];
+    var flowTitle = flow === 'today' ? T('outingToday') : T('outingFriends');
+    var txtRows = OUTINGS_TEXTS[flow].map(function(spec){
+      var key = spec[0], fbKey = spec[1], labelKey = spec[2], isLong = spec[3];
+      var cur = ((o.texts[lang]||{})[key]) || '';
+      var fb = outingFallback(lang, fbKey);
+      var badge = cur ? ' <span class="badge">'+esc(T('outingCustom'))+'</span>' : '';
+      var field = isLong
+        ? '<textarea data-outing-text="'+flow+':'+key+'">'+esc(cur)+'</textarea>'
+        : '<input data-outing-text="'+flow+':'+key+'" value="'+escAttr(cur)+'">';
+      return '<div class="full"><label>'+esc(T(labelKey))+' ('+esc(lang)+')'+badge+'</label>'+field+
+        '<div class="muted tiny">'+esc(T('outingDefault'))+': '+esc(fb)+'</div></div>';
+    }).join('');
+    var wRows = OUTING_WEIGHTS.map(function(w){
+      var def = DEFAULT_OUTINGS[flow].weights[w];
+      return '<div><label>'+esc(T(OUTING_WEIGHT_LABELS[w]))+' <span class="muted tiny">('+esc(T('outingDefault'))+': '+esc(String(def))+')</span></label><input type="number" step="1" data-outing-weight="'+flow+':'+w+'" value="'+escAttr(o.weights[w])+'"></div>';
+    }).join('');
+    var optRows = Object.keys(o.options).map(function(k){
+      return '<div><b>'+esc(k)+'</b>: <span dir="ltr">'+esc(JSON.stringify(o.options[k]))+'</span></div>';
+    }).join('');
+    return '<div class="card" style="margin-top:12px"><h4>'+esc(flowTitle)+'</h4>' +
+      '<h4>'+esc(T('outingTexts'))+'</h4><div class="form-grid">'+txtRows+'</div>' +
+      '<h4>'+esc(T('outingWeights'))+'</h4><div class="form-grid">'+wRows+
+      '<div><label>'+esc(T('outMinGov'))+' <span class="muted tiny">('+esc(T('outingDefault'))+': '+esc(String(DEFAULT_OUTINGS[flow].minGovCandidates))+')</span></label><input type="number" min="1" data-outing-min="'+flow+'" value="'+escAttr(o.minGovCandidates)+'"></div></div>' +
+      '<h4>'+esc(T('outingOptions'))+'</h4>' + optRows +
+      '<p class="muted small">'+esc(T('outingOptionsNote'))+'</p></div>';
+  }
+  var outingsCard = '<div class="card"><h3>'+esc(T('outingsTitle'))+'</h3><p class="muted small">'+esc(T('outingsNote'))+'</p>' +
+    outingFlowHTML('today') + outingFlowHTML('friends') + '</div>';
   el.innerHTML =
     '<div class="card"><h3>'+esc(T('botConfig'))+'</h3><p class="muted small">'+esc(T('botNote'))+'</p></div>' +
     '<div class="card"><h3>'+esc(T('botWelcome'))+' / '+esc(T('botQuestions'))+' / '+esc(T('botReplies'))+'</h3>' +
@@ -3226,6 +3378,7 @@ function renderBot(){
     '</div><h4>'+esc(T('pace'))+'</h4><div class="form-grid">' +
     paceSel('solo') + paceSel('couple') + paceSel('family') + paceSel('friends') +
     '</div></div>' +
+    outingsCard +
     '<div class="card"><h3>'+esc(T('packingLists'))+'</h3><p class="muted small">'+esc(T('packingNote'))+'</p>' +
     '<div class="row">'+packLangTabs+'</div>' +
     cats.map(function(c){
@@ -3264,6 +3417,24 @@ function renderBot(){
     if(ppd) next.rules.placesPerDay = Math.max(1, Number(ppd.value) || 3);
     el.querySelectorAll('[data-bot-pace]').forEach(function(sel){
       next.rules.pace[sel.getAttribute('data-bot-pace')] = sel.value;
+    });
+    el.querySelectorAll('[data-outing-text]').forEach(function(inp){
+      var parts = inp.getAttribute('data-outing-text').split(':');
+      var flow = parts[0], key = parts[1];
+      next.outings[flow].texts[lang] = next.outings[flow].texts[lang] || {};
+      var v = inp.value.trim();
+      if(v) next.outings[flow].texts[lang][key] = v;
+      else delete next.outings[flow].texts[lang][key];
+      if(!Object.keys(next.outings[flow].texts[lang]).length) delete next.outings[flow].texts[lang];
+    });
+    el.querySelectorAll('[data-outing-weight]').forEach(function(inp){
+      var parts = inp.getAttribute('data-outing-weight').split(':');
+      var n = Number(inp.value);
+      next.outings[parts[0]].weights[parts[1]] = isNaN(n) ? 0 : n;
+    });
+    el.querySelectorAll('[data-outing-min]').forEach(function(inp){
+      var flow = inp.getAttribute('data-outing-min');
+      next.outings[flow].minGovCandidates = Math.max(1, parseInt(inp.value, 10) || 1);
     });
     el.querySelectorAll('[data-bot-pack]').forEach(function(ta){
       var cat = ta.getAttribute('data-bot-pack');
