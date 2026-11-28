@@ -2843,7 +2843,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Official website",
+   "source": "https://en.wikipedia.org/wiki/Cairo_Tower",
    "transport": {
     "ar": "مترو الأوبرا ثم مشي 10 دقائق، أو أوبر إلى الجزيرة بالزمالك.",
     "en": "Metro to Opera station, then a 10-minute walk, or Uber to Gezira, Zamalek."
@@ -5199,7 +5199,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Official website",
+   "source": "https://www.cairoopera.org/",
    "transport": {
     "ar": "مترو الأوبرا (المحطة تحمل اسمها).",
     "en": "Metro to Opera station, named after it."
@@ -5367,7 +5367,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Agriculture",
+   "source": "https://en.wikipedia.org/wiki/Giza_Zoo",
    "transport": {
     "ar": "مترو الجيزة ثم تاكسي.",
     "en": "Metro to Giza, then a taxi."
@@ -5464,7 +5464,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Ministry of Agriculture",
+   "source": "https://en.wikipedia.org/wiki/Orman_Garden",
    "transport": {
     "ar": "مترو الجيزة ثم مشي قصير.",
     "en": "Metro to Giza, then a short walk."
@@ -5538,7 +5538,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Official website",
+   "source": "https://en.wikipedia.org/wiki/Pharaonic_Village",
    "transport": {
     "ar": "أوبر أو تاكسي إلى جزيرة يعقوب بالجيزة.",
     "en": "Uber or taxi to Jacob's Island, Giza."
@@ -5613,7 +5613,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Official website",
+   "source": "https://www.culturewheel.com/",
    "transport": {
     "ar": "مترو الأوبرا ثم مشي قصير.",
     "en": "Metro to Opera station, then a short walk."
@@ -5979,7 +5979,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Environmental Affairs Agency",
+   "source": "https://www.openstreetmap.org/way/773773382",
    "transport": {
     "ar": "سيارة أو أوبر إلى مدخل الوادي في زهراء المعادي.",
     "en": "Car or Uber to the wadi entrance in Zahraa El Maadi."
@@ -6178,8 +6178,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Ain_Helwan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "none",
-   "coordsSource": "geocode حضانة عين حلوان (Ain Helwan nursery, not the springs) rel 58, 1.861 km; osm no match — no POI within 10 km (only an Ain Helwan nursery nearby, not the springs)"
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature / Wikidata item for the springs found"
   },
   {
    "id": "luxor-temple",
@@ -6237,7 +6237,7 @@ window.MG_SEED = {
    "lat": 25.6997,
    "lng": 32.6391,
    "photoQuery": "Luxor Temple Egypt",
-   "source": "Ministry of Tourism and Antiquities (EgyMonuments)",
+   "source": "https://en.wikipedia.org/wiki/Luxor_Temple",
    "featured": false,
    "photos": [
     {
@@ -6311,7 +6311,7 @@ window.MG_SEED = {
    "lat": 25.7381,
    "lng": 32.6067,
    "photoQuery": "Temple of Hatshepsut Deir el-Bahari",
-   "source": "Ministry of Tourism and Antiquities (EgyMonuments)",
+   "source": "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
    "featured": false,
    "photos": [
     {
@@ -6408,7 +6408,7 @@ window.MG_SEED = {
    "lat": 25.721,
    "lng": 32.6019,
    "photoQuery": "Medinet Habu temple Luxor",
-   "source": "Ministry of Tourism and Antiquities (EgyMonuments)",
+   "source": "https://en.wikipedia.org/wiki/Medinet_Habu",
    "featured": false,
    "photos": [
     {
@@ -6502,7 +6502,7 @@ window.MG_SEED = {
    "lat": 25.7272,
    "lng": 32.6108,
    "photoQuery": "Ramesseum Luxor",
-   "source": "Ministry of Tourism and Antiquities (EgyMonuments)",
+   "source": "https://en.wikipedia.org/wiki/Ramesseum",
    "featured": false,
    "photos": [
     {
@@ -7251,8 +7251,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Howard_Carter%27s_House%2C_Luxor%2C_3_Jan_2011_-_panoramio.jpg/1280px-Howard_Carter%27s_House%2C_Luxor%2C_3_Jan_2011_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode كارتر بار (Carter Bar — not the house) rel 64, 4.788 km; osm:way/1236635430 'Jewel of the valley - Howard Carter Hotel' 5.715 km — no POI within 10 km (only Carter-named businesses (hotel/bar) 4.8-5.7 km away, no house POI)"
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature / Wikidata item for the house found"
   },
   {
    "id": "avenue-of-sphinxes",
@@ -7646,7 +7646,7 @@ window.MG_SEED = {
    "lat": 24.025,
    "lng": 32.8844,
    "photoQuery": "Philae Temple Aswan",
-   "source": "Ministry of Tourism and Antiquities (EgyMonuments)",
+   "source": "https://en.wikipedia.org/wiki/Temple_of_Philae",
    "featured": false,
    "photos": [
     {
@@ -7743,7 +7743,7 @@ window.MG_SEED = {
    "lat": 24.9786,
    "lng": 32.8736,
    "photoQuery": "Temple of Horus Edfu",
-   "source": "Ministry of Tourism and Antiquities (EgyMonuments)",
+   "source": "https://en.wikipedia.org/wiki/Temple_of_Edfu",
    "featured": false,
    "photos": [
     {
@@ -7817,7 +7817,7 @@ window.MG_SEED = {
    "lat": 24.4522,
    "lng": 32.9289,
    "photoQuery": "Kom Ombo Temple",
-   "source": "Ministry of Tourism and Antiquities (EgyMonuments)",
+   "source": "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
    "featured": false,
    "photos": [
     {
@@ -8453,7 +8453,7 @@ window.MG_SEED = {
    "lat": 23.9603,
    "lng": 32.8675,
    "photoQuery": "Temple of Kalabsha",
-   "source": "UNESCO World Heritage — Nubian Monuments",
+   "source": "https://en.wikipedia.org/wiki/Temple_of_Kalabsha",
    "featured": false,
    "photos": [
     {
@@ -8789,7 +8789,7 @@ window.MG_SEED = {
    "lat": 23.961,
    "lng": 32.868,
    "photoQuery": "Temple of Beit el-Wali",
-   "source": "UNESCO World Heritage — Nubian Monuments",
+   "source": "https://en.wikipedia.org/wiki/Temple_of_Beit_el-Wali",
    "featured": false,
    "photos": [
     {
@@ -9069,7 +9069,7 @@ window.MG_SEED = {
    "lat": 22.79319,
    "lng": 32.54528,
    "photoQuery": "Wadi es-Sebua temple",
-   "source": "UNESCO World Heritage — Nubian Monuments",
+   "source": "https://en.wikipedia.org/wiki/Temple_of_Wadi_es-Sebua",
    "featured": false,
    "photos": [
     {
@@ -9143,7 +9143,7 @@ window.MG_SEED = {
    "lat": 26.1417,
    "lng": 32.67,
    "photoQuery": "Dendera Temple Hathor",
-   "source": "Ministry of Tourism and Antiquities (EgyMonuments)",
+   "source": "https://en.wikipedia.org/wiki/Dendera_temple_complex",
    "featured": false,
    "photos": [
     {
@@ -9331,8 +9331,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/VysokopetrovskyMonastery_ChurchOfStPachomius.JPG/1280px-VysokopetrovskyMonastery_ChurchOfStPachomius.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode no match; osm:node/768736250 'Dayr al Anba Bakhum' 55.784 km — no POI within 10 km (OSM matched a different monastery 55.8 km away)"
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature / Wikidata item for this monastery found"
   },
   {
    "id": "monastery-archangel-michael-naqada",
@@ -9558,8 +9558,8 @@ window.MG_SEED = {
      "Dendera Temple"
     ]
    },
-   "lat": 25.9667,
-   "lng": 33.4,
+   "lat": 25.982023,
+   "lng": 33.564433,
    "photoQuery": "Wadi Hammamat",
    "source": "https://en.wikipedia.org/wiki/Wadi_Hammamat",
    "featured": false,
@@ -9596,8 +9596,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mentuhotep_IV_relief_Wadi_Hammamat_Lepsius.jpg/1280px-Mentuhotep_IV_relief_Wadi_Hammamat_Lepsius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode وادى سعال district, St Catherine (wrong wadi) rel 42, 321.198 km; osm:way/437155532 'وادي الحمامات' 2637.587 km — no POI within 10 km (geocoder matched Wadi Saal; OSM matched a Saudi wadi)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q1479250 + Wikipedia (https://en.wikipedia.org/wiki/Wadi_Hammamat)"
   },
   {
    "cat": "cultural",
@@ -9651,7 +9651,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Bibliotheca Alexandrina (bibalex.org)",
+   "source": "https://www.bibalex.org/",
    "transport": {
     "ar": "ترام أو ميكروباص إلى الشاطبي على الكورنيش، أو تاكسي/أوبر.",
     "en": "Tram or microbus to Shatby on the Corniche, or taxi/Uber."
@@ -11203,8 +11203,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ahlan_Egypt_-_Alexandria_04_entrance.jpg/1280px-Ahlan_Egypt_-_Alexandria_04_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode Alexandria, Romania (no Egypt match) rel 36, 1475.248 km; osm no match — no POI within 10 km (geocoder returned Alexandria, Romania)"
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature / Wikidata item for the dive site found"
   },
   {
    "cat": "therapeutic",
@@ -11300,8 +11300,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Cleopatra_Bath%2C_Marsa_Matrouh_%2811%29.jpg/1280px-Cleopatra_Bath%2C_Marsa_Matrouh_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode فندق كليوباترا (Cleopatra Hotel, not the Bath) rel 87, 2.077 km; osm:node/1894542597 'Cleopatra's bath' 289.897 km — no POI within 10 km (geocoder found only Cleopatra Hotel, not the Bath)"
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature / Wikidata item for the Bath found"
   },
   {
    "cat": "entertainment",
@@ -11326,8 +11326,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM–sunset"
    },
    "id": "agiba-beach",
-   "lat": 31.409,
-   "lng": 27.212,
+   "lat": 31.414722,
+   "lng": 27.006944,
    "name": {
     "ar": "شاطئ عجيبة",
     "en": "Agiba Beach"
@@ -11397,8 +11397,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/6/64/Agiba_Beach_-_Marsa_Matrouh_-_Egypt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "none",
-   "coordsSource": "geocode شاطئ مرسى مطروح (town beach, not Agiba) rel 95, 6.667 km; osm:node/595353760 'Agiba' 19.18 km — no POI within 10 km (geocoder found only the town beach, no Agiba POI)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12218163 + OSM relation 8858338"
   },
   {
    "cat": "entertainment",
@@ -11494,8 +11494,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Marsa_Matrouh_-_El_Salloum_Rd%2C_Egypt_-_panoramio.jpg/1280px-Marsa_Matrouh_-_El_Salloum_Rd%2C_Egypt_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode مرسى مطروح town only rel 71, 13.228 km; osm:node/768810736 'Al Dur al Abyad' 403.425 km — no POI within 10 km (geocoder returned only Marsa Matrouh town)"
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature / Wikidata item for the beach found"
   },
   {
    "cat": "cultural",
@@ -11698,7 +11698,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Commonwealth War Graves Commission",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D9%86",
    "transport": {
     "ar": "سيارة أو باص على طريق الساحل الشمالي، بجوار متحف العلمين العسكري.",
     "en": "Car or bus on the North Coast road, beside the El Alamein War Museum."
@@ -12480,8 +12480,8 @@ window.MG_SEED = {
     "en": "Daily 8 AM – 5 PM"
    },
    "id": "monastery-baramus",
-   "lat": 30.357,
-   "lng": 30.453,
+   "lat": 30.357136,
+   "lng": 30.270755,
    "name": {
     "ar": "دير البراموس",
     "en": "Monastery of Baramus"
@@ -12548,8 +12548,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Wadi_El_Natrun._Deir_el-Baramus._Drie_figuren_bij_portierswoning%2C_GDE000645.jpg/1280px-Wadi_El_Natrun._Deir_el-Baramus._Drie_figuren_bij_portierswoning%2C_GDE000645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode no match; osm:way/169330729 'Deir Baramus' 16.34 km — no POI within 10 km (OSM Deir Baramus 16.3 km away)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q4120046 + OSM node 768095070"
   },
   {
    "cat": "cultural",
@@ -13369,7 +13369,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Official website (hurghadagrandaquarium.com)",
+   "source": "https://hurghadagrandaquarium.com/",
    "transport": {
     "ar": "تاكسي أو أوبر من وسط الغردقة (20 دقيقة).",
     "en": "Taxi or Uber from downtown Hurghada (20 minutes)."
@@ -13725,8 +13725,8 @@ window.MG_SEED = {
     "en": "All day"
    },
    "id": "abu-dabbab-bay",
-   "lat": 24.58,
-   "lng": 35.3,
+   "lat": 25.338889,
+   "lng": 34.737222,
    "name": {
     "ar": "خليج أبو دباب",
     "en": "Abu Dabbab Bay"
@@ -13796,8 +13796,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Marsa_Murena_Beach1.JPG/1280px-Marsa_Murena_Beach1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode مرسى علم town only rel 63, 123.774 km; osm:way/307508337 'Recif Abu Dabbab 6' 97.283 km — no POI within 10 km"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q14548758 + OSM node 767985252"
   },
   {
    "cat": "sports",
@@ -13822,8 +13822,8 @@ window.MG_SEED = {
     "en": "Morning boat trips"
    },
    "id": "marsa-mubarak",
-   "lat": 25.02,
-   "lng": 34.88,
+   "lat": 25.509722,
+   "lng": 34.652778,
    "name": {
     "ar": "مرسى مبارك",
     "en": "Marsa Mubarak"
@@ -13871,8 +13871,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Dugong._Seekuh._%D0%94%D1%8E%D0%B3%D0%BE%D0%BD%D1%8C._Rotes_Meer.._DSCF9586WI.jpg/1280px-Dugong._Seekuh._%D0%94%D1%8E%D0%B3%D0%BE%D0%BD%D1%8C._Rotes_Meer.._DSCF9586WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode مرسى مبارك near Marsa Alam town (different bay, same name) rel 71, 59.068 km; osm:way/764462277 'Mubarak Buildings' 4.139 km — no POI within 10 km (geocoder matched a different Marsa Mubarak 59.1 km away)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q23946315 + OSM node 5126304822"
   },
   {
    "cat": "entertainment",
@@ -13897,8 +13897,8 @@ window.MG_SEED = {
     "en": "All day"
    },
    "id": "sharm-el-luli",
-   "lat": 24.55,
-   "lng": 35.41,
+   "lat": 24.554233,
+   "lng": 35.145536,
    "name": {
     "ar": "شرم اللولي",
     "en": "Sharm El Luli"
@@ -13946,8 +13946,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Ras_Hankorab_Beach_%22Sharm_El_Luli%22.jpg/1280px-Ras_Hankorab_Beach_%22Sharm_El_Luli%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode مرسى علم town only rel 65, 132.734 km; osm:node/5229576523 'Sharm El Luli' 26.752 km — no POI within 10 km"
+   "coordsVerified": "verified",
+   "coordsSource": "OSM node 5229576523 + Wikidata Q102309044"
   },
   {
    "cat": "entertainment",
@@ -14098,7 +14098,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October – April"
    },
-   "source": "Egyptian Environmental Affairs Agency (EEAA)",
+   "source": "https://en.wikipedia.org/wiki/Wadi_El_Gemal_National_Park",
    "transport": {
     "ar": "رحلة سفاري منظمة بسيارة دفع رباعي من مرسى علم.",
     "en": "Organised 4x4 safari from Marsa Alam."
@@ -14263,8 +14263,8 @@ window.MG_SEED = {
     "en": "Multi-day dive trips"
    },
    "id": "brothers-islands",
-   "lat": 26.55,
-   "lng": 34.85,
+   "lat": 26.257089,
+   "lng": 34.798508,
    "name": {
     "ar": "جزر الأخوين",
     "en": "Brothers Islands"
@@ -14323,8 +14323,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Panorama_of_the_Big_Brother_Island_in_the_Red_Sea.JPG/1280px-Panorama_of_the_Big_Brother_Island_in_the_Red_Sea.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode no match; osm:way/1558193978 'Brothers Islands Lighthouse' 26.329 km — no POI within 10 km (OSM lighthouse 26.3 km away)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q990780 + OSM relation 7585478"
   },
   {
    "cat": "sports",
@@ -14349,8 +14349,8 @@ window.MG_SEED = {
     "en": "Morning boat trips"
    },
    "id": "sataya-reef",
-   "lat": 24.06,
-   "lng": 35.67,
+   "lat": 24.165718,
+   "lng": 35.710758,
    "name": {
     "ar": "شعاب سطايح — شعاب الدولفين",
     "en": "Sataya Reef — Dolphin Reef"
@@ -14420,8 +14420,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/School_at_Sataya_Reef%2C_Red_Sea%2C_Egypt_-SCUBA_%286395394343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "none",
-   "coordsSource": "geocode أجنحة دولفين ريف (Dolphin Reef Suites, Marsa Alam town) rel 69, 134.962 km; osm:way/981549823 'Sataya' 12.462 km — no POI within 10 km (OSM Sataya 12.5 km away)"
+   "coordsVerified": "verified",
+   "coordsSource": "OSM way 981549823 + Wikidata Q108898116"
   },
   {
    "cat": "entertainment",
@@ -14640,8 +14640,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "berenice-ruins",
-   "lat": 23.92,
-   "lng": 35.48,
+   "lat": 23.910951,
+   "lng": 35.475938,
    "name": {
     "ar": "أطلال برنيس الأثرية",
     "en": "Berenice Ruins"
@@ -14688,8 +14688,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/WELLSTED%281838%29_p2.827_RUINS_AT_BERENICE.jpg/1280px-WELLSTED%281838%29_p2.827_RUINS_AT_BERENICE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode مرسى علم town only (not Berenice) rel 61, 197.051 km; osm no match — no POI within 10 km (geocoder returned only Marsa Alam town)"
+   "coordsVerified": "verified",
+   "coordsSource": "OSM node 4694083817 + Wikipedia (https://en.wikipedia.org/wiki/Berenice_Troglodytica)"
   },
   {
    "cat": "safari",
@@ -14743,7 +14743,7 @@ window.MG_SEED = {
     "ar": "مارس – مايو، سبتمبر – نوفمبر",
     "en": "March–May, September–November"
    },
-   "source": "Egyptian Environmental Affairs Agency (EEAA)",
+   "source": "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
    "transport": {
     "ar": "تاكسي أو باص من شرم الشيخ (30 دقيقة)، أو رحلة قارب منظمة.",
     "en": "Taxi or bus from Sharm El Sheikh (30 minutes), or an organised boat trip."
@@ -14829,7 +14829,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October – April"
    },
-   "source": "Egyptian Environmental Affairs Agency (EEAA)",
+   "source": "https://en.wikipedia.org/wiki/Nabq_Protected_Area",
    "transport": {
     "ar": "تاكسي من شرم الشيخ (20 دقيقة) أو رحلة منظمة.",
     "en": "Taxi from Sharm El Sheikh (20 minutes) or an organised trip."
@@ -15457,8 +15457,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Three_Pools_in_Dahab.jpg/1280px-Three_Pools_in_Dahab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode دهب district only rel 60, 7.275 km; osm no match — no POI within 10 km (geocoder returned only Dahab district)"
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature / Wikidata item for the site found"
   },
   {
    "cat": "sports",
@@ -15725,8 +15725,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Blue_Lagoon_Geothermal_pool_03.jpg/1280px-Blue_Lagoon_Geothermal_pool_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode الخور (Al-Khor lagoon, Dahab town — not Blue Lagoon) rel 84, 7.341 km; osm:node/5922234686 'Blue lagoon' 11.977 km — no POI within 10 km (geocoder matched Al-Khor lagoon, not Blue Lagoon)"
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature / Wikidata item for the site found"
   },
   {
    "cat": "safari",
@@ -15751,8 +15751,8 @@ window.MG_SEED = {
     "en": "All day"
    },
    "id": "abu-galum-reserve",
-   "lat": 28.52,
-   "lng": 34.55,
+   "lat": 28.873611,
+   "lng": 34.458611,
    "name": {
     "ar": "محمية أبو جالوم",
     "en": "Abu Galum Reserve"
@@ -15780,7 +15780,7 @@ window.MG_SEED = {
     "ar": "مارس – مايو، سبتمبر – نوفمبر",
     "en": "March–May, September–November"
    },
-   "source": "Egyptian Environmental Affairs Agency (EEAA)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A3%D8%A8%D9%88_%D8%AC%D8%A7%D9%84%D9%88%D9%85",
    "transport": {
     "ar": "مشي ساحلي من البلو هول (ساعة) أو قارب من دهب.",
     "en": "Coastal walk from the Blue Hole (1 hour) or boat from Dahab."
@@ -15822,8 +15822,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Blue_Lagoon_South_Sinai.jpg/1280px-Blue_Lagoon_South_Sinai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode دهب district/town only rel 50, 3.702 km; osm:relation/12250900 'Abu Galum Protectorate' 57.691 km — no POI within 10 km (geocoder returned only Dahab district)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12241331 + OSM relation 12250900"
   },
   {
    "cat": "safari",
@@ -16538,8 +16538,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Wadi_Al_Rayan_Protected_Area.jpg/1280px-Wadi_Al_Rayan_Protected_Area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode شارع وادى الريان street in Fayoum city (not the waterfalls) rel 66, 43.915 km; osm no match — no POI within 10 km (geocoder returned only Fayoum-city streets)"
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature for the waterfalls found"
   },
   {
    "cat": "cultural",
@@ -16855,8 +16855,8 @@ window.MG_SEED = {
     "en": "Daily 8 AM – 5 PM"
    },
    "id": "medinet-madi",
-   "lat": 29.19,
-   "lng": 30.64,
+   "lat": 29.193119,
+   "lng": 30.642131,
    "name": {
     "ar": "مدينة ماضي الأثرية",
     "en": "Medinet Madi"
@@ -16926,8 +16926,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Medinet_Madi_01.JPG/1280px-Medinet_Madi_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode الفيوم city only rel 50, 23.787 km; osm no match — no POI within 10 km (geocoder returned only Fayoum city)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q1318945 + Wikipedia (https://en.wikipedia.org/wiki/Medinet_Madi)"
   },
   {
    "cat": "cultural",
@@ -17133,8 +17133,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "naqlun-monastery",
-   "lat": 29.23,
-   "lng": 30.82,
+   "lat": 29.194444,
+   "lng": 30.877778,
    "name": {
     "ar": "دير النقلون",
     "en": "Monastery of Naqlun"
@@ -17182,8 +17182,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Wooden_Church_Ceiling_of_Deir_el_Naqlun.jpg/1280px-Wooden_Church_Ceiling_of_Deir_el_Naqlun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode الفيوم city only rel 39, 9.031 km; osm no match — no POI within 10 km (geocoder returned only Fayoum city)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q31271207 + Wikipedia (https://en.wikipedia.org/wiki/Monastery_of_the_Archangel_Gabriel_at_Naqlun)"
   },
   {
    "cat": "cultural",
@@ -17208,8 +17208,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "seila-pyramid",
-   "lat": 29.38,
-   "lng": 30.91,
+   "lat": 29.382589,
+   "lng": 31.053581,
    "name": {
     "ar": "هرم سيلا",
     "en": "Seila Pyramid"
@@ -17256,8 +17256,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/7/73/Pyramid_of_Seila_Borchardt_ASAE_1_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "none",
-   "coordsSource": "geocode الفيوم city only rel 56, 10.2 km; osm:way/538770760 'Pyramid of Seila' 13.913 km — no POI within 10 km (OSM Pyramid of Seila 13.9 km away)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q688720 + OSM way 538770760"
   },
   {
    "cat": "safari",
@@ -18009,8 +18009,8 @@ window.MG_SEED = {
     "en": "Daily 8 AM – 5 PM"
    },
    "id": "deir-el-hagar",
-   "lat": 25.48,
-   "lng": 28.97,
+   "lat": 25.664831,
+   "lng": 28.813311,
    "name": {
     "ar": "معبد دير الحجر",
     "en": "Deir el-Hagar Temple"
@@ -18080,8 +18080,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/2d/DeirHagarGateway1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "none",
-   "coordsSource": "geocode جزيرة الحجر district, Monufia (wrong place) rel 45, 594.021 km; osm:way/265726300 'Deir el-Hagar' 25.873 km — no POI within 10 km (OSM Deir el-Hagar 25.9 km away)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q14207694 + OSM way 265726300"
   },
   {
    "cat": "cultural",
@@ -18297,8 +18297,8 @@ window.MG_SEED = {
     "en": "Daily 8 AM – 5 PM"
    },
    "id": "qasr-el-ghweita",
-   "lat": 25.4,
-   "lng": 30.63,
+   "lat": 25.286639,
+   "lng": 30.557889,
    "name": {
     "ar": "قصر الغويطة",
     "en": "Qasr el-Ghweita Temple"
@@ -18368,8 +18368,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/f/f4/GhweitaPM4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "none",
-   "coordsSource": "geocode الواحات الخارجة district centre (Kharga town, not the temple) rel 46, 9.621 km; osm no match — no POI within 10 km (geocoder returned only Kharga district centre)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q14218430"
   },
   {
    "cat": "cultural",
@@ -18468,8 +18468,8 @@ window.MG_SEED = {
     "en": "Daily 8 AM – 5 PM"
    },
    "id": "beni-hassan-tombs",
-   "lat": 27.93,
-   "lng": 30.88,
+   "lat": 27.931389,
+   "lng": 30.875281,
    "name": {
     "ar": "مقابر بني حسن",
     "en": "Beni Hassan Tombs"
@@ -18516,8 +18516,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/0/09/Beni_Hassan_tomb_15_wrestling_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "none",
-   "coordsSource": "geocode village بني حسن in Samalut (not the tombs) rel 58, 35.423 km; osm no match — no POI within 10 km (only villages named Beni Hassan, nearest 35.4 km)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q817286"
   },
   {
    "cat": "cultural",
@@ -18801,8 +18801,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ashmunein%2C_Excavation_area%2C_Minya%2C_1909%2C_photo_1_of_4_-_Archivio_fotografico_Museo_Egizio%2C_Turin_-_CEFB%2C_Como_F_073.jpg/1280px-Ashmunein%2C_Excavation_area%2C_Minya%2C_1909%2C_photo_1_of_4_-_Archivio_fotografico_Museo_Egizio%2C_Turin_-_CEFB%2C_Como_F_073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode no match; osm no match — no POI within 10 km"
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature / Wikidata item for the monastery found"
   },
   {
    "cat": "cultural",
@@ -19181,8 +19181,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "muharraq-monastery",
-   "lat": 27.38,
-   "lng": 30.98,
+   "lat": 27.3853,
+   "lng": 30.7792,
    "name": {
     "ar": "دير المحرق",
     "en": "Monastery of Deir el-Muharraq"
@@ -19252,8 +19252,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/DeirMuharraqGeneralGate.jpg/1280px-DeirMuharraqGeneralGate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode أسيوط city only rel 37, 29.759 km; osm:node/1906802064 'Al Dair' 1950.951 km — no POI within 10 km (geocoder returned only Asyut city)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q2177194"
   },
   {
    "cat": "cultural",
@@ -19278,8 +19278,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "meir-tombs",
-   "lat": 27.37,
-   "lng": 30.9,
+   "lat": 27.409722,
+   "lng": 30.711667,
    "name": {
     "ar": "مقابر مير",
     "en": "Meir Tombs"
@@ -19338,8 +19338,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/6/69/MeirTombB2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "none",
-   "coordsSource": "geocode مير village (Meir, Qusiya — the tombs are at Meir village) rel 52, 17.507 km; osm:node/9202828646 'امام زاده میر اسماعیل' 2020.968 km — no POI within 10 km (STORED COORDS LIKELY WRONG: geocoder places Meir village 17.5 km away at 27.4465,30.74499)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q690841 + Wikipedia (https://en.wikipedia.org/wiki/Meir%2C_Egypt)"
   },
   {
    "cat": "cultural",
@@ -19364,8 +19364,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "deir-el-gabrawi",
-   "lat": 27.33,
-   "lng": 30.85,
+   "lat": 27.3125,
+   "lng": 31.092222,
    "name": {
     "ar": "دير الجبراوي",
     "en": "Deir el-Gabrawi"
@@ -19413,8 +19413,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ibi_6th_dynasty_relief.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "none",
-   "coordsSource": "geocode مقابر دير الجبراوى in El-Ghanayem (different/wrong instance) rel 82, 61.88 km; osm no match — no POI within 10 km (geocoder tombs instance is in El-Ghanayem (different instance))"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q262079 + Wikipedia (https://en.wikipedia.org/wiki/Deir_el-Gabrawi)"
   },
   {
    "cat": "cultural",
@@ -19854,8 +19854,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM – 4 PM"
    },
    "id": "dar-ibn-luqman",
-   "lat": 31.042,
-   "lng": 31.379,
+   "lat": 31.045218,
+   "lng": 31.379952,
    "name": {
     "ar": "دار ابن لقمان — متحف المنصورة القومي",
     "en": "Dar Ibn Luqman — Mansoura National Museum"
@@ -19903,8 +19903,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/0/0d/MansuraLuqmanHall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "none",
-   "coordsSource": "geocode no match; osm no match — no POI within 10 km"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12211213"
   },
   {
    "cat": "cultural",
@@ -20000,8 +20000,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mansoura-Egypt-2013-%282%29.JPG/1280px-Mansoura-Egypt-2013-%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode المنصورة, Tlemcen, Algeria (wrong country) rel 46, 3071.325 km; osm:node/768580978 'Kafr Muhammad al Shinnawi' 17.871 km — no POI within 10 km (geocoder returned Mansoura, Algeria)"
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature / Wikidata item with coords found"
   },
   {
    "cat": "cultural",
@@ -20026,8 +20026,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "mendes",
-   "lat": 30.952,
-   "lng": 31.514,
+   "lat": 30.956281,
+   "lng": 31.5172,
    "name": {
     "ar": "مدينة منديس الأثرية — تل الربع",
     "en": "Ancient Mendes — Tell el-Ruba"
@@ -20097,8 +20097,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://upload.wikimedia.org/wikipedia/commons/1/15/Egipto%2C_1882_%22Moneda_del_Nomo_de_Mendes%22_%2821409781596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "coordsVerified": "none",
-   "coordsSource": "geocode no match; osm no match — no POI within 10 km"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q1427162 + Wikipedia (https://en.wikipedia.org/wiki/Mendes)"
   },
   {
    "cat": "cultural",
@@ -20123,8 +20123,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "tell-el-balamun",
-   "lat": 31.203,
-   "lng": 31.566,
+   "lat": 31.258611,
+   "lng": 31.571388,
    "name": {
     "ar": "تل البلامون الأثري",
     "en": "Tell el-Balamun"
@@ -20171,8 +20171,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Menkaura.jpg/1280px-Menkaura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode البلامون district in Sinbillawin (different place, same name) rel 52, 44.4 km; osm no match — no POI within 10 km (geocoder matched a different El-Balamun (Sinbillawin))"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q2402247 + Wikipedia (https://en.wikipedia.org/wiki/Tell_el-Balamun)"
   },
   {
    "cat": "religious",
@@ -20197,8 +20197,8 @@ window.MG_SEED = {
     "en": "Daily — prayer times"
    },
    "id": "saleh-ayyub-mosque",
-   "lat": 31.043,
-   "lng": 31.38,
+   "lat": 31.046831,
+   "lng": 31.378095,
    "name": {
     "ar": "مسجد الصالح أيوب",
     "en": "Mosque of al-Salih Ayyub"
@@ -20246,8 +20246,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Al-Mabrur_Mosque%2C_Cot_Trieng%3B_November_2020_%2806%29.jpg/1280px-Al-Mabrur_Mosque%2C_Cot_Trieng%3B_November_2020_%2806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode mosque in Doha, Qatar (wrong country) rel 55, 2073.477 km; osm:way/379936036 'Madrasa and Mausoleum of Sultan Al-Salih Nagm Al-Din Ayyub' 111.107 km — no POI within 10 km (geocoder returned a mosque in Doha, Qatar)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q138172824 + OSM way 1420039164"
   },
   {
    "cat": "religious",
@@ -20376,7 +20376,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Leontopolis",
    "transport": {
     "ar": "قطار إلى ميت غمر، ثم سيارة خاصة أو تاكسي إلى كفر المقدام.",
     "en": "Train to Mit Ghamr, then a private car or taxi to Kafr al-Muqdam."
@@ -20616,8 +20616,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "behbeit-el-hagar",
-   "lat": 30.833,
-   "lng": 31.277,
+   "lat": 31.027505,
+   "lng": 31.289243,
    "name": {
     "ar": "معبد إيزيس — بهبيت الحجار",
     "en": "Temple of Isis — Behbeit el-Hagar"
@@ -20687,8 +20687,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/A_King_and_a_Ram-headed_God%2C_from_the_Temple_of_Isis_at_Behbeit_el-Hagar%2C_Ny_Carlsberg_Glyptotek%2C_285-221_BC%2C_20220618_1028_6988.jpg/1280px-A_King_and_a_Ram-headed_God%2C_from_the_Temple_of_Isis_at_Behbeit_el-Hagar%2C_Ny_Carlsberg_Glyptotek%2C_285-221_BC%2C_20220618_1028_6988.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode no match; osm:way/615019861 'ISIS' 469.254 km — no POI within 10 km (OSM only other Temples of Isis 469-773 km away)"
+   "coordsVerified": "verified",
+   "coordsSource": "OSM way 259695517 + Wikidata Q814450"
   },
   {
    "cat": "cultural",
@@ -20784,8 +20784,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/City_Layout_of_the_Ancient_Wiang_Phang_Kham.jpg/1280px-City_Layout_of_the_Ancient_Wiang_Phang_Kham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode النجار shop in Samanoud (unrelated) rel 52, 45.386 km; osm no match — no POI within 10 km (geocoder matched an unrelated shop)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q381038 + Wikipedia (https://en.wikipedia.org/wiki/Sais%2C_Egypt)"
   },
   {
    "cat": "cultural",
@@ -20943,7 +20943,9 @@ window.MG_SEED = {
      "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b1/TantaSuq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/TantaSuq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
-   ]
+   ],
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature / Wikidata item for the market found"
   },
   {
    "cat": "cultural",
@@ -21273,8 +21275,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Urabi_revolt_1881.jpg/1280px-Urabi_revolt_1881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode no match; osm:way/603769083 'Ahmed Orabi village' 172.761 km — no POI within 10 km (OSM only Ahmed Orabi village 172.8 km away)"
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature; Wikidata point uncorroborated"
   },
   {
    "cat": "cultural",
@@ -21299,8 +21301,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "tell-el-daba",
-   "lat": 30.788,
-   "lng": 31.817,
+   "lat": 30.7833,
+   "lng": 31.8333,
    "name": {
     "ar": "تل الضبعة — أفاريس",
     "en": "Tell el-Dab'a — Avaris"
@@ -21370,8 +21372,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Avaris_Palais_G_sch%C3%A9ma.jpg/1280px-Avaris_Palais_G_sch%C3%A9ma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode الضبعة city (El Dabaa, Matrouh — wrong place, same name root) rel 35, 323.811 km; osm no match — no POI within 10 km (geocoder matched El Dabaa city, Matrouh (wrong place))"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q3517370 + Wikipedia (https://en.wikipedia.org/wiki/Tell_el-Dab%27a)"
   },
   {
    "cat": "entertainment",
@@ -21471,8 +21473,8 @@ window.MG_SEED = {
     "en": "All day"
    },
    "id": "el-lisan",
-   "lat": 31.53,
-   "lng": 31.828,
+   "lat": 31.527541,
+   "lng": 31.843743,
    "name": {
     "ar": "اللسان — ملتقى النيل والبحر",
     "en": "El-Lisan — Where the Nile Meets the Sea"
@@ -21542,8 +21544,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ras_Elbar_El-Lisan.jpg/1280px-Ras_Elbar_El-Lisan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode no match; osm no match — no POI within 10 km"
+   "coordsVerified": "verified",
+   "coordsSource": "OSM node 5550943543"
   },
   {
    "cat": "cultural",
@@ -21568,8 +21570,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "urabi-fortress-damietta",
-   "lat": 31.417,
-   "lng": 31.814,
+   "lat": 31.5008,
+   "lng": 31.83485,
    "name": {
     "ar": "طابية عرابي — دمياط",
     "en": "Urabi Fortress — Damietta"
@@ -21617,8 +21619,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Oraby_FORTRESS.jpg/1280px-Oraby_FORTRESS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode no match; osm no match — no POI within 10 km"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q112189213"
   },
   {
    "cat": "religious",
@@ -21714,8 +21716,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Damietta_-_Egypt_-_panoramio.jpg/1280px-Damietta_-_Egypt_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode no match; osm:way/24045732 'Embassy of the Arab Republic of Egypt' 2779.954 km — no POI within 10 km"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12242781"
   },
   {
    "cat": "religious",
@@ -21811,8 +21813,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Church_of_St_Eustace%2C_Chapel_of_the_Virgin_Mary%2C_Paris%2C_France_-_Diliff.jpg/1280px-Church_of_St_Eustace%2C_Chapel_of_the_Virgin_Mary%2C_Paris%2C_France_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode Falls Church VA, USA (no Egypt match) rel 31, 9298.075 km; osm:node/5551676104 'Blessed Virgin Mary' 11.158 km — no POI within 10 km (geocoder returned Falls Church VA, USA)"
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature / Wikidata item for the church found"
   },
   {
    "cat": "safari",
@@ -22139,8 +22141,8 @@ window.MG_SEED = {
   {
    "cat": "religious",
    "city": {
-    "ar": "شبين الكوم",
-    "en": "Shibin El Kom"
+    "ar": "الشهداء",
+    "en": "Shuhada"
    },
    "desc": {
     "ar": "مسجد سيدي شبل الأسود في شبين الكوم، يضم ضريح الصحابي شبل بن مالك، ويُعد من أهم المزارات الدينية في المنوفية.",
@@ -22159,8 +22161,8 @@ window.MG_SEED = {
     "en": "Daily — prayer times"
    },
    "id": "shibl-mosque",
-   "lat": 30.557,
-   "lng": 31.011,
+   "lat": 30.594542,
+   "lng": 30.900741,
    "name": {
     "ar": "مسجد سيدي شبل الأسود",
     "en": "Mosque of Sayyid Shibl al-Aswad"
@@ -22208,8 +22210,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/ISS009-E-26015_-_View_of_Egypt.jpg/1280px-ISS009-E-26015_-_View_of_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode مدينة شبين الكوم (city only) rel 36, 0.672 km; osm no match — no POI within 10 km (geocoder returned only the city)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q12204338 + Wikipedia (https://en.wikipedia.org/wiki/Sidi_Shibl_al-Aswad_Mosque)"
   },
   {
    "cat": "religious",
@@ -22380,8 +22382,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Sadat_Museum_01.JPG/1280px-Sadat_Museum_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode مركز تلا city only rel 30, 15.192 km; osm:way/211849659 'Sadat City' 48.971 km — no POI within 10 km (geocoder returned only Tala city)"
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature / Wikidata item for this museum found"
   },
   {
    "cat": "entertainment",
@@ -22477,8 +22479,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Cisticola_juncidis%2C_El_Qanater_el_Khayreyya%2C_Qalyubia_Governorate%2C_Egypt.jpg/1280px-Cisticola_juncidis%2C_El_Qanater_el_Khayreyya%2C_Qalyubia_Governorate%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode مركز القناطر الخيريه (town only) rel 65, 5.391 km; osm no match — no POI within 10 km (geocoder returned only the town)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q5254573"
   },
   {
    "cat": "religious",
@@ -22578,8 +22580,8 @@ window.MG_SEED = {
     "en": ""
    },
    "id": "tell-atrib",
-   "lat": 30.478,
-   "lng": 31.183,
+   "lat": 30.466667,
+   "lng": 31.183333,
    "name": {
     "ar": "تل أتريب الأثري — أتريب",
     "en": "Tell Atrib — Athribis"
@@ -22649,8 +22651,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Female_mask%2C_architectural_decoration%2C_1_of_4%2C_Athribis%2C_Tell_Atrib_at_Benha%2C_Egypt%2C_100-150_AD%2C_marble_-_Hessisches_Landesmuseum_Darmstadt_-_Darmstadt%2C_Germany_-_DSC09999.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode بنها (city only) rel 37, 3.278 km; osm no match — no POI within 10 km (geocoder returned only Benha city)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q755734 + Wikipedia (https://en.wikipedia.org/wiki/Tell_Atrib)"
   },
   {
    "cat": "cultural",
@@ -23044,7 +23046,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Suez Canal Authority",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A8%D9%86%D9%89_%D9%87%D9%8A%D8%A6%D8%A9_%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3_%28%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF%29",
    "transport": {
     "ar": "مشي على الكورنيش أو تاكسي إلى ميدان النهضة.",
     "en": "Walk along the corniche or taxi to El-Nahda Square."
@@ -23455,8 +23457,8 @@ window.MG_SEED = {
     "en": "Daily 9 AM – 5 PM"
    },
    "id": "saint-eugenie-cathedral",
-   "lat": 31.2639,
-   "lng": 32.3089,
+   "lat": 31.260434,
+   "lng": 32.306101,
    "name": {
     "ar": "كاتدرائية القديسة أوجيني",
     "en": "Saint Eugenie Cathedral"
@@ -23504,8 +23506,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Port_Said%2C_Egypt%2C_Mediterranean_Sea_2.jpg/1280px-Port_Said%2C_Egypt%2C_Mediterranean_Sea_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode بورسعيد city only rel 50, 2.207 km; osm no match — no POI within 10 km (geocoder returned only Port Said city)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q111276688 + Wikipedia (https://en.wikipedia.org/wiki/Church_of_Saint_Eug%C3%A9nie_in_Port_Said)"
   },
   {
    "cat": "cultural",
@@ -23845,8 +23847,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/A_group_of_children_playing_baloons%2C_Ismailia%2C_Egypt.jpg/1280px-A_group_of_children_playing_baloons%2C_Ismailia%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode قهوتي كافيه جاردن ستي cafe (unrelated, has \"garden\" in name) rel 80, 1.109 km; osm:way/1004045953 'Al Batala Feryal Abd Al Aziz Bridge' 104.712 km — no POI within 10 km (geocoder matched an unrelated cafe)"
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature / Wikidata item for the Ismailia garden found"
   },
   {
    "cat": "sports",
@@ -23919,8 +23921,8 @@ window.MG_SEED = {
     }
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Great_Bitter_Lake%2C_Egypt.jpg/1280px-Great_Bitter_Lake%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "coordsVerified": "none",
-   "coordsSource": "geocode Bitter Lake, Seattle USA (no Egypt match) rel 33, 10976.955 km; osm no match — no POI within 10 km (geocoder returned Bitter Lake, Seattle USA)"
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no single OSM feature / Wikidata item for the combined entry"
   },
   {
    "cat": "cultural",
@@ -24397,7 +24399,9 @@ window.MG_SEED = {
     "en": "Taxi or microbus inside Suez city."
    },
    "featured": false,
-   "photos": []
+   "photos": [],
+   "coordsVerified": "approximate",
+   "coordsSource": "unverified stored coords — no OSM feature / Wikidata item for the memorial found"
   },
   {
    "cat": "entertainment",
@@ -24709,7 +24713,7 @@ window.MG_SEED = {
     "ar": "أكتوبر – أبريل",
     "en": "October–April"
    },
-   "source": "Egyptian Environmental Affairs Agency",
+   "source": "https://www.openstreetmap.org/way/773780342",
    "transport": {
     "ar": "سيارة خاصة أو تاكسي من العريش شرقاً نحو بحيرة البردويل.",
     "en": "Private car or taxi from Al-Arish eastwards towards Lake Bardawil."
@@ -25441,7 +25445,7 @@ window.MG_SEED = {
      "Egyptian Museum"
     ]
    },
-   "source": "Wikipedia / Cairo Governorate (cairo.gov.eg)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%85%D8%B4%D9%89_%D8%A3%D9%87%D9%84_%D9%85%D8%B5%D8%B1",
    "photoQuery": "Mamsha Ahl Misr",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%D9%85%D9%85%D8%B4%D9%89_%D8%A3%D9%87%D9%84_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -25525,7 +25529,7 @@ window.MG_SEED = {
      "Aquarium Grotto Garden"
     ]
    },
-   "source": "Wikipedia (Mamsha Ahl Misr)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%85%D8%B4%D9%89_%D8%A3%D9%87%D9%84_%D9%85%D8%B5%D8%B1",
    "photoQuery": "Zamalek Corniche Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Zamalek_corniche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -25561,8 +25565,8 @@ window.MG_SEED = {
     "ar": "القاهرة",
     "en": "Cairo"
    },
-   "lat": 30.01785,
-   "lng": 31.72128,
+   "lat": 30.012861,
+   "lng": 31.721694,
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -25598,12 +25602,14 @@ window.MG_SEED = {
      "Al-Fattah Al-Aleem Mosque"
     ]
    },
-   "source": "State Information Service (sis.gov.eg)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86_%D9%88%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9",
    "photoQuery": "City of Arts and Culture New Administrative Capital",
    "featured": false,
    "photo": null,
    "img": null,
-   "photos": []
+   "photos": [],
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q110420273"
   },
   {
    "id": "green-river-nac",
@@ -25657,7 +25663,7 @@ window.MG_SEED = {
      "Cathedral of the Nativity"
     ]
    },
-   "source": "Presidency of Egypt / Wikipedia (Green River Park)",
+   "source": "https://en.wikipedia.org/wiki/Green_River_Park",
    "photoQuery": "Green River Park New Administrative Capital",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Green_River_Park%2C_New_Administrative_Capital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -25741,7 +25747,7 @@ window.MG_SEED = {
      "Green River Park"
     ]
    },
-   "source": "Presidency of Egypt (presidency.eg)",
+   "source": "https://en.wikipedia.org/wiki/Cathedral_of_the_Nativity_of_Christ,_Cairo",
    "photoQuery": "Cathedral of the Nativity Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Cathedral_of_the_Nativity_of_Christ%2C_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -25814,7 +25820,7 @@ window.MG_SEED = {
      "Green River Park"
     ]
    },
-   "source": "State Information Service (sis.gov.eg)",
+   "source": "https://en.wikipedia.org/wiki/Al-Fattah_al-Aleem_Mosque",
    "photoQuery": "Al-Fattah Al-Aleem Mosque",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D8%AD_%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D9%85_%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -25898,7 +25904,7 @@ window.MG_SEED = {
      "Cathedral of the Nativity"
     ]
    },
-   "source": "State Information Service (sis.gov.eg) / Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Egypt%27s_Islamic_Cultural_Center",
    "photoQuery": "Masjid Misr New Administrative Capital",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/6/67/Egypt%27s_Islamic_Cultural_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -25974,7 +25980,7 @@ window.MG_SEED = {
      "Al-Hakim Mosque"
     ]
    },
-   "source": "UNESCO / Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D9%85%D8%B9%D8%B2_%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%84%D9%87_%D8%A7%D9%84%D9%81%D8%A7%D8%B7%D9%85%D9%8A",
    "photoQuery": "Al-Muizz Street Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/El_moez_street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -26003,8 +26009,8 @@ window.MG_SEED = {
      "score": 1
     }
    ],
-   "coordsVerified": "none",
-   "coordsSource": "geocode شارع المعز street in Al-Wayli (different street, same name) rel 76, 4.357 km; osm no match — no POI within 10 km (geocoder returned only other same-name streets 4.4-6.0 km away)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q4119402"
   },
   {
    "id": "tahrir-square",
@@ -26061,7 +26067,7 @@ window.MG_SEED = {
      "Downtown Cairo"
     ]
    },
-   "source": "Egyptian Cabinet (cabinet.gov.eg)",
+   "source": "https://en.wikipedia.org/wiki/Tahrir_Square",
    "photoQuery": "Tahrir Square Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Tahrir_Square_Obelisk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -26148,7 +26154,7 @@ window.MG_SEED = {
      "Cairo Opera House"
     ]
    },
-   "source": "Egyptian Cabinet (cabinet.gov.eg)",
+   "source": "https://en.wikipedia.org/wiki/Downtown_Cairo",
    "photoQuery": "Downtown Cairo Egypt",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/2/28/26_July_Street_in_Cairo_in_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -26308,7 +26314,7 @@ window.MG_SEED = {
      "Aisha Fahmy Palace"
     ]
    },
-   "source": "State Information Service (sis.gov.eg)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%AE%D8%B2%D9%81_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A",
    "photoQuery": "Museum of Islamic Ceramics Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/6/69/Museum_of_Islamic_Ceramics_and_Gezira_Art_Center_Garden%2C_Zamalek%2C_Cairo._02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -26381,7 +26387,7 @@ window.MG_SEED = {
      "Zamalek Walkway"
     ]
    },
-   "source": "Ministry of Culture / Cairo360",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A6%D8%B4%D8%A9_%D9%81%D9%87%D9%85%D9%8A_%28%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%29",
    "photoQuery": "Aisha Fahmy Palace Zamalek",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/54/%D9%82%D8%B5%D8%B1_%D8%B9%D8%A7%D8%A6%D8%B4%D8%A9_%D9%81%D9%87%D9%85%D9%8A_%28%D9%85%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86%29-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -26457,7 +26463,7 @@ window.MG_SEED = {
      "Museum of Islamic Ceramics"
     ]
    },
-   "source": "Ministry of Culture (Fine Arts Sector)",
+   "source": "https://en.wikipedia.org/wiki/Museum_of_Modern_Egyptian_Art",
    "photoQuery": "Museum of Modern Egyptian Art Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d5/EMAM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -26544,7 +26550,7 @@ window.MG_SEED = {
      "New Cairo"
     ]
    },
-   "source": "Wikipedia / Cairo360",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A9_%28%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9_%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%29",
    "photoQuery": "Family Park New Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/6/65/Family_park_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -26637,7 +26643,7 @@ window.MG_SEED = {
      "Memphis — Mit Rahina"
     ]
    },
-   "source": "Wikipedia (Abusir) / UNESCO",
+   "source": "https://en.wikipedia.org/wiki/Abusir",
    "photoQuery": "Abusir pyramids",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/3/32/Pyramids_of_Abusir%2C_Ancient_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -26704,7 +26710,7 @@ window.MG_SEED = {
      "Saqqara — Step Pyramid of Djoser"
     ]
    },
-   "source": "Wikipedia (Abu Gorab / Egyptian sun temple)",
+   "source": "https://en.wikipedia.org/wiki/Abu_Gorab",
    "photoQuery": "Abu Gorab sun temple",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/AbuGhurabSunNiuserre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -26771,7 +26777,7 @@ window.MG_SEED = {
      "Giza Zoo"
     ]
    },
-   "source": "State Information Service (sis.gov.eg)",
+   "source": "https://en.wikipedia.org/wiki/Agricultural_Museum%2C_Egypt",
    "photoQuery": "Agricultural Museum Dokki Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Egyptian_Agricultural_Museum_%2810607%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -26909,7 +26915,7 @@ window.MG_SEED = {
      "Religions Complex"
     ]
    },
-   "source": "Wikipedia (Manasterly Palace)",
+   "source": "https://en.wikipedia.org/wiki/Manasterly_Palace",
    "photoQuery": "Manasterly Palace Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/2/26/Al-Manasterly_Palace%2C_World_Heritage_Day%2C_Cairo_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -26979,7 +26985,7 @@ window.MG_SEED = {
      "Ben Ezra Synagogue"
     ]
    },
-   "source": "Wikipedia (Monastery of Saint George, Cairo)",
+   "source": "https://en.wikipedia.org/wiki/Church_of_St._George_(Cairo)",
    "photoQuery": "Saint George Church Old Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/2/26/St._George%27s_Greek_Orthodox_Church_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -27046,7 +27052,7 @@ window.MG_SEED = {
      "Tahrir Square"
     ]
    },
-   "source": "Wikipedia (Sha'ar Hashamayim Synagogue, Cairo)",
+   "source": "https://en.wikipedia.org/wiki/Sha'ar_Hashamayim_Synagogue_(Cairo)",
    "photoQuery": "Sha'ar Hashamayim Synagogue Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9b/CairoShaarHashamayimSynagogue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -27113,7 +27119,7 @@ window.MG_SEED = {
      "Merryland Park"
     ]
    },
-   "source": "Wikipedia (Basilica of Our Lady of Heliopolis)",
+   "source": "https://en.wikipedia.org/wiki/Our_Lady_of_Heliopolis_Co-Cathedral",
    "photoQuery": "Basilica of Notre Dame Heliopolis Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Our_Lady_of_Heliopolis_Co-Cathedral_in_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -27183,7 +27189,7 @@ window.MG_SEED = {
      "Unknown Soldier Memorial"
     ]
    },
-   "source": "Wikipedia (6th of October Panorama)",
+   "source": "https://en.wikipedia.org/wiki/6th_of_October_Panorama",
    "photoQuery": "October War Panorama Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/0/01/6th_of_October_Panorama%2C_part_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -27248,7 +27254,7 @@ window.MG_SEED = {
      "Wadi Degla Protectorate"
     ]
    },
-   "source": "Egyptian Mineral Resources Authority (emra.gov.eg) / Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Egyptian_Geological_Museum",
    "photoQuery": "Egyptian Geological Museum Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/de/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%AC%D9%8A%D9%88%D9%84%D9%88%D8%AC%D9%8A_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -27381,7 +27387,7 @@ window.MG_SEED = {
      "Al-Moez Street / Fatimid Cairo"
     ]
    },
-   "source": "Wikipedia (Postal Museum, Cairo)",
+   "source": "https://en.wikipedia.org/wiki/Postal_Museum_(Cairo)",
    "photoQuery": "Postal Museum Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Attaba_Square_Post_Office_Museum_DSCF4330.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -27448,7 +27454,7 @@ window.MG_SEED = {
      "Baron Empain Palace"
     ]
    },
-   "source": "Wikipedia (Child Museum, Cairo) / Cairo Governorate",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%B7%D9%81%D9%84_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
    "photoQuery": "Child Museum Cairo Heliopolis",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Children%27s_Civilisation_and_Creativity_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -27517,7 +27523,7 @@ window.MG_SEED = {
      "Khan El-Khalili"
     ]
    },
-   "source": "Wikipedia (Mosque of Sultan al-Muayyad)",
+   "source": "https://en.wikipedia.org/wiki/Mosque_of_Sultan_al-Muayyad",
    "photoQuery": "Mosque of Sultan al-Muayyad Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Egypt%2C_Cairo%2C_Bab_Zuweila_and_Mosque_of_Sultan_al-Muayyad_minaret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -27584,7 +27590,7 @@ window.MG_SEED = {
      "Saladin Citadel"
     ]
    },
-   "source": "Wikipedia (Funerary complex of Sultan Qaytbay)",
+   "source": "https://en.wikipedia.org/wiki/Funerary_complex_of_Sultan_Qaytbay",
    "photoQuery": "Funerary complex of Sultan Qaytbay Cairo",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/1/10/Qaytbay_mosque_DSCF3455.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -27648,7 +27654,7 @@ window.MG_SEED = {
      "The Delta Barrages and Gardens"
     ]
    },
-   "source": "State Information Service (sis.gov.eg) / Griffith Institute, Oxford",
+   "source": "https://en.wikipedia.org/wiki/Tell_el-Yahudiya",
    "photoQuery": "Tell el-Yahudiya",
    "featured": false,
    "photo": null,
@@ -27711,7 +27717,7 @@ window.MG_SEED = {
      "Montaza Palace and Gardens"
     ]
    },
-   "source": "Wikipedia (Arabic) — كوبري ستانلي",
+   "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%A8%D8%B1%D9%8A_%D8%B3%D8%AA%D8%A7%D9%86%D9%84%D9%8A",
    "photoQuery": "Stanley Bridge Alexandria",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/8/80/Stanley_Bridge.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -27778,7 +27784,7 @@ window.MG_SEED = {
      "Bibliotheca Alexandrina"
     ]
    },
-   "source": "Wikipedia (Arabic) — قصر أنطونيادس / Wikipedia — Palais d’Antoniadis",
+   "source": "https://en.wikipedia.org/wiki/Palais_d%27Antoniadis",
    "photoQuery": "Antoniadis Gardens Alexandria",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4b/%D8%A7%D9%86%D8%B7%D9%88%D9%86%D9%8A%D8%A7%D8%AF%D8%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -27845,7 +27851,7 @@ window.MG_SEED = {
      "Roman Amphitheatre — Kom el-Dikka"
     ]
    },
-   "source": "Wikipedia — Shallalat Gardens",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D8%A7%D8%A6%D9%82_%D8%A7%D9%84%D8%B4%D9%84%D8%A7%D9%84%D8%A7%D8%AA",
    "photoQuery": "Shallalat Gardens Alexandria",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/0/00/Shallalat_gardens.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -27929,7 +27935,7 @@ window.MG_SEED = {
      "Saint Mark’s Church — Alexandria"
     ]
    },
-   "source": "Wikipedia (Arabic) — زنقة الستات",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B2%D9%86%D9%82%D8%A9_%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%AA",
    "photoQuery": "Zanqat el-Setat Alexandria",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/59/%D8%B2%D9%86%D9%82%D8%A9_%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%AA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -27996,7 +28002,7 @@ window.MG_SEED = {
      "Fort Julien — Rosetta"
     ]
    },
-   "source": "Wikipedia — Lake Idku",
+   "source": "https://en.wikipedia.org/wiki/Lake_Idku",
    "photoQuery": "Lake Idku Egypt",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/1/18/Idku_1999_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -28066,7 +28072,7 @@ window.MG_SEED = {
      "El Gharam Beach"
     ]
    },
-   "source": "Wikipedia (Arabic) — مرسى مطروح",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B7%D8%A6_%D9%83%D9%84%D9%8A%D9%88%D8%A8%D8%A7%D8%AA%D8%B1%D8%A7",
    "photoQuery": "Cleopatra Beach Marsa Matrouh",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Cleopatra_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -28136,7 +28142,7 @@ window.MG_SEED = {
      "Marsa Matrouh Corniche"
     ]
    },
-   "source": "Wikipedia (Arabic) — مرسى مطروح",
+   "source": "https://www.openstreetmap.org/way/93599252",
    "photoQuery": "Rommel Beach Marsa Matrouh",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Matrouh_Rommel_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -28209,7 +28215,7 @@ window.MG_SEED = {
      "Marsa Matrouh Corniche"
     ]
    },
-   "source": "Wikipedia (Arabic) — مرسى مطروح / Al-Rahhala (al-rahhala.com)",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D8%B7%D8%A6_%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%85_%28%D9%85%D8%B7%D8%B1%D9%88%D8%AD%29",
    "photoQuery": "Gharam Beach Marsa Matrouh",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7b/%D8%B4%D8%A7%D8%B8%D8%A6_%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%85_%D9%85%D8%B1%D8%B3%D9%89_%D9%85%D8%B7%D8%B1%D9%88%D8%AD.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -28346,7 +28352,7 @@ window.MG_SEED = {
      "Mountain of the Dead"
     ]
    },
-   "source": "Wikipedia — Siwa Oasis",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%B4%D8%A7%D9%84%D9%8A",
    "photoQuery": "Shali Fortress Siwa",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/3/30/Shali_Fortress02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -28424,7 +28430,7 @@ window.MG_SEED = {
      "Cleopatra’s Spring"
     ]
    },
-   "source": "Wikipedia — Siwa Oasis",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%AA%D9%86%D8%A8%D8%A4%D8%A7%D8%AA",
    "photoQuery": "Temple of the Oracle Siwa",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Oracle_Temple_Siwa0-0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -28491,7 +28497,7 @@ window.MG_SEED = {
      "Temple of the Oracle"
     ]
    },
-   "source": "Wikipedia — Siwa Oasis",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A7%D9%84%D9%85%D9%88%D8%AA%D9%89",
    "photoQuery": "Gebel el-Mawta Siwa",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Mountain_of_the_Dead_Siwa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -28558,7 +28564,7 @@ window.MG_SEED = {
      "Siwa Salt Lakes"
     ]
    },
-   "source": "DiscoverSiwa (discoversiwa.com) / Egypt’s official tourism platform (egypt.travel)",
+   "source": "https://www.openstreetmap.org/way/236341658",
    "photoQuery": "Fatnas Island Siwa",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/0/02/Fatnas_Island_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -28625,7 +28631,7 @@ window.MG_SEED = {
      "Shali Fortress"
     ]
    },
-   "source": "Wikipedia — Siwa Oasis / DiscoverSiwa (discoversiwa.com)",
+   "source": "https://www.openstreetmap.org/node/1894542597",
    "photoQuery": "Cleopatra Spring Siwa",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Cleopatra_bath_Siwa00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -28870,7 +28876,7 @@ window.MG_SEED = {
      "El-Manzala town"
     ]
    },
-   "source": "Wikipedia (Lake Manzala) / Shared Latitude travel guide",
+   "source": "https://en.wikipedia.org/wiki/Lake_Manzala",
    "photoQuery": "Lake Manzala Egypt",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/8/86/Fishermen_in_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -29015,7 +29021,7 @@ window.MG_SEED = {
      "Mosque of Ibrahim El-Desouki"
     ]
    },
-   "source": "Real Egypt / Wikipedia (Fuwwah)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%87_%28%D9%85%D8%AF%D9%8A%D9%86%D8%A9%29",
    "photoQuery": "Fuwwah Egypt mosque",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/72/%D8%B5%D9%86%D8%A7%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D8%AC%D8%A7%D8%AF_%D8%A7%D9%84%D9%8A%D8%AF%D9%88%D9%8A_%D8%A8%D9%81%D9%88%D8%A9_%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D9%83%D9%81%D8%B1_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -29166,7 +29172,7 @@ window.MG_SEED = {
      "Fuwwah Historic Town"
     ]
    },
-   "source": "Wikipedia (Buto)",
+   "source": "https://en.wikipedia.org/wiki/Buto",
    "photoQuery": "Buto Tell el-Fara'in Egypt",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/70/Ruins_of_mudbrick_buildings_on_the_northern_mound_of_Buto-Desouk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -29234,7 +29240,7 @@ window.MG_SEED = {
      "Tell Basta — Bubastis"
     ]
    },
-   "source": "Wikipedia (Sadat Quraish Mosque)",
+   "source": "https://en.wikipedia.org/wiki/Sadat_Quraish_Mosque",
    "photoQuery": "Sadat Quraish Mosque Bilbeis",
    "featured": false,
    "photo": null,
@@ -29365,7 +29371,7 @@ window.MG_SEED = {
      "Urabi Fortress"
     ]
    },
-   "source": "Wikipedia (Ezbet El Borg)",
+   "source": "https://en.wikipedia.org/wiki/Ezbet_El_Borg",
    "photoQuery": "Ezbet El Borg Damietta",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%D8%A3%D8%B3%D8%B7%D9%88%D9%84_%D8%A7%D9%84%D8%B5%D9%8A%D8%AF_%D9%81%D9%8A_%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%B9%D8%B2%D8%A8%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%AC_%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_-_%D8%B4%D9%85%D8%A7%D9%84_%D9%85%D8%B5%D8%B1_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -29446,7 +29452,7 @@ window.MG_SEED = {
      "Al-Ma'ini Mosque"
     ]
    },
-   "source": "Wikipedia (Amr ibn al-As Mosque, Damietta)",
+   "source": "https://en.wikipedia.org/wiki/Amr_ibn_al-As_Mosque_%28Damietta%29",
    "photoQuery": "Amr ibn al-As Mosque Damietta",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/6/69/DumyatElAsMosqueFacade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -29518,7 +29524,7 @@ window.MG_SEED = {
      "Tannis Island"
     ]
    },
-   "source": "Wikipedia (Port Said) / Egypt National Biodiversity Strategy (EEAA)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A3%D8%B4%D8%AA%D9%88%D9%85_%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84_%D9%88%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%AA%D9%86%D9%8A%D8%B3",
    "photoQuery": "Ashtoum El Gamil protectorate",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/db/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D8%A7%D8%B4%D8%AA%D9%88%D9%85_%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -29588,7 +29594,7 @@ window.MG_SEED = {
      "Suez Canal Museum"
     ]
    },
-   "source": "Britannica / Wikipedia (El Ferdan Railway Bridge)",
+   "source": "https://en.wikipedia.org/wiki/El_Ferdan_Railway_Bridge",
    "photoQuery": "El Ferdan Railway Bridge",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/bd/El_Ferdan_Railway_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -29710,7 +29716,7 @@ window.MG_SEED = {
      "Tell el-Amarna"
     ]
    },
-   "source": "Wikipedia (Zawyet el-Maiyitin)",
+   "source": "https://en.wikipedia.org/wiki/Zawyet_el-Maiyitin",
    "photoQuery": "Zawyet el-Amwat Minya City of the Dead",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/ZaiyatMaiyitinCemetery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -29788,7 +29794,7 @@ window.MG_SEED = {
      "Tuna el-Gebel"
     ]
    },
-   "source": "Wikipedia (Antinoöpolis)",
+   "source": "https://en.wikipedia.org/wiki/Antino%C3%B6polis",
    "photoQuery": "Antinopolis Antinoe Egypt Roman city",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/97/SheikhAbadaTempleRamses3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -29853,7 +29859,7 @@ window.MG_SEED = {
      "Beni Hassan Tombs"
     ]
    },
-   "source": "Wikipedia (Speos Artemidos) / Princeton Encyclopedia of Classical Sites",
+   "source": "https://en.wikipedia.org/wiki/Speos_Artemidos",
    "photoQuery": "Speos Artemidos Istabl Antar Egypt",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Speos_Artemidos_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -29977,8 +29983,8 @@ window.MG_SEED = {
     "ar": "أسيوط",
     "en": "Asyut"
    },
-   "lat": null,
-   "lng": null,
+   "lat": 27.357778,
+   "lng": 31.011944,
    "rating": null,
    "reviews": null,
    "priceEg": null,
@@ -30009,7 +30015,7 @@ window.MG_SEED = {
      "Monastery of Deir el-Muharraq"
     ]
    },
-   "source": "landioustravel.com / Wikipedia (List of Coptic monasteries)",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D9%85%D8%A7%D8%B1%D9%85%D9%8A%D9%86%D8%A7_%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82",
    "photoQuery": "Hanging Monastery Deir el-Muallaq Asyut",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/DeirMuallaqTotal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -30027,8 +30033,8 @@ window.MG_SEED = {
      "score": 2
     }
    ],
-   "coordsVerified": "none",
-   "coordsSource": "no reliable coordinates exist anywhere (checked)"
+   "coordsVerified": "verified",
+   "coordsSource": "Wikidata Q14207595"
   },
   {
    "id": "beni-suef-museum",
@@ -30079,7 +30085,7 @@ window.MG_SEED = {
      "Beni Suef Corniche"
     ]
    },
-   "source": "Ask Aladdin / hurghadalovers.com",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A8%D9%86%D9%8A_%D8%B3%D9%88%D9%8A%D9%81",
    "photoQuery": "Beni Suef Museum Egypt",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b6/BeniSuefMuseumEntrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -30160,7 +30166,7 @@ window.MG_SEED = {
      "Akhmim (Temple of Min and Statue of Meritamen)"
     ]
    },
-   "source": "State Information Service (sis.gov.eg) / Wikipedia (Sohag National Museum)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%B3%D9%88%D9%87%D8%A7%D8%AC_%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A",
    "photoQuery": "Sohag National Museum Egypt",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b8/SohagNatlMuseumEntrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -30321,7 +30327,7 @@ window.MG_SEED = {
      "Temple of Hathor at Dendera"
     ]
    },
-   "source": "Wikipedia (Naqada) / Britannica",
+   "source": "https://en.wikipedia.org/wiki/Naqada",
    "photoQuery": "Naqada Qena Egypt predynastic site",
    "featured": false,
    "photo": null,
@@ -30384,7 +30390,7 @@ window.MG_SEED = {
      "Avenue of Sphinxes"
     ]
    },
-   "source": "State Information Service (sis.gov.eg)",
+   "source": "https://www.openstreetmap.org/way/1230545522",
    "photoQuery": "Luxor Corniche Nile promenade",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/42/Luxor_Corniche_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -30463,7 +30469,7 @@ window.MG_SEED = {
      "Malkata Palace (Palace of Amenhotep III)"
     ]
    },
-   "source": "Wikipedia (Deir el-Shelwit)",
+   "source": "https://en.wikipedia.org/wiki/Deir_el-Shelwit",
    "photoQuery": "Deir el-Shelwit temple Luxor Isis",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ec/ShelwitTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -30543,7 +30549,7 @@ window.MG_SEED = {
      "Colossi of Memnon"
     ]
    },
-   "source": "Wikipedia (Malkata)",
+   "source": "https://en.wikipedia.org/wiki/Malkata",
    "photoQuery": "Malkata palace Amenhotep III Luxor",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/58/Malkata_from_the_air.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -30624,7 +30630,7 @@ window.MG_SEED = {
      "Temple of Montu at Medamud"
     ]
    },
-   "source": "Wikipedia (El-Tod)",
+   "source": "https://en.wikipedia.org/wiki/El-Tod",
    "photoQuery": "El-Tod temple Montu Luxor",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/99/Tod_Temple_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -30705,7 +30711,7 @@ window.MG_SEED = {
      "Temple of Khnum at Esna"
     ]
    },
-   "source": "Wikipedia (Armant, Egypt)",
+   "source": "https://www.openstreetmap.org/way/1366003778",
    "photoQuery": "Armant temple Montu Hermonthis Egypt",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Erment_%28Hermonthis%29%2C_Vue_G%C3%A9n%C3%A9rale_des_Ruines_-Temple_et_Mammisi_MET_DP71387.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -30775,7 +30781,7 @@ window.MG_SEED = {
      "Nubian Museum"
     ]
    },
-   "source": "UNESCO / turbeh.com (Fatimid Cemetery of Aswan)",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D9%81%D8%A7%D8%B7%D9%85%D9%8A%D8%A9_%D8%A8%D8%A3%D8%B3%D9%88%D8%A7%D9%86",
    "photoQuery": "Fatimid Cemetery Aswan Islamic tombs",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fatimid_Cemetery_at_Aswan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -30853,7 +30859,7 @@ window.MG_SEED = {
      "Abu Simbel Temples"
     ]
    },
-   "source": "Wikipedia (Temple of Amada) / UNESCO",
+   "source": "https://en.wikipedia.org/wiki/Temple_of_Amada",
    "photoQuery": "Temple of Amada Lake Nasser Egypt",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b1/AmadaTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -30931,7 +30937,7 @@ window.MG_SEED = {
      "Abu Simbel Temples"
     ]
    },
-   "source": "Wikipedia (New Amada) / World History Encyclopedia",
+   "source": "https://en.wikipedia.org/wiki/Temple_of_Derr",
    "photoQuery": "Temple of Derr Nubia Egypt",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Templo_de_Derr-Egipto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -31010,7 +31016,7 @@ window.MG_SEED = {
      "Temple of Kalabsha"
     ]
    },
-   "source": "Wikipedia (Temple of Dakka) / World History Encyclopedia",
+   "source": "https://en.wikipedia.org/wiki/Temple_of_Dakka",
    "photoQuery": "Temple of Dakka Lake Nasser Thoth",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/8/80/Tempel_Dakka_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -31093,7 +31099,7 @@ window.MG_SEED = {
      "Sahl Hasheesh"
     ]
    },
-   "source": "Wikipedia (El Gouna)",
+   "source": "https://en.wikipedia.org/wiki/El_Gouna",
    "photoQuery": "El Gouna Egypt lagoon",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/51/El_Gouna_-_Lagoon_from_a_footbridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -31173,7 +31179,7 @@ window.MG_SEED = {
      "Sharm El Luli"
     ]
    },
-   "source": "Wikipedia (Marsa Alam)",
+   "source": "https://en.wikipedia.org/wiki/Marsa_Alam",
    "photoQuery": "Marsa Alam Egypt beach",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Marsa_Alam_R02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -31241,7 +31247,7 @@ window.MG_SEED = {
      "Monastery of Saint Paul"
     ]
    },
-   "source": "Wikipedia (Monastery of Saint Anthony)",
+   "source": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Anthony",
    "photoQuery": "Monastery of Saint Anthony Egypt",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/de/St._Anthony%27s_Monastery_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -31331,7 +31337,7 @@ window.MG_SEED = {
      "Monastery of Saint Anthony"
     ]
    },
-   "source": "Wikipedia (Monastery of Saint Paul the Anchorite)",
+   "source": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Paul_the_Anchorite",
    "photoQuery": "Monastery of Saint Paul Egypt Red Sea",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/8/80/Monastery_Of_St_Paul_The_Anchorite_%2C_The_Cave_Church%2C_Red_Sea_%2C_Egypt_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -31414,7 +31420,7 @@ window.MG_SEED = {
      "Pharaoh's Island"
     ]
    },
-   "source": "Wikipedia (Nuweiba)",
+   "source": "https://en.wikipedia.org/wiki/Nuweiba",
    "photoQuery": "Nuweiba Egypt beach",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nuweiba%2C_Beach%2C_Red_Sea%2C_Sinai%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -31492,7 +31498,7 @@ window.MG_SEED = {
      "Mount Catherine"
     ]
    },
-   "source": "Wikipedia (Wadi Feiran)",
+   "source": "https://en.wikipedia.org/wiki/Wadi_Feiran",
    "photoQuery": "Wadi Feiran Sinai oasis",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Sinai._Oasis_in_Wady_Feiran%2C_and_Jebel_Serbal._LOC_matpc.07237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -31632,7 +31638,7 @@ window.MG_SEED = {
      "Deir el-Hagar Temple"
     ]
    },
-   "source": "Wikipedia (Balat, Egypt)",
+   "source": "https://en.wikipedia.org/wiki/Balat%2C_Egypt",
    "photoQuery": "Balat Dakhla Oasis old village",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/1/1a/BalatOldVillage4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -31704,7 +31710,7 @@ window.MG_SEED = {
      "Qasr el-Ghweita Temple"
     ]
    },
-   "source": "Ministry of Tourism and Antiquities (egymonuments.gov.eg)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF",
    "photoQuery": "Kharga Museum Egypt",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2d/KhargaMuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -31787,7 +31793,7 @@ window.MG_SEED = {
      "Bir Sitta Hot Spring"
     ]
    },
-   "source": "Travel2Egypt (travel2egypt.org)",
+   "source": "https://www.openstreetmap.org/node/9216509717",
    "photoQuery": "Badr Museum Farafra oasis",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Badr_Museum_-_Farafra_oasis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -31859,7 +31865,7 @@ window.MG_SEED = {
      "Temple of Nadura"
     ]
    },
-   "source": "Wikipedia (Dush, Egypt) / Ministry of Tourism and Antiquities",
+   "source": "https://en.wikipedia.org/wiki/Dush%2C_Egypt",
    "photoQuery": "Dush temple Kharga Egypt",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Dush_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -31942,7 +31948,7 @@ window.MG_SEED = {
      "New Valley Museum"
     ]
    },
-   "source": "Ministry of Tourism and Antiquities (egymonuments.gov.eg)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%86%D8%A7%D8%B6%D9%88%D8%B1%D8%A9",
    "photoQuery": "Nadura temple Kharga Egypt",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a9/NaduraTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -32025,7 +32031,7 @@ window.MG_SEED = {
      "Qasr el-Ghweita Temple"
     ]
    },
-   "source": "Wikidata (Qasr el-Zayyan) / Ministry of Tourism and Antiquities",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D9%86",
    "photoQuery": "Qasr el-Zayyan temple Egypt",
    "featured": false,
    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/44/ZaiyanTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -32186,7 +32192,7 @@ window.MG_SEED = {
      "Al-Arish Beach"
     ]
    },
-   "source": "Wikipedia (Pelusium)",
+   "source": "https://en.wikipedia.org/wiki/Pelusium",
    "photoQuery": "Pelusium Tell el-Farama Egypt",
    "featured": false,
    "photo": null,
@@ -33438,8 +33444,8 @@ window.MG_SEED = {
    },
    "cat": "entertainment",
    "city": {
-    "ar": "الطور",
-    "en": "El Tor"
+    "ar": "طابا",
+    "en": "Taba"
    },
    "gov": {
     "ar": "جنوب سيناء",
@@ -37526,7 +37532,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Arabic Wikipedia — منزل الأمصيلي (رشيد); Beheira Governorate portal (behira.gov.eg/Public/Attractions.aspx)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D8%A3%D9%85%D8%B5%D9%8A%D9%84%D9%8A",
    "photoQuery": "Amasyali House Rosetta Egypt",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D8%A3%D9%85%D8%B5%D9%8A%D9%84%D9%8A.jpg/1280px-%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D8%A3%D9%85%D8%B5%D9%8A%D9%84%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -37584,7 +37590,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Travel2Egypt — Places to Go in Rosetta; Arabic Wikipedia — منزل رمضان",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B2%D9%84_%D8%B1%D9%85%D8%B6%D8%A7%D9%86",
    "photoQuery": "Ramadan House Rosetta Egypt",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/0/05/RashidRamadanHouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -37642,7 +37648,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikidata Q45108225 — منزل القناديلي; Arabic Wikipedia — منزل القناديلي",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%AF%D9%8A%D9%84%D9%8A",
    "photoQuery": "Qanadili House Rosetta Egypt",
    "featured": false,
    "img": null,
@@ -37688,7 +37694,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Travel2Egypt — Places to Go in Rosetta; Arabic Wikipedia — منزل الميزوني",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D9%88%D9%86%D9%8A",
    "photoQuery": "Mizouni House Rosetta Egypt",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D9%88%D9%86%D9%89.jpg/1280px-%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D9%88%D9%86%D9%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -37746,7 +37752,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Arabic Wikipedia — منزل علوان; Beheira Governorate portal (behira.gov.eg/Public/Attractions.aspx)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B2%D9%84_%D8%B9%D9%84%D9%88%D8%A7%D9%86",
    "photoQuery": "Alwan House Rosetta Egypt",
    "featured": false,
    "img": null,
@@ -37838,7 +37844,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikidata Q100261693 — Abou Mandour Mosque; Ministry of Awqaf (awkafonline.gov.eg); Beheira Governorate portal (behira.gov.eg/Public/Attractions.aspx)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A3%D8%A8%D9%88_%D9%85%D9%86%D8%AF%D9%88%D8%B1",
    "photoQuery": "Abu Mandour Mosque Rosetta Egypt",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Abu_Mandur_mosque.jpg/1280px-Abu_Mandur_mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -37907,7 +37913,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikidata Q12099397 — Damanhur Opera House; OpenStreetMap way 603889856; Arabic Wikipedia — دمنهور; Beheira Governorate portal (behira.gov.eg/Public/Attractions.aspx)",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1_%D8%A3%D9%88%D8%A8%D8%B1%D8%A7_%D8%AF%D9%85%D9%86%D9%87%D9%88%D8%B1",
    "photoQuery": "Damanhour Opera House Egypt",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Damanhur_Opera_House.JPG/1280px-Damanhur_Opera_House.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -38011,7 +38017,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikipedia — Al-Tawba Mosque; Beheira Governorate portal (behira.gov.eg/Public/Attractions.aspx)",
+   "source": "https://en.wikipedia.org/wiki/Al-Tawba_Mosque",
    "photoQuery": "Al-Tawba Mosque Damanhour Egypt",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Tawbah_Mosque_in_Damanhour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -38277,7 +38283,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Ministry of Water Resources and Irrigation (mwri.gov.eg — تأهيل قناطر إدفينا); Arabic Wikipedia — قناطر إدفينا",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%B7%D8%B1_%D8%A5%D8%AF%D9%81%D9%8A%D9%86%D8%A7",
    "photoQuery": "Edfina Barrage Egypt",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Qanater_Edfina_Park%2C_Metoubes%2C_Kafr_el_Sheikh%2C_Egypt.png/1280px-Qanater_Edfina_Park%2C_Metoubes%2C_Kafr_el_Sheikh%2C_Egypt.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -38346,7 +38352,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Arabic Wikipedia — مسجد الحلبي; Arabic Wikipedia — محافظة البحيرة (جامع الحلبي بإدفينا)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AD%D9%84%D8%A8%D9%8A",
    "photoQuery": "Al-Halabi Mosque Edifina Egypt",
    "featured": false,
    "img": null,
@@ -38392,7 +38398,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "OpenStreetMap node 769125336; Arabic Wikipedia — كوم الفرج",
+   "source": "https://www.openstreetmap.org/node/769125336",
    "photoQuery": "Kom El-Farag Egypt",
    "featured": false,
    "img": null,
@@ -38508,7 +38514,7 @@ window.MG_SEED = {
      "Sidi Shibl Mosque"
     ]
    },
-   "source": "Wikipedia (ar/en) — Denshway Museum; fineart.gov.eg (Fine Arts Sector, National Museums)",
+   "source": "https://en.wikipedia.org/wiki/Denshway_Museum",
    "photoQuery": "Denshway Museum",
    "featured": false,
    "img": null,
@@ -38892,7 +38898,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "en.wikipedia.org/wiki/Nikiu — Zawyat Razin is ancient Nikiu; Fort Nikiou built by Emperor Trajan; Battle of Nikiou, May 646; ar.wikipedia.org/wiki/زاوية_رزين — Tell Daqyanus; masress.com (آخر ساعة، 27-05-2014) — زاوية رزين.. حصن نقيوس المنيع",
+   "source": "https://en.wikipedia.org/wiki/Nikiu",
    "photoQuery": "Zawyat Razin Nikiu",
    "featured": false,
    "img": null,
@@ -38996,7 +39002,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikipedia (ar) — ضريح أبو مسلم (أبوحماد); Sharqia Governorate portal — Islamic monuments (sharkia.gov.eg/English/Tourism/Monumental/Islamic.aspx)",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B6%D8%B1%D9%8A%D8%AD_%D8%A3%D8%A8%D9%88_%D9%85%D8%B3%D9%84%D9%85_%28%D8%A3%D8%A8%D9%88%D8%AD%D9%85%D8%A7%D8%AF%29",
    "photoQuery": "Abu Muslim shrine Abu Hammad Sharqia",
    "featured": false,
    "img": null,
@@ -39226,7 +39232,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Ootlah — Tourism in Qena Governorate (https://www.ootlah.com/en/eg-tourism-qena-governorate.html); OpenTravelGuide — Sidi Abd el-Rahim el-Qenawi Mosque (https://opentravelguide.com/egypt/qena/attractions/sidi-abd-el-rahim-el-qenawi-mosque/)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D8%A7%D9%84%D9%82%D9%86%D8%A7%D9%88%D9%8A",
    "photoQuery": "Sidi Abd el-Rahim Mosque Qena",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%D8%B3%D8%A7%D8%AD%D8%A9_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D8%B1%D9%81_%D8%A8%D8%A7%D9%84%D9%84%D9%87_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D8%A7%D9%84%D9%82%D9%86%D8%A7%D9%88%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -39446,7 +39452,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikipedia: https://en.wikipedia.org/wiki/City_Stars ; OpenStreetMap way 284147372",
+   "source": "https://www.openstreetmap.org/way/284147372",
    "photoQuery": "City Stars Mall Cairo",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/City_stars_020.jpg/1280px-City_stars_020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -39504,7 +39510,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikipedia: https://en.wikipedia.org/wiki/Mall_of_Arabia ; OpenStreetMap relation 13478008",
+   "source": "https://www.openstreetmap.org/relation/13478008",
    "photoQuery": "Mall of Arabia 6 October",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Mall_of_Arabia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -39562,7 +39568,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Official website: https://www.arkanplaza.com ; OpenStreetMap relation 16868114",
+   "source": "https://www.arkanplaza.com/",
    "photoQuery": "Arkan Plaza Sheikh Zayed",
    "featured": false,
    "img": null,
@@ -39608,7 +39614,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikipedia: https://en.wikipedia.org/wiki/San_Stefano_Grand_Plaza ; Wikidata Q3471638 ; OpenStreetMap way 112447566",
+   "source": "https://en.wikipedia.org/wiki/San_Stefano_Grand_Plaza",
    "photoQuery": "San Stefano Grand Plaza Alexandria",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/San_Stefano_Grand_Plaza%2C_Alexandria%2C_Egypt.jpg/1280px-San_Stefano_Grand_Plaza%2C_Alexandria%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -39666,7 +39672,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Official website: https://www.senzomall.com ; OpenStreetMap way 152178587",
+   "source": "https://www.senzomall.com",
    "photoQuery": "Senzo Mall Hurghada",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Senzo_Mall_%28by_night%29_-_Hurghada_-_panoramio.jpg/1280px-Senzo_Mall_%28by_night%29_-_Hurghada_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -39862,7 +39868,7 @@ window.MG_SEED = {
    },
    "lat": 30.5588412,
    "lng": 31.0110561,
-   "source": "Al-Bawaba (Masress) — أفضل أماكن الخروج في عيد الأضحى 2025 بالمنوفية؛ Al-Watan — مواعيد عمل الحدائق العامة 2024",
+   "source": "https://www.openstreetmap.org/way/1450083911",
    "photoQuery": "Egypt Garden Shibin El Kom",
    "featured": false,
    "photos": [],
@@ -40178,7 +40184,7 @@ window.MG_SEED = {
    },
    "lat": 30.9723517,
    "lng": 31.1683002,
-   "source": "Wikipedia (ar) — مسجد المتولي (المحلة الكبرى)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%84%D9%8A",
    "photoQuery": "Mutawalli Mosque Mahalla",
    "featured": false,
    "photos": [
@@ -40258,7 +40264,7 @@ window.MG_SEED = {
    },
    "lat": 30.8386993,
    "lng": 31.018979,
-   "source": "Marakez (marakez.net) — Mall of Tanta؛ Marakez/ITDA press release (Mar 2021)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D9%84_%D8%B7%D9%86%D8%B7%D8%A7",
    "photoQuery": "Mall of Tanta",
    "featured": false,
    "photos": [],
@@ -40387,7 +40393,7 @@ window.MG_SEED = {
    },
    "lat": 30.5879137,
    "lng": 31.4961927,
-   "source": "Wikipedia (ar) — حديقة حيوان الزقازيق؛ Veto/Masress (Apr 2025) — حديقة حيوان الزقازيق تستقبل آلاف المواطنين",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%AD%D9%8A%D9%88%D8%A7%D9%86_%D8%A7%D9%84%D8%B2%D9%82%D8%A7%D8%B2%D9%8A%D9%82",
    "photoQuery": "Zagazig Zoo",
    "featured": false,
    "photos": [],
@@ -40444,7 +40450,7 @@ window.MG_SEED = {
    },
    "lat": 30.548735,
    "lng": 31.964023,
-   "source": "Wikipedia (en) — Tell er-Retaba؛ Polish Centre of Mediterranean Archaeology, University of Warsaw — Tell el-Retaba mission",
+   "source": "https://en.wikipedia.org/wiki/Tell_er-Retaba",
    "photoQuery": "Tell el-Retaba",
    "featured": false,
    "photos": [
@@ -40573,7 +40579,7 @@ window.MG_SEED = {
    },
    "lat": 30.5919649,
    "lng": 31.4770009,
-   "source": "Wikipedia (en) — Zagazig Stadium؛ Wikipedia — List of football stadiums in Egypt",
+   "source": "https://en.wikipedia.org/wiki/Zagazig_Stadium",
    "photoQuery": "Zagazig Stadium",
    "featured": false,
    "photos": [
@@ -40642,7 +40648,7 @@ window.MG_SEED = {
    },
    "lat": 30.1923539,
    "lng": 31.1163604,
-   "source": "Wikipedia (ar) — متحف نماذج الري؛ Ministry of Water Resources and Irrigation (mwri.gov.eg) — متحف الثورة",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D9%86%D9%85%D8%A7%D8%B0%D8%AC_%D8%A7%D9%84%D8%B1%D9%8A",
    "photoQuery": "Irrigation Models Museum Qanatir",
    "featured": false,
    "photos": [
@@ -40711,7 +40717,7 @@ window.MG_SEED = {
    },
    "lat": 30.468979,
    "lng": 31.185997,
-   "source": "Wikipedia (ar) — ستاد بنها؛ Qalyubia Gate (qalyubiagate.com) — استاد بنها الرياضي",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D8%A7%D8%AF_%D8%A8%D9%86%D9%87%D8%A7",
    "photoQuery": "Benha Stadium",
    "featured": false,
    "photos": [
@@ -41024,7 +41030,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikipedia — Naucratis; OpenStreetMap",
+   "source": "https://en.wikipedia.org/wiki/Naucratis",
    "photoQuery": "Naucratis Egypt archaeological site",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/6/62/Petrie%27s_sketch_plan_of_Naucratis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -41084,7 +41090,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikipedia — Kom el-Hisn (Yamu)",
+   "source": "https://en.wikipedia.org/wiki/Kom_el-Hisn",
    "photoQuery": "Kom el-Hisn Yamu Egypt",
    "featured": false,
    "img": null,
@@ -41180,7 +41186,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "OpenStreetMap",
+   "source": "https://www.openstreetmap.org/way/409618883",
    "photoQuery": "Kafr El Sheikh Zoo Egypt",
    "featured": false,
    "img": null,
@@ -41228,7 +41234,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "OpenStreetMap",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D8%B3",
    "photoQuery": "Burullus lake fishermen Egypt",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Fishers_and_small_island_in_Lake_Burullus_-_Egypt.jpg/960px-Fishers_and_small_island_in_Lake_Burullus_-_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -41288,7 +41294,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Egypt Today / Egyptfwd, Dec 2019; AYADY — Damietta Furniture City",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%AF%D9%85%D9%8A%D8%A7%D8%B7_%D9%84%D9%84%D8%A3%D8%AB%D8%A7%D8%AB",
    "photoQuery": "Damietta Furniture City Egypt",
    "featured": false,
    "img": null,
@@ -41503,7 +41509,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "OpenStreetMap; Commonwealth War Graves Commission",
+   "source": "https://www.openstreetmap.org/way/702983722",
    "photoQuery": "Port Said War Memorial Cemetery",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D9%83%D9%88%D9%85%D9%86%D9%88%D9%84%D8%AB_-_%D8%A8%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF.jpg/960px-%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D9%83%D9%88%D9%85%D9%86%D9%88%D9%84%D8%AB_-_%D8%A8%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -41563,7 +41569,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikipedia — Pithom; OpenStreetMap",
+   "source": "https://en.wikipedia.org/wiki/Pithom",
    "photoQuery": "Tell el-Maskhuta Pithom Egypt",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Mashuta_%28Pithom%29%2C_Egypt_LOC_matpc.23182.jpg/960px-Mashuta_%28Pithom%29%2C_Egypt_LOC_matpc.23182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -41623,7 +41629,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "OpenStreetMap; Tropenmuseum",
+   "source": "https://en.wikipedia.org/wiki/Qantara_Sharq",
    "photoQuery": "El Qantara Suez Canal Egypt",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/9/98/COLLECTIE_TROPENMUSEUM_El_Qantara_aan_het_Suezkanaal._TMnr_60002276.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -41731,7 +41737,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikidata — Fayed War Cemetery (Q28148157); Commonwealth War Graves Commission",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A8%D8%B1%D8%A9_%D9%81%D8%A7%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9",
    "photoQuery": "Fayed War Cemetery Egypt",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fayed_War_Cemetery.JPG/960px-Fayed_War_Cemetery.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -41808,7 +41814,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "OpenStreetMap way 307003058 — بورتو السخنة, leisure=resort, Ain Sokhna road, Suez; Wikimedia Commons — File:Egypt Porto Sokhna.jpg.",
+   "source": "https://www.openstreetmap.org/way/307003058",
    "transport": null
   },
   {
@@ -41851,7 +41857,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "OpenStreetMap",
+   "source": "https://www.openstreetmap.org/node/1917050723",
    "photoQuery": "Stella di Mare Ain Sokhna",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Stella_Di_Mare_Sea_Club_Hotel_-_Poolside_-_panoramio.jpg/960px-Stella_Di_Mare_Sea_Club_Hotel_-_Poolside_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -41971,7 +41977,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "OpenStreetMap; Commonwealth War Graves Commission",
+   "source": "https://www.openstreetmap.org/way/702996708",
    "photoQuery": "Suez War Memorial Cemetery",
    "featured": false,
    "img": null,
@@ -42098,7 +42104,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Wikipedia — List of lighthouses in Egypt",
+   "source": "https://ar.wikipedia.org/wiki/%D9%81%D9%86%D8%A7%D8%B1_%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D8%B3",
    "transport": null
   },
   {
@@ -42164,7 +42170,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Archnet — Al-Bahr Mosque",
+   "source": "https://www.openstreetmap.org/node/1125265132",
    "transport": null
   },
   {
@@ -42218,7 +42224,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Wikipedia — Battle of Fariskur (1250); Battle of Fariskur (1219)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D8%B1%D8%B3%D9%83%D9%88%D8%B1",
    "transport": null
   },
   {
@@ -42272,7 +42278,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Wikidata Q1068140 — Xois",
+   "source": "https://en.wikipedia.org/wiki/Xois",
    "transport": null
   },
   {
@@ -42404,7 +42410,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Wikidata Q2988951 — Idku",
+   "source": "https://en.wikipedia.org/wiki/Edku",
    "transport": null
   },
   {
@@ -42470,7 +42476,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Wikipedia — Anglo-Egyptian War (1882), Battle of Kafr El Dawwar",
+   "source": "https://en.wikipedia.org/wiki/Kafr_El_Dawwar",
    "transport": null
   },
   {
@@ -42536,7 +42542,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Wikidata Q12217667 — Sidi Salem",
+   "source": "https://en.wikipedia.org/wiki/Sidi_Salem",
    "transport": null
   },
   {
@@ -42644,7 +42650,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "OpenStreetMap way 1001860099 — مسجد السلام, Al-Gomhouria St, Port Said; Wikimedia Commons — File:Port Said Mosque.jpg (described as 'Mosque Al Salam').",
+   "source": "https://www.openstreetmap.org/way/1001860099",
    "transport": null
   },
   {
@@ -42704,7 +42710,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Wikidata Q1199860 — Port Said Stadium (football stadium in Port Said, Egypt); OpenStreetMap way 97518836 ستاد النادي المصري.",
+   "source": "https://en.wikipedia.org/wiki/Port_Said_Stadium",
    "transport": null
   },
   {
@@ -42884,7 +42890,7 @@ window.MG_SEED = {
     "ar": "طوال العام",
     "en": "All year"
    },
-   "source": "Wikidata Q840778 — Suez Stadium; OpenStreetMap way 604978811 ستاد السويس, Corniche road, Suez.",
+   "source": "https://en.wikipedia.org/wiki/Suez_Stadium",
    "transport": null
   },
   {
@@ -42933,7 +42939,7 @@ window.MG_SEED = {
      "Ehnasia (Herakleopolis)"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Abusir_el-Meleq",
    "photoQuery": "Abusir el-Meleq Egypt",
    "featured": false,
    "img": null,
@@ -43009,7 +43015,7 @@ window.MG_SEED = {
      "Wadi Sannur Cave"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/El_Hiba",
    "photoQuery": "El Hiba Egypt ancient city",
    "featured": false,
    "img": null,
@@ -43063,7 +43069,7 @@ window.MG_SEED = {
      "Meidum Pyramid"
     ]
    },
-   "source": "Egyptian Environmental Affairs Agency (EEAA)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D9%83%D9%87%D9%81_%D9%88%D8%A7%D8%AF%D9%8A_%D8%B3%D9%86%D9%88%D8%B1",
    "photoQuery": "Wadi Sannur Cave Egypt",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Sannur_valley_Cave_Entrance.jpg/1280px-Sannur_valley_Cave_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -43129,7 +43135,7 @@ window.MG_SEED = {
      "Tell el-Amarna"
     ]
    },
-   "source": "OpenStreetMap",
+   "source": "https://www.openstreetmap.org/way/99999843",
    "photoQuery": "Minya Corniche Nile Egypt",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/1/10/MinyaCorniche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -43195,7 +43201,7 @@ window.MG_SEED = {
      "Tuna el-Gebel"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Oxyrhynchus",
    "photoQuery": "Oxyrhynchus Egypt El-Bahnasa",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/3/33/Osireion_Oxyrhynchus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -43261,7 +43267,7 @@ window.MG_SEED = {
      "Zawyet el-Amwat (City of the Dead)"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Akoris,_Egypt",
    "photoQuery": "Akoris Egypt Tihna el-Gebel",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tihna_el-Gebel_04.JPG/1280px-Tihna_el-Gebel_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -43327,7 +43333,7 @@ window.MG_SEED = {
      "Monastery of the Virgin Mary at Jabal el-Tair"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Deir_Abu_Hinnis",
    "photoQuery": "Deir Abu Hinnis Egypt monastery",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/1/12/DeirAbuHinnisChurch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -43393,7 +43399,7 @@ window.MG_SEED = {
      "Alexan Pasha Palace"
     ]
    },
-   "source": "OpenStreetMap",
+   "source": "https://www.openstreetmap.org/way/399904490",
    "photoQuery": "Assiut Corniche Nile Egypt",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4_%D8%A7%D9%84%D9%86%D9%8A%D9%84_-_%D8%A3%D8%B3%D9%8A%D9%88%D8%B7_-_%D9%85%D8%B5%D8%B1_-_Nile_Corniche_-_%D9%90Assiut_-_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -43459,7 +43465,7 @@ window.MG_SEED = {
      "Monastery of the Holy Virgin at Durunka"
     ]
    },
-   "source": "Egyptian Environmental Affairs Agency (EEAA)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%A3%D8%B3%D9%8A%D9%88%D8%B7%D9%8A",
    "photoQuery": "Wadi el Assiuti protectorate Egypt",
    "featured": false,
    "img": null,
@@ -43513,7 +43519,7 @@ window.MG_SEED = {
      "Deir el-Gabrawi"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/El_Badari%2C_Egypt",
    "photoQuery": "El Badari Egypt Badari culture",
    "featured": false,
    "img": null,
@@ -43567,7 +43573,7 @@ window.MG_SEED = {
      "Monastery of Deir el-Muharraq"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Rifeh",
    "photoQuery": "Deir Rifa Rifeh Egypt tombs",
    "featured": false,
    "img": null,
@@ -43633,7 +43639,7 @@ window.MG_SEED = {
      "Athribis (Wannina)"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/El_Hawawish",
    "photoQuery": "El Hawawish tombs Sohag Akhmim",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/2/27/HawawishRockTombs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -43699,7 +43705,7 @@ window.MG_SEED = {
      "Temple of Ramesses II at Abydos"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Shunet_el-Zebib",
    "photoQuery": "Shunet el Zebib Abydos Khasekhemwy",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Khasekhemwy_Monument_%28I%29.jpg/1280px-Khasekhemwy_Monument_%28I%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -43765,7 +43771,7 @@ window.MG_SEED = {
      "Shunet el-Zebib"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A_(%D8%A3%D8%A8%D9%8A%D8%AF%D9%88%D8%B3)",
    "photoQuery": "Temple of Ramesses II Abydos",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Abydos%2C_Temple_of_Ramses_II%2C_Temple_of_Ramses_II%2C_photo_4_of_16_-_Archivio_fotografico_Museo_Egizio%2C_Turin_C01167.jpg/1280px-Abydos%2C_Temple_of_Ramses_II%2C_Temple_of_Ramses_II%2C_photo_4_of_16_-_Archivio_fotografico_Museo_Egizio%2C_Turin_C01167.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -43831,7 +43837,7 @@ window.MG_SEED = {
      "Abydos Temple (Temple of Seti I)"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Beit_Khallaf",
    "photoQuery": "Beit Khallaf mastaba Djoser",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Beit_Khallaf._Mastaba_van_koning_Djoser%2C_GDE001742.jpg/1280px-Beit_Khallaf._Mastaba_van_koning_Djoser%2C_GDE001742.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -43897,7 +43903,7 @@ window.MG_SEED = {
      "Naqada — Site of the Naqada Culture"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%89_%28%D9%82%D9%88%D8%B5%29",
    "photoQuery": "Al-Amri Mosque Qus Egypt",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Qus2.JPG/1280px-Qus2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -43963,7 +43969,7 @@ window.MG_SEED = {
      "Temple of Min at Qift"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Hu%2C_Egypt",
    "photoQuery": "Hu Egypt Diospolis Parva",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Mosqu%C3%A9e_de_Haou_%28Diospolis_parva%29_MET_DP131849.jpg/1280px-Mosqu%C3%A9e_de_Haou_%28Diospolis_parva%29_MET_DP131849.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -44029,7 +44035,7 @@ window.MG_SEED = {
      "Sharm El Sheikh — Naama Bay"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B1%D8%A3%D8%B3_%D9%86%D8%B5%D8%B1%D8%A7%D9%86%D9%8A",
    "photoQuery": "Ras Nasrani Sharm El Sheikh diving",
    "featured": false,
    "img": null,
@@ -44106,7 +44112,7 @@ window.MG_SEED = {
      "Ras Mohamed National Park"
     ]
    },
-   "source": "Wikidata",
+   "source": "https://www.openstreetmap.org/way/23185893",
    "photoQuery": "Jackson Reef Tiran Strait diving",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/c/c4/JacksonReefCorals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -44226,7 +44232,7 @@ window.MG_SEED = {
      "Wadi Feiran"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Wadi_Mukattab",
    "photoQuery": "Wadi Mukattab Sinai inscriptions",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wadi_Mukhateb_997009324627205171.jpg/1280px-Wadi_Mukhateb_997009324627205171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -44292,7 +44298,7 @@ window.MG_SEED = {
      "Sharm El Sheikh — Naama Bay"
     ]
    },
-   "source": "OpenStreetMap",
+   "source": "https://www.openstreetmap.org/relation/13828202",
    "photoQuery": "Ras Katy Sharm El Sheikh diving",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Coral_%28Acropora_hemprichii%29%2C_Ras_Katy%2C_Sharm_el-Sheij%2C_Egipto%2C_2022-03-26%2C_DD_108.jpg/1280px-Coral_%28Acropora_hemprichii%29%2C_Ras_Katy%2C_Sharm_el-Sheij%2C_Egipto%2C_2022-03-26%2C_DD_108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -44358,7 +44364,7 @@ window.MG_SEED = {
      "Abu Dabbab Bay"
     ]
    },
-   "source": "OpenStreetMap",
+   "source": "https://www.openstreetmap.org/node/12643708601",
    "photoQuery": "Samadai Reef Marsa Alam dolphin house",
    "featured": false,
    "img": "https://live.staticflickr.com/30/54239454_f34c797446_b.jpg",
@@ -44490,7 +44496,7 @@ window.MG_SEED = {
      "Wadi El Gemal National Park"
     ]
    },
-   "source": "Wikidata",
+   "source": "https://www.openstreetmap.org/node/767985233",
    "photoQuery": "Marsa Shagra diving village",
    "featured": false,
    "img": null,
@@ -44566,7 +44572,7 @@ window.MG_SEED = {
      "Hurghada — Red Sea Beaches"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Mons_Claudianus",
    "photoQuery": "Mons Claudianus Roman quarry",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/26967-_Mons_Claudianus_quarries.jpg/1280px-26967-_Mons_Claudianus_quarries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -44632,7 +44638,7 @@ window.MG_SEED = {
      "Soma Bay"
     ]
    },
-   "source": "OpenStreetMap",
+   "source": "https://www.openstreetmap.org/relation/11092612",
    "photoQuery": "Tobia Island Safaga",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/ISS074-E-834655_-_View_of_Egypt_-_Red_Sea_-_Soma_Bay_-_Tobia_Island_-_Ras_Abu_Soma_-_Makadi_Bay_-_Mersa_Abu_Mokhadig_-_Sahl_Hasheesh_%28cropped%29.jpg/1280px-ISS074-E-834655_-_View_of_Egypt_-_Red_Sea_-_Soma_Bay_-_Tobia_Island_-_Ras_Abu_Soma_-_Makadi_Bay_-_Mersa_Abu_Mokhadig_-_Sahl_Hasheesh_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -44698,7 +44704,7 @@ window.MG_SEED = {
      "Great Sand Sea Safari — Siwa"
     ]
    },
-   "source": "OpenStreetMap",
+   "source": "https://www.openstreetmap.org/way/94967663",
    "photoQuery": "Bir Wahed Siwa hot spring",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/b/b1/SiwaBirWahid2011Pool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -44764,7 +44770,7 @@ window.MG_SEED = {
      "Agiba Beach"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Zawiyet_Umm_el-Rakham",
    "photoQuery": "Zawiyet Umm el-Rakham",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Zawiyet_Umm_el-Rakham_06.JPG/1280px-Zawiyet_Umm_el-Rakham_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -44830,7 +44836,7 @@ window.MG_SEED = {
      "Balat"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Trimithis",
    "photoQuery": "Amheida Trimithis Dakhla",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/7/79/Amheida02Landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -44896,7 +44902,7 @@ window.MG_SEED = {
      "Al-Qasr Islamic Village"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Kellis",
    "photoQuery": "Kellis Ismant el-Kharab Dakhla",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/c/c7/IsmantKharab1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -44962,7 +44968,7 @@ window.MG_SEED = {
      "Black Desert"
     ]
    },
-   "source": "Wikidata",
+   "source": "https://www.openstreetmap.org/way/1532497045",
    "photoQuery": "Temple of Ain el-Muftella Bahariya Oasis",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Temple_of_Ain_Al_Muftella%2C_Bahariya_Oasis%2C_Egypt_14.jpg/1280px-Temple_of_Ain_Al_Muftella%2C_Bahariya_Oasis%2C_Egypt_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -45028,7 +45034,7 @@ window.MG_SEED = {
      "Lake Bardawil"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Wadi_al-Arish",
    "photoQuery": "Wadi al-Arish",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/b/b4/ISS030-E-5337_-_View_of_Egypt_-_Al-Arish_-_Mediterranean_Sea_-_Wadi_el-Arish_-_Jebel_el-Helal_%28Jabal_al_Halal%29_-_Wadi_Abu_Muzrayqat_-_Wadi_al_Qariya_-_Gebel_Gherim_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -45094,7 +45100,7 @@ window.MG_SEED = {
      "Tunis Village"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%B5%D8%A7%D8%BA%D8%A9",
    "photoQuery": "Qasr el-Sagha Fayoum",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/1/13/QasrSaghaTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -45160,7 +45166,7 @@ window.MG_SEED = {
      "Lake Qarun"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Tebtunis",
    "photoQuery": "Tebtunis Umm el-Baragat Fayoum",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/9/9a/UmmBurigatSobekTemple2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -45226,7 +45232,7 @@ window.MG_SEED = {
      "Qasr Qarun Temple"
     ]
    },
-   "source": "Wikipedia",
+   "source": "https://en.wikipedia.org/wiki/Soknopaiou_Nesos",
    "photoQuery": "Soknopaiou Nesos Dimeh Fayoum",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Soknopaiou_Nesos_DSC_0255.jpg/1280px-Soknopaiou_Nesos_DSC_0255.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -45286,7 +45292,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikidata — City Centre Almaza (Q124435144) (https://www.wikidata.org/wiki/Q124435144)",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%AA%D9%8A_%D8%B3%D9%86%D8%AA%D8%B1_%D8%A3%D9%84%D9%85%D8%A7%D8%B8%D8%A9",
    "photoQuery": "City Centre Almaza Cairo",
    "featured": false,
    "img": null,
@@ -45334,7 +45340,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "OpenStreetMap — way 24784187 (https://www.openstreetmap.org/way/24784187)",
+   "source": "https://www.openstreetmap.org/way/24784187",
    "photoQuery": "International Park Nasr City Cairo",
    "featured": false,
    "img": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -45405,7 +45411,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Egyptian Real Estate Platform (government blog) — The 10 Oldest Restaurants and Cafes in Cairo (https://blogs.realestate.gov.eg/the-10-oldest-restaurants-and-cafes-in-cairo/)",
+   "source": "https://en.wikipedia.org/wiki/El-Fishawy_Caf%C3%A9",
    "photoQuery": "El Fishawy Cafe Khan El Khalili",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Cairo_FishawyCaf%C3%A91_byDanielCsorfoly.JPG/1280px-Cairo_FishawyCaf%C3%A91_byDanielCsorfoly.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -45476,7 +45482,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikipedia — Café Riche (https://en.wikipedia.org/wiki/Café_Riche)",
+   "source": "https://en.wikipedia.org/wiki/Caf%C3%A9_Riche",
    "photoQuery": "Cafe Riche Cairo",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cafe_Riche.jpg/1280px-Cafe_Riche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -45547,7 +45553,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikipedia — Downtown Cairo (Groppi) (https://en.wikipedia.org/wiki/Downtown_Cairo)",
+   "source": "https://www.openstreetmap.org/node/1262216226",
    "photoQuery": "Groppi Talaat Harb Cairo",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/J.Groppi.JPG/1280px-J.Groppi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -45618,7 +45624,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "OpenStreetMap — node 3376880854 (https://www.openstreetmap.org/node/3376880854)",
+   "source": "https://www.openstreetmap.org/node/3376880854",
    "photoQuery": "Souk El Gomaa Cairo Friday Market",
    "featured": false,
    "img": null,
@@ -45809,7 +45815,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "OpenStreetMap — way 267086288 (https://www.openstreetmap.org/way/267086288)",
+   "source": "https://www.openstreetmap.org/way/267086288",
    "photoQuery": "Galleria 40 Sheikh Zayed",
    "featured": false,
    "img": null,
@@ -45857,7 +45863,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "OpenStreetMap — way 1228816426 (https://www.openstreetmap.org/way/1228816426)",
+   "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B1%D9%8A%D9%86_%D8%A8%D9%84%D8%A7%D8%B2%D8%A7",
    "photoQuery": "Green Plaza Mall Alexandria Smouha",
    "featured": false,
    "img": null,
@@ -45905,7 +45911,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikidata — Zahran City Mall (Q12214670) (https://www.wikidata.org/wiki/Q12214670)",
+   "source": "https://ar.wikipedia.org/wiki/%D8%B2%D9%87%D8%B1%D8%A7%D9%86_%D9%85%D9%88%D9%84",
    "photoQuery": "Zahran City Mall Alexandria",
    "featured": false,
    "img": null,
@@ -45953,7 +45959,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "OpenStreetMap — node 6591808485 (https://www.openstreetmap.org/node/6591808485)",
+   "source": "https://www.openstreetmap.org/node/6591808485",
    "photoQuery": "Trianon Cafe Alexandria",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Trianon_interiors.jpg/1280px-Trianon_interiors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -46024,7 +46030,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "OpenStreetMap — node 5784653134 (https://www.openstreetmap.org/node/5784653134)",
+   "source": "https://www.openstreetmap.org/node/5784653134",
    "photoQuery": "Delices Patisserie Alexandria",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/D%C3%A9lices_at_Saad_Zaghloul_square_in_Alexandria_01.jpg/1280px-D%C3%A9lices_at_Saad_Zaghloul_square_in_Alexandria_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -46095,7 +46101,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "OpenStreetMap — way 1148809520 (https://www.openstreetmap.org/way/1148809520)",
+   "source": "https://www.openstreetmap.org/way/1148809520",
    "photoQuery": "Luxor Souk market",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Luxor_Souk_R01.jpg/1280px-Luxor_Souk_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -46166,7 +46172,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "OpenStreetMap — Sharia as-Souq, Aswan (node 5653713122) (https://www.openstreetmap.org/node/5653713122)",
+   "source": "https://www.openstreetmap.org/node/5653713122",
    "photoQuery": "Aswan Souk market",
    "featured": false,
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Aswan_souk_Egypt_2.jpg/1280px-Aswan_souk_Egypt_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -46237,7 +46243,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "Wikipedia — Aswan (The Nile Museum) (https://en.wikipedia.org/wiki/Assouan)",
+   "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%86%D9%8A%D9%84",
    "photoQuery": "Nile Museum Aswan",
    "featured": false,
    "img": null,
@@ -46285,7 +46291,7 @@ window.MG_SEED = {
     "ar": [],
     "en": []
    },
-   "source": "OpenStreetMap — node 7037815656 (https://www.openstreetmap.org/node/7037815656)",
+   "source": "https://www.openstreetmap.org/node/7037815656",
    "photoQuery": "Tivoli Dome Heliopolis Cairo",
    "featured": false,
    "img": null,
@@ -46317,7 +46323,8 @@ window.MG_SEED = {
    "phone": "+20 122 121 6011",
    "phoneSource": "https://www.koshary-aboutarek.com/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "Official site https://www.koshary-aboutarek.com"
   },
   {
    "id": "s2",
@@ -46340,7 +46347,8 @@ window.MG_SEED = {
    "phoneVerified": false,
    "phoneNote": "branch",
    "lat": null,
-   "lng": null
+   "lng": null,
+   "source": "Official site https://elakaber.com.eg"
   },
   {
    "id": "s3",
@@ -46364,7 +46372,8 @@ window.MG_SEED = {
    "phone": "16061",
    "phoneSource": "https://www.carrefouregypt.com/mafegy/en/helpcenter/topics/236",
    "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/3120998013"
   },
   {
    "id": "s4",
@@ -46388,7 +46397,8 @@ window.MG_SEED = {
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/elezabypharmacy/posts/pfbid02zhWADbqgCqHyhSXPd59vBz4atrkmaRun55H3kRBrALddj824Wx7TRKvQq6RMt1wul",
    "phoneVerified": false,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/13328482572"
   },
   {
    "id": "s5",
@@ -46412,7 +46422,8 @@ window.MG_SEED = {
    "phoneNote": "branch",
    "lat": 29.9677508,
    "lng": 31.1319085,
-   "address": "9 Pyramids Lounge, Panorama II. Center, Giza, Aj Jiza, 12559, Egypt"
+   "address": "9 Pyramids Lounge, Panorama II. Center, Giza, Aj Jiza, 12559, Egypt",
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1000072213"
   },
   {
    "id": "s6",
@@ -46436,7 +46447,8 @@ window.MG_SEED = {
    "phone": "16005",
    "phoneSource": "https://spinneys-egypt.com/en/stores",
    "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/6389108585"
   },
   {
    "id": "s7",
@@ -46460,7 +46472,8 @@ window.MG_SEED = {
    "phone": "19199",
    "phoneSource": "https://seif-online.com/en/pages/about-us",
    "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://seif-online.com"
   },
   {
    "id": "s8",
@@ -46484,7 +46497,8 @@ window.MG_SEED = {
    "phone": "+20 100 859 8314",
    "phoneSource": "http://elkababgyluxor.com/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/10841479505"
   },
   {
    "id": "s9",
@@ -46508,7 +46522,8 @@ window.MG_SEED = {
    "phone": "+20 95 2284215",
    "phoneSource": "http://www.awladragab.com/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "Official site https://awladragab.com"
   },
   {
    "id": "s10",
@@ -46602,7 +46617,8 @@ window.MG_SEED = {
    "phoneNote": "branch",
    "lat": 31.2126687,
    "lng": 29.8851336,
-   "address": "Kadoura, Qaitbay Citadel Street, Al Sayala East, Alexandria, 21556, Egypt"
+   "address": "Kadoura, Qaitbay Citadel Street, Al Sayala East, Alexandria, 21556, Egypt",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/6593459090"
   },
   {
    "id": "s14",
@@ -46650,7 +46666,8 @@ window.MG_SEED = {
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/elezabypharmacy/posts/pfbid02zhWADbqgCqHyhSXPd59vBz4atrkmaRun55H3kRBrALddj824Wx7TRKvQq6RMt1wul",
    "phoneVerified": false,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://www.elezabypharmacy.com"
   },
   {
    "id": "s16",
@@ -46674,7 +46691,8 @@ window.MG_SEED = {
    "phone": "+20 10 24870004",
    "phoneSource": "http://www.faresseafood.com/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4876526521"
   },
   {
    "id": "s17",
@@ -46720,7 +46738,8 @@ window.MG_SEED = {
    "phoneVerified": true,
    "phoneNote": "hotline",
    "lat": null,
-   "lng": null
+   "lng": null,
+   "source": "Official site https://seif-online.com"
   },
   {
    "id": "s19",
@@ -46743,7 +46762,8 @@ window.MG_SEED = {
    "phoneVerified": true,
    "phoneNote": "branch",
    "lat": null,
-   "lng": null
+   "lng": null,
+   "source": "Official site https://elhalkafish.github.io/"
   },
   {
    "id": "s20",
@@ -46767,7 +46787,8 @@ window.MG_SEED = {
    "phone": "+20 65 3440432",
    "phoneSource": "http://www.abuashara.com/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "Official site http://www.abuashara.com/"
   },
   {
    "id": "s21",
@@ -46791,7 +46812,8 @@ window.MG_SEED = {
    "phone": "+20 106 175 9632",
    "phoneSource": "https://www.facebook.com/permalink.php?story_fbid=pfbid0212dtZaXEQDCowPPxfdqgv9pLYR1RDxviPjsqRRLhgxKzMioiP6RpuBKpjp89qNuil&id=100064169556404",
    "phoneVerified": false,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/3239987305"
   },
   {
    "id": "s22",
@@ -46838,7 +46860,8 @@ window.MG_SEED = {
    "phone": "+20 2 27367879",
    "phoneSource": "http://adrereamellal.net/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "Official site https://www.adrereamellal.com"
   },
   {
    "id": "s24",
@@ -46932,7 +46955,8 @@ window.MG_SEED = {
    "phoneNote": "hotline",
    "lat": 30.0302544,
    "lng": 31.0211783,
-   "address": "Hyper One, Al Nozha Street, Neighborhood 3, Belleville, Aj Jiza, 12511, Egypt"
+   "address": "Hyper One, Al Nozha Street, Neighborhood 3, Belleville, Aj Jiza, 12511, Egypt",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/2739071979"
   },
   {
    "id": "s28",
@@ -46956,7 +46980,8 @@ window.MG_SEED = {
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/elezabypharmacy/posts/pfbid02zhWADbqgCqHyhSXPd59vBz4atrkmaRun55H3kRBrALddj824Wx7TRKvQq6RMt1wul",
    "phoneVerified": false,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://www.elezabypharmacy.com"
   },
   {
    "city": "القاهرة",
@@ -46980,7 +47005,8 @@ window.MG_SEED = {
    "phoneNote": "hotline",
    "lat": 30.0465833,
    "lng": 31.2381966,
-   "address": "Felfela, Atafet Moustafa Abou Hif, Bab El Louk, Bab al Luq, Cairo, 11513, Egypt"
+   "address": "Felfela, Atafet Moustafa Abou Hif, Bab El Louk, Bab al Luq, Cairo, 11513, Egypt",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/2789855480"
   },
   {
    "city": "القاهرة",
@@ -47004,7 +47030,8 @@ window.MG_SEED = {
    "phone": "+20 2 27359640",
    "phoneSource": "http://www.abouelsid.com/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "Official site https://abouelsid.com"
   },
   {
    "city": "القاهرة",
@@ -47027,7 +47054,8 @@ window.MG_SEED = {
    "phoneVerified": false,
    "phoneNote": "branch",
    "lat": null,
-   "lng": null
+   "lng": null,
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/13634304901"
   },
   {
    "city": "الجيزة",
@@ -47051,7 +47079,8 @@ window.MG_SEED = {
    "phone": "16194",
    "phoneSource": "https://www.eldahanrestaurants.com/refund-and-shipping-policy",
    "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://eldahan.com.eg"
   },
   {
    "city": "القاهرة",
@@ -47075,7 +47104,8 @@ window.MG_SEED = {
    "phone": "16176",
    "phoneSource": "https://seoudisupermarket.com/",
    "phoneVerified": true,
-   "phoneNote": "hotline; official site 2026-11-28: homepage header shows 16176"
+   "phoneNote": "hotline; official site 2026-11-28: homepage header shows 16176",
+   "source": "Official site https://seoudisupermarket.com"
   },
   {
    "city": "الجيزة",
@@ -47099,7 +47129,8 @@ window.MG_SEED = {
    "phone": "16007",
    "phoneSource": "https://www.kheirzaman.com/en/terms-and-conditions",
    "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://kheirzaman.com"
   },
   {
    "city": "القاهرة",
@@ -47171,7 +47202,8 @@ window.MG_SEED = {
    "phone": "+20 2 27917000",
    "phoneSource": "https://www.fourseasons.com/caironp/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/9612802978"
   },
   {
    "city": "القاهرة",
@@ -47195,7 +47227,8 @@ window.MG_SEED = {
    "phone": "+20 2 27373737",
    "phoneSource": "http://sofitel.accor.com/hotels/5307?merchantid=seo-maps-EG-5307&sourceid=aw-cen",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/98248192"
   },
   {
    "id": "svc-luxor-winter-palace",
@@ -47219,7 +47252,8 @@ window.MG_SEED = {
    "phone": "+20 95 2380422",
    "phoneSource": "https://all.accor.com/booking/en/accor/hotel/1661?offerCode=BAR3030&productCode=TWB&basketId=1661-4839c677-e457-4204-8747-60e8bbb84c8f&compositions=1&dateIn=2025-06-10&nights=3&accessibleRooms=false&hideHotelDetails=true&hideWDR=false&keepSelection=true",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1560551129"
   },
   {
    "id": "svc-luxor-steigenberger",
@@ -47243,7 +47277,8 @@ window.MG_SEED = {
    "phone": "+20 95 2366999",
    "phoneSource": "https://hrewards.com/en/steigenberger-nile-palace-luxor",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "Official site https://www.steigenberger.com"
   },
   {
    "id": "svc-luxor-sofra",
@@ -47267,7 +47302,8 @@ window.MG_SEED = {
    "phone": "+20 95 2359752",
    "phoneSource": "http://www.sofra.com.eg/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4702725243"
   },
   {
    "id": "svc-luxor-ezaby",
@@ -47291,7 +47327,8 @@ window.MG_SEED = {
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/elezabypharmacy/posts/pfbid0FCBcERc3gSW3N7AMQ1SL51kGgwNVt7z8fTnGsnJgEpzsj4j3DcnibQfRLUvw9F7pl",
    "phoneVerified": false,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://www.elezabypharmacy.com"
   },
   {
    "id": "svc-aswan-old-cataract",
@@ -47315,7 +47352,8 @@ window.MG_SEED = {
    "phone": "+20 10 22229071",
    "phoneSource": "https://www.mandarinoriental.com/en/aswan/old-cataract",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/97885476"
   },
   {
    "id": "svc-aswan-movenpick",
@@ -47339,7 +47377,8 @@ window.MG_SEED = {
    "phoneNote": "branch",
    "lat": 24.0932938,
    "lng": 32.8915243,
-   "address": "Mövenpick Resort Aswan, loop from Nubialin, Siou, Aswan, 81511, Egypt"
+   "address": "Mövenpick Resort Aswan, loop from Nubialin, Siou, Aswan, 81511, Egypt",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/1132901254"
   },
   {
    "id": "svc-aswan-almasry",
@@ -47363,7 +47402,8 @@ window.MG_SEED = {
    "phone": "+20 97 2454576",
    "phoneSource": "https://www.top-rated.online/cities/Othman+Ahmed+Ibrahim/place/p/1307139/Al+Masry",
    "phoneVerified": false,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/8222085618"
   },
   {
    "id": "svc-aswan-bazaar",
@@ -47410,7 +47450,8 @@ window.MG_SEED = {
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/elezabypharmacy/posts/pfbid0FCBcERc3gSW3N7AMQ1SL51kGgwNVt7z8fTnGsnJgEpzsj4j3DcnibQfRLUvw9F7pl",
    "phoneVerified": false,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://www.elezabypharmacy.com"
   },
   {
    "id": "svc-qena-basma",
@@ -47434,7 +47475,8 @@ window.MG_SEED = {
    "phone": null,
    "phoneSource": null,
    "phoneVerified": false,
-   "phoneNote": "no documented number"
+   "phoneNote": "no documented number",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/5508892027"
   },
   {
    "city": "الإسكندرية",
@@ -47458,7 +47500,8 @@ window.MG_SEED = {
    "phoneNote": "no documented number",
    "lat": 31.2050681,
    "lng": 29.8854848,
-   "address": "Fish Market, Al Geish Road, Al Sayala West, Qism al Gumruk, Alexandria, 21519, Egypt"
+   "address": "Fish Market, Al Geish Road, Al Sayala West, Qism al Gumruk, Alexandria, 21519, Egypt",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/294999596"
   },
   {
    "city": "الإسكندرية",
@@ -47530,7 +47573,8 @@ window.MG_SEED = {
    "phone": "+20 3 5480550",
    "phoneSource": "https://www.marriott.com/en-us/hotels/alysi-sheraton-montazah-hotel/overview/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1005186210"
   },
   {
    "city": "الإسكندرية",
@@ -47554,7 +47598,8 @@ window.MG_SEED = {
    "phone": "+20 3 4209120",
    "phoneSource": "https://www.hilton.com/en/hotels/alygphi-hilton-alexandria-green-plaza/?SEO_id=GMB-EMEA-HI-ALYGPHI",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/3314363818"
   },
   {
    "city": "الإسكندرية",
@@ -47578,7 +47623,8 @@ window.MG_SEED = {
    "phone": "17888",
    "phoneSource": "https://all.accor.com/hotel/C6B5/index.en.shtml",
    "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "OpenStreetMap https://www.openstreetmap.org/relation/17173739"
   },
   {
    "city": "الإسكندرية",
@@ -47626,7 +47672,8 @@ window.MG_SEED = {
    "phone": "19040",
    "phoneSource": "http://www.khalilpharmacy.com/",
    "phoneVerified": true,
-   "phoneNote": "hotline; official site 2026-11-28: homepage header + footer show Hotline 19040"
+   "phoneNote": "hotline; official site 2026-11-28: homepage header + footer show Hotline 19040",
+   "source": "Official site https://www.khalilpharmacy.com"
   },
   {
    "city": "مرسى مطروح",
@@ -47650,7 +47697,8 @@ window.MG_SEED = {
    "phone": "+20 464 851 000",
    "phoneSource": "http://www.carolsbeaurivage.com/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/46578047"
   },
   {
    "city": "مرسى مطروح",
@@ -47673,7 +47721,8 @@ window.MG_SEED = {
    "phoneVerified": false,
    "phoneNote": "hotline",
    "lat": null,
-   "lng": null
+   "lng": null,
+   "source": "Official site https://www.elezabypharmacy.com"
   },
   {
    "dist": "300 م",
@@ -47720,7 +47769,8 @@ window.MG_SEED = {
    "phone": "+20 65 3443750",
    "phoneSource": "https://starfish-restaurants.com/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "Official site https://starfish-restaurants.com/"
   },
   {
    "dist": "200 م",
@@ -47744,7 +47794,8 @@ window.MG_SEED = {
    "phoneNote": "branch",
    "lat": 27.4087094,
    "lng": 33.6747412,
-   "address": "Pier 88, Ahmed Ragab Street, Abu Tig Marina, El Gouna, Red Sea, 84513, Egypt"
+   "address": "Pier 88, Ahmed Ragab Street, Abu Tig Marina, El Gouna, Red Sea, 84513, Egypt",
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/1524874029"
   },
   {
    "dist": "1 كم",
@@ -47768,7 +47819,8 @@ window.MG_SEED = {
    "phone": "+20 653 465 400",
    "phoneSource": "https://steigenbergeraldauresort.com/en/steigenberger-aldau-beach",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/99756110"
   },
   {
    "dist": "500 م",
@@ -47792,7 +47844,8 @@ window.MG_SEED = {
    "phoneNote": "branch",
    "lat": 26.9967503,
    "lng": 33.8978407,
-   "address": "Sunrise Royal Makadi Resort, BEACH, Makadi Bay, Red Sea, 84651, Egypt"
+   "address": "Sunrise Royal Makadi Resort, BEACH, Makadi Bay, Red Sea, 84651, Egypt",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/13985550730"
   },
   {
    "dist": "400 م",
@@ -47816,7 +47869,8 @@ window.MG_SEED = {
    "phone": "+20 69 3602500",
    "phoneSource": "https://www.savoy-sharm.com/savoy",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/relation/12163221"
   },
   {
    "dist": "800 م",
@@ -47840,7 +47894,8 @@ window.MG_SEED = {
    "phone": "+20 65 3740060",
    "phoneSource": "https://www.hilton.com/en/hotels/rmfhihi-hilton-marsa-alam-nubian-resort/?SEO_id=GMB-EMEA-HI-RMFHIHI",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/131061254"
   },
   {
    "dist": "250 م",
@@ -47864,7 +47919,8 @@ window.MG_SEED = {
    "phone": "+20 65 3453022",
    "phoneSource": "http://www.metro-markets.com/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "Official site https://www.metro-markets.com"
   },
   {
    "dist": "150 م",
@@ -47888,7 +47944,8 @@ window.MG_SEED = {
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/reel/2121289751766146/",
    "phoneVerified": false,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://www.elezabypharmacy.com"
   },
   {
    "dist": "300 م",
@@ -47912,7 +47969,8 @@ window.MG_SEED = {
    "phoneNote": "branch",
    "lat": 28.4830584,
    "lng": 34.4983046,
-   "address": "Lagoon resort Dahab, Al Tahrir Street, Dahab City, Medina, Dahab, South Sinai, 46617, Egypt"
+   "address": "Lagoon resort Dahab, Al Tahrir Street, Dahab City, Medina, Dahab, South Sinai, 46617, Egypt",
+   "source": "Official site https://www.dahablagoon.com"
   },
   {
    "city": "الفيوم",
@@ -47936,7 +47994,8 @@ window.MG_SEED = {
    "phoneNote": "branch",
    "lat": 29.4688625,
    "lng": 30.770305,
-   "address": "Helnan Auberge El Fayoum Hotel, Qaroun Lake Road, Ibsheway, Faiyum, Egypt"
+   "address": "Helnan Auberge El Fayoum Hotel, Qaroun Lake Road, Ibsheway, Faiyum, Egypt",
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/338038280"
   },
   {
    "city": "الفيوم",
@@ -47960,7 +48019,8 @@ window.MG_SEED = {
    "phone": "+20 84 2820000",
    "phoneSource": "https://lazibinn.com/contact-us/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "Official site https://lazibinn.com"
   },
   {
    "city": "الفيوم",
@@ -47984,7 +48044,8 @@ window.MG_SEED = {
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/reel/2121289751766146/",
    "phoneVerified": false,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://www.elezabypharmacy.com"
   },
   {
    "city": "الباويطي",
@@ -48007,7 +48068,8 @@ window.MG_SEED = {
    "phoneVerified": true,
    "phoneNote": "branch",
    "lat": null,
-   "lng": null
+   "lng": null,
+   "source": "Official site https://desertroseecolodge.com/"
   },
   {
    "city": "الباويطي",
@@ -48031,7 +48093,8 @@ window.MG_SEED = {
    "phone": "+20 1028280975",
    "phoneSource": "http://qasralbawity.com/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "Official site http://qasralbawity.com/"
   },
   {
    "city": "المنيا",
@@ -48055,7 +48118,8 @@ window.MG_SEED = {
    "phone": "+20 86 2364541",
    "phoneSource": "https://www.yellowpages.com.eg/ar/profile/%D9%81%D9%86%D8%AF%D9%82-%D9%84%D9%88%D8%AA%D8%B3/160948",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/5563956107"
   },
   {
    "city": "المنيا",
@@ -48079,7 +48143,8 @@ window.MG_SEED = {
    "phone": "16999",
    "phoneSource": "https://www.facebook.com/cookdooreg/posts/pfbid0p9jNQoCGvzQ62C3MycUYWdrEEKcDFWsmHDyiAoyUTWZ1SzNo4hqMxkBCh3oEeWrvl",
    "phoneVerified": false,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://www.cookdoor.com.eg"
   },
   {
    "city": "المنيا",
@@ -48103,7 +48168,8 @@ window.MG_SEED = {
    "phone": "19199",
    "phoneSource": "https://seif-online.com/en/products?list_ids=507",
    "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://seif-online.com"
   },
   {
    "city": "أسيوط",
@@ -48150,7 +48216,8 @@ window.MG_SEED = {
    "phone": "+20 10 13238881",
    "phoneSource": "http://www.awladragab.com/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/4489415590"
   },
   {
    "city": "المنصورة",
@@ -48173,7 +48240,8 @@ window.MG_SEED = {
    "phoneVerified": true,
    "phoneNote": "hotline",
    "lat": null,
-   "lng": null
+   "lng": null,
+   "source": "Official site http://www.aboushakra.com/"
   },
   {
    "city": "المنصورة",
@@ -48197,7 +48265,8 @@ window.MG_SEED = {
    "phone": "16061",
    "phoneSource": "https://www.carrefouregypt.com/mafegy/en/helpcenter/topics/237-privacy-and-more",
    "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Wikipedia https://en.wikipedia.org/wiki/Carrefour"
   },
   {
    "city": "المنصورة",
@@ -48221,7 +48290,8 @@ window.MG_SEED = {
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
    "phoneVerified": false,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://www.elezabypharmacy.com"
   },
   {
    "city": "طنطا",
@@ -48244,7 +48314,8 @@ window.MG_SEED = {
    "phoneVerified": true,
    "phoneNote": "hotline",
    "lat": null,
-   "lng": null
+   "lng": null,
+   "source": "Official site http://www.aboushakra.com/"
   },
   {
    "city": "رأس البر",
@@ -48268,7 +48339,8 @@ window.MG_SEED = {
    "phone": "+20 57 2535000",
    "phoneSource": "https://hrewards.com/en/steigenberger-hotel-el-lessan-damietta",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/993154559"
   },
   {
    "city": "دمياط",
@@ -48292,7 +48364,8 @@ window.MG_SEED = {
    "phoneNote": "hotline",
    "lat": 31.492657,
    "lng": 31.8238328,
-   "address": "KFC, Al Garby Street, Al Bar Cape, Damietta, 34711, Egypt"
+   "address": "KFC, Al Garby Street, Al Bar Cape, Damietta, 34711, Egypt",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/5550814438"
   },
   {
    "city": "دمياط",
@@ -48315,7 +48388,8 @@ window.MG_SEED = {
    "phoneVerified": false,
    "phoneNote": "hotline",
    "lat": null,
-   "lng": null
+   "lng": null,
+   "source": "Official site https://www.elezabypharmacy.com"
   },
   {
    "city": "المنصورة",
@@ -48362,7 +48436,8 @@ window.MG_SEED = {
    "phone": "16005",
    "phoneSource": "https://spinneys-egypt.com/en/stores",
    "phoneVerified": true,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://www.spinneys-egypt.com"
   },
   {
    "city": "الزقازيق",
@@ -48386,7 +48461,8 @@ window.MG_SEED = {
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
    "phoneVerified": false,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://www.elezabypharmacy.com"
   },
   {
    "city": "بورسعيد",
@@ -48410,7 +48486,8 @@ window.MG_SEED = {
    "phone": "+20 66 3220890",
    "phoneSource": "https://portsaidmisrtravel.com/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/289645287"
   },
   {
    "city": "بورسعيد",
@@ -48434,7 +48511,8 @@ window.MG_SEED = {
    "phone": "+20 66 3200511",
    "phoneSource": "https://www.facebook.com/share/CvodpxXKtsrBFav9/?mibextid=qi2Omg",
    "phoneVerified": false,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/915658842"
   },
   {
    "city": "بورسعيد",
@@ -48458,7 +48536,8 @@ window.MG_SEED = {
    "phone": "+20 66 3245442",
    "phoneSource": "https://www.top-rated.online/cities/Port+Said/place/p/1201363/El+Borg+Restaurants+For+Sea+Food",
    "phoneVerified": false,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/5442737323"
   },
   {
    "city": "بورسعيد",
@@ -48505,7 +48584,8 @@ window.MG_SEED = {
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
    "phoneVerified": false,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://www.elezabypharmacy.com"
   },
   {
    "city": "الإسماعيلية",
@@ -48529,7 +48609,8 @@ window.MG_SEED = {
    "phone": "+20 64 3916318",
    "phoneSource": "https://all.accor.com/hotel/3006/index.en.shtml?utm_campaign=seo+maps&utm_medium=seo+maps&utm_source=google+Maps",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/97203200"
   },
   {
    "city": "الإسماعيلية",
@@ -48553,7 +48634,8 @@ window.MG_SEED = {
    "phone": "+20 64 3138000",
    "phoneSource": "https://tolipgroup.com/tolip-resort-el-forsan-ismailia/",
    "phoneVerified": true,
-   "phoneNote": "branch"
+   "phoneNote": "branch",
+   "source": "OpenStreetMap https://www.openstreetmap.org/way/698760891"
   },
   {
    "city": "الإسماعيلية",
@@ -48577,7 +48659,8 @@ window.MG_SEED = {
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
    "phoneVerified": false,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://www.elezabypharmacy.com"
   },
   {
    "city": "السويس",
@@ -48601,7 +48684,8 @@ window.MG_SEED = {
    "phoneNote": "branch",
    "lat": 29.9612206,
    "lng": 32.5608578,
-   "address": "Green House Hotel, Street 62, Suez, 43511, Egypt"
+   "address": "Green House Hotel, Street 62, Suez, 43511, Egypt",
+   "source": "OpenStreetMap https://www.openstreetmap.org/node/5195251421"
   },
   {
    "city": "السويس",
@@ -48625,7 +48709,8 @@ window.MG_SEED = {
    "phone": "19600",
    "phoneSource": "https://www.facebook.com/reel/1294711556069829/",
    "phoneVerified": false,
-   "phoneNote": "hotline"
+   "phoneNote": "hotline",
+   "source": "Official site https://www.elezabypharmacy.com"
   },
   {
    "id": "svc-hosp-qasr-al-aini",
