@@ -844,9 +844,9 @@ function loadAll(){
   });
 }
 
-function collArr(key){ return D[key] || []; }
+function collArr(key){ return (D && D[key]) || []; }
 function findIn(key, id){
-  var c = D[key];
+  var c = D && D[key];
   if(!c) return undefined;
   if(Array.isArray(c)) return c.find(function(x){ return x.id === id; });
   return c[id];
@@ -894,6 +894,7 @@ function deleteDoc(key, id, action){
   });
 }
 function writeAudit(action, target, before, after){
+  if(!D) D = emptyData(); // D starts null until loadAll — never throw on an early audit write
   var entry = {
     by: S.user ? S.user.uid : 'local', byEmail: S.user ? S.user.email : 'local',
     action: action, target: target,
@@ -1004,10 +1005,12 @@ function afterLoginSuccess(user, res){
   S.perms = res.perms || (S.isOwner ? null : {});
   S.enteredUid = user.uid; // marks this login as entered (single-flight guard)
   S.loginFails = 0; S.loginLockedUntil = 0; S.loginLockouts = 0;
-  writeAudit('auth.login', 'mg_admins/' + user.uid, null, {email:user.email, role:res.role});
   return ensureOwnerAdminDoc(user)
     .then(function(){ return registerMyDevice(); })
     .then(function(){ return loadAll(); })
+    // Audit AFTER loadAll: loadAll reassigns D, which would wipe an
+    // entry written into the pre-loadAll container.
+    .then(function(){ writeAudit('auth.login', 'mg_admins/' + user.uid, null, {email:user.email, role:res.role}); })
     .then(function(){ enterApp(); armIdleTimer(); return maybeAutoSeed(); })
     .catch(function(err){ S.enteredUid = null; throw err; });
 }
@@ -3811,7 +3814,7 @@ function boot(){
 }
 document.addEventListener('DOMContentLoaded', boot);
 if(document.readyState !== 'loading') boot();
-window.MGADMIN = { get state(){ return S; }, get data(){ return D; }, T:T, showSection:showSection, loadAll:loadAll, writeDoc:writeDoc, deleteDoc:deleteDoc, undoAudit:undoAudit, signInWithTimeout:signInWithTimeout, validatePlaceRow:validatePlaceRow, rowToPlace:rowToPlace, trCompletion:trCompletion, seedImport:seedImport,
+window.MGADMIN = { get state(){ return S; }, get data(){ return D; }, T:T, showSection:showSection, loadAll:loadAll, writeDoc:writeDoc, deleteDoc:deleteDoc, undoAudit:undoAudit, signInWithTimeout:signInWithTimeout, afterLoginSuccess:afterLoginSuccess, checkAdmin:checkAdmin, writeAudit:writeAudit, enterApp:enterApp, validatePlaceRow:validatePlaceRow, rowToPlace:rowToPlace, trCompletion:trCompletion, seedImport:seedImport,
   sha256Hex:sha256Hex, genCode:genCode, parseUA:parseUA, validateInviteClaim:validateInviteClaim,
   staffCan:staffCan, allowlistCheck:allowlistCheck, slugValid:slugValid, slugify:slugify,
   sanitizeHtml:sanitizeHtml, canDo:canDo, pageVisibleToPublic:pageVisibleToPublic,
