@@ -1,5 +1,13 @@
 /* MasrGuide Admin — single-page admin app
    Auth: Firebase Auth (email + password) only. NO password is stored here.
+   Update 2 port (2026-11-29, from update2-admin-preview/ 2c075ab9 — written
+   as a port, NOT a copy): Accounts (mg_users) block/allow/delete on
+   Firestore, saved-trips list (days/stops, list only), real Firestore
+   counts on the dashboard/reports. The live gate, checkAdmin and session
+   resume were already the real thing — email+password + forgot-password,
+   owner by email/UID or mg_admins doc, onAuthStateChanged resume — so
+   those were NOT changed and NO Google sign-in was added (owner decision
+   2026-11-29: the admin gate is email+password only).
    Data: Firestore mg_* collections (see firestore-mg-rules.txt). When
    Firestore is unreachable the app runs in LOCAL mode on the bundled
    seed (window.MG_SEED) — edits stay in memory and are NOT saved.
@@ -305,7 +313,7 @@ navRequests:{ar:'طلبات الحجز',en:'Booking requests'},
   help_pages:{ar:'ابنِ صفحات الموقع بنفسك: أضف أقساماً ورتّبها وانشرها.',en:'Build the site pages yourself: add blocks, reorder them and publish.'},
   help_homepage:{ar:'أقسام الصفحة الرئيسية وعنوانها وألوانها.',en:'Homepage sections, title and colors.'},
   help_languages:{ar:'لغات الموقع وترجمات كل نص.',en:'Site languages and translations of every text.'},
-  help_users:{ar:'من يدخل لوحة الإدارة وما الذي يستطيع فعله — الدعوات والصلاحيات.',en:'Who can enter the admin panel and what they can do — invites and permissions.'},
+  help_users:{ar:'من يدخل لوحة الإدارة وما الذي يستطيع فعله — الدعوات والصلاحيات — وحسابات المستخدمين (حظر/سماح/حذف، المالك فقط).',en:'Who can enter the admin panel and what they can do — invites and permissions — and user accounts (block/allow/delete, owner only).'},
   help_devices:{ar:'كل جهاز دخل الموقع أو اللوحة، مع حظر أي جهاز.',en:'Every device that entered the site or the panel, with blocking per device.'},
   help_access:{ar:'من يستطيع فتح الموقع: للجميع، أو برمز مرور، أو بأكواد اشتراك.',en:'Who can open the site: everyone, or with a passcode, or with subscription codes.'},
   help_settings:{ar:'اسم الموقع ووصفه ومصدر بياناته.',en:'Site name, description and data source.'},
@@ -314,9 +322,9 @@ navRequests:{ar:'طلبات الحجز',en:'Booking requests'},
   help_seed:{ar:'البيانات الافتراضية: استيراد بداية جاهزة للموقع.',en:'Starter data: import a ready-made starting set for the site.'},
   help_security:{ar:'حماية الحساب: التحقق بخطوتين ومدة الجلسة وكلمة المرور.',en:'Account protection: two-step verification, session length and password.'},
   help_audit:{ar:'سجل بكل تغيير: من فعل ماذا ومتى. لا يمكن حذف السجل.',en:'A log of every change: who did what and when. The log cannot be deleted.'},
-  help_reports:{ar:'أرقام الموقع: التقييمات والرحلات والحجوزات والاشتراكات.',en:'Site numbers: ratings, trips, bookings and subscriptions.'},
+  help_reports:{ar:'أرقام الموقع: التقييمات والرحلات والحجوزات والاشتراكات والحسابات.',en:'Site numbers: ratings, trips, bookings, subscriptions and accounts.'},
   help_ratings:{ar:'تقييمات الزوار وتعليقاتهم: أظهرها أو أخفها.',en:'Visitor ratings and comments: show or hide them.'},
-  help_trips:{ar:'رحلات حفظها المستخدمون من مخطط الرحلات.',en:'Trips users saved from the trip planner.'},
+  help_trips:{ar:'رحلات حفظها المستخدمون من مخطط الرحلات — القائمة فقط، بدون محتوى الرحلات، وإنشاء الرحلات لا يحتاج موافقة.',en:'Trips users saved from the trip planner — list only, no trip contents, and creating a trip needs no approval.'},
   /* --- devices --- */
   devicesTitle:{ar:'الأجهزة والجلسات',en:'Devices & Sessions'},
   devicesNote:{ar:'حظر الأجهزة على الويب هو «أفضل جهد» فقط: الحظر يعتمد على هوية المتصفح، ويمكن لأي شخص تجاوزه بمسح بيانات الموقع أو استخدام متصفح آخر. الحظر القوي يحتاج تسجيل دخول بحساب.\nDevice blocking on the web is best-effort only: it relies on the browser identity, and anyone can bypass it by clearing site data or using another browser. Strong blocking needs a signed-in account.',en:'Device blocking on the web is best-effort only: it relies on the browser identity, and anyone can bypass it by clearing site data or using another browser. Strong blocking needs a signed-in account.\nحظر الأجهزة على الويب هو «أفضل جهد» فقط: الحظر يعتمد على هوية المتصفح، ويمكن لأي شخص تجاوزه بمسح بيانات الموقع أو استخدام متصفح آخر. الحظر القوي يحتاج تسجيل دخول بحساب.'},
@@ -416,6 +424,17 @@ navRequests:{ar:'طلبات الحجز',en:'Booking requests'},
   staffRevoke:{ar:'إلغاء الصلاحيات',en:'Revoke permissions'},
   staffRestore:{ar:'إعادة الصلاحيات',en:'Restore permissions'},
   ownerRow:{ar:'المالك (لا يمكن حذفه أو تنزيله)',en:'Owner (cannot be deleted or demoted)'},
+  /* --- Update 2: Accounts (mg_users) + saved trips --- */
+  owner:{ar:'مالك',en:'Owner'},
+  accounts:{ar:'الحسابات',en:'Accounts'},
+  lastLogin:{ar:'آخر دخول',en:'Last login'},
+  days:{ar:'الأيام',en:'Days'},
+  stops:{ar:'المحطات',en:'Stops'},
+  savedTrips:{ar:'رحلات محفوظة',en:'Saved trips'},
+  roleAdmin:{ar:'إداري',en:'Admin'},
+  roleCompany:{ar:'شركة',en:'Company'},
+  tripsNote:{ar:'الإدارة ترى قائمة الرحلات المحفوظة فقط — بدون محتوى الرحلات، وإنشاء الرحلات لا يحتاج موافقة.',en:'Admins see the list of saved trips only — no trip contents, and creating a trip needs no approval.'},
+  saveError:{ar:'تعذّر الحفظ — تحقق من الاتصال والصلاحيات.',en:'Could not save — check the connection and permissions.'},
   restricted:{ar:'هذه الصفحة غير متاحة لدورك.',en:'This page is not available for your role.'},
   ownerOnly:{ar:'هذه الصفحة للمالك فقط.',en:'This page is owner-only.'},
   /* --- photos overview --- */
@@ -1602,6 +1621,9 @@ function renderDashboard(){
     '<div class="stat"><b>'+views+'</b><span>'+esc(T('adViews'))+'</span></div>' +
     '<div class="stat"><b>'+clicks+'</b><span>'+esc(T('adClicks'))+'</span></div>' +
     '<div class="stat"><b>'+D.subscriptions.length+'</b><span>'+esc(T('subscriptions'))+'</span></div>' +
+    '<div class="stat"><b>'+D.users.length+'</b><span>'+esc(T('accounts'))+'</span></div>' +
+    '<div class="stat"><b>'+D.users.filter(function(u){return userBlocked(u);}).length+'</b><span>'+esc(T('blocked'))+'</span></div>' +
+    '<div class="stat"><b>'+D.trips.length+'</b><span>'+esc(T('savedTrips'))+'</span></div>' +
     '<div class="stat"><b>'+D.places.filter(function(p){return p.featured;}).length+'</b><span>'+esc(T('featured'))+'</span></div>' +
     '<div class="stat"><b>'+D.places.filter(function(p){return (p.photos||[]).length;}).length+'/'+places.length+'</b><span>'+esc(T('photosCoverage'))+'</span></div>' +
     '<div class="stat"><b>'+D.ratings.filter(function(r){return r.visible===false;}).length+'</b><span>'+esc(T('pendingRatings'))+'</span></div>' +
@@ -3121,6 +3143,106 @@ function readPermMatrix(prefix, scope){
   });
   return perms;
 }
+/* ---------- Update 2: Accounts (mg_users) block/allow/delete ----------
+   Ported from update2-admin-preview/ (2c075ab9), rewritten onto the live
+   data layer: the preview kept accounts in localStorage (mock list +
+   mg_accounts_v1 overrides + a deleted-ids set); the live port reads and
+   writes Firestore mg_users directly (D.users, loaded by loadAll) via the
+   live writeDoc/deleteDoc (audit + permission checks included).
+   Blocked state: the account record uses BOTH fields — `status`
+   ('active'/'blocked', the MGAuth.upsertAccount canonical field) and the
+   legacy `blocked` boolean — because the Firestore rules honour either
+   one (isAccountBlocked in update2-preview-rules-proposed.rules).
+   Rules: changing blocked/status is OWNER-ONLY (staff users.edit may not
+   touch those keys); delete is owner or staff with users.delete. The
+   users section itself is owner-only (canViewSection), so in practice
+   only the owner reaches these buttons; the S.isOwner gate below is
+   defense in depth, matching the rules. The owner account can never be
+   blocked or deleted (guarded by email AND uid AND stored role). */
+function tsMs(v){
+  if(v == null) return null;
+  if(typeof v === 'number') return v;
+  if(typeof v === 'object' && typeof v.toMillis === 'function'){ try{ return v.toMillis(); }catch(e){ return null; } }
+  if(typeof v === 'object' && typeof v.seconds === 'number') return v.seconds * 1000;
+  var n = Date.parse(v);
+  return isNaN(n) ? null : n;
+}
+function fmtTs(v){
+  var ms = tsMs(v);
+  return ms == null ? '—' : fmtDate(ms);
+}
+function isOwnerAccount(u){
+  if(!u) return false;
+  if(String(u.email || '').trim().toLowerCase() === String(OWNER_EMAIL).toLowerCase()) return true;
+  if(u.id && u.id === OWNER_UID) return true;
+  if(u.uid && u.uid === OWNER_UID) return true;
+  if(u.role === 'owner') return true;
+  return false;
+}
+function userBlocked(u){
+  if(!u) return false;
+  return u.blocked === true || u.status === 'blocked';
+}
+function userDisplayRole(u){
+  if(isOwnerAccount(u)) return 'owner';
+  return u.role || 'user';
+}
+function userRoleLabel(role){
+  if(role === 'owner') return T('owner');
+  if(role === 'admin') return T('roleAdmin');
+  if(role === 'company') return T('roleCompany');
+  return T('user');
+}
+function toggleUserBlock(id){
+  if(!S.isOwner){ toast(T('ownerOnly')); return Promise.reject(new Error('owner-only')); }
+  var u = findIn('users', id);
+  if(!u) return Promise.resolve(false);
+  if(isOwnerAccount(u)){ toast(T('ownerRow')); return Promise.resolve(false); }
+  var blocked = !userBlocked(u);
+  var data = Object.assign({}, u); delete data.id;
+  data.status = blocked ? 'blocked' : 'active';
+  data.blocked = blocked;
+  return writeDoc('users', id, data, blocked ? 'account.block' : 'account.allow').then(function(){ renderUsers(); return true; });
+}
+function deleteUserAccount(id){
+  if(!S.isOwner && !canDo('users', 'delete')){ toast(T('ownerOnly')); return Promise.reject(new Error('no-permission')); }
+  var u = findIn('users', id);
+  if(!u) return Promise.resolve(false);
+  if(isOwnerAccount(u)){ toast(T('ownerRow')); return Promise.resolve(false); }
+  /* Deletes the Firestore mg_users/{uid} doc (the Auth user and any
+     mg_admins grant are NOT removed — same as the preview's
+     MGAuth.deleteAccount: removing those is a separate admin action). */
+  return deleteDoc('users', id, 'account.delete').then(function(){ renderUsers(); return true; });
+}
+
+/* ---------- Update 2: saved-trips list helpers ----------
+   The admin sees SAVED TRIPS ONLY: titles + dates + day/stop counts —
+   never the trip content, and trip creation needs no approval. Two doc
+   shapes are tolerated: the Firestore mg_trips shape the live admin
+   already rendered (userId/title/items/at) and the trip-planner shape
+   (title/startDate/endDate/days[{stops:[{placeId,time}]}]) the preview
+   read from localStorage. */
+function tripStopCount(t){
+  if(!t) return 0;
+  if(Array.isArray(t.days)) return t.days.reduce(function(n, d){ return n + ((d.stops || []).length); }, 0);
+  return (t.items || []).length;
+}
+function tripDayCount(t){
+  if(!t) return '—';
+  if(Array.isArray(t.days)) return t.days.length;
+  return '—';
+}
+function tripDateText(t){
+  if(!t) return '—';
+  if(t.startDate || t.endDate){
+    var s = t.startDate ? fmtDateShort(tsMs(t.startDate)) : '؟';
+    var e = t.endDate ? fmtDateShort(tsMs(t.endDate)) : '؟';
+    return s + ' — ' + e;
+  }
+  var at = t.at || t.createdAt;
+  return at ? fmtDateShort(tsMs(at)) : '—';
+}
+
 function renderUsers(){
   var el = $('#sec-users');
   var html = '';
@@ -3157,9 +3279,26 @@ function renderUsers(){
   } else {
     html += '<div class="card"><p class="muted">'+esc(T('ownerOnly'))+'</p></div>';
   }
-  html += '<div class="card"><h3>'+esc(T('user'))+' ('+D.users.length+')</h3>' +
-    (D.users.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('email'))+'</th><th>'+esc(T('role'))+'</th><th>'+esc(T('paidAccess'))+'</th></tr>' +
-      D.users.map(function(u){ return '<tr><td dir="ltr">'+esc(u.email||u.id)+'</td><td>'+esc(u.role||'user')+'</td><td>'+(u.paidAccess?'✓':'—')+'</td></tr>'; }).join('') + '</table></div>'
+  /* Update 2: Accounts list — the upserted mg_users accounts (written by
+     MGAuth.upsertAccount on sign-in: uid/name/email/role/status/
+     createdAt/lastLoginAt) with block/allow + delete. Owner-only actions;
+     the owner row has no buttons at all. */
+  html += '<div class="card"><h3>'+esc(T('accounts'))+' ('+D.users.length+')</h3>' +
+    '<p class="muted small">'+esc(T('help_users'))+'</p>' +
+    (D.users.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('name'))+'</th><th>'+esc(T('email'))+'</th><th>'+esc(T('role'))+'</th><th>'+esc(T('status'))+'</th><th>'+esc(T('lastLogin'))+'</th><th>'+esc(T('paidAccess'))+'</th><th>'+esc(T('actions'))+'</th></tr>' +
+      D.users.map(function(u){
+        var own = isOwnerAccount(u);
+        var dr = userDisplayRole(u);
+        var blocked = userBlocked(u);
+        return '<tr><td>'+esc(u.name||'—')+'</td><td dir="ltr">'+esc(u.email||u.id)+'</td>' +
+          '<td><span class="badge role-'+esc(dr)+'">'+esc(userRoleLabel(dr))+'</span></td>' +
+          '<td>'+(blocked ? '<span class="badge bad">'+esc(T('blocked'))+'</span>' : '<span class="badge ok">'+esc(T('active'))+'</span>')+'</td>' +
+          '<td>'+esc(fmtTs(u.lastLoginAt))+'</td>' +
+          '<td>'+(u.paidAccess?'✓':'—')+'</td>' +
+          '<td>'+(own ? '' : (S.isOwner ?
+            '<button class="btn small '+(blocked?'primary':'danger')+'" data-user-toggle="'+escAttr(u.id)+'">'+esc(blocked ? T('unblock') : T('block'))+'</button> ' +
+            '<button class="btn small danger" data-user-del="'+escAttr(u.id)+'">'+esc(T('del'))+'</button>' : ''))+'</td></tr>';
+      }).join('') + '</table></div>'
     : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>';
   el.innerHTML = html;
   el.querySelectorAll('[data-mgr-del]').forEach(function(b){
@@ -3168,6 +3307,20 @@ function renderUsers(){
       if(a && (a.role === 'owner' || a.id === OWNER_UID)){ toast(T('ownerRow')); return; }
       if(!window.confirm(T('confirmDelete'))) return;
       deleteDoc('admins', b.getAttribute('data-mgr-del')).then(function(){ toast(T('deleted')); renderUsers(); });
+    };
+  });
+  /* Update 2: Accounts block/allow + delete (mg_users, owner only). */
+  el.querySelectorAll('[data-user-toggle]').forEach(function(b){
+    b.onclick = function(){
+      toggleUserBlock(b.getAttribute('data-user-toggle')).then(function(ok){ if(ok) toast(T('saved')); }).catch(function(){ toast(T('saveError')); });
+    };
+  });
+  el.querySelectorAll('[data-user-del]').forEach(function(b){
+    b.onclick = function(){
+      var u = findIn('users', b.getAttribute('data-user-del'));
+      if(!u || isOwnerAccount(u)){ toast(T('ownerRow')); return; }
+      if(!window.confirm(T('confirmDelete'))) return;
+      deleteUserAccount(u.id).then(function(ok){ if(ok) toast(T('deleted')); }).catch(function(){ toast(T('saveError')); });
     };
   });
   el.querySelectorAll('[data-mgr-revoke]').forEach(function(b){
@@ -3550,10 +3703,14 @@ function bindServiceImport(){
 /* ---------- saved trips ---------- */
 function renderTrips(){
   var el = $('#sec-trips');
+  /* Update 2: saved-trips list — admin sees the LIST ONLY (titles, dates,
+     day/stop counts), never the trip content; creating a trip needs no
+     approval. Tolerates both mg_trips doc shapes (see tripDateText). */
   el.innerHTML = '<div class="card"><h3>'+esc(T('navTrips'))+' ('+D.trips.length+')</h3>' +
-    (D.trips.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('user'))+'</th><th>'+esc(T('title'))+'</th><th>'+esc(T('items'))+'</th><th>'+esc(T('date'))+'</th><th>'+esc(T('actions'))+'</th></tr>' +
+    '<p class="muted small">'+esc(T('tripsNote'))+'</p>' +
+    (D.trips.length ? '<div class="table-wrap"><table><tr><th>'+esc(T('user'))+'</th><th>'+esc(T('title'))+'</th><th>'+esc(T('date'))+'</th><th>'+esc(T('days'))+'</th><th>'+esc(T('stops'))+'</th><th>'+esc(T('actions'))+'</th></tr>' +
     D.trips.map(function(t){
-      return '<tr><td dir="ltr">'+esc(t.userId||'')+'</td><td>'+esc(t.title||'')+'</td><td>'+esc(String((t.items||[]).length))+'</td><td>'+esc((t.at||'').slice(0,10))+'</td>' +
+      return '<tr><td dir="ltr">'+esc(t.userId||t.userEmail||t.email||'')+'</td><td>'+esc(L(t.title)||'—')+'</td><td>'+esc(tripDateText(t))+'</td><td>'+esc(String(tripDayCount(t)))+'</td><td>'+esc(String(tripStopCount(t)))+'</td>' +
         '<td><button class="btn small danger" data-trip-del="'+escAttr(t.id)+'" '+(canEdit()?'':'disabled')+'>'+esc(T('del'))+'</button></td></tr>';
     }).join('') + '</table></div>' : '<p class="muted">'+esc(T('noData'))+'</p>') + '</div>';
   el.querySelectorAll('[data-trip-del]').forEach(function(b){
@@ -4255,6 +4412,8 @@ function renderReports(){
     '<div class="stat"><b>'+D.trips.length+'</b><span>'+esc(T('navTrips'))+'</span></div>' +
     '<div class="stat"><b>'+D.bookings.length+'</b><span>'+esc(T('totalBookings'))+'</span></div>' +
     '<div class="stat"><b>'+D.subscriptions.length+'</b><span>'+esc(T('subscriptions'))+'</span></div>' +
+    '<div class="stat"><b>'+D.users.length+'</b><span>'+esc(T('accounts'))+'</span></div>' +
+    '<div class="stat"><b>'+D.trips.length+'</b><span>'+esc(T('savedTrips'))+'</span></div>' +
     '<div class="stat"><b>'+views+'</b><span>'+esc(T('adViews'))+'</span></div>' +
     '<div class="stat"><b>'+clicks+'</b><span>'+esc(T('adClicks'))+'</span></div>' +
     '<div class="stat"><b>'+D.ratings.filter(function(r){return r.visible===false;}).length+'</b><span>'+esc(T('pendingRatings'))+'</span></div>' +
@@ -4727,7 +4886,7 @@ function boot(){
 }
 document.addEventListener('DOMContentLoaded', boot);
 if(document.readyState !== 'loading') boot();
-window.MGADMIN = { get state(){ return S; }, get data(){ return D; }, T:T, showSection:showSection, loadAll:loadAll, writeDoc:writeDoc, deleteDoc:deleteDoc, undoAudit:undoAudit, signInWithTimeout:signInWithTimeout, afterLoginSuccess:afterLoginSuccess, checkAdmin:checkAdmin, writeAudit:writeAudit, enterApp:enterApp, validatePlaceRow:validatePlaceRow, rowToPlace:rowToPlace, trCompletion:trCompletion, seedImport:seedImport,
+window.MGADMIN = { get state(){ return S; }, get data(){ return D; }, T:T, showSection:showSection, loadAll:loadAll, writeDoc:writeDoc, deleteDoc:deleteDoc, undoAudit:undoAudit, signInWithTimeout:signInWithTimeout, afterLoginSuccess:afterLoginSuccess, checkAdmin:checkAdmin, writeAudit:writeAudit, enterApp:enterApp, validatePlaceRow:validatePlaceRow, rowToPlace:rowToPlace, trCompletion:trCompletion, seedImport:seedImport, isOwnerAccount:isOwnerAccount, userBlocked:userBlocked, userDisplayRole:userDisplayRole, toggleUserBlock:toggleUserBlock, deleteUserAccount:deleteUserAccount, tripStopCount:tripStopCount, tripDayCount:tripDayCount, tripDateText:tripDateText, fmtTs:fmtTs, tsMs:tsMs,
   sha256Hex:sha256Hex, genCode:genCode, parseUA:parseUA, validateInviteClaim:validateInviteClaim,
   repairCairoTower:repairCairoTower,
   staffCan:staffCan, allowlistCheck:allowlistCheck, slugValid:slugValid, slugify:slugify,
